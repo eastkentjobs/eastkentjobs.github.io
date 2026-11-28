@@ -1,2 +1,7 @@
 __pycache__/
 *.pyc
+
+# Made fresh every morning; kept in the "media" release, not the project's history (see pages.yml)
+docs/usb/*.mp4
+docs/usb/*.zip
+docs/usb/*.jpg
