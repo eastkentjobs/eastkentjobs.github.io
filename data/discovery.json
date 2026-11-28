@@ -206,10 +206,10 @@
  },
  "Care Concern Group": {
   "status": "error: ConnectionError",
-  "checked": "2026-11-27",
+  "checked": "2026-11-28",
   "sector": "health-care",
   "careers": "https://www.careconcerngroup.co.uk/careers/",
-  "next_check": "2026-11-28",
+  "next_check": "2026-12-05",
   "seen": []
  },
  "Healthcare Homes": {
@@ -222,18 +222,18 @@
  },
  "Brighterkind": {
   "status": "error: ConnectionError",
-  "checked": "2026-11-27",
+  "checked": "2026-11-28",
   "sector": "health-care",
   "careers": "https://www.brighterkind.com/careers/",
-  "next_check": "2026-11-28",
+  "next_check": "2026-12-05",
   "seen": []
  },
  "Hadley Healthcare": {
   "status": "error: ConnectionError",
-  "checked": "2026-11-27",
+  "checked": "2026-11-28",
   "sector": "health-care",
   "careers": "https://www.hadleyhealthcare.co.uk/careers/",
-  "next_check": "2026-11-28",
+  "next_check": "2026-12-05",
   "seen": []
  },
  "Oasis Dental Care": {
@@ -267,10 +267,10 @@
  },
  "Greene King": {
   "status": "error: ConnectionError",
-  "checked": "2026-11-27",
+  "checked": "2026-11-28",
   "sector": "hospitality",
   "careers": "https://careers.greeneking.co.uk/",
-  "next_check": "2026-11-28",
+  "next_check": "2026-12-05",
   "seen": []
  },
  "Marston's": {
@@ -316,10 +316,10 @@
  },
  "Wagamama": {
   "status": "error: ConnectionError",
-  "checked": "2026-11-27",
+  "checked": "2026-11-28",
   "sector": "hospitality",
   "careers": "https://careers.wagamama.com/",
-  "next_check": "2026-11-28",
+  "next_check": "2026-12-05",
   "seen": []
  },
  "Côte": {
@@ -453,10 +453,10 @@
  },
  "Bella Italia / Casual Dining Group": {
   "status": "error: ConnectTimeout",
-  "checked": "2026-11-27",
+  "checked": "2026-11-28",
   "sector": "hospitality",
   "careers": "https://www.casualdininggroup.co.uk/careers/",
-  "next_check": "2026-11-28",
+  "next_check": "2026-12-05",
   "seen": []
  },
  "Brewdog": {
@@ -471,10 +471,10 @@
  },
  "Poundland": {
   "status": "error: ConnectionError",
-  "checked": "2026-11-27",
+  "checked": "2026-11-28",
   "sector": "retail",
   "careers": "https://careers.poundland.co.uk/",
-  "next_check": "2026-11-28",
+  "next_check": "2026-12-05",
   "seen": []
  },
  "Home Bargains": {
@@ -490,26 +490,26 @@
  },
  "Matalan": {
   "status": "error: ConnectionError",
-  "checked": "2026-11-27",
+  "checked": "2026-11-28",
   "sector": "retail",
   "careers": "https://careers.matalan.co.uk/",
-  "next_check": "2026-11-28",
+  "next_check": "2026-12-05",
   "seen": []
  },
  "New Look": {
   "status": "error: ConnectionError",
-  "checked": "2026-11-27",
+  "checked": "2026-11-28",
   "sector": "retail",
   "careers": "https://careers.newlook.com/",
-  "next_check": "2026-11-28",
+  "next_check": "2026-12-05",
   "seen": []
  },
  "Frasers Group (Sports Direct)": {
   "status": "error: ConnectionError",
-  "checked": "2026-11-27",
+  "checked": "2026-11-28",
   "sector": "retail",
   "careers": "https://careers.frasers.group/",
-  "next_check": "2026-11-28",
+  "next_check": "2026-12-05",
   "seen": []
  },
  "Card Factory": {
@@ -551,10 +551,10 @@
  },
  "Clarks": {
   "status": "error: ConnectionError",
-  "checked": "2026-11-27",
+  "checked": "2026-11-28",
   "sector": "retail",
   "careers": "https://careers.clarks.com/",
-  "next_check": "2026-11-28",
+  "next_check": "2026-12-05",
   "seen": []
  },
  "Lush": {
@@ -567,10 +567,10 @@
  },
  "Vision Express": {
   "status": "error: ConnectionError",
-  "checked": "2026-11-27",
+  "checked": "2026-11-28",
   "sector": "retail",
   "careers": "https://careers.visionexpress.com/",
-  "next_check": "2026-11-28",
+  "next_check": "2026-12-05",
   "seen": []
  },
  "Timpson": {
@@ -599,10 +599,10 @@
  },
  "Peacocks": {
   "status": "error: ConnectionError",
-  "checked": "2026-11-27",
+  "checked": "2026-11-28",
   "sector": "retail",
   "careers": "https://careers.peacocks.co.uk/",
-  "next_check": "2026-11-28",
+  "next_check": "2026-12-05",
   "seen": []
  },
  "Farmfoods": {
@@ -662,10 +662,10 @@
  },
  "Argos": {
   "status": "error: ConnectionError",
-  "checked": "2026-11-27",
+  "checked": "2026-11-28",
   "sector": "retail",
   "careers": "https://www.argos-careers.co.uk/",
-  "next_check": "2026-11-28",
+  "next_check": "2026-12-05",
   "seen": []
  },
  "Waterstones": {
@@ -707,10 +707,10 @@
  },
  "DPD UK": {
   "status": "error: ConnectionError",
-  "checked": "2026-11-27",
+  "checked": "2026-11-28",
   "sector": "warehouse",
   "careers": "https://careers.dpd.co.uk/",
-  "next_check": "2026-11-28",
+  "next_check": "2026-12-05",
   "seen": []
  },
  "DHL": {
@@ -816,10 +816,10 @@
  },
  "Booker": {
   "status": "error: ConnectTimeout",
-  "checked": "2026-11-27",
+  "checked": "2026-11-28",
   "sector": "warehouse",
   "careers": "https://www.bookergroup.com/careers",
-  "next_check": "2026-11-28",
+  "next_check": "2026-12-05",
   "seen": []
  },
  "Fowler Welch": {
@@ -871,10 +871,10 @@
  },
  "Stobart": {
   "status": "error: ConnectionError",
-  "checked": "2026-11-27",
+  "checked": "2026-11-28",
   "sector": "logistics",
   "careers": "https://www.stobart.com/careers/",
-  "next_check": "2026-11-28",
+  "next_check": "2026-12-05",
   "seen": []
  },
  "Ocado": {
@@ -893,10 +893,10 @@
  },
  "UPS": {
   "status": "error: ConnectionError",
-  "checked": "2026-11-27",
+  "checked": "2026-11-28",
   "sector": "logistics",
   "careers": "https://www.jobs-ups.co.uk/",
-  "next_check": "2026-11-28",
+  "next_check": "2026-12-05",
   "seen": []
  },
  "FedEx": {
@@ -929,10 +929,10 @@
  },
  "AC Goatham & Son": {
   "status": "error: ConnectTimeout",
-  "checked": "2026-11-27",
+  "checked": "2026-11-28",
   "sector": "agriculture",
   "careers": "https://www.acgoatham.co.uk/careers/",
-  "next_check": "2026-11-28",
+  "next_check": "2026-12-05",
   "seen": []
  },
  "BerryWorld": {
@@ -948,10 +948,10 @@
  },
  "Hugh Lowe Farms": {
   "status": "error: SSLError",
-  "checked": "2026-11-27",
+  "checked": "2026-11-28",
   "sector": "agriculture",
   "careers": "https://www.hughlowefarms.co.uk/jobs/",
-  "next_check": "2026-11-28",
+  "next_check": "2026-12-05",
   "seen": []
  },
  "Clock House Farm": {
@@ -1002,10 +1002,10 @@
  },
  "Balfour Beatty": {
   "status": "error: ConnectionError",
-  "checked": "2026-11-27",
+  "checked": "2026-11-28",
   "sector": "construction",
   "careers": "https://careers.balfourbeatty.com/",
-  "next_check": "2026-11-28",
+  "next_check": "2026-12-05",
   "seen": []
  },
  "Barratt Developments": {
@@ -1314,10 +1314,10 @@
  },
  "Atalian Servest": {
   "status": "error: SSLError",
-  "checked": "2026-11-27",
+  "checked": "2026-11-28",
   "sector": "facilities",
   "careers": "https://www.atalianservest.co.uk/careers/",
-  "next_check": "2026-11-28",
+  "next_check": "2026-12-05",
   "seen": []
  },
  "Aramark UK": {
@@ -1391,18 +1391,18 @@
  },
  "Busy Bees": {
   "status": "error: ConnectionError",
-  "checked": "2026-11-27",
+  "checked": "2026-11-28",
   "sector": "childcare",
   "careers": "https://www.busybeeschildcare.co.uk/careers",
-  "next_check": "2026-11-28",
+  "next_check": "2026-12-05",
   "seen": []
  },
  "Bright Horizons UK": {
   "status": "error: ConnectionError",
-  "checked": "2026-11-27",
+  "checked": "2026-11-28",
   "sector": "childcare",
   "careers": "https://careers.brighthorizons.co.uk/",
-  "next_check": "2026-11-28",
+  "next_check": "2026-12-05",
   "seen": []
  },
  "Kids Planet": {
@@ -1456,18 +1456,18 @@
  },
  "Canterbury Christ Church University": {
   "status": "error: ConnectionError",
-  "checked": "2026-11-27",
+  "checked": "2026-11-28",
   "sector": "education",
   "careers": "https://jobs.canterbury.ac.uk/",
-  "next_check": "2026-11-28",
+  "next_check": "2026-12-05",
   "seen": []
  },
  "Coastal Academies Trust": {
   "status": "error: ConnectionError",
-  "checked": "2026-11-27",
+  "checked": "2026-11-28",
   "sector": "education",
   "careers": "https://www.coastalacademies.org/vacancies",
-  "next_check": "2026-11-28",
+  "next_check": "2026-12-05",
   "seen": []
  },
  "Thinking Schools Academy Trust": {
@@ -1924,18 +1924,18 @@
  },
  "Nationwide": {
   "status": "error: ConnectionError",
-  "checked": "2026-11-27",
+  "checked": "2026-11-28",
   "sector": "finance",
   "careers": "https://careers.nationwide.co.uk/",
-  "next_check": "2026-11-28",
+  "next_check": "2026-12-05",
   "seen": []
  },
  "Lloyds Banking Group": {
   "status": "error: ConnectionError",
-  "checked": "2026-11-27",
+  "checked": "2026-11-28",
   "sector": "finance",
   "careers": "https://www.lloydsbankinggroupcareers.com/",
-  "next_check": "2026-11-28",
+  "next_check": "2026-12-05",
   "seen": []
  },
  "Santander UK": {
@@ -2185,18 +2185,18 @@
  },
  "Odeon": {
   "status": "error: ConnectionError",
-  "checked": "2026-11-27",
+  "checked": "2026-11-28",
   "sector": "leisure",
   "careers": "https://careers.odeon.co.uk/",
-  "next_check": "2026-11-28",
+  "next_check": "2026-12-05",
   "seen": []
  },
  "Namco Funscape": {
   "status": "error: SSLError",
-  "checked": "2026-11-27",
+  "checked": "2026-11-28",
   "sector": "leisure",
   "careers": "https://www.namco.co.uk/careers",
-  "next_check": "2026-11-28",
+  "next_check": "2026-12-05",
   "seen": []
  },
  "Dogs Trust": {
@@ -2284,18 +2284,18 @@
  },
  "IVC Evidensia": {
   "status": "error: ConnectionError",
-  "checked": "2026-11-27",
+  "checked": "2026-11-28",
   "sector": "animal-care",
   "careers": "https://careers.ivcevidensia.co.uk/",
-  "next_check": "2026-11-28",
+  "next_check": "2026-12-05",
   "seen": []
  },
  "Vets4Pets": {
   "status": "error: ConnectionError",
-  "checked": "2026-11-27",
+  "checked": "2026-11-28",
   "sector": "animal-care",
   "careers": "https://careers.vets4pets.com/",
-  "next_check": "2026-11-28",
+  "next_check": "2026-12-05",
   "seen": []
  },
  "Pets Corner": {
@@ -2374,10 +2374,10 @@
  },
  "YMCA Kent": {
   "status": "error: ConnectionError",
-  "checked": "2026-11-27",
+  "checked": "2026-11-28",
   "sector": "voluntary",
   "careers": "https://www.ymcakent.org/jobs/",
-  "next_check": "2026-11-28",
+  "next_check": "2026-12-05",
   "seen": []
  },
  "Salvation Army": {
@@ -2441,10 +2441,10 @@
  },
  "National Express": {
   "status": "error: ConnectionError",
-  "checked": "2026-11-27",
+  "checked": "2026-11-28",
   "sector": "passenger-transport",
   "careers": "https://careers.nationalexpressgroup.com/",
-  "next_check": "2026-11-28",
+  "next_check": "2026-12-05",
   "seen": []
  },
  "First Bus": {
@@ -2556,10 +2556,10 @@
  },
  "Asymchem (Sandwich)": {
   "status": "error: SSLError",
-  "checked": "2026-11-27",
+  "checked": "2026-11-28",
   "sector": "life-sciences",
   "careers": "https://www.asymchem.com/careers",
-  "next_check": "2026-11-28",
+  "next_check": "2026-12-05",
   "seen": []
  },
  "Cummins (Discovery Park)": {
@@ -2620,10 +2620,10 @@
  },
  "BSPG Laboratories": {
   "status": "error: ConnectionError",
-  "checked": "2026-11-27",
+  "checked": "2026-11-28",
   "sector": "life-sciences",
   "careers": "https://www.bspglabs.com/careers",
-  "next_check": "2026-11-28",
+  "next_check": "2026-12-05",
   "seen": []
  },
  "Kreston Reeves": {

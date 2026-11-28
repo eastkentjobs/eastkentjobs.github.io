@@ -1,12 +1,12 @@
 {
  "checked": "2026-11-28",
- "manual_sources": 42,
+ "manual_sources": 43,
  "auto_sources": 44,
  "parked": 0,
  "candidates": 272,
  "still_to_check": 0,
- "time_used_pct": 84,
- "probed_tonight": 5,
+ "time_used_pct": 85,
+ "probed_tonight": 36,
  "added_tonight": 0,
  "by_sector": {
   "childcare": 1,
