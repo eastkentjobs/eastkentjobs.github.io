@@ -1,0 +1,18 @@
+name: Probe a site (temporary)
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - run: |
+          UA="Mozilla/5.0 (compatible; EastKentJobsBot/1.0; +https://eastkentjobs.github.io/)"
+          echo "=== robots.txt ==="; curl -sL -A "$UA" -m 30 https://www.kent-teach.com/robots.txt | head -60
+          for u in "https://www.kent-teach.com/" "https://www.kent-teach.com/Search.aspx" "https://www.kent-teach.com/sitemap.xml"; do
+            echo "=== $u ==="; curl -sL -A "$UA" -m 30 -o page.html -w "HTTP %{http_code} %{size_download} bytes %{url_effective}\n" "$u"
+            grep -oiE 'href="[^"]*(job|vacanc|search|rss|feed)[^"]*"' page.html | sort -u | head -40
+            grep -oiE '<form[^>]*>|name="__VIEWSTATE"|application/ld\+json|rss' page.html | sort | uniq -c | head
+          done
