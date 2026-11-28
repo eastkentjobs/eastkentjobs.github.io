@@ -266,11 +266,11 @@
   ]
  },
  "Greene King": {
-  "status": "error: ConnectionError",
+  "status": "ok: smartrecruiters (4 local now) - waiting: time limit reached",
   "checked": "2026-11-28",
   "sector": "hospitality",
-  "careers": "https://careers.greeneking.co.uk/",
-  "next_check": "2026-11-28",
+  "careers": "https://careers.smartrecruiters.com/GreeneKing",
+  "next_check": "2026-11-29",
   "seen": []
  },
  "Marston's": {
@@ -315,12 +315,20 @@
   "seen": []
  },
  "Wagamama": {
-  "status": "error: ConnectionError",
+  "status": "can't read: workday",
   "checked": "2026-11-28",
   "sector": "hospitality",
-  "careers": "https://careers.wagamama.com/",
-  "next_check": "2026-11-28",
-  "seen": []
+  "careers": "https://www.inploi.com/company/wagamama",
+  "next_check": "2027-02-26",
+  "seen": [
+   "facebook.com",
+   "jobs.wagamama.uk",
+   "m.facebook.com",
+   "static.xx.fbcdn.net",
+   "twitter.com",
+   "www.facebook.com",
+   "x.com"
+  ]
  },
  "Côte": {
   "status": "ok: sitemap - added",
@@ -489,11 +497,11 @@
   ]
  },
  "Matalan": {
-  "status": "error: ConnectionError",
+  "status": "no readable job feed",
   "checked": "2026-11-28",
   "sector": "retail",
-  "careers": "https://careers.matalan.co.uk/",
-  "next_check": "2026-11-28",
+  "careers": "https://www.matalan.jobs/search",
+  "next_check": "2026-12-12",
   "seen": []
  },
  "New Look": {
@@ -1390,11 +1398,11 @@
   ]
  },
  "Busy Bees": {
-  "status": "error: ConnectionError",
+  "status": "blocked by robots.txt",
   "checked": "2026-11-28",
   "sector": "childcare",
-  "careers": "https://www.busybeeschildcare.co.uk/careers",
-  "next_check": "2026-11-28",
+  "careers": "https://careers-busybeeschildcare.icims.com/jobs/search",
+  "next_check": "2027-02-26",
   "seen": []
  },
  "Bright Horizons UK": {
@@ -1455,11 +1463,11 @@
   ]
  },
  "Canterbury Christ Church University": {
-  "status": "error: ConnectionError",
+  "status": "no readable job feed",
   "checked": "2026-11-28",
   "sector": "education",
-  "careers": "https://jobs.canterbury.ac.uk/",
-  "next_check": "2026-11-28",
+  "careers": "https://www.canterbury.ac.uk/jobs",
+  "next_check": "2026-12-12",
   "seen": []
  },
  "Coastal Academies Trust": {
@@ -2795,6 +2803,355 @@
    "assets.phenompeople.com",
    "cdn-prod-static.phenompeople.com",
    "cdn.phenompeople.com"
+  ]
+ },
+ "Calvin Klein / Tommy Hilfiger (PVH)": {
+  "status": "can't read: workday",
+  "checked": "2026-11-28",
+  "sector": "retail",
+  "careers": "https://careers.pvh.com/",
+  "next_check": "2027-02-26",
+  "seen": [
+   "cdn-prod-static.phenompeople.com",
+   "cdn.phenompeople.com"
+  ]
+ },
+ "Superdry": {
+  "status": "no readable job feed",
+  "checked": "2026-11-28",
+  "sector": "retail",
+  "careers": "https://careers.superdry.com/",
+  "next_check": "2026-12-12",
+  "seen": []
+ },
+ "FatFace": {
+  "status": "ok: sitemap - waiting: time limit reached",
+  "checked": "2026-11-28",
+  "sector": "retail",
+  "careers": "https://careers.fatface.com/",
+  "next_check": "2026-11-29",
+  "seen": []
+ },
+ "Lindt": {
+  "status": "can't read: workday",
+  "checked": "2026-11-28",
+  "sector": "retail",
+  "careers": "https://www.lindt.co.uk/careers",
+  "next_check": "2027-02-26",
+  "seen": [
+   "careers.lindtcanada.ca",
+   "jobs.lindt.co.nl",
+   "jobs.lindt.co.uk",
+   "jobs.lindtusa.com",
+   "lindt.ca",
+   "lindt.cn",
+   "lindt.co.za",
+   "lindt.com.nl",
+   "lindt.mcidirecthire.com",
+   "lindtspruengli.wd103.myworkdayjobs.com",
+   "tbcdn.talentbrew.com",
+   "twitter.com"
+  ]
+ },
+ "Le Creuset": {
+  "status": "no readable job feed",
+  "checked": "2026-11-28",
+  "sector": "retail",
+  "careers": "https://www.lecreuset.co.uk/careers",
+  "next_check": "2026-12-12",
+  "seen": [
+   "careers.lecreuset.com"
+  ]
+ },
+ "Radley": {
+  "status": "no readable job feed",
+  "checked": "2026-11-28",
+  "sector": "retail",
+  "careers": "https://www.radley.co.uk/careers",
+  "next_check": "2026-12-12",
+  "seen": []
+ },
+ "Kurt Geiger": {
+  "status": "error: ConnectionError",
+  "checked": "2026-11-28",
+  "sector": "retail",
+  "careers": "https://careers.kurtgeiger.com/",
+  "next_check": "2026-12-05",
+  "seen": []
+ },
+ "Under Armour": {
+  "status": "can't read: successfactors",
+  "checked": "2026-11-28",
+  "sector": "retail",
+  "careers": "https://careers.underarmour.com/",
+  "next_check": "2027-02-26",
+  "seen": [
+   "career8.successfactors.com"
+  ]
+ },
+ "The North Face / Timberland / Vans (VF)": {
+  "status": "error: ConnectionError",
+  "checked": "2026-11-28",
+  "sector": "retail",
+  "careers": "https://careers.vfc.com/",
+  "next_check": "2026-12-05",
+  "seen": []
+ },
+ "Ted Baker": {
+  "status": "no readable job feed",
+  "checked": "2026-11-28",
+  "sector": "retail",
+  "careers": "https://www.tedbaker.com/uk/careers",
+  "next_check": "2026-12-12",
+  "seen": []
+ },
+ "Dr. Martens": {
+  "status": "error: ConnectionError",
+  "checked": "2026-11-28",
+  "sector": "retail",
+  "careers": "https://careers.drmartens.com/",
+  "next_check": "2026-12-05",
+  "seen": []
+ },
+ "AllSaints": {
+  "status": "no readable job feed",
+  "checked": "2026-11-28",
+  "sector": "retail",
+  "careers": "https://www.allsaints.com/careers",
+  "next_check": "2026-12-12",
+  "seen": [
+   "careers.allsaints.com"
+  ]
+ },
+ "Abercrombie & Fitch": {
+  "status": "can't read: workday",
+  "checked": "2026-11-28",
+  "sector": "retail",
+  "careers": "https://corporate.abercrombie.com/careers/",
+  "next_check": "2027-02-26",
+  "seen": [
+   "abercrombie.wd108.myworkdayjobs.com",
+   "stats.wp.com",
+   "talent500.com"
+  ]
+ },
+ "Whittard": {
+  "status": "no readable job feed",
+  "checked": "2026-11-28",
+  "sector": "retail",
+  "careers": "https://www.whittard.co.uk/careers",
+  "next_check": "2026-12-12",
+  "seen": [
+   "whittardcareers.tribepad-gro.com"
+  ]
+ },
+ "Cotton Traders": {
+  "status": "no readable job feed",
+  "checked": "2026-11-28",
+  "sector": "retail",
+  "careers": "https://www.cottontraders.com/careers/",
+  "next_check": "2026-12-12",
+  "seen": []
+ },
+ "White Stuff": {
+  "status": "ok: teamtailor (1 local now) - waiting: time limit reached",
+  "checked": "2026-11-28",
+  "sector": "retail",
+  "careers": "https://careers.whitestuff.com/",
+  "next_check": "2026-11-29",
+  "seen": [
+   "assets-aws.teamtailor-cdn.com"
+  ]
+ },
+ "Seasalt Cornwall": {
+  "status": "no readable job feed",
+  "checked": "2026-11-28",
+  "sector": "retail",
+  "careers": "https://www.seasaltcornwall.com/careers",
+  "next_check": "2026-12-12",
+  "seen": [
+   "res.cloudinary.com",
+   "seasaltcareers.com"
+  ]
+ },
+ "Guess": {
+  "status": "error: ConnectionError",
+  "checked": "2026-11-28",
+  "sector": "retail",
+  "careers": "https://jobs.guess.eu/",
+  "next_check": "2026-12-05",
+  "seen": []
+ },
+ "Lacoste": {
+  "status": "no readable job feed",
+  "checked": "2026-11-28",
+  "sector": "retail",
+  "careers": "https://corporate.lacoste.com/careers/",
+  "next_check": "2026-12-12",
+  "seen": [
+   "api.digitalrecruiters.com",
+   "careers.lacoste.com",
+   "careers.mf-brands.com",
+   "storage.sbg.cloud.ovh.net"
+  ]
+ },
+ "Phase Eight / Hobbs / Whistles (TFG London)": {
+  "status": "ok: vacancy list - waiting: time limit reached",
+  "checked": "2026-11-28",
+  "sector": "retail",
+  "careers": "https://careers.tfglondon.com/",
+  "next_check": "2026-11-29",
+  "seen": []
+ },
+ "Crew Clothing": {
+  "status": "no readable job feed",
+  "checked": "2026-11-28",
+  "sector": "retail",
+  "careers": "https://www.crewclothing.co.uk/careers",
+  "next_check": "2026-12-12",
+  "seen": [
+   "crewclothing.ourstory.harri.com"
+  ]
+ },
+ "Moss": {
+  "status": "ok: vacancy list - waiting: time limit reached",
+  "checked": "2026-11-28",
+  "sector": "retail",
+  "careers": "https://www.moss.co.uk/careers",
+  "next_check": "2026-11-29",
+  "seen": [
+   "careers.moss.co.uk",
+   "mossbroshire.co.uk"
+  ]
+ },
+ "Regatta": {
+  "status": "no readable job feed",
+  "checked": "2026-11-28",
+  "sector": "retail",
+  "careers": "https://www.regatta.com/careers/",
+  "next_check": "2026-12-12",
+  "seen": []
+ },
+ "Trespass": {
+  "status": "no readable job feed",
+  "checked": "2026-11-28",
+  "sector": "retail",
+  "careers": "https://www.trespass.com/careers",
+  "next_check": "2026-12-12",
+  "seen": [
+   "uk.indeed.com"
+  ]
+ },
+ "Pepe Jeans": {
+  "status": "error: ConnectionError",
+  "checked": "2026-11-28",
+  "sector": "retail",
+  "careers": "https://careers.pepejeans.com/",
+  "next_check": "2026-12-05",
+  "seen": []
+ },
+ "ONLY / Jack & Jones (Bestseller)": {
+  "status": "can't read: workday",
+  "checked": "2026-11-28",
+  "sector": "retail",
+  "careers": "https://about.bestseller.com/jobs",
+  "next_check": "2027-02-26",
+  "seen": [
+   "bestseller.com",
+   "facebook.com",
+   "m.facebook.com",
+   "static.xx.fbcdn.net",
+   "www.facebook.com"
+  ]
+ },
+ "Krispy Kreme": {
+  "status": "no readable job feed",
+  "checked": "2026-11-28",
+  "sector": "retail",
+  "careers": "https://www.krispykreme.co.uk/careers",
+  "next_check": "2026-12-12",
+  "seen": [
+   "careers.krispykreme.co.uk",
+   "ubereats.com"
+  ]
+ },
+ "Cath Kidston": {
+  "status": "can't read: oracle",
+  "checked": "2026-11-28",
+  "sector": "retail",
+  "careers": "https://www.cathkidston.com/careers",
+  "next_check": "2027-02-26",
+  "seen": [
+   "careers.next.co.uk",
+   "ekeq.fa.em2.oraclecloud.com"
+  ]
+ },
+ "Michael Kors (Capri)": {
+  "status": "error: ConnectionError",
+  "checked": "2026-11-28",
+  "sector": "retail",
+  "careers": "https://careers.capriholdings.com/",
+  "next_check": "2026-12-05",
+  "seen": []
+ },
+ "Joules": {
+  "status": "can't read: oracle",
+  "checked": "2026-11-28",
+  "sector": "retail",
+  "careers": "https://www.joules.com/careers",
+  "next_check": "2027-02-26",
+  "seen": [
+   "careers.next.co.uk",
+   "ekeq.fa.em2.oraclecloud.com"
+  ]
+ },
+ "Molton Brown": {
+  "status": "no readable job feed",
+  "checked": "2026-11-28",
+  "sector": "retail",
+  "careers": "https://www.moltonbrown.co.uk/careers",
+  "next_check": "2026-12-12",
+  "seen": [
+   "kao.com",
+   "moltonbrown.com",
+   "moltonbrown.de",
+   "moltonbrown.eu",
+   "www.moltonbrown.com",
+   "www.moltonbrown.de",
+   "www.moltonbrown.eu"
+  ]
+ },
+ "Clarks Outlet": {
+  "status": "error: ConnectionError",
+  "checked": "2026-11-28",
+  "sector": "retail",
+  "careers": "https://careers.clarks.com/",
+  "next_check": "2026-12-05",
+  "seen": []
+ },
+ "Yankee Candle": {
+  "status": "can't read: successfactors",
+  "checked": "2026-11-28",
+  "sector": "retail",
+  "careers": "https://careers.newellbrands.com/",
+  "next_check": "2027-02-26",
+  "seen": [
+   "azp4w2voz.accounts.ondemand.com",
+   "career4.successfactors.com",
+   "jobs.newellbrands.com",
+   "olivia.paradox.ai",
+   "performancemanager4.successfactors.com",
+   "privacy.newellbrands.com"
+  ]
+ },
+ "McArthurGlen (Ashford Designer Outlet)": {
+  "status": "ok: smartrecruiters (0 local now) - waiting: time limit reached",
+  "checked": "2026-11-28",
+  "sector": "retail",
+  "careers": "https://www.mcarthurglen.com/en/careers/",
+  "next_check": "2026-11-29",
+  "seen": [
+   "careers.smartrecruiters.com"
   ]
  }
 }
