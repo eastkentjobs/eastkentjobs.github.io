@@ -2693,5 +2693,108 @@
    "pfizer.cloudflareaccess.com",
    "pfizer.wd1.myworkdayjobs.com"
   ]
+ },
+ "Nike": {
+  "status": "can't read: workday",
+  "checked": "2026-11-28",
+  "sector": "retail",
+  "careers": "https://jobs.nike.com/",
+  "next_check": "2027-02-26",
+  "seen": [
+   "assets.livehire.com",
+   "careers.converse.com",
+   "careers.nike.com",
+   "cdn.sites.paradox.ai",
+   "he",
+   "humanforce.com",
+   "jobs.converse.com",
+   "livehire.com",
+   "m.youtube.com",
+   "nikeats.avature.net",
+   "www.livehire.com",
+   "www.youtube.com"
+  ]
+ },
+ "adidas": {
+  "status": "can't read: successfactors",
+  "checked": "2026-11-28",
+  "sector": "retail",
+  "careers": "https://careers.adidas-group.com/",
+  "next_check": "2027-02-26",
+  "seen": [
+   "adidas-group.com",
+   "adidas-group.jobs",
+   "adidasretailjobs.com",
+   "company.adidas.com",
+   "facebook.com",
+   "instagram.com",
+   "interviewtutorial.careers.adidas-group.com",
+   "jobs.adidas-group.com",
+   "m.facebook.com",
+   "static.xx.fbcdn.net",
+   "twitter.com",
+   "www.facebook.com"
+  ]
+ },
+ "PUMA": {
+  "status": "can't read: workday",
+  "checked": "2026-11-28",
+  "sector": "retail",
+  "careers": "https://about.puma.com/en/careers",
+  "next_check": "2027-02-26",
+  "seen": [
+   "puma.wd502.myworkdayjobs.com"
+  ]
+ },
+ "Skechers": {
+  "status": "can't read: workday",
+  "checked": "2026-11-28",
+  "sector": "retail",
+  "careers": "https://careers.skechers.com/",
+  "next_check": "2027-02-26",
+  "seen": [
+   "assets.phenompeople.com",
+   "cdn.phenompeople.com"
+  ]
+ },
+ "Gap": {
+  "status": "can't read: workday",
+  "checked": "2026-11-28",
+  "sector": "retail",
+  "careers": "https://www.gapinc.com/en-us/careers/gap-careers",
+  "next_check": "2027-02-26",
+  "seen": [
+   "businessoffashion.com",
+   "gapinc-prod-a6bndyfubmc5d9ey.z03.azurefd.net",
+   "gapinc.wd1.myworkdayjobs.com"
+  ]
+ },
+ "Levi's": {
+  "status": "no readable job feed",
+  "checked": "2026-11-28",
+  "sector": "retail",
+  "careers": "https://www.levistrauss.com/work-for-us/",
+  "next_check": "2026-12-12",
+  "seen": []
+ },
+ "Ralph Lauren": {
+  "status": "no readable job feed",
+  "checked": "2026-11-28",
+  "sector": "retail",
+  "careers": "https://careers.ralphlauren.com/",
+  "next_check": "2026-12-12",
+  "seen": []
+ },
+ "HUGO BOSS": {
+  "status": "ok: sitemap - waiting: time limit reached",
+  "checked": "2026-11-28",
+  "sector": "retail",
+  "careers": "https://careers.hugoboss.com/",
+  "next_check": "2026-11-29",
+  "seen": [
+   "assets.phenompeople.com",
+   "cdn-prod-static.phenompeople.com",
+   "cdn.phenompeople.com"
+  ]
  }
 }
