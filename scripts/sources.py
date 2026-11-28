@@ -568,8 +568,12 @@ def listing_pages(emp, places, today, cache, log=print):
             continue
         title = _text((re.search(emp.get("title_re", r"<a\b[^>]*>([\s\S]*?)</a>"), row) or [None, ""])[1])
         loc = _text((re.search(emp["location_re"], row) or [None, text])[1]) if emp.get("location_re") else text
+        if emp.get("loc_until") and title and text.startswith(title):     # "Title  Town, United Kingdom  £..." rows
+            loc = text[len(title):].split(emp["loc_until"])[0].strip(" •-") or loc
         closing = _closing_in_text(text)
         pay = _pay_in_text(text)
+        if not pay and emp.get("pay_re"):     # this site's own way of showing pay in the list
+            pay = (re.search(emp["pay_re"], text) or [None, ""])[1]
         desc = ""
         if emp.get("open_local", True):
             if opened >= budget and not (ecache.get(href) and _fresh(ecache[href], today)):

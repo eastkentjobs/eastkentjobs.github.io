@@ -217,7 +217,8 @@
       "max_pages": 12,
       "job_link": "/jobs/job/",
       "title_re": "job-list-title\">([^<]+)",
-      "location_re": "itemprop=\"address\">([^<]+)",
+      "loc_until": ", United Kingdom",
+      "pay_re": "(£[\\d,]+(?:\\.\\d\\d)?(?:\\s*-\\s*£[\\d,]+(?:\\.\\d\\d)?)?(?:\\s*(?:per annum|per hour|pro rata))?)",
       "crawl_delay": 5
     },
     {
