@@ -10,9 +10,9 @@ jobs:
     steps:
       - run: |
           UA="Mozilla/5.0 (compatible; EastKentJobsBot/1.0; +https://eastkentjobs.github.io/)"
-          echo "=== robots.txt ==="; curl -sL -A "$UA" -m 30 https://www.kent-teach.com/robots.txt | head -60
-          for u in "https://www.kent-teach.com/" "https://www.kent-teach.com/Search.aspx" "https://www.kent-teach.com/sitemap.xml"; do
+          for u in https://www.ukteach.com/robots.txt https://www.ukteach.com/sitemap.xml https://www.ukteach.com/locations/kent https://www.ukteach.com/jobs; do
             echo "=== $u ==="; curl -sL -A "$UA" -m 30 -o page.html -w "HTTP %{http_code} %{size_download} bytes %{url_effective}\n" "$u"
-            grep -oiE 'href="[^"]*(job|vacanc|search|rss|feed)[^"]*"' page.html | sort -u | head -40
-            grep -oiE '<form[^>]*>|name="__VIEWSTATE"|application/ld\+json|rss' page.html | sort | uniq -c | head
+            grep -iE "cloudflare|captcha|challenge|access denied|forbidden" page.html | head -3 | cut -c1-200
+            case "$u" in *robots*|*sitemap*) head -c 2500 page.html; echo;; esac
+            grep -oiE 'href="[^"]*(job|vacanc)[^"]*"' page.html | sort -u | head -15
           done
