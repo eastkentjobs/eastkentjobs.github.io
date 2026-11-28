@@ -1358,5 +1358,257 @@
   "name": "Pfizer Sandwich",
   "sector": "life-sciences",
   "careers": "https://www.pfizer.co.uk/careers"
+ },
+ {
+  "name": "Nike",
+  "sector": "retail",
+  "careers": "https://jobs.nike.com/",
+  "note": "Ashford Designer Outlet brand"
+ },
+ {
+  "name": "adidas",
+  "sector": "retail",
+  "careers": "https://careers.adidas-group.com/",
+  "note": "Ashford Designer Outlet brand"
+ },
+ {
+  "name": "PUMA",
+  "sector": "retail",
+  "careers": "https://about.puma.com/en/careers",
+  "note": "Ashford Designer Outlet brand"
+ },
+ {
+  "name": "Skechers",
+  "sector": "retail",
+  "careers": "https://careers.skechers.com/",
+  "note": "Ashford Designer Outlet brand"
+ },
+ {
+  "name": "Gap",
+  "sector": "retail",
+  "careers": "https://www.gapinc.com/en-us/careers/gap-careers",
+  "note": "Ashford Designer Outlet brand"
+ },
+ {
+  "name": "Levi's",
+  "sector": "retail",
+  "careers": "https://www.levistrauss.com/work-for-us/",
+  "note": "Ashford Designer Outlet brand"
+ },
+ {
+  "name": "Ralph Lauren",
+  "sector": "retail",
+  "careers": "https://careers.ralphlauren.com/",
+  "note": "Ashford Designer Outlet brand"
+ },
+ {
+  "name": "HUGO BOSS",
+  "sector": "retail",
+  "careers": "https://careers.hugoboss.com/",
+  "note": "Ashford Designer Outlet brand"
+ },
+ {
+  "name": "Calvin Klein / Tommy Hilfiger (PVH)",
+  "sector": "retail",
+  "careers": "https://careers.pvh.com/",
+  "note": "Ashford Designer Outlet brand"
+ },
+ {
+  "name": "Superdry",
+  "sector": "retail",
+  "careers": "https://careers.superdry.com/",
+  "note": "Ashford Designer Outlet brand"
+ },
+ {
+  "name": "FatFace",
+  "sector": "retail",
+  "careers": "https://careers.fatface.com/",
+  "note": "Ashford Designer Outlet brand"
+ },
+ {
+  "name": "Lindt",
+  "sector": "retail",
+  "careers": "https://www.lindt.co.uk/careers",
+  "note": "Ashford Designer Outlet brand"
+ },
+ {
+  "name": "Le Creuset",
+  "sector": "retail",
+  "careers": "https://www.lecreuset.co.uk/careers",
+  "note": "Ashford Designer Outlet brand"
+ },
+ {
+  "name": "Radley",
+  "sector": "retail",
+  "careers": "https://www.radley.co.uk/careers",
+  "note": "Ashford Designer Outlet brand"
+ },
+ {
+  "name": "Kurt Geiger",
+  "sector": "retail",
+  "careers": "https://careers.kurtgeiger.com/",
+  "note": "Ashford Designer Outlet brand"
+ },
+ {
+  "name": "Under Armour",
+  "sector": "retail",
+  "careers": "https://careers.underarmour.com/",
+  "note": "Ashford Designer Outlet brand"
+ },
+ {
+  "name": "The North Face / Timberland / Vans (VF)",
+  "sector": "retail",
+  "careers": "https://careers.vfc.com/",
+  "note": "Ashford Designer Outlet brand"
+ },
+ {
+  "name": "Ted Baker",
+  "sector": "retail",
+  "careers": "https://www.tedbaker.com/uk/careers",
+  "note": "Ashford Designer Outlet brand"
+ },
+ {
+  "name": "Dr. Martens",
+  "sector": "retail",
+  "careers": "https://careers.drmartens.com/",
+  "note": "Ashford Designer Outlet brand"
+ },
+ {
+  "name": "AllSaints",
+  "sector": "retail",
+  "careers": "https://www.allsaints.com/careers",
+  "note": "Ashford Designer Outlet brand"
+ },
+ {
+  "name": "Abercrombie & Fitch",
+  "sector": "retail",
+  "careers": "https://corporate.abercrombie.com/careers/",
+  "note": "Ashford Designer Outlet brand"
+ },
+ {
+  "name": "Whittard",
+  "sector": "retail",
+  "careers": "https://www.whittard.co.uk/careers",
+  "note": "Ashford Designer Outlet brand"
+ },
+ {
+  "name": "Cotton Traders",
+  "sector": "retail",
+  "careers": "https://www.cottontraders.com/careers/",
+  "note": "Ashford Designer Outlet brand"
+ },
+ {
+  "name": "White Stuff",
+  "sector": "retail",
+  "careers": "https://careers.whitestuff.com/",
+  "note": "Ashford Designer Outlet brand"
+ },
+ {
+  "name": "Seasalt Cornwall",
+  "sector": "retail",
+  "careers": "https://www.seasaltcornwall.com/careers",
+  "note": "Ashford Designer Outlet brand"
+ },
+ {
+  "name": "Guess",
+  "sector": "retail",
+  "careers": "https://jobs.guess.eu/",
+  "note": "Ashford Designer Outlet brand"
+ },
+ {
+  "name": "Lacoste",
+  "sector": "retail",
+  "careers": "https://corporate.lacoste.com/careers/",
+  "note": "Ashford Designer Outlet brand"
+ },
+ {
+  "name": "Phase Eight / Hobbs / Whistles (TFG London)",
+  "sector": "retail",
+  "careers": "https://careers.tfglondon.com/",
+  "note": "Ashford Designer Outlet brand"
+ },
+ {
+  "name": "Crew Clothing",
+  "sector": "retail",
+  "careers": "https://www.crewclothing.co.uk/careers",
+  "note": "Ashford Designer Outlet brand"
+ },
+ {
+  "name": "Moss",
+  "sector": "retail",
+  "careers": "https://www.moss.co.uk/careers",
+  "note": "Ashford Designer Outlet brand"
+ },
+ {
+  "name": "Regatta",
+  "sector": "retail",
+  "careers": "https://www.regatta.com/careers/",
+  "note": "Ashford Designer Outlet brand"
+ },
+ {
+  "name": "Trespass",
+  "sector": "retail",
+  "careers": "https://www.trespass.com/careers",
+  "note": "Ashford Designer Outlet brand"
+ },
+ {
+  "name": "Pepe Jeans",
+  "sector": "retail",
+  "careers": "https://careers.pepejeans.com/",
+  "note": "Ashford Designer Outlet brand"
+ },
+ {
+  "name": "ONLY / Jack & Jones (Bestseller)",
+  "sector": "retail",
+  "careers": "https://about.bestseller.com/jobs",
+  "note": "Ashford Designer Outlet brand"
+ },
+ {
+  "name": "Krispy Kreme",
+  "sector": "retail",
+  "careers": "https://www.krispykreme.co.uk/careers",
+  "note": "Ashford Designer Outlet brand"
+ },
+ {
+  "name": "Cath Kidston",
+  "sector": "retail",
+  "careers": "https://www.cathkidston.com/careers",
+  "note": "Ashford Designer Outlet brand"
+ },
+ {
+  "name": "Michael Kors (Capri)",
+  "sector": "retail",
+  "careers": "https://careers.capriholdings.com/",
+  "note": "Ashford Designer Outlet brand"
+ },
+ {
+  "name": "Joules",
+  "sector": "retail",
+  "careers": "https://www.joules.com/careers",
+  "note": "Ashford Designer Outlet brand"
+ },
+ {
+  "name": "Molton Brown",
+  "sector": "retail",
+  "careers": "https://www.moltonbrown.co.uk/careers",
+  "note": "Ashford Designer Outlet brand"
+ },
+ {
+  "name": "Clarks Outlet",
+  "sector": "retail",
+  "careers": "https://careers.clarks.com/",
+  "note": "Ashford Designer Outlet brand"
+ },
+ {
+  "name": "Yankee Candle",
+  "sector": "retail",
+  "careers": "https://careers.newellbrands.com/",
+  "note": "Ashford Designer Outlet brand"
+ },
+ {
+  "name": "McArthurGlen (Ashford Designer Outlet)",
+  "sector": "retail",
+  "careers": "https://www.mcarthurglen.com/en/careers/",
+  "note": "Ashford Designer Outlet brand"
  }
 ]
