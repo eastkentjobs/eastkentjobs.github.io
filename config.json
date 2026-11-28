@@ -210,6 +210,17 @@
       "crawl_delay": 10
     },
     {
+      "name": "Kent County Council",
+      "base": "https://jobsearch.kent.gov.uk",
+      "mode": "listing",
+      "listing": "/jobs/search/-1/{page}",
+      "max_pages": 12,
+      "job_link": "/jobs/job/",
+      "title_re": "job-list-title\">([^<]+)",
+      "location_re": "itemprop=\"address\">([^<]+)",
+      "crawl_delay": 5
+    },
+    {
       "name": "Costa Coffee",
       "base": "https://costacareers.co.uk",
       "mode": "costa",
@@ -621,7 +632,7 @@
     "Stagecoach": "old careers site is gone",
     "The Gym Group, B&Q, H&M (Workday sites)": "Workday refuses automated requests, even for its sitemap",
     "Starbucks, Pizza Hut, Subway": "franchised stores recruit locally - not on a central careers site",
-    "Screwfix, Kent County Council, Thanet District Council, Southeastern, Port of Dover, Sodexo, Evri, River Island, Mountain Warehouse, Haven": "no readable job list, or the careers page could not be found/opened"
+    "Screwfix, Thanet District Council, Southeastern, Port of Dover, Sodexo, Evri, River Island, Mountain Warehouse, Haven": "no readable job list, or the careers page could not be found/opened"
   },
   "exclude_places": [
     "Guernsey",

@@ -1,0 +1,24 @@
+name: Test one employer (temporary)
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q -r requirements.txt
+      - run: |
+          cd scripts && python - <<'P'
+          import json, datetime as dt, sources
+          cfg=json.load(open('../config.json'))
+          emp=[e for e in cfg['employers'] if e['name']=='Kent County Council'][0]
+          places=cfg['allowed_places']
+          jobs=sources.employer_site(emp, places, dt.date.today(), {}, log=print)
+          print("LOCAL JOBS FOUND:", len(jobs))
+          for j in jobs[:25]: print(" -", j.get('title'), "|", j.get('location'), "|", j.get('pay'), "|", j.get('closing'))
+          P
