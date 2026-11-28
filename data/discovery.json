@@ -270,7 +270,7 @@
   "checked": "2026-11-28",
   "sector": "hospitality",
   "careers": "https://careers.greeneking.co.uk/",
-  "next_check": "2026-12-05",
+  "next_check": "2026-11-28",
   "seen": []
  },
  "Marston's": {
@@ -319,7 +319,7 @@
   "checked": "2026-11-28",
   "sector": "hospitality",
   "careers": "https://careers.wagamama.com/",
-  "next_check": "2026-12-05",
+  "next_check": "2026-11-28",
   "seen": []
  },
  "Côte": {
@@ -493,7 +493,7 @@
   "checked": "2026-11-28",
   "sector": "retail",
   "careers": "https://careers.matalan.co.uk/",
-  "next_check": "2026-12-05",
+  "next_check": "2026-11-28",
   "seen": []
  },
  "New Look": {
@@ -1394,7 +1394,7 @@
   "checked": "2026-11-28",
   "sector": "childcare",
   "careers": "https://www.busybeeschildcare.co.uk/careers",
-  "next_check": "2026-12-05",
+  "next_check": "2026-11-28",
   "seen": []
  },
  "Bright Horizons UK": {
@@ -1459,15 +1459,15 @@
   "checked": "2026-11-28",
   "sector": "education",
   "careers": "https://jobs.canterbury.ac.uk/",
-  "next_check": "2026-12-05",
+  "next_check": "2026-11-28",
   "seen": []
  },
  "Coastal Academies Trust": {
-  "status": "error: ConnectionError",
+  "status": "covered elsewhere: posts on Teaching Vacancies (already read)",
   "checked": "2026-11-28",
   "sector": "education",
   "careers": "https://www.coastalacademies.org/vacancies",
-  "next_check": "2026-12-05",
+  "next_check": "2027-01-01",
   "seen": []
  },
  "Thinking Schools Academy Trust": {
