@@ -108,7 +108,7 @@
   // ---------- settings (override in the URL, e.g. index.html?rotate=90&seconds=20) ----------
   const q = new URLSearchParams(location.search);
   const ROTATE   = parseInt(q.get("rotate") ?? "270", 10);   // 0, 90, 180 or 270
-  const SECONDS  = Math.max(5, parseInt(q.get("seconds") ?? "12", 10));
+  const SECONDS  = Math.max(5, parseInt(q.get("seconds") ?? "20", 10));
   const PER_PAGE = Math.max(1, parseInt(q.get("perpage") ?? "6", 10));
   const BOARD    = q.get("board") === "apprenticeships" ? "apprenticeships" : "jobs";
   const SRC      = q.get("src") || (BOARD === "apprenticeships" ? "apprenticeships.json" : "jobs.json");
