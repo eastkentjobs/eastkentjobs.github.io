@@ -3155,7 +3155,7 @@
   ]
  },
  "HRGO Recruitment": {
-  "status": "no readable job feed",
+  "status": "ok: listing - added by hand (config.json)",
   "checked": "2026-11-29",
   "sector": "recruitment",
   "careers": "https://www.hrgo.co.uk/jobs-in-kent",
@@ -3163,7 +3163,7 @@
   "seen": []
  },
  "Hays (Kent)": {
-  "status": "no readable job feed",
+  "status": "no readable job feed (search page is built in the browser) - Hays jobs reach the board via Reed",
   "checked": "2026-11-29",
   "sector": "recruitment",
   "careers": "https://www.hays.co.uk/job-search/jobs-in-kent-uk",
@@ -3179,7 +3179,7 @@
   "seen": []
  },
  "WW Martin": {
-  "status": "no readable job feed",
+  "status": "no readable job feed (small local firm - jobs posted on Reed/job sites)",
   "checked": "2026-11-29",
   "sector": "construction",
   "careers": "https://www.wwmartin.co.uk/careers/",
