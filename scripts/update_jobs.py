@@ -408,6 +408,42 @@ def write_careers(careers, failed, used, cfg, today):
     print(f"careers.json: {len(out)} experienced / qualified jobs")
 
 
+
+def write_remote(cfg, today, log=print):
+    """docs/remote.json - UK-wide fully-remote jobs for Pathway's "Remote jobs" page (never on the TV board)."""
+    key = os.environ.get("REED_API_KEY", "").strip()
+    path = os.path.join(ROOT, "docs", "remote.json")
+    if not key or not cfg.get("remote_jobs", True):
+        return
+    try:
+        from reed_source import fetch_remote
+        raw = fetch_remote(key, log=log)
+    except Exception as e:                       # keep yesterday's list if Reed fails
+        log(f"Remote jobs failed: {e}")
+        return
+    out, seen = [], set()
+    for j in raw:
+        d = parse_date_iso(j["closing"])
+        if not d or (d - today).days < 1:
+            continue
+        ok, why, _ = classify(dict(j, location="Margate"), cfg, today)     # same level rules as local jobs
+        lvl = "Entry level" if ok else career_level(why)
+        if not lvl:
+            continue
+        key2 = (clean_title(j["title"]).lower(), j["employer"].lower())
+        if key2 in seen:
+            continue
+        seen.add(key2)
+        e = career_entry("reed:" + j["id"], dict(j, location="Margate"), cfg, lvl)
+        e.update(town="Remote (UK)", entry=ok, remote=True, source="Reed")
+        out.append(e)
+    out.sort(key=lambda x: (not x["entry"], x["closing"]))
+    out = out[: int(cfg.get("remote_max", 300))]
+    with open(path, "w", encoding="utf-8") as fh:
+        json.dump({"updated": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
+                   "count": len(out), "jobs": out}, fh, ensure_ascii=False, indent=0)
+    log(f"remote.json: {len(out)} remote jobs ({sum(x['entry'] for x in out)} entry level)")
+
 def write_health(found_by, failed, cfg, today, secs_by=None):
     """Spot broken readers: a source that has found nothing for 7+ days usually means its website changed."""
     path = os.path.join(ROOT, "data", "source_health.json")
@@ -847,6 +883,7 @@ def main():
     if reed_jobs is not None:
         write_apprenticeships(apprentices, failed, used, cfg, today)
         write_careers(careers, failed, used, cfg, today)
+        write_remote(cfg, today)
     write_go_index(today)
     os.makedirs(os.path.join(ROOT, "data"), exist_ok=True)
     cache = {k: v for k, v in cache.items() if k in ids}          # forget adverts that have gone

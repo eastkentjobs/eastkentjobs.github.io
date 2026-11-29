@@ -172,7 +172,7 @@
 <body>
 <header class="top"><div class="in">
   <a href="#" class="brand" aria-label="Pathway home"><svg width="38" height="38" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#a4c639"/><path d="M10 31c0-6 5-7 10-7s10-2 10-7-4-6-8-6" fill="none" stroke="#0b2a4a" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="13.5" cy="11" r="3.6" fill="#0b2a4a"/></svg><span class="bn">Pathway</span></a>
-  <nav><a href="#">Start</a><a href="#sectors">All sectors</a><a href="#alljobs">All jobs</a></nav>
+  <nav><a href="#">Start</a><a href="#sectors">All sectors</a><a href="#alljobs">All jobs</a><a href="#alljobs?remote=1">Remote jobs</a></nav>
 </div></header>
 <main id="app"><p>Loading…</p></main>
 <footer class="site">Pathway gives general guidance for East Kent. Courses, funding and pay change, so always check with your work coach before paying for anything. Live jobs are collected every morning from local employers and job sites.<span id="adzcredit" hidden> <a href="https://www.adzuna.co.uk" target="_blank" rel="noopener" style="display:inline-block;min-width:116px;min-height:23px;line-height:23px;font-weight:700;text-decoration:none;color:inherit">Jobs by <span style="color:#7cb342">Adzuna</span></a></span></footer>
@@ -283,7 +283,7 @@
     bindHomeSearch(); fillCounts();
   }
   function grid() {
-    return `<div class="grid">${[...P.SECTORS].sort((a, b) => a.name.localeCompare(b.name)).map(s => `<a class="tile" href="#sector/${s.id}${qs()}"><span>${esc(s.name)}</span><span class="ct" data-sec="${s.id}"></span></a>`).join("")}<a class="tile" href="#alljobs?sector=other"><span>Other jobs</span><span class="ct" data-sec="other"></span></a></div>
+    return `<div class="grid">${[...P.SECTORS].sort((a, b) => a.name.localeCompare(b.name)).map(s => `<a class="tile" href="#sector/${s.id}${qs()}"><span>${esc(s.name)}</span><span class="ct" data-sec="${s.id}"></span></a>`).join("")}<a class="tile" href="#alljobs?sector=other"><span>Other jobs</span><span class="ct" data-sec="other"></span></a><a class="tile" href="#alljobs?remote=1"><span>Remote jobs (UK-wide)</span></a></div>
       <p class="note">Every sector has a full guide: what it is like, what you need, the steps to get in and live local jobs.</p>`;
   }
   async function fillCounts() {
@@ -480,7 +480,11 @@
 
   async function allJobsView(params) {
     const sel = params.get("sector") || "", lvl = params.get("level") || "all", q0 = params.get("q") || "";
-    app.innerHTML = `${head("All jobs in East Kent", "Every local job we found today – first jobs and the careers they lead to.", "#", "Back")}
+    const remote = params.get("remote") === "1";
+    app.innerHTML = `${remote
+      ? head("Remote jobs", "Work-from-home jobs anywhere in the UK, checked every morning. Hybrid jobs (some days in an office) are left out.", "#", "Back") +
+        `<div class="panel" style="border-left:6px solid #b3261e"><b>Stay safe:</b> a real employer will never ask you to pay to apply, buy a starter kit, pay for training or equipment, or move money through your bank account. If an advert asks for any of this, don't apply and tell your work coach. We leave out commission-only, self-employed and pay-to-join adverts.</div>`
+      : head("All jobs in East Kent", "Every local job we found today – first jobs and the careers they lead to.", "#", "Back")}
       <div class="panel filters">
                 <label><b>Search</b><br><input id="fq" type="search" value="${esc(q0)}" placeholder="Job, company or town" style="width:100%;font:inherit;padding:10px;border:2px solid var(--line);border-radius:10px;margin-top:4px"></label>
         <label><b>Sector</b><br><select id="fs" style="width:100%;font:inherit;padding:10px;border:2px solid var(--line);border-radius:10px;margin-top:4px">
@@ -491,10 +495,12 @@
         <div class="lvl"><b>Show</b><div class="chips" id="fl">${[["all", "All"], ["entry", "Entry level"], ["exp", "Experienced"]].map(([v, t]) => `<button class="chip" data-v="${v}" aria-pressed="${v === lvl}">${t}</button>`).join("")}</div></div>
       </div>
       <p class="status" id="cnt"></p><div id="all" class="livejobs"><p class="muted">Loading…</p></div>`;
-    const { jobs, careers } = await loadBoard();
-    const rows = [...jobs.map(j => ({ ...j, entry: true })), ...careers.map(j => ({ ...j, entry: !!j.entry }))];
+    const rows = remote
+      ? (await fetch("../remote.json", { cache: "no-store" }).then(r => r.json()).then(d => d.jobs || []).catch(() => [])).map(j => ({ ...j, entry: !!j.entry }))
+      : await loadBoard().then(({ jobs, careers }) => [...jobs.map(j => ({ ...j, entry: true })), ...careers.map(j => ({ ...j, entry: !!j.entry }))]);
     let shown = 60;
-    const towns = [...new Set(rows.map(j => j.town).filter(Boolean))].sort();
+    const towns = remote ? [] : [...new Set(rows.map(j => j.town).filter(Boolean))].sort();
+    if (remote) document.getElementById("ft").closest("label").style.display = "none";
     document.getElementById("ft").innerHTML += towns.map(t => `<option>${esc(t)}</option>`).join("");
     const draw = () => {
       const fs = document.getElementById("fs").value, fq = document.getElementById("fq").value.trim().toLowerCase();
@@ -509,7 +515,7 @@
           : fo === "az" ? (a, b) => a.title.localeCompare(b.title) : (a, b) => (a.closing || "9999").localeCompare(b.closing || "9999"));
       const ne = list.filter(j => j.entry).length;
       document.getElementById("cnt").textContent = `${list.length} job${list.length === 1 ? "" : "s"} · ${ne} entry level · ${list.length - ne} experienced`;
-      if (!list.length) { document.getElementById("all").innerHTML = `<p class="muted">No jobs match. Try fewer words, another town, or "All sectors".</p>`; return; }
+      if (!list.length) { document.getElementById("all").innerHTML = `<p class="muted">${remote && !rows.length ? "Remote jobs are collected every morning – check back tomorrow." : 'No jobs match. Try fewer words, another town, or "All sectors".'}</p>`; return; }
       document.getElementById("all").innerHTML = list.slice(0, shown).map(j => j.entry && !j.nodate
         ? jobLink(j).replace("</b>", ` <span class="badge" style="background:#e6f4ea;color:#0b4f2a">ENTRY LEVEL</span></b>`) : careerLink(j)).join("") +
         (list.length > shown ? `<div class="row" style="justify-content:center;margin-top:12px"><button class="btn alt small" id="more">Show more</button></div>` : "");

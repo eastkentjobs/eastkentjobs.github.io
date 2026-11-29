@@ -126,3 +126,49 @@ def fetch(api_key, location="Margate", miles=10, delay=0.3, log=print, places=No
             "url": _g(d, "jobUrl", "url", default=f"https://www.reed.co.uk/jobs/{jid}"),
         })
     return jobs
+
+
+REMOTE_RE = re.compile(r"\b(?:fully remote|remote|work(?:ing)? from home|home[- ]based|wfh)\b", re.I)
+NOT_REMOTE_RE = re.compile(r"\bhybrid\b|\b\d\s*days? (?:a|per) week in (?:the )?office\b|\boffice[- ]based\b", re.I)
+SELF_EMPLOYED_RE = re.compile(r"self[- ]employed|commission[- ]only|freelance|franchise|be your own boss|"
+                              r"own business|start(?:-up)? (?:fee|cost)|investment (?:is )?required|pay (?:a|an) .{0,20}fee|"
+                              r"network marketing|mlm|multi[- ]level|survey taker|paid surveys|crypto|forex|trading signals", re.I)
+
+
+def fetch_remote(api_key, max_results=600, delay=0.3, log=print):
+    """UK-wide fully-remote jobs from Reed's search (no per-job calls: about 6-10 API calls a day).
+    Leaves out hybrid jobs, self-employed / commission-only / pay-to-join adverts."""
+    s = requests.Session()
+    s.auth = (api_key, "")
+    s.headers["User-Agent"] = "ThanetJobsTV/1.0"
+    seen, out = set(), []
+    for kw in ("remote", "work from home", "home based"):
+        skip = 0
+        while skip < max_results // 3:
+            r = s.get(f"{BASE}/search", params={"keywords": kw, "resultsToTake": 100, "resultsToSkip": skip}, timeout=30)
+            if r.status_code == 429:
+                time.sleep(20); continue
+            r.raise_for_status()
+            page = _g(r.json(), "results", default=[]) or []
+            for d in page:
+                jid = str(_g(d, "jobId", "id"))
+                if jid in seen:
+                    continue
+                seen.add(jid)
+                title, loc, desc = _text(_g(d, "jobTitle")), str(_g(d, "locationName")), _text(_g(d, "jobDescription"))
+                blob = f"{title} {loc} {desc}"
+                if not REMOTE_RE.search(f"{title} {loc}") and not re.search(r"\b(?:fully remote|100% remote|remote role|work from home|home[- ]based)\b", desc, re.I):
+                    continue
+                if NOT_REMOTE_RE.search(blob) or SELF_EMPLOYED_RE.search(blob):
+                    continue
+                closing = _date(_g(d, "expirationDate", "expiryDate"))
+                out.append({"id": jid, "title": title, "employer": _text(_g(d, "employerName")), "pay": _pay(d),
+                            "hours": _hours(d), "location": loc, "posted": str(_date(_g(d, "date")) or ""),
+                            "closing": str(closing or ""), "description": desc, "closed_notice": False,
+                            "url": _g(d, "jobUrl", default=f"https://www.reed.co.uk/jobs/{jid}")})
+            if len(page) < 100:
+                break
+            skip += 100
+            time.sleep(delay)
+    log(f"Reed remote: {len(seen)} looked at, {len(out)} fully remote")
+    return out
