@@ -101,6 +101,11 @@
   body.phone #pnav{display:flex}
   #pnav button{font:inherit;background:#ffd400;color:#0b0c0c;border:0;border-radius:10px;padding:12px 16px;min-width:96px}
   #pnav button:disabled{opacity:.35}
+  #pnav .psel{position:relative;flex:1;max-width:190px}
+  #pnav select{width:100%;font:inherit;color:#fff;background:transparent;border:2px solid rgba(255,255,255,.45);border-radius:10px;padding:11px 26px 11px 10px;text-align:center;text-align-last:center;-webkit-appearance:none;appearance:none}
+  #pnav .psel:after{content:"▾";position:absolute;right:10px;top:50%;transform:translateY(-50%);pointer-events:none}
+  #pnav select option{color:#0b0c0c}
+  .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap}
   #pnote{display:none;position:fixed;top:0;left:0;right:0;z-index:5;background:#fff3bf;color:#3d2a00;font:600 14px/1.3 system-ui,sans-serif;padding:8px 12px;text-align:center}
 </style>
 </head>
@@ -122,7 +127,7 @@
 </div>
 
 <div id="pnote"></div>
-<nav id="pnav" aria-label="Pages"><button id="pprev">&lsaquo; Back</button><span id="pnum"></span><button id="pnext">Next &rsaquo;</button></nav>
+<nav id="pnav" aria-label="Pages"><button id="pprev">&lsaquo; Back</button><label class="psel"><span class="sr">Go to page</span><select id="psel"></select></label><button id="pnext">Next &rsaquo;</button></nav>
 <script>
 (() => {
   // ---------- settings (override in the URL, e.g. index.html?rotate=90&seconds=20) ----------
@@ -259,7 +264,11 @@
         box.style.display = "block"; stage.classList.add("pq");
       }
       if (PHONE) {
-        document.getElementById("pnum").textContent = `Page ${page + 1} of ${pages}`;
+        const sel = document.getElementById("psel");
+        if (sel.options.length !== pages) sel.innerHTML = Array.from({ length: pages }, (_, i) => `<option value="${i}">Page ${i + 1} of ${pages}</option>`).join("");
+        sel.value = page;
+        try { let t = JSON.parse(localStorage.getItem("tvLast") || "{}"); if (t.v !== q.get("v")) t = { v: q.get("v") };
+              t.board = BOARD; t[BOARD] = page + 1; localStorage.setItem("tvLast", JSON.stringify(t)); } catch (e) {}
         document.getElementById("pprev").disabled = page === 0;
         document.getElementById("pnext").disabled = page >= pages - 1;
         const shown = jobs.slice(page * PER_PAGE, page * PER_PAGE + PER_PAGE);
@@ -335,6 +344,7 @@
       const go = d => { const pages = +document.body.dataset.pages || 1; const np = Math.min(pages - 1, Math.max(0, page + d)); if (np !== page) { page = np; render(); scrollTo(0, 0); } };
       document.getElementById("pprev").onclick = () => go(-1);
       document.getElementById("pnext").onclick = () => go(1);
+      document.getElementById("psel").onchange = e => go(+e.target.value - page);
       let x0 = null; addEventListener("touchstart", e => { x0 = e.touches[0].clientX; }, { passive: true });
       addEventListener("touchend", e => { if (x0 === null) return; const dx = e.changedTouches[0].clientX - x0; if (Math.abs(dx) > 60) go(dx < 0 ? 1 : -1); x0 = null; }, { passive: true });
       return;

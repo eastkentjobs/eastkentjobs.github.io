@@ -153,7 +153,7 @@ https://docs.github.com/en/rest/about-the-rest-api/api-versions and press *Test 
 
 ## The two phone apps
 
-- **East Kent Jobs** (`docs/jobs/`): only the jobs and apprenticeships on today's TV video (same snapshot, days-open rule, cap and nearest-first order). Yellow pin icon.
+- **East Kent Jobs** (`docs/jobs/`): the TV board on your phone, page by page – the phone view of today's TV video (`index.html?v=<date>&m=<page>`), so page numbers match the TV. Page picker, Jobs/Apprenticeships tabs, and it reopens on the last page you looked at. Yellow pin icon.
 - **Pathway** (`docs/pathway/`): career-change tool, every job, remote jobs, saved jobs, 9am alerts.
 - `docs/install.js` shows an "Add to your phone" bar in both (install button on Android, Share → Add to Home Screen steps on iPhone). `?install=1` shows it straight away.
 - `docs/get/` is the "Get the apps" page; `docs/get/poster.html` is the printable A4 poster with a QR code for each app.
