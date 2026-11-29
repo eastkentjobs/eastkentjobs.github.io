@@ -28,8 +28,11 @@ jobs:
           today=$(TZ=Europe/London date +%F)
           gen=$(python3 -c "import json;print(json.load(open('docs/new.json')).get('date',''))")
           if [ "$gen" != "$today" ]; then echo "Today's update hasn't finished yet (new.json is from $gen) - no alert."; echo "go=0" >> $GITHUB_OUTPUT; exit 0; fi
-          done=$(gh run list -R "$GITHUB_REPOSITORY" -w send-daily-alert.yml --json createdAt,conclusion,databaseId -q "[.[] | select(.databaseId != ${{ github.run_id }}) | select(.conclusion==\"success\") | select(.createdAt | startswith(\"$today\"))] | length")
-          if [ "${done:-0}" != "0" ]; then echo "Already sent today."; echo "go=0" >> $GITHUB_OUTPUT; exit 0; fi
+          # Only a run whose "Send" step actually ran today counts as already sent.
+          for id in $(gh run list -R "$GITHUB_REPOSITORY" -w send-daily-alert.yml -L 20 --json createdAt,conclusion,databaseId -q ".[] | select(.databaseId != ${{ github.run_id }}) | select(.conclusion==\"success\") | select(.createdAt | startswith(\"$today\")) | .databaseId"); do
+            sent=$(gh run view "$id" -R "$GITHUB_REPOSITORY" --json jobs -q '[.jobs[].steps[] | select(.name=="Send") | select(.conclusion=="success")] | length')
+            if [ "${sent:-0}" != "0" ]; then echo "Already sent today."; echo "go=0" >> $GITHUB_OUTPUT; exit 0; fi
+          done
           echo "go=1" >> $GITHUB_OUTPUT
       - uses: actions/setup-python@v5
         if: steps.guard.outputs.go == '1'
