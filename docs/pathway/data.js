@@ -88,7 +88,7 @@ PATHWAY.SECTORS = [
   {
     id: "agriculture", name: "Agriculture", icon: "🚜", full: true,
     skills: { outdoors: 2, manual: 2, reliable: 1, machines: 1, driving: 1 },
-    jobwords: ["farm", "harvest", "picker", "grower", "agricultur", "horticultur", "glasshouse"],
+    jobwords: ["farm", "harvest", "picker", "grower", "agricultur", "horticultur", "glasshouse", "greenhouse", "packhouse", "nursery operative", "tractor"],
     about: "Growing and harvesting food and plants, and looking after farm animals and land. East Kent is one of the country's main growing areas, with large glasshouses in Thanet, fruit farms and arable land. There is lots of seasonal work picking, packing and planting, and year-round jobs in glasshouses and packhouses. It suits people who like being active and outdoors.",
     expect: ["Outdoor or glasshouse work in all weathers", "Early starts and busy seasons (spring to autumn)", "Repetitive picking, packing and planting", "Machinery and vehicles on bigger farms"],
     roles: ["Farm worker / general farm hand", "Picker or packer (fruit, vegetables, flowers)", "Glasshouse or horticultural worker", "Packhouse operative", "Tractor driver (with experience)", "Groundsperson"],
@@ -121,7 +121,7 @@ PATHWAY.SECTORS = [
   {
     id: "arts-media", name: "Arts & Media", icon: "🎨", full: true,
     skills: { creative: 2, computer: 1, english: 1, customer: 1 },
-    jobwords: ["media", "photograph", "video", "artist", "theatre", "camera"],
+    jobwords: ["media", "photograph", "video", "artist", "theatre", "camera", "gallery", "museum", "curator"],
     about: "Creating and sharing art, film, photography, music, theatre and online content. East Kent has a lively arts scene, with galleries, theatres and festivals around Margate, Folkestone and Canterbury. Much of the work is freelance or project-based, so many people combine it with another job at first. A portfolio of your work matters more than qualifications.",
     expect: ["A mix of short contracts and freelance work", "Evenings and weekends around events and shows", "Building a portfolio and contacts", "Using cameras, editing software or stage equipment"],
     roles: ["Gallery or front-of-house assistant", "Photography or video assistant", "Stagehand / technical crew", "Content creator", "Arts or events assistant", "Media apprentice"],
@@ -132,8 +132,8 @@ PATHWAY.SECTORS = [
   {
     id: "beauty", name: "Hair & Beauty", folder: "Beauty & Therapy", icon: "💅", full: true,
     skills: { customer: 2, sales: 1, cleaning: 1, care: 1 },
-    jobwords: ["beauty", "hair", "salon", "nail", "therapist", "barber"],
-    notwords: ["occupational", "physio", "speech", "psycholog", "massage therapist in"],
+    jobwords: ["beauty", "hair", "salon", "nail", "therapist", "barber", "hairdress", "stylist", "colourist", "make-up", "makeup", "lash", "brow"],
+    notwords: ["occupational", "physio", "speech", "psycholog", "massage therapist in", "dog", "groom", "pet"],
     about: "Hair, beauty, nails and barbering in salons, spas, hotels and shops. Many people start as a salon junior or apprentice and train on the job. Lots of experienced therapists go on to work for themselves, but salons and spas employ juniors and apprentices. Customer service is at the heart of it – clients come back for the person as much as the treatment.",
     expect: ["On your feet with clients all day", "Weekend and late-evening appointments", "Keeping tools and the salon very clean", "Selling products and rebooking clients"],
     roles: ["Salon junior / assistant", "Apprentice hairdresser or barber", "Trainee beauty therapist", "Nail technician", "Spa receptionist", "Beauty counter adviser (retail)"],
@@ -206,7 +206,7 @@ PATHWAY.SECTORS = [
     id: "engineering", name: "Engineering", icon: "⚙️", full: true,
     skills: { trades: 2, machines: 2, numbers: 1, safety: 1 },
     jobwords: ["engineer", "technician", "mechanic", "electrician", "fitter", "maintenance engineer", "maintenance technician", "maintenance fitter", "maintenance electrician", "refrigeration", "mechanical", "electrical engineer", "welder", "fabricator", "cnc"],
-    notwords: ["pharmacy", "pathology", "laboratory", "lab technician", "dental", "veterinary", "decontamination", "service desk", "software", "network", "it ", "qc ", "dental technician", "kitchen fitter"],
+    notwords: ["pharmacy", "pathology", "laboratory", "lab technician", "dental", "veterinary", "decontamination", "service desk", "software", "network", "it ", "qc ", "dental technician", "kitchen fitter", "nail"],
     about: "Designing, building, fixing and maintaining machines, vehicles, buildings and systems. In East Kent there is engineering work in manufacturing, ports, energy, food production and vehicle repair. Most people get in through an apprenticeship or by starting as an operative and training up. Free Level 2 engineering and manufacturing courses are available for eligible adults.",
     expect: ["Hands-on work with tools and machines", "Health and safety rules on every job", "Fault-finding and problem-solving", "Shift work in factories"],
     roles: ["Engineering operative", "Maintenance assistant", "Trainee mechanic / vehicle technician", "Welder or fabricator (trainee)", "CNC machine operator", "Engineering apprentice"],
@@ -263,6 +263,7 @@ PATHWAY.SECTORS = [
     id: "green", name: "Recycling & Green Jobs", folder: "Green, Recycling & Zero Carbon", icon: "♻️", full: true,
     skills: { manual: 2, safety: 1, driving: 1, trades: 1, outdoors: 1 },
     jobwords: ["recycling", "waste", "refuse", "green", "solar", "retrofit", "insulation", "environment"],
+    notwords: ["greenhouse"],
     about: "Cutting waste and carbon: recycling and waste collection, making homes warmer (insulation and retrofit), solar panels, heat pumps and electric vehicle charging. It is a growing area, and many green jobs build on construction and trades skills. Councils and their contractors also employ waste and recycling crews.",
     expect: ["Outdoor and physical work", "Early starts on waste and recycling rounds", "Working in people's homes on retrofit jobs", "Safety training and protective kit"],
     roles: ["Refuse or recycling loader", "Recycling centre operative", "Insulation / retrofit installer (trainee)", "Solar installer's mate", "Street cleaner", "Green skills apprentice"],
@@ -348,6 +349,7 @@ PATHWAY.SECTORS = [
     id: "logistics", name: "Logistics & Freight Transport", icon: "🚚", full: true,
     skills: { driving: 2, reliable: 2, stock: 1, manual: 1, safety: 1 },
     jobwords: ["driver", "delivery", "hgv", "logistics", "courier", "freight", "transport", "van", "postperson", "postman", "postwoman", "postal", "royal mail", "delivery driver", "multi drop", "van driver", "class 1", "class 2"],
+    notwords: ["bus driver", "coach driver", "train driver"],
     about: "Moving goods by road, sea and rail. East Kent sits on the main route to Europe through the Port of Dover and the Channel Tunnel, so there is lots of driving and freight work. You can drive vans up to 3.5 tonnes on a normal car licence. Lorry (HGV) drivers are always in demand, and free HGV Skills Bootcamps can get you qualified.",
     expect: ["Early starts and long days", "Working alone on the road", "Loading and unloading", "Following driving hours rules"],
     roles: ["Delivery van driver", "Multi-drop / courier driver", "HGV driver (after training)", "Driver's mate", "Transport or freight administrator", "Port and logistics operative"],
@@ -513,3 +515,123 @@ PATHWAY.FUNDING = [
   { t: "Skills Bootcamps", d: "Free courses of up to 16 weeks for adults 19+, with a job interview at the end. Kent has run them in construction, care, retail, agri-food and creative." },
   { t: "Flexible Support Fund", d: "Your work coach may be able to help with costs like travel to interviews, work clothes or safety boots." },
 ];
+
+// Where to look when a sector has few local jobs online today (checked Nov 2026)
+window.PATHWAY.WHERE = {
+ "agriculture": [
+  [
+   "Pro-Force",
+   "https://www.pro-force.co.uk/",
+   "the agency that hires for Thanet Earth's glasshouses and packhouse in Birchington"
+  ],
+  [
+   "Thanet Earth",
+   "https://www.thanetearth.com/work-with-us",
+   "one of East Kent's biggest employers"
+  ]
+ ],
+ "animal-care": [
+  [
+   "Wildwood Trust",
+   "https://employmenthero.com/uk/jobs/organisations/bmbwdhf478/",
+   "wildlife park at Herne Common, near Herne Bay"
+  ],
+  [
+   "Howletts & Port Lympne",
+   "https://biaza.org.uk/jobs",
+   "keeper and park jobs are listed on the BIAZA zoo jobs board"
+  ],
+  [
+   "Pets at Home, Groom Room & Vets4Pets",
+   "https://www.petsathomejobs.com/",
+   "store, dog grooming and vet nurse jobs, including trainee groomers"
+  ]
+ ],
+ "armed-forces": [
+  [
+   "British Army",
+   "https://jobs.army.mod.uk/",
+   ""
+  ],
+  [
+   "Royal Navy",
+   "https://www.royalnavy.mod.uk/careers",
+   ""
+  ],
+  [
+   "Royal Air Force",
+   "https://recruitment.raf.mod.uk/",
+   ""
+  ]
+ ],
+ "arts-media": [
+  [
+   "Turner Contemporary",
+   "https://turnercontemporary.org/people-policies/jobs-opportunities",
+   "gallery in Margate"
+  ],
+  [
+   "The Marlowe",
+   "https://marlowetheatre.com/",
+   "theatre in Canterbury – front of house, bar and technical jobs"
+  ],
+  [
+   "Arts Jobs",
+   "https://www.artsjobs.org.uk/",
+   "the Arts Council's jobs board"
+  ]
+ ],
+ "beauty": [
+  [
+   "Regis salons",
+   "https://regissalons.co.uk/pages/job-listing",
+   "including Regis at Fenwick, Canterbury"
+  ],
+  [
+   "TONI&GUY",
+   "https://toniandguy.com/careers/job-roles",
+   "salon in Canterbury; takes hairdressing apprentices"
+  ],
+  [
+   "Find an apprenticeship",
+   "https://www.findapprenticeship.service.gov.uk/",
+   "hair and beauty apprenticeships – train while you earn"
+  ]
+ ],
+ "passenger-transport": [
+  [
+   "Stagecoach South East",
+   "https://www.stagecoachbus.com/careers/job-search-results/south-east/all",
+   "Thanet, Herne Bay and Dover depots – trainee bus drivers are paid while they train"
+  ],
+  [
+   "Southeastern",
+   "https://jobs.southeasternrailway.co.uk/",
+   "station staff, conductors and trainee train drivers"
+  ]
+ ],
+ "sport": [
+  [
+   "Your Leisure",
+   "https://yourleisure.uk.com/",
+   "runs the Margate, Hartsdown and Ramsgate leisure centres – leisure assistants and lifeguards"
+  ],
+  [
+   "PureGym",
+   "https://careers.puregym.com/",
+   "gyms in Canterbury"
+  ]
+ ],
+ "security": [
+  [
+   "Securitas UK",
+   "https://jobs.smartrecruiters.com/securitas",
+   ""
+  ],
+  [
+   "Security Industry Authority",
+   "https://www.gov.uk/government/organisations/security-industry-authority",
+   "most security jobs need an SIA licence – find out how to get one"
+  ]
+ ]
+};

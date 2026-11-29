@@ -160,6 +160,7 @@
   .divider{display:flex;align-items:center;gap:12px;color:var(--muted);font-weight:700;margin:16px 0;font-size:15px}
   .divider:before,.divider:after{content:"";flex:1;height:1px;background:var(--line)}
   @media (max-width:900px){.two,.side,.sector-layout{grid-template-columns:1fr}.sticky{position:static}.toc{display:none}}
+  ul.where{list-style:none;padding:0;margin:0}ul.where li{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:8px 0}ul.where a{color:var(--navy);font-size:18px}
   .fresh{max-width:1040px;margin:12px auto 0;padding:0 20px;font-size:15px;color:var(--muted)}
   .fresh.old{color:#fff}.fresh.old span{display:block;background:var(--warn);border-radius:10px;padding:10px 14px;font-size:16px}
   .jw{position:relative}.livejobs .jw a.j{padding-right:60px}
@@ -532,7 +533,7 @@
     const want = Object.entries(s.skills).sort((a, b) => b[1] - a[1]);
     const have = want.filter(([k]) => mine.has(k)), need = want.filter(([k]) => !mine.has(k));
     const pc = Math.round(score(s, mine) * 100);
-    const toc = [hasMe && ["bridge", "Your bridge"], s.full && ["about", "What it's like"], s.full && ["steps", "Step by step"], !s.full && ["skills", "Skills wanted"], ["jobs", "Start here"], ["ladder", "Where it can lead"], ["help", "Free help"], s.full && ["links", "Useful links"]].filter(Boolean);
+    const toc = [hasMe && ["bridge", "Your bridge"], s.full && ["about", "What it's like"], s.full && ["steps", "Step by step"], !s.full && ["skills", "Skills wanted"], ["jobs", "Start here"], (P.WHERE || {})[s.id] && ["where", "Where to look"], ["ladder", "Where it can lead"], ["help", "Free help"], s.full && ["links", "Useful links"]].filter(Boolean);
     app.innerHTML = `${hasMe ? `<div class="noprint">${stepper(3)}</div>` : ""}<a class="back noprint" href="${hasMe ? "#results" + qs() : "#sectors"}">← ${hasMe ? "Back to my matches" : "All sectors"}</a>
       <div class="sector-layout"><nav class="toc sticky noprint"><b>On this page</b>${toc.map(([id, t]) => `<a href="#" data-to="${id}" onclick="const t=document.getElementById(this.dataset.to);t.setAttribute('tabindex','-1');t.scrollIntoView({behavior:'smooth'});t.focus({preventScroll:true});return false">${t}</a>`).join("")}
         <div style="margin-top:16px"><button class="btn alt small" onclick="print()"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 9V3h10v6M7 17H5a2 2 0 0 1-2-2v-4a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-2"/><rect x="7" y="14" width="10" height="7"/></svg> Print</button></div></nav><div>
@@ -547,6 +548,7 @@
         <div class="chips">${want.map(([k, w]) => `<span class="chip ${w === 2 ? "gap" : ""}">${esc(P.SKILLS[k].name)}</span>`).join("")}</div>
         <div class="card"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4.5A1.5 1.5 0 0 1 5.5 3H20v15H5.5A1.5 1.5 0 0 0 4 19.5zM4 19.5A1.5 1.5 0 0 0 5.5 21H20"/></svg> <b>Full guide coming soon.</b> Your work coach can tell you about courses and routes into ${esc(s.name.toLowerCase())} now.</div></section>`}
       <section id="jobs"><h2>Start here: entry-level jobs now</h2><div id="live" class="livejobs"><p class="muted">Loading local jobs…</p></div></section>
+      ${whereBlock(s)}
       <section id="ladder"><h2>Where it can lead</h2><p class="muted" style="margin-top:0">Jobs in this sector in East Kent that need experience or qualifications – what you could work towards.</p><div id="ladderlist" class="livejobs"><p class="muted">Loading…</p></div></section>
       <section id="help"><h2>Free help to get there</h2>
       ${P.FUNDING.map(f => `<div class="card" style="margin:10px 0"><b>${esc(f.t)}</b><br><span class="muted">${esc(f.d)}</span></div>`).join("")}
@@ -667,6 +669,15 @@
     document.getElementById("fl").onclick = e => { const b = e.target.closest(".chip"); if (!b) return;
       app.querySelectorAll("#fl .chip").forEach(c => c.setAttribute("aria-pressed", c === b)); shown = 60; draw(); };
     draw();
+  }
+
+  // Where to look: employers' own careers pages for sectors that often have few local jobs online.
+  // Shown open when there are no entry-level jobs on our board today, folded away otherwise.
+  function whereBlock(s) {
+    const w = (P.WHERE || {})[s.id]; if (!w || !w.length) return "";
+    const ext = `<span class="sr"> (opens in a new tab)</span>`;
+    return `<section id="where"><h2>Where to look</h2><p class="muted" style="margin-top:0">Jobs in ${esc(s.name.toLowerCase())} are often only advertised on the employer's own website. Check these too:</p>
+      <ul class="where">${w.map(([n, u, note]) => `<li><a href="${esc(u)}" target="_blank" rel="noopener"><b>${esc(n)}</b>${ext}</a>${note ? `<br><span class="muted">${esc(note)}</span>` : ""}</li>`).join("")}</ul></section>`;
   }
 
   function fullGuide(s) {

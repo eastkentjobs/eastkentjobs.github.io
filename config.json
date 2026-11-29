@@ -228,6 +228,12 @@
       "sector": "hospitality"
     },
     {
+      "name": "Securitas UK",
+      "mode": "smartrecruiters",
+      "slug": "securitas",
+      "sector": "security"
+    },
+    {
       "name": "HRGO Recruitment",
       "base": "https://www.hrgo.co.uk",
       "mode": "listing",
