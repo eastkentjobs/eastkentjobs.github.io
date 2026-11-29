@@ -116,3 +116,23 @@ After each run, open `data/report.txt` to see every job checked and the reason i
 - `scripts/discover.py` runs nightly (`.github/workflows/discover.yml`, 01:31 UTC): it works out which job system each careers site uses (Greenhouse, Lever, SmartRecruiters, Workable, Recruitee, Pinpoint, Ashby, Personio, Teamtailor, or a sitemap with JobPosting data), tests it and switches it on in `data/auto_employers.json`.
 - Governor: only adds while company sites use under 75% of the morning time limit (`secs` in `data/source_health.json`), max 300 auto sources. Parks sources with no local jobs for 30 days or 3 failed mornings; re-tests parked/unreadable ones later (30-90 days). Respects robots.txt.
 - Results: `data/discovery.json` (per company) and `docs/sources.json` (summary shown on week.html).
+
+## What starts the updates every day (outside timer)
+
+GitHub's own timer (`schedule:` in the workflow files) turned out to be unreliable for this project, so the
+updates are started by **cron-job.org** (free), owned by Jacob's account:
+
+| cron-job.org job | Time (Europe/London) | Starts |
+|---|---|---|
+| East Kent Jobs – morning update | 05:00 | `update-jobs.yml` with `only_if_needed=true` |
+| East Kent Jobs – employer search | 01:30 | `discover.yml` |
+
+Each job sends `POST https://api.github.com/repos/eastkentjobs/eastkentjobs.github.io/actions/workflows/<file>/dispatches`
+with the headers `Accept: application/vnd.github+json`, `Authorization: Bearer <token>`,
+`X-GitHub-Api-Version: 2022-11-28`, `Content-Type: application/json`. A successful start answers **204**.
+
+The token is a GitHub **fine-grained personal access token** with *no expiry*, limited to this one repository
+and the **Actions: read and write** permission only (plus the automatic Metadata: read). It can only start
+workflows. Never paste it anywhere else; if it leaks, regenerate it on GitHub and paste the new one into both
+cron-job.org jobs. GitHub's own timers and the "Update now" button still work as extra backups - the update
+skips itself if today's run already happened, so extra starts are harmless.
