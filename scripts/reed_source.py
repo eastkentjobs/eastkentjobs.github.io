@@ -163,7 +163,7 @@ def fetch_remote(api_key, max_results=600, delay=0.3, log=print):
                     continue
                 closing = _date(_g(d, "expirationDate", "expiryDate"))
                 out.append({"id": jid, "title": title, "employer": _text(_g(d, "employerName")), "pay": _pay(d),
-                            "hours": _hours(d), "location": loc, "posted": str(_date(_g(d, "date")) or ""),
+                            "hours": _hours(d), "job_type": str(_g(d, "contractType")).title(), "location": loc, "posted": str(_date(_g(d, "date")) or ""),
                             "closing": str(closing or ""), "description": desc, "closed_notice": False,
                             "url": _g(d, "jobUrl", default=f"https://www.reed.co.uk/jobs/{jid}")})
             if len(page) < 100:
