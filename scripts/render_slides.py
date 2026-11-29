@@ -22,11 +22,36 @@ import threading
 import zipfile
 
 from PIL import Image
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from qr import make_qr, to_svg_path          # noqa: E402
+
+SITE = "https://eastkentjobs.github.io/"
+KEEP_SNAPSHOT_DAYS = 14   # a downloaded video can stay on the TV for up to two weeks
 from playwright.sync_api import sync_playwright
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DOCS = os.path.join(ROOT, "docs")
 OUT = os.path.join(DOCS, "usb")
+TV = os.path.join(DOCS, "tv")      # snapshots behind each video's "this page on your phone" QR codes
+
+
+def write_snapshot(src, short, day, min_days, cap):
+    """Copy the job list the video is made from, plus a QR code for every page (opens that page on a phone)."""
+    import datetime as _dt
+    os.makedirs(TV, exist_ok=True)
+    shutil.copyfile(os.path.join(DOCS, src), os.path.join(TV, f"{day}-{short}.json"))
+    key = "a" if short == "apps" else "m"
+    pages = []
+    for n in range(1, 61):
+        m = make_qr(f"{SITE}?v={day}&{key}={n}", "M")
+        pages.append({"path": to_svg_path(m, border=0), "size": len(m)})
+    with open(os.path.join(TV, f"{day}-{short}-qr.json"), "w") as fh:
+        json.dump({"date": day, "min_days": min_days, "cap": cap, "pages": pages}, fh, separators=(",", ":"))
+    cutoff = str(_dt.date.fromisoformat(day) - _dt.timedelta(days=KEEP_SNAPSHOT_DAYS))
+    for f in os.listdir(TV):                   # forget snapshots older than two weeks
+        if f[:10] < cutoff:
+            os.remove(os.path.join(TV, f))
 
 
 def bar_inputs(bar, secs, track_rgb):
@@ -77,10 +102,13 @@ def main():
         exe = os.environ.get("CHROME_PATH")
         browser = p.chromium.launch(executable_path=exe) if exe else p.chromium.launch()
         page = browser.new_page(viewport={"width": w, "height": h})
+        import datetime as _dt0
+        day = str(_dt0.date.today())
         for prefix, extra, video_name, zip_name, info_name, src in boards:
+            write_snapshot(src, "apps" if prefix == "APPS" else "jobs", day, min_days, cap)
             files, n, total, track_rgb = [], 1, None, (60, 80, 100)
             while total is None or n <= total:
-                page.goto(f"http://127.0.0.1:{port}/index.html?usb=1&rotate={rotate}&mindays={min_days}&cap={cap}&page={n}{extra}")
+                page.goto(f"http://127.0.0.1:{port}/index.html?usb=1&rotate={rotate}&mindays={min_days}&cap={cap}&page={n}{extra}&pq={day}")
                 page.wait_for_function("document.body.dataset.ready === '1' || document.body.dataset.pages === '0'", timeout=20000)
                 total = int(page.evaluate("document.body.dataset.pages") or 0)
                 bar = json.loads(page.evaluate("document.body.dataset.bar || 'null'") or "null")

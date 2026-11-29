@@ -85,6 +85,23 @@
   .brandrow{display:flex;align-items:center;gap:16px;margin-bottom:18px;color:#fff;font-size:34px;font-weight:500;letter-spacing:-.01em}
   .brandrow b{font-weight:800}
   .brandrow svg{display:block;flex:0 0 auto}
+  /* "This page on your phone" QR (video only) */
+  #pageqr{position:absolute;top:40px;right:44px;width:206px;background:#fff;border-radius:14px;padding:10px 10px 8px;text-align:center;display:none}
+  #pageqr svg{width:186px;height:186px;display:block}
+  #stage.pq .sub{padding-right:232px}
+  #pageqr span{display:block;font-size:15px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;color:#0b0c0c;margin-top:4px;line-height:1.15}
+  /* phone view of a TV page */
+  html.phone,body.phone{overflow-x:hidden;overflow-y:auto;height:auto;background:#0c2340}
+  body.phone #stage{left:0;top:0;transform-origin:0 0;z-index:0}
+  body.phone .bar{display:none}
+  body.phone .job{cursor:pointer}
+  #pnav{display:none;position:fixed;left:0;right:0;bottom:0;z-index:50;background:#0c2340;border-top:2px solid rgba(255,255,255,.15);
+    padding:10px 12px calc(10px + env(safe-area-inset-bottom));align-items:center;justify-content:space-between;gap:8px;
+    font:700 16px/1.2 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:#fff}
+  body.phone #pnav{display:flex}
+  #pnav button{font:inherit;background:#ffd400;color:#0b0c0c;border:0;border-radius:10px;padding:12px 16px;min-width:96px}
+  #pnav button:disabled{opacity:.35}
+  #pnote{display:none;position:fixed;top:0;left:0;right:0;z-index:5;background:#fff3bf;color:#3d2a00;font:600 14px/1.3 system-ui,sans-serif;padding:8px 12px;text-align:center}
 </style>
 </head>
 <body>
@@ -95,6 +112,7 @@
     <h1 id="heading">Local jobs</h1>
     <p class="sub" id="subline">No experience needed · all within 90 mins of Thanet by bus or train. Point your <b>phone camera</b> at a code to apply.</p>
   </header>
+  <div id="pageqr"></div>
   <main id="slide"></main>
   <footer>
     <div class="bar"><i id="progress"></i></div>
@@ -103,15 +121,22 @@
   </footer>
 </div>
 
+<div id="pnote"></div>
+<nav id="pnav" aria-label="Pages"><button id="pprev">&lsaquo; Back</button><span id="pnum"></span><button id="pnext">Next &rsaquo;</button></nav>
 <script>
 (() => {
   // ---------- settings (override in the URL, e.g. index.html?rotate=90&seconds=20) ----------
   const q = new URLSearchParams(location.search);
-  const ROTATE   = parseInt(q.get("rotate") ?? "270", 10);   // 0, 90, 180 or 270
+  // Phone view of one TV video page: ?v=<date the video was made>&m=<page> (jobs) or &a=<page> (apprenticeships).
+  // It opens the snapshot that video was made from, so page 6 on the phone is page 6 on the TV all week.
+  const PHONE    = q.has("v") && (q.has("m") || q.has("a"));
+  if (PHONE) { q.set("board", q.has("a") ? "apprenticeships" : "jobs"); q.set("page", q.get("a") || q.get("m")); }
+  const ROTATE   = PHONE ? 0 : parseInt(q.get("rotate") ?? "270", 10);   // 0, 90, 180 or 270
   const SECONDS  = Math.max(5, parseInt(q.get("seconds") ?? "20", 10));
   const PER_PAGE = Math.max(1, parseInt(q.get("perpage") ?? "6", 10));
   const BOARD    = q.get("board") === "apprenticeships" ? "apprenticeships" : "jobs";
-  const SRC      = q.get("src") || (BOARD === "apprenticeships" ? "apprenticeships.json" : "jobs.json");
+  const SNAP     = PHONE ? `tv/${q.get("v")}-${BOARD === "apprenticeships" ? "apps" : "jobs"}` : "";
+  let SRC        = PHONE ? SNAP + ".json" : (q.get("src") || (BOARD === "apprenticeships" ? "apprenticeships.json" : "jobs.json"));
   const CACHE    = BOARD === "apprenticeships" ? "thanetApprenticeshipsCache" : "thanetJobsCache";
   if (BOARD === "apprenticeships") {
     document.getElementById("area").textContent = "Earn while you learn · Thanet & East Kent";
@@ -122,7 +147,7 @@
   }
   const REFRESH_MIN = 10;
   const USB      = q.get("usb") === "1";                     // static picture mode (for USB slideshows)
-  const MIN_DAYS = Math.max(1, parseInt(q.get("mindays") ?? "1", 10)); // must stay open at least this many days                                     // re-download the job list every 10 minutes
+  let MIN_DAYS   = Math.max(1, parseInt(q.get("mindays") ?? "1", 10)); // must stay open at least this many days                                     // re-download the job list every 10 minutes
 
   const stage = document.getElementById("stage");
   const slide = document.getElementById("slide");
@@ -133,6 +158,10 @@
   // ---------- fit + rotate ----------
   function fit() {
     const W = innerWidth, H = innerHeight;
+    if (PHONE) {
+      const sp = Math.min(document.documentElement.clientWidth || W, screen.width || W, W) / 1080; stage.style.transform = `scale(${sp})`;
+      document.body.style.height = (1920 * sp + 80) + "px"; return;
+    }
     const sideways = ROTATE % 180 !== 0;
     const s = sideways ? Math.min(W / 1920, H / 1080) : Math.min(W / 1080, H / 1920);
     stage.style.transform = `translate(-50%,-50%) rotate(${ROTATE}deg) scale(${s})`;
@@ -148,18 +177,19 @@
       const r = await fetch(SRC + (SRC.includes("?") ? "&" : "?") + "t=" + Date.now(), { cache: "no-store" });
       if (!r.ok) throw new Error(r.status);
       data = await r.json();
-      try { localStorage.setItem(CACHE, JSON.stringify(data)); } catch (e) {}
+      if (!PHONE) try { localStorage.setItem(CACHE, JSON.stringify(data)); } catch (e) {}
     } catch (e) { console.warn("Could not refresh jobs, using last copy", e); }
   }
 
-  const todayISO = () => { const d = new Date(); d.setMinutes(d.getMinutes() - d.getTimezoneOffset()); return d.toISOString().slice(0, 10); };
+  let ASOF = "";            // phone view: work out "days left" as on the day the video was made
+  const todayISO = () => { if (ASOF) return ASOF; const d = new Date(); d.setMinutes(d.getMinutes() - d.getTimezoneOffset()); return d.toISOString().slice(0, 10); };
   const daysLeft = iso => Math.round((new Date(iso + "T00:00:00") - new Date(todayISO() + "T00:00:00")) / 864e5);
 
   // A job is only shown while its closing date is still in the future.
   // This check runs on every slide, so expired jobs disappear at midnight even if the data hasn't updated yet.
   // Video cap: when there are more jobs than fit in a watchable video, keep the best ones for
   // newcomers (no experience needed, close to Thanet, no licence needed, closing in the next fortnight).
-  const CAP = parseInt(q.get("cap") || "0", 10);
+  let CAP = parseInt(q.get("cap") || "0", 10);
   // Distance comes first: Thanet, then nearby towns (Herne Bay/Whitstable/Canterbury/Sandwich), then further out (Ashford, Dover...).
   // travel_minutes is the time shown on the card (10-20 = Thanet, 25-30 = nearby, 35-40 = further, 45+ = furthest).
   const band = j => { const m = j.travel_minutes || 99; return m <= 20 ? 0 : m <= 30 ? 1 : m <= 40 ? 2 : 3; };
@@ -223,6 +253,20 @@
       slide.innerHTML = jobs.slice(page * PER_PAGE, page * PER_PAGE + PER_PAGE).map(card).join("");
       // keep the same layout even on a short last page
       for (let i = jobs.length - page * PER_PAGE; i < PER_PAGE && i >= 0; i++) slide.insertAdjacentHTML("beforeend", `<div style="flex:1 1 0"></div>`);
+      if (PAGEQR && PAGEQR.pages && PAGEQR.pages[page]) {
+        const pq = PAGEQR.pages[page], n = pq.size + 4, box = document.getElementById("pageqr");
+        box.innerHTML = `<svg viewBox="0 0 ${n} ${n}" shape-rendering="crispEdges" role="img" aria-label="QR code for this page"><rect width="${n}" height="${n}" fill="#fff"/><path transform="translate(2,2)" d="${pq.path}" fill="#000"/></svg><span>This page on<br>your phone</span>`;
+        box.style.display = "block"; stage.classList.add("pq");
+      }
+      if (PHONE) {
+        document.getElementById("pnum").textContent = `Page ${page + 1} of ${pages}`;
+        document.getElementById("pprev").disabled = page === 0;
+        document.getElementById("pnext").disabled = page >= pages - 1;
+        const shown = jobs.slice(page * PER_PAGE, page * PER_PAGE + PER_PAGE);
+        slide.querySelectorAll(".job").forEach((el, i) => { const j = shown[i]; if (j && j.go) el.onclick = () => { location.href = "go.html?j=" + encodeURIComponent(j.go); }; });
+        slide.querySelectorAll(".qr span").forEach(el => el.textContent = "Tap for details");
+        const u = new URL(location.href); u.searchParams.set(BOARD === "apprenticeships" ? "a" : "m", page + 1); history.replaceState(null, "", u);
+      }
       pageEl.textContent = `Page ${page + 1} of ${pages}  ·  ${jobs.length} ${BOARD === "apprenticeships" ? (jobs.length === 1 ? "apprenticeship" : "apprenticeships") : (jobs.length === 1 ? "job" : "jobs")}`;
       document.body.dataset.pages = pages;
       // if a row of chips is too wide, drop the least important (last) chip rather than cut it off
@@ -268,9 +312,33 @@
     setTimeout(() => { page++; render(); slide.classList.remove("fade"); }, 600);
   }
 
+  let PAGEQR = null;
   const started = Date.now();
   async function start() {
+    if (PHONE || (USB && q.get("pq"))) {
+      // the video's snapshot: page QR codes + the settings the video was made with (days open, cap)
+      const name = PHONE ? SNAP : `tv/${q.get("pq")}-${BOARD === "apprenticeships" ? "apps" : "jobs"}`;
+      try { const r = await fetch(name + "-qr.json", { cache: "no-store" }); if (r.ok) PAGEQR = await r.json(); } catch (e) {}
+      if (PHONE) {
+        document.body.classList.add("phone"); document.documentElement.classList.add("phone"); fit();
+        if (PAGEQR) { MIN_DAYS = PAGEQR.min_days; CAP = PAGEQR.cap; ASOF = PAGEQR.date; PAGEQR = null; }
+        else {     // snapshot gone (video older than two weeks): show today's board instead
+          SRC = BOARD === "apprenticeships" ? "apprenticeships.json" : "jobs.json"; MIN_DAYS = 7; CAP = 210;
+          const nt = document.getElementById("pnote"); nt.textContent = "This TV video is out of date – showing today's jobs instead."; nt.style.display = "block";
+        }
+        try { localStorage.removeItem(CACHE); } catch (e) {}
+        data = null;
+      }
+    }
     await load(); render();
+    if (PHONE) {
+      const go = d => { const pages = +document.body.dataset.pages || 1; const np = Math.min(pages - 1, Math.max(0, page + d)); if (np !== page) { page = np; render(); scrollTo(0, 0); } };
+      document.getElementById("pprev").onclick = () => go(-1);
+      document.getElementById("pnext").onclick = () => go(1);
+      let x0 = null; addEventListener("touchstart", e => { x0 = e.touches[0].clientX; }, { passive: true });
+      addEventListener("touchend", e => { if (x0 === null) return; const dx = e.changedTouches[0].clientX - x0; if (Math.abs(dx) > 60) go(dx < 0 ? 1 : -1); x0 = null; }, { passive: true });
+      return;
+    }
     if (USB) return;
     timer = setInterval(next, SECONDS * 1000);
     setInterval(load, REFRESH_MIN * 60 * 1000);
