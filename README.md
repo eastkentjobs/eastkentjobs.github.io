@@ -129,7 +129,8 @@ updates are started by **cron-job.org** (free), owned by Jacob's account:
 
 Each job sends `POST https://api.github.com/repos/eastkentjobs/eastkentjobs.github.io/actions/workflows/<file>/dispatches`
 with the headers `Accept: application/vnd.github+json`, `Authorization: Bearer <token>`,
-`X-GitHub-Api-Version: 2022-11-28`, `Content-Type: application/json`. A successful start answers **204**.
+`X-GitHub-Api-Version: 2026-03-10`, `Content-Type: application/json`. A successful start answers **200** (the older
+version `2022-11-28` answered 204 and ends on 10 March 2028).
 
 The token is a GitHub **fine-grained personal access token** with *no expiry*, limited to this one repository
 and the **Actions: read and write** permission only (plus the automatic Metadata: read). It can only start
@@ -137,6 +138,7 @@ workflows. Never paste it anywhere else; if it leaks, regenerate it on GitHub an
 cron-job.org jobs. GitHub's own timers and the "Update now" button still work as extra backups - the update
 skips itself if today's run already happened, so extra starts are harmless.
 
-**Before 10 March 2028:** GitHub ends support for API version `2022-11-28` then. Change the
-`X-GitHub-Api-Version` header in both cron-job.org jobs to the current version (see
-https://docs.github.com/en/rest/about-the-rest-api/api-versions) and press *Test run* - expect a success answer.
+
+**API version:** `2026-03-10` has no end date yet. If GitHub ever announces one (a `Sunset:` line appears in the
+cron-job.org test answer), change the `X-GitHub-Api-Version` header in both jobs to the newest version listed at
+https://docs.github.com/en/rest/about-the-rest-api/api-versions and press *Test run*.
