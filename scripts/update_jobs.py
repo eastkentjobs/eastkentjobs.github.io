@@ -409,6 +409,11 @@ def write_careers(careers, failed, used, cfg, today):
 
 
 
+REMOTE_PRO_RE = re.compile(r"\b(?:lawyer|solicitor|paralegal|barrister|paraplanner|underwriter|actuar|accountant|engineer|developer|"
+                           r"architect|scientist|analyst|consultant|recruiter|manager|director|lead|head of|specialist|psycholog|"
+                           r"therapist|pharmacist|doctor|gp|nurse|teacher|tutor|administrator - (?:databricks|salesforce|sap))\b", re.I)
+
+
 def write_remote(cfg, today, log=print):
     """docs/remote.json - UK-wide fully-remote jobs for Pathway's "Remote jobs" page (never on the TV board)."""
     key = os.environ.get("REED_API_KEY", "").strip()
@@ -421,19 +426,22 @@ def write_remote(cfg, today, log=print):
     except Exception as e:                       # keep yesterday's list if Reed fails
         log(f"Remote jobs failed: {e}")
         return
-    out, seen = [], set()
+    out, seen, per_emp = [], set(), {}
     for j in raw:
         d = parse_date_iso(j["closing"])
         if not d or (d - today).days < 1:
             continue
         ok, why, _ = classify(dict(j, location="Margate"), cfg, today)     # same level rules as local jobs
         lvl = "Entry level" if ok else career_level(why)
+        if ok and REMOTE_PRO_RE.search(j["title"]):     # professional roles that always need training/experience
+            ok, lvl = False, "Asks for experience"
         if not lvl:
             continue
         key2 = (clean_title(j["title"]).lower(), j["employer"].lower())
-        if key2 in seen:
+        if key2 in seen or per_emp.get(j["employer"].lower(), 0) >= 4:     # at most 4 adverts per employer/agency
             continue
         seen.add(key2)
+        per_emp[j["employer"].lower()] = per_emp.get(j["employer"].lower(), 0) + 1
         e = career_entry("reed:" + j["id"], dict(j, location="Margate"), cfg, lvl)
         e.update(town="Remote (UK)", entry=ok, remote=True, source="Reed")
         out.append(e)

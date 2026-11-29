@@ -128,11 +128,15 @@ def fetch(api_key, location="Margate", miles=10, delay=0.3, log=print, places=No
     return jobs
 
 
-REMOTE_RE = re.compile(r"\b(?:fully remote|remote|work(?:ing)? from home|home[- ]based|wfh)\b", re.I)
-NOT_REMOTE_RE = re.compile(r"\bhybrid\b|\b\d\s*days? (?:a|per) week in (?:the )?office\b|\boffice[- ]based\b", re.I)
-SELF_EMPLOYED_RE = re.compile(r"self[- ]employed|commission[- ]only|freelance|franchise|be your own boss|"
-                              r"own business|start(?:-up)? (?:fee|cost)|investment (?:is )?required|pay (?:a|an) .{0,20}fee|"
-                              r"network marketing|mlm|multi[- ]level|survey taker|paid surveys|crypto|forex|trading signals", re.I)
+REMOTE_RE = re.compile(r"\b(?:fully remote|remote|work(?:ing)? from home|wfh)\b", re.I)
+REMOTE_DESC_RE = re.compile(r"\b(?:fully remote|100% remote|remote[- ]first|(?:this is a|a fully|a) remote (?:role|position|job)|work(?:ing)? from home (?:role|position|job|full[- ]time)|home[- ]based role)\b", re.I)
+NOT_REMOTE_RE = re.compile(r"\bhybrid\b|\b\d\s*days? (?:a|per) week in (?:the |our )?office\b|\boffice[- ]based\b|\bfield[- ]based\b", re.I)
+SELF_EMPLOYED_RE = re.compile(r"self[- ]employed|commission[- ]only|freelance|independent contractor|\bIR35\b|\bper day\b|/day\b|\bday rate\b|"
+                              r"franchise|be your own boss|start(?:-up)? (?:fee|cost)|investment (?:is )?required|pay (?:a|an) .{0,20}fee|"
+                              r"network marketing|\bmlm\b|multi[- ]level|survey taker|paid surveys|crypto|forex|trading signals", re.I)
+# jobs done in people's homes or out and about are not "remote", even if the advert says home-based
+HANDS_ON_RE = re.compile(r"\b(?:care|carer|support worker|nurse|nursing|driver|cleaner|engineer - field|technician|installer|domiciliary)\b", re.I)
+SKIP_EMPLOYERS_RE = re.compile(r"\boutlier\b|scale ai|dataannotation|remotasks", re.I)
 
 
 def fetch_remote(api_key, max_results=600, delay=0.3, log=print):
@@ -142,7 +146,7 @@ def fetch_remote(api_key, max_results=600, delay=0.3, log=print):
     s.auth = (api_key, "")
     s.headers["User-Agent"] = "ThanetJobsTV/1.0"
     seen, out = set(), []
-    for kw in ("remote", "work from home", "home based"):
+    for kw in ("remote", "work from home", "fully remote"):
         skip = 0
         while skip < max_results // 3:
             r = s.get(f"{BASE}/search", params={"keywords": kw, "resultsToTake": 100, "resultsToSkip": skip}, timeout=30)
@@ -157,9 +161,12 @@ def fetch_remote(api_key, max_results=600, delay=0.3, log=print):
                 seen.add(jid)
                 title, loc, desc = _text(_g(d, "jobTitle")), str(_g(d, "locationName")), _text(_g(d, "jobDescription"))
                 blob = f"{title} {loc} {desc}"
-                if not REMOTE_RE.search(f"{title} {loc}") and not re.search(r"\b(?:fully remote|100% remote|remote role|work from home|home[- ]based)\b", desc, re.I):
+                emp = _text(_g(d, "employerName"))
+                if not REMOTE_RE.search(f"{title} {loc}") and not REMOTE_DESC_RE.search(desc):
                     continue
-                if NOT_REMOTE_RE.search(blob) or SELF_EMPLOYED_RE.search(blob):
+                if NOT_REMOTE_RE.search(blob) or SELF_EMPLOYED_RE.search(f"{blob} {_pay(d)}") or SKIP_EMPLOYERS_RE.search(emp):
+                    continue
+                if HANDS_ON_RE.search(title) and not re.search(r"\bremote\b", title, re.I):
                     continue
                 closing = _date(_g(d, "expirationDate", "expiryDate"))
                 out.append({"id": jid, "title": title, "employer": _text(_g(d, "employerName")), "pay": _pay(d),
