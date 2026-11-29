@@ -20,13 +20,15 @@
   .top{position:fixed;top:0;left:0;right:0;height:calc(58px + env(safe-area-inset-top));padding:env(safe-area-inset-top) 10px 0;display:flex;align-items:center;gap:8px;background:#0b2a4a;border-bottom:2px solid rgba(255,255,255,.12);z-index:2}
   .top svg{width:34px;height:34px;flex:0 0 34px}
   .tabs{display:flex;gap:6px;flex:1;min-width:0}
+  @media (max-width:400px){.tabs button{font-size:14px}.top{gap:6px;padding-left:8px;padding-right:8px}.top svg{width:30px;height:30px;flex-basis:30px}}
   .tabs button{flex:1;min-width:0;font:inherit;font-weight:800;font-size:15px;padding:10px 4px;border-radius:10px;border:2px solid rgba(255,255,255,.35);background:transparent;color:#fff;cursor:pointer;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
   #t-jobs{flex:.6}#t-apps{flex:1.4}
   :root{--accent:#ffd400}body.apps{--accent:#4ade80}
   .tabs button[aria-selected="true"]{background:var(--accent);border-color:var(--accent);color:#0b0c0c}
   .top .logo{fill:var(--accent);transition:fill .2s}
   .tabs button:focus-visible,.list:focus-visible{outline:3px solid #ffbf47;outline-offset:2px}
-  .list{flex:0 0 44px;height:44px;display:grid;place-items:center;border-radius:10px;border:2px solid rgba(255,255,255,.35);color:#fff}
+  .list{flex:0 0 44px;width:44px;height:44px;padding:0;display:grid;place-items:center;border-radius:10px;border:2px solid rgba(255,255,255,.35);color:#fff;background:transparent;cursor:pointer}
+  .list[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#0b0c0c}
   iframe{position:fixed;left:0;right:0;bottom:0;top:calc(58px + env(safe-area-inset-top));width:100%;height:calc(100% - 58px - env(safe-area-inset-top));border:0;background:#0c2340}
 </style>
 </head>
@@ -37,6 +39,7 @@
     <button role="tab" id="t-jobs" aria-selected="true">Jobs</button>
     <button role="tab" id="t-apps" aria-selected="false">Apprenticeships</button>
   </div>
+  <button class="list" id="bigtxt" type="button" aria-pressed="false" aria-label="Larger text" title="Larger text"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1.5 19l3.5-9 3.5 9M2.8 15.7h4.4"/><path d="M11.5 19l5.25-14L22 19M13.5 14h6.5"/></svg></button>
   <a class="list" href="../pathway/#alljobs?tv=1" aria-label="See these jobs as a list you can search" title="Search these jobs"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg></a>
 </div>
 <iframe id="tv" title="Jobcentre TV job board"></iframe>
@@ -57,6 +60,13 @@
     try { last = JSON.parse(localStorage.getItem("tvLast") || "{}"); } catch (e) {}
     frame.src = `../index.html?v=${v}&${board === "apprenticeships" ? "a" : "m"}=${pageFor(board)}`;
   };
+  // larger text: the same page's jobs as big cards (shared setting with Pathway)
+  const bt = document.getElementById("bigtxt");
+  const getBig = () => { try { return localStorage.getItem("pwBig") === "1"; } catch (e) { return false; } };
+  const paintBig = () => { const on = getBig(); bt.setAttribute("aria-pressed", on); bt.title = on ? "Normal size (as on the TV)" : "Larger text"; };
+  paintBig();
+  bt.onclick = () => { try { localStorage.setItem("pwBig", getBig() ? "0" : "1"); } catch (e) {} paintBig();
+    try { frame.contentWindow.location.reload(); } catch (e) { show(document.body.classList.contains("apps") ? "apprenticeships" : "jobs"); } };
   document.getElementById("t-jobs").onclick = () => show("jobs");
   document.getElementById("t-apps").onclick = () => show("apprenticeships");
   show(location.hash === "#apps" ? "apprenticeships" : last.v === v && last.board ? last.board : "jobs");

@@ -106,6 +106,17 @@
   #pnav .psel:after{content:"▾";position:absolute;right:10px;top:50%;transform:translateY(-50%);pointer-events:none}
   #pnav select option{color:#0b0c0c}
   .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap}
+  #big{display:none}
+  html.phone.big,body.phone.big{overflow-y:auto;height:auto}
+  body.phone.big #stage{display:none}
+  body.phone.big #big{display:block;padding:14px 14px calc(110px + env(safe-area-inset-bottom));font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:#fff}
+  #big h1{font-size:30px;line-height:1.15;margin:4px 0 2px}#big .pg{font-size:20px;font-weight:700;color:var(--accent);margin:0 0 12px}
+  #big a{display:block;background:#fff;color:#0b0c0c;text-decoration:none;border-radius:16px;border-left:12px solid var(--accent);padding:16px 16px 14px;margin:0 0 14px}
+  #big a b{display:block;font-size:27px;line-height:1.2}
+  #big a .e{display:block;font-size:21px;color:#333;margin:4px 0 8px}
+  #big a .l{display:block;font-size:22px;line-height:1.4;font-weight:600}
+  #big a .c{display:block;font-size:21px;font-weight:800;margin-top:6px}#big a .c.soon{color:#b42318}
+  #big a .go{display:block;margin-top:10px;font-size:19px;font-weight:800;color:#0b2a4a}
   #pnote{display:none;position:fixed;top:0;left:0;right:0;z-index:5;background:#fff3bf;color:#3d2a00;font:600 14px/1.3 system-ui,sans-serif;padding:8px 12px;text-align:center}
 </style>
 </head>
@@ -126,6 +137,7 @@
   </footer>
 </div>
 
+<div id="big" aria-live="polite"></div>
 <div id="pnote"></div>
 <nav id="pnav" aria-label="Pages"><button id="pprev">&lsaquo; Back</button><label class="psel"><span class="sr">Go to page</span><select id="psel"></select></label><button id="pnext">Next &rsaquo;</button></nav>
 <script>
@@ -150,6 +162,8 @@
     document.documentElement.style.setProperty("--accent", "#4ade80");
     document.title = "Apprenticeships – Thanet & East Kent";
   }
+  if (PHONE) { const sl = document.getElementById("subline"); sl.innerHTML = sl.innerHTML.replace(/\s*Point your <b>phone camera<\/b> at a code to apply\./, ""); }
+  let BIG = false; if (PHONE) try { BIG = localStorage.getItem("pwBig") === "1"; } catch (e) {}   // larger text (same setting as Pathway's AA button)
   const REFRESH_MIN = 10;
   const USB      = q.get("usb") === "1";                     // static picture mode (for USB slideshows)
   let MIN_DAYS   = Math.max(1, parseInt(q.get("mindays") ?? "1", 10)); // must stay open at least this many days                                     // re-download the job list every 10 minutes
@@ -168,7 +182,7 @@
       const w = Math.min(document.documentElement.clientWidth || W, W), h = H - navH;
       const sp = Math.min(w / 1080, h / 1920);
       stage.style.transform = `translate(${Math.max(0, (w - 1080 * sp) / 2)}px, ${Math.max(0, (h - 1920 * sp) / 2)}px) scale(${sp})`;
-      document.body.style.height = H + "px"; return;
+      document.body.style.height = BIG ? "" : H + "px"; return;
     }
     const sideways = ROTATE % 180 !== 0;
     const s = sideways ? Math.min(W / 1920, H / 1080) : Math.min(W / 1080, H / 1920);
@@ -275,6 +289,17 @@
         document.getElementById("pprev").disabled = page === 0;
         document.getElementById("pnext").disabled = page >= pages - 1;
         const shown = jobs.slice(page * PER_PAGE, page * PER_PAGE + PER_PAGE);
+        if (BIG) {
+          document.getElementById("big").innerHTML = `<h1>${BOARD === "apprenticeships" ? "Apprenticeships" : "Local jobs"}</h1><p class="pg">Page ${page + 1} of ${pages}</p>` +
+            shown.map(j => {
+              const left = daysLeft(j.closing);
+              const closes = j.listed_only ? "No closing date given – apply soon" : j.closing_estimated ? "Apply soon" : (left <= 3 ? "Closes soon: " : "Apply by ") + fmtDate(j.closing);
+              return `<a href="go.html?j=${encodeURIComponent(j.go || "")}"><b>${esc(j.title)}</b><span class="e">${esc(j.employer)}</span>
+                <span class="l">${esc(j.town)}${j.travel_minutes ? ` · about ${j.travel_minutes} min by bus or train` : ""}</span>
+                <span class="l">${esc(j.pay)}${j.hours ? " · " + esc(j.hours) : ""}</span>
+                <span class="c ${left <= 3 && !j.closing_estimated && !j.listed_only ? "soon" : ""}">${closes}</span><span class="go">Tap for details and to apply ›</span></a>`;
+            }).join("");
+        }
         slide.querySelectorAll(".job").forEach((el, i) => { const j = shown[i]; if (j && j.go) el.onclick = () => { location.href = "go.html?j=" + encodeURIComponent(j.go); }; });
         slide.querySelectorAll(".qr span").forEach(el => el.textContent = "Tap for details");
         const u = new URL(location.href); u.searchParams.set(BOARD === "apprenticeships" ? "a" : "m", page + 1); history.replaceState(null, "", u);
@@ -332,7 +357,9 @@
       const name = PHONE ? SNAP : `tv/${q.get("pq")}-${BOARD === "apprenticeships" ? "apps" : "jobs"}`;
       try { const r = await fetch(name + "-qr.json", { cache: "no-store" }); if (r.ok) PAGEQR = await r.json(); } catch (e) {}
       if (PHONE) {
-        document.body.classList.add("phone"); document.documentElement.classList.add("phone"); fit();
+        document.body.classList.add("phone"); document.documentElement.classList.add("phone");
+        if (BIG) { document.body.classList.add("big"); document.documentElement.classList.add("big"); }
+        fit();
         if (PAGEQR) { MIN_DAYS = PAGEQR.min_days; CAP = PAGEQR.cap; ASOF = PAGEQR.date; PAGEQR = null; }
         else {     // snapshot gone (video older than two weeks): show today's board instead
           SRC = BOARD === "apprenticeships" ? "apprenticeships.json" : "jobs.json"; MIN_DAYS = 7; CAP = 210;
