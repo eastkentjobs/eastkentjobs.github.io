@@ -177,6 +177,41 @@
 </style>
 </head>
 <body>
+<div id="splash" aria-hidden="true" style="position:fixed;inset:0;z-index:9999;background:#0b2a4a;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;transition:opacity .35s ease">
+  <svg viewBox="0 0 40 40" width="112" height="112" style="border-radius:26px;background:#a4c639;box-shadow:0 10px 30px rgba(0,0,0,.25)">
+    <path id="spPath" d="M10 31c0-6 5-7 10-7s10-2 10-7-4-6-8-6" fill="none" stroke="#0b2a4a" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle id="spDot" cx="10" cy="31" r="2.2" fill="#0b2a4a"/>
+  </svg>
+  <div style="color:#fff;font:700 26px/1 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;letter-spacing:.3px">Pathway</div>
+</div>
+<script>
+(function () {
+  var sp = document.getElementById("splash"), path = document.getElementById("spPath"), dot = document.getElementById("spDot");
+  var done = function () { sp.style.opacity = "0"; setTimeout(function () { sp.remove(); }, 380); };
+  if (matchMedia("(prefers-reduced-motion: reduce)").matches) { dot.setAttribute("cx", 13.5); dot.setAttribute("cy", 11); dot.setAttribute("r", 3.6); setTimeout(done, 500); return; }
+  var len = path.getTotalLength(), end = path.getPointAtLength(len), t0 = performance.now();
+  path.style.strokeDasharray = len; path.style.strokeDashoffset = len;
+  var ease = function (x) { return x < .5 ? 2 * x * x : 1 - Math.pow(-2 * x + 2, 2) / 2; };
+  function frame(now) {
+    var ms = now - t0;
+    if (ms < 1000) {                                   // 1: the dot travels along the path, drawing it
+      var L = len * ease(ms / 1000), p = path.getPointAtLength(L);
+      path.style.strokeDashoffset = len - L; dot.setAttribute("cx", p.x); dot.setAttribute("cy", p.y);
+    } else if (ms < 1450) {                            // 2: it hops into the circle
+      var u = ease((ms - 1000) / 450);
+      path.style.strokeDashoffset = 0;
+      dot.setAttribute("cx", end.x + (13.5 - end.x) * u);
+      dot.setAttribute("cy", end.y + (11 - end.y) * u - 6.5 * Math.sin(Math.PI * u));
+      dot.setAttribute("r", 2.2 + 1.4 * u);
+    } else if (ms < 1650) {                            // 3: a little settle
+      var b = (ms - 1450) / 200;
+      dot.setAttribute("cx", 13.5); dot.setAttribute("cy", 11); dot.setAttribute("r", 3.6 + 0.6 * Math.sin(Math.PI * b));
+    } else { dot.setAttribute("r", 3.6); setTimeout(done, 150); return; }
+    requestAnimationFrame(frame);
+  }
+  requestAnimationFrame(frame);
+})();
+</script>
 <header class="top"><div class="in">
   <a href="#" class="brand" aria-label="Pathway home"><svg width="38" height="38" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#a4c639"/><path d="M10 31c0-6 5-7 10-7s10-2 10-7-4-6-8-6" fill="none" stroke="#0b2a4a" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="13.5" cy="11" r="3.6" fill="#0b2a4a"/></svg><span class="bn">Pathway</span></a>
   <nav><a href="#">Start</a><a href="#sectors">All sectors</a><a href="#alljobs">All jobs</a><a href="#alljobs?remote=1">Remote jobs</a></nav>
