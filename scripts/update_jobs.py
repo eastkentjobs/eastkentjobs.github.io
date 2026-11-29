@@ -548,6 +548,70 @@ def write_new_today(today):
         json.dump({"date": str(today), "count": len(new), "ids": new}, fh, separators=(",", ":"))
     print(f"new.json: {len(new)} local jobs new today")
 
+def write_hot_week(today, force=False):
+    """docs/hot-week.json - the weekly "Hot jobs" sheet for the Jobcentre desk.
+    Picked once a week (the Monday update; on a Sunday it already picks for the coming week) and then kept,
+    so the printed sheet is the same all week. Every job on it has a real closing date after that Sunday,
+    so nothing closes before the next sheet. Best first: close to Thanet, no experience needed, new, pay shown,
+    no licence/card needed; one job per employer."""
+    path = os.path.join(ROOT, "docs", "hot-week.json")
+    start = today + dt.timedelta(days=1) if today.weekday() == 6 else today - dt.timedelta(days=today.weekday())
+    end = start + dt.timedelta(days=6)
+    try:
+        old = json.load(open(path, encoding="utf-8"))
+    except (OSError, ValueError):
+        old = {}
+    if not force and old.get("week_start") == str(start) and old.get("jobs"):
+        print(f"hot-week.json: keeping this week's sheet (w/c {start})")
+        return
+    try:
+        jobs = json.load(open(os.path.join(ROOT, "docs", "jobs.json"), encoding="utf-8"))["jobs"]
+    except (OSError, ValueError, KeyError):
+        return
+    try:
+        seen = json.load(open(os.path.join(ROOT, "data", "first_seen.json"), encoding="utf-8"))
+    except (OSError, ValueError):
+        seen = {}
+    week_ago = str(today - dt.timedelta(days=7))
+    # the very first run recorded every job at once: those dates say nothing about being new
+    from collections import Counter
+    first_day, n_first = (Counter(seen.values()).most_common(1) or [("", 0)])[0]
+    seed_day = first_day if seen and first_day == min(seen.values()) and n_first > 0.5 * len(seen) else ""
+
+    def band(j):
+        m = j.get("travel_minutes") or 99
+        return 0 if m <= 20 else 1 if m <= 30 else 2 if m <= 40 else 3
+
+    def hourly(pay):
+        m = re.search(r"£([\d.]+)(?:–£[\d.]+)?/hr", pay or "")
+        return float(m.group(1)) if m else 0.0
+
+    def is_new(j):
+        f = seen.get(j.get("go") or "", "")
+        return (f >= week_ago and f != seed_day) or (j.get("posted") or "") >= week_ago
+
+    def score(j):
+        return ([30, 20, 8, 0][band(j)] + (12 if j.get("no_experience") else 0) + (8 if is_new(j) else 0)
+                + (6 if "£" in (j.get("pay") or "") else 0) + (3 if hourly(j.get("pay")) >= 12.71 else 0)
+                - (10 if j.get("licence") or j.get("card") else 0))
+
+    ok = [j for j in jobs if j.get("go") and j.get("qr") and not j.get("closing_estimated") and not j.get("listed_only")
+          and (j.get("closing") or "") >= str(end)]
+    picked, emps, titles = [], set(), set()
+    for j in sorted(ok, key=lambda j: (-score(j), j.get("closing", ""), j.get("title", ""))):
+        e = re.sub(r"\b(ltd|limited|plc|group|uk)\b|[^a-z]", "", (j.get("employer") or "").lower())
+        t = re.sub(r"[^a-z]", "", (j.get("title") or "").lower())
+        if e in emps or t in titles:
+            continue
+        emps.add(e); titles.add(t)
+        picked.append(dict(j, new=is_new(j)))
+        if len(picked) == 6:
+            break
+    with open(path, "w", encoding="utf-8") as fh:
+        json.dump({"week_start": str(start), "week_end": str(end), "made": str(today), "from": len(ok), "jobs": picked},
+                  fh, ensure_ascii=False, separators=(",", ":"))
+    print(f"hot-week.json: {len(picked)} hot jobs for w/c {start} (from {len(ok)} open all week)")
+
 def write_apprenticeships(apps, failed, used, cfg, today):
     """docs/apprenticeships.json - the separate apprenticeship board and video."""
     path = os.path.join(ROOT, "docs", "apprenticeships.json")
@@ -936,6 +1000,7 @@ def main():
         write_remote(cfg, today)
     write_go_index(today)
     write_new_today(today)
+    write_hot_week(today)
     os.makedirs(os.path.join(ROOT, "data"), exist_ok=True)
     cache = {k: v for k, v in cache.items() if k in ids}          # forget adverts that have gone
     if dump is None:

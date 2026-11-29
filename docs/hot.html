@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="icon" href="icons/icon-192.png">
-<title>Hot jobs today – print for the desk</title>
+<title>Hot jobs this week – print for the desk</title>
 <style>
   @page{size:A4 portrait;margin:0}
   *{box-sizing:border-box}
@@ -44,7 +44,7 @@
 <div class="sheet">
   <div class="head">
     <svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#ffdd00"/><path d="M20 24.5s7-6.1 7-11a7 7 0 0 0-14 0c0 4.9 7 11 7 11z" fill="none" stroke="#0b2a4a" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="20" cy="13.5" r="2.7" fill="#0b2a4a"/><path d="M9 30.5q2.75-2.6 5.5 0t5.5 0 5.5 0 5.5 0" fill="none" stroke="#0b2a4a" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-    <div><h1>Hot jobs <span id="day">today</span></h1><p>Local, no experience needed and open now. Scan a code with your phone camera to see the job and apply.</p></div>
+    <div><h1>Hot jobs <span>this week</span></h1><p><b id="week" style="color:#fff">This week</b> · Local jobs open all week. Scan a code with your phone camera to see the job and apply.</p></div>
   </div>
   <div class="grid" id="grid"><div class="empty">Loading today's jobs…</div></div>
   <div class="foot">
@@ -54,56 +54,28 @@
 </div>
 <script>
 (async () => {
-  // Picks the 6 "hottest" jobs from this morning's local entry-level jobs:
-  // close to Thanet, no experience needed, new this week, pay shown, closing soon (but still time to apply),
-  // no licence or card needed – and only one job per employer so the sheet stays varied.
+  // The weekly sheet: picked by the Monday morning update (docs/hot-week.json) and kept all week,
+  // so it prints the same whichever day it's printed. Every job on it closes after that Sunday.
   const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const get = u => fetch(u, { cache: "no-store" }).then(r => r.json()).catch(() => ({}));
-  const [data, nw] = await Promise.all([get("jobs.json"), get("new.json")]);
-  const today = new Date(); today.setHours(0, 0, 0, 0);
-  const days = iso => Math.round((new Date(iso + "T00:00:00") - today) / 864e5);
-  const newIds = new Set(nw.ids || []);
-  const band = j => { const m = j.travel_minutes || 99; return m <= 20 ? 0 : m <= 30 ? 1 : m <= 40 ? 2 : 3; };
-  const hourly = p => { const m = String(p).match(/£([\d.]+)(?:–£[\d.]+)?\/hr/); return m ? +m[1] : 0; };
-  const fresh = j => newIds.has(j.go) || (j.posted && days(j.posted) >= -7);
-  const score = j => {
-    const left = days(j.closing);
-    return [30, 20, 8, 0][band(j)]
-      + (j.no_experience ? 12 : 0)
-      + (newIds.has(j.go) ? 10 : fresh(j) ? 6 : 0)
-      + (/£/.test(j.pay || "") ? 6 : 0) + (hourly(j.pay) >= 12.71 ? 3 : 0)
-      + (!j.closing_estimated && !j.listed_only && left <= 14 ? 5 : 0)
-      + (!j.closing_estimated && !j.listed_only ? 3 : 0)
-      - (j.licence || j.card ? 10 : 0);
-  };
-  const open = (data.jobs || []).filter(j => j.go && j.closing && days(j.closing) >= 3);
-  const picked = [], seenEmp = new Set(), seenTitle = new Set();
-  for (const j of [...open].sort((a, b) => score(b) - score(a) || a.closing.localeCompare(b.closing))) {
-    const e = (j.employer || "").toLowerCase().replace(/\b(ltd|limited|plc|group|uk)\b|[^a-z]/g, "");
-    const t = (j.title || "").toLowerCase().replace(/[^a-z]/g, "");
-    if (seenEmp.has(e) || seenTitle.has(t)) continue;
-    seenEmp.add(e); seenTitle.add(t); picked.push(j);
-    if (picked.length === 6) break;
+  const [hw, a] = await Promise.all([get("hot-week.json"), get("get/app-qr.json")]);
+  const d = iso => new Date(iso + "T00:00:00");
+  const fmt = (iso, o) => d(iso).toLocaleDateString("en-GB", o || { weekday: "short", day: "numeric", month: "short" });
+  if (hw.week_start) {
+    document.getElementById("week").textContent = `Week of ${fmt(hw.week_start, { weekday: "short", day: "numeric", month: "short" })} – ${fmt(hw.week_end, { weekday: "short", day: "numeric", month: "short" })}`;
+    document.getElementById("made").textContent = `This week's sheet – the same all week, picked from ${hw.from} local jobs open until at least ${fmt(hw.week_end)}. A new one is ready every Monday morning.`;
   }
-  const made = new Date(data.generated || Date.now());
-  document.getElementById("day").textContent = today.toLocaleDateString("en-GB", { weekday: "long", day: "numeric", month: "short" });
-  document.getElementById("made").textContent = `Picked from ${open.length} local jobs updated ${made.toLocaleString("en-GB", { weekday: "short", hour: "numeric", minute: "2-digit" })}. Prints on one A4 page.`;
-  const fmt = iso => new Date(iso + "T00:00:00").toLocaleDateString("en-GB", { weekday: "short", day: "numeric", month: "short" });
   const qr = j => { const n = j.qr.size + 8; return `<svg viewBox="0 0 ${n} ${n}" shape-rendering="crispEdges"><rect width="${n}" height="${n}" fill="#fff"/><path transform="translate(4,4)" d="${j.qr.path}" fill="#000"/></svg>`; };
-  document.getElementById("grid").innerHTML = picked.length ? picked.map(j => {
-    const left = days(j.closing), real = !j.closing_estimated && !j.listed_only;
-    const tags = [j.no_experience ? `<span class="tag">No experience needed</span>` : "",
-      newIds.has(j.go) ? `<span class="tag new">New today</span>` : fresh(j) ? `<span class="tag new">New this week</span>` : "",
-      real && left <= 7 ? `<span class="tag soon">Closing soon</span>` : ""].join("");
+  const jobs = hw.jobs || [];
+  document.getElementById("grid").innerHTML = jobs.length ? jobs.map(j => {
+    const tags = (j.no_experience ? `<span class="tag">No experience needed</span>` : "") + (j.new ? `<span class="tag new">New this week</span>` : "");
     return `<article class="job"><div class="tags">${tags}</div><h2>${esc(j.title)}</h2><div class="emp">${esc(j.employer)}</div>
       <div class="row"><dl><dt>Where</dt><dd>${esc(j.town)}${j.travel_minutes ? ` · ~${j.travel_minutes} min away` : ""}</dd>
         <dt>Pay</dt><dd class="pay">${esc(/£/.test(j.pay || "") ? j.pay : "Pay: see advert")}${j.hours ? ` · ${esc(j.hours)}` : ""}</dd>
-        <dt>Closing</dt><dd class="close">${real ? "Apply by " + fmt(j.closing) : "No closing date – apply soon"}</dd></dl>
+        <dt>Closing</dt><dd class="close">Apply by ${fmt(j.closing)}</dd></dl>
         <div class="q">${qr(j)}Scan to apply</div></div></article>`;
-  }).join("") : `<div class="empty" style="grid-column:1/-1;grid-row:1/-1">No jobs to show today – check back tomorrow morning.</div>`;
-  // the app QR (made on the page so it always points at the app)
-  const a = await get("get/app-qr.json");
-  if (a.path) { const n = a.size + 2; const s = document.getElementById("appqr"); s.setAttribute("viewBox", `-1 -1 ${n} ${n}`); s.innerHTML = `<rect x="-1" y="-1" width="${n}" height="${n}" fill="#fff"/><path d="${a.path}" fill="#000"/>`; }
+  }).join("") : `<div class="empty" style="grid-column:1/-1;grid-row:1/-1">This week's hot jobs will be ready after the next morning update.</div>`;
+  if (a.path) { const n = a.size + 2, sv = document.getElementById("appqr"); sv.setAttribute("viewBox", `-1 -1 ${n} ${n}`); sv.innerHTML = `<rect x="-1" y="-1" width="${n}" height="${n}" fill="#fff"/><path d="${a.path}" fill="#000"/>`; }
 })();
 </script>
 </body>
