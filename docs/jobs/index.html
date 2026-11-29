@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="../icons/icon-192.png">
+<meta name="theme-color" content="#0b2a4a">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<meta name="apple-mobile-web-app-title" content="East Kent Jobs">
+<link rel="apple-touch-icon" href="../icons/icon-180.png">
+<link rel="manifest" href="manifest.webmanifest">
+<title>East Kent Jobs – the jobs on the Jobcentre TV</title>
+<meta name="description" content="Local entry-level jobs and apprenticeships from the Jobcentre TV board, nearest first. Updated every morning.">
+<style>
+  :root{--navy:#0b2a4a;--ink:#0b0c0c;--muted:#505a5f;--yellow:#ffdd00;--line:#d8dde3;--bg:#f3f5f7;--warn:#b42318;--green:#00703c}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);background:var(--bg);font-size:18px;line-height:1.45}
+  html.big body{zoom:1.22}
+  .skip{position:absolute;left:-9999px;top:8px;z-index:10000;background:var(--yellow);color:var(--ink);font-weight:800;padding:12px 16px;border-radius:8px}.skip:focus{left:8px}
+  .sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+  a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #ffbf47;outline-offset:2px;box-shadow:0 0 0 6px var(--ink)}
+  header{background:var(--navy);color:#fff}
+  header .in{max-width:900px;margin:0 auto;padding:12px 16px;display:flex;align-items:center;gap:12px}
+  .brand{display:inline-flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-weight:800;font-size:21px}
+  .brand b{color:var(--yellow)}
+  .hbtn{margin-left:auto;display:flex;gap:8px;align-items:center}
+  .hbtn a,.hbtn button{background:none;border:2px solid rgba(255,255,255,.45);color:#fff;border-radius:10px;min-width:44px;height:44px;padding:0 10px;display:inline-flex;align-items:center;justify-content:center;gap:6px;cursor:pointer;font:inherit;font-size:15px;font-weight:700;text-decoration:none}
+  .hbtn button[aria-pressed="true"]{background:var(--yellow);color:var(--ink);border-color:var(--yellow)}
+  main{max-width:900px;margin:0 auto;padding:12px 16px 30px}
+  .fresh{font-size:15px;color:var(--muted);margin:2px 0 10px}
+  .fresh.old{color:#fff;background:var(--warn);border-radius:10px;padding:10px 14px;font-size:16px}
+  h1{font-size:26px;line-height:1.2;margin:6px 0 4px}
+  .lead{color:var(--muted);margin:0 0 14px}
+  .tabs{display:flex;gap:8px;margin:0 0 12px}
+  .tabs button{flex:1;font:inherit;font-weight:800;font-size:17px;padding:12px 10px;border-radius:12px;border:2px solid var(--line);background:#fff;color:var(--navy);cursor:pointer}
+  .tabs button[aria-selected="true"]{background:var(--navy);border-color:var(--navy);color:#fff}
+  .filters{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:6px}
+  .filters label{font-weight:700;font-size:16px}
+  .filters input,.filters select{width:100%;font:inherit;padding:10px;border:2px solid var(--line);border-radius:10px;margin-top:4px;background:#fff}
+  @media (max-width:520px){.filters{grid-template-columns:1fr}}
+  .status{color:var(--muted);font-size:16px;margin:10px 0 4px}
+  h2.band{font-size:17px;margin:18px 0 6px;color:var(--navy);display:flex;align-items:center;gap:8px}
+  h2.band span{background:#e3e8ee;border-radius:999px;padding:1px 9px;font-size:14px}
+  .jw{position:relative}
+  a.j{display:block;background:#fff;border:1px solid var(--line);border-radius:12px;padding:11px 60px 11px 14px;margin:8px 0;text-decoration:none;color:inherit}
+  a.j b{display:block;font-size:18px}
+  a.j small{color:var(--muted);font-size:15.5px}
+  .tag{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.03em;border-radius:6px;padding:1px 7px;margin-left:4px;vertical-align:2px}
+  .tag.ne{background:#e6f4ea;color:#0b4f2a}.tag.new{background:var(--navy);color:#fff}.tag.soon{background:#fde8e7;color:#8a1c14}
+  .star{position:absolute;right:6px;top:50%;transform:translateY(-50%);width:46px;height:46px;border:0;background:none;border-radius:10px;cursor:pointer;display:grid;place-items:center;color:var(--muted)}
+  .star svg{width:28px;height:28px}.star[aria-pressed="true"] svg path{fill:#f5c518;stroke:#8a6500}
+  .more{display:block;margin:14px auto;font:inherit;font-weight:700;padding:10px 18px;border-radius:12px;border:2px solid var(--navy);background:#fff;color:var(--navy);cursor:pointer}
+  .panel{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px;margin-top:22px}
+  .panel a{color:var(--navy);font-weight:800}
+  footer{max-width:900px;margin:0 auto;padding:0 16px 40px;font-size:15px;color:var(--muted)}
+</style>
+</head>
+<body>
+<a class="skip" href="#main" onclick="document.getElementById('main').focus();return false">Skip to the jobs</a>
+<header><div class="in">
+  <a class="brand" href="./" aria-label="East Kent Jobs – home"><svg width="38" height="38" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#ffdd00"/><path d="M20 24.5s7-6.1 7-11a7 7 0 0 0-14 0c0 4.9 7 11 7 11z" fill="none" stroke="#0b2a4a" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="20" cy="13.5" r="2.7" fill="#0b2a4a"/><path d="M9 30.5q2.75-2.6 5.5 0t5.5 0 5.5 0 5.5 0" fill="none" stroke="#0b2a4a" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>East Kent <b>Jobs</b></span></a>
+  <div class="hbtn">
+    <a href="../pathway/#saved" aria-label="Saved jobs" title="Saved jobs"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M12 3.2l2.7 5.6 6.1.8-4.5 4.2 1.1 6-5.4-2.9-5.4 2.9 1.1-6L3.2 9.6l6.1-.8z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/></svg><span id="savedn"></span></a>
+    <button id="bigtxt" type="button" aria-pressed="false" aria-label="Larger text" title="Larger text"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1.5 19l3.5-9 3.5 9M2.8 15.7h4.4"/><path d="M11.5 19l5.25-14L22 19M13.5 14h6.5"/></svg></button>
+  </div>
+</div></header>
+<main id="main" tabindex="-1" style="outline:none">
+  <p class="fresh" id="fresh" role="status"></p>
+  <h1>Jobs on the Jobcentre TV</h1>
+  <p class="lead">First jobs that don't need experience, nearest to Thanet first. The same jobs as the TV board, updated every morning.</p>
+  <div class="tabs" role="tablist" aria-label="Show">
+    <button role="tab" id="t-jobs" aria-selected="true" aria-controls="list">Jobs <span id="n-jobs"></span></button>
+    <button role="tab" id="t-apps" aria-selected="false" aria-controls="list">Apprenticeships <span id="n-apps"></span></button>
+  </div>
+  <div class="filters">
+    <label>Search<input id="q" type="search" placeholder="Job, company or town" autocomplete="off"></label>
+    <label>Town<select id="town"><option value="">Anywhere</option></select></label>
+  </div>
+  <p class="status" id="cnt" role="status" aria-live="polite"></p>
+  <div id="list" role="tabpanel"><p class="status">Loading today's jobs…</p></div>
+  <div class="panel">Want experienced jobs, every job in East Kent, or help choosing a new kind of work? <a href="../pathway/">Open Pathway →</a></div>
+</main>
+<footer>Jobs are collected every morning from local employers and job sites. Always check the advert before you apply – a real employer will never ask you to pay to apply.</footer>
+<script>
+(async () => {
+  const $ = id => document.getElementById(id);
+  const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  const get = (u, d) => fetch(u, { cache: "no-store" }).then(r => r.ok ? r.json() : d).catch(() => d);
+  const todayISO = () => { const t = new Date(); return new Date(t - t.getTimezoneOffset() * 6e4).toISOString().slice(0, 10); };
+  const daysLeft = iso => Math.round((new Date(iso + "T00:00:00") - new Date(todayISO() + "T00:00:00")) / 864e5);
+
+  // ---- larger text (shared with Pathway)
+  const bt = $("bigtxt"); let big = false; try { big = localStorage.getItem("pwBig") === "1"; } catch (e) {}
+  const setBig = on => { document.documentElement.classList.toggle("big", on); bt.setAttribute("aria-pressed", on); bt.title = on ? "Normal text size" : "Larger text"; };
+  setBig(big); bt.onclick = () => { big = !big; setBig(big); try { localStorage.setItem("pwBig", big ? "1" : "0"); } catch (e) {} };
+
+  // ---- saved jobs (shared with Pathway and the job pages, kept only on this phone)
+  const STAR = `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.2l2.7 5.6 6.1.8-4.5 4.2 1.1 6-5.4-2.9-5.4 2.9 1.1-6L3.2 9.6l6.1-.8z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>`;
+  const getSaved = () => { try { return JSON.parse(localStorage.getItem("pwSaved") || "{}"); } catch (e) { return {}; } };
+  const savedCount = () => { const n = Object.keys(getSaved()).length; $("savedn").textContent = n ? n : ""; };
+  savedCount();
+
+  // ---- the jobs: exactly what today's TV video was made from (same days-open rule, cap and order)
+  const info = await get("../usb/info.json", {});
+  const day = (info.made || "").slice(0, 10);
+  const load = async short => {
+    const [snap, qr] = day ? await Promise.all([get(`../tv/${day}-${short}.json`, null), get(`../tv/${day}-${short}-qr.json`, null)]) : [null, null];
+    const data = snap || await get(short === "jobs" ? "../jobs.json" : "../apprenticeships.json", { jobs: [] });
+    return { jobs: data.jobs || [], updated: data.generated, minDays: (qr && qr.min_days) || info.min_days_open || 7, cap: (qr && qr.cap) || 210 };
+  };
+  const band = j => { const m = j.travel_minutes || 99; return m <= 20 ? 0 : m <= 30 ? 1 : m <= 40 ? 2 : 3; };
+  const priority = j => (3 - band(j)) * 10 + (j.no_experience ? 3 : 0) + (j.licence || j.card ? 0 : 1) + (daysLeft(j.closing) <= 14 ? 1 : 0);
+  const byLocal = (a, b) => band(a) - band(b) || (a.closing || "").localeCompare(b.closing || "") || (a.title || "").localeCompare(b.title || "");
+  const tvList = ({ jobs, minDays, cap }) => {
+    const open = jobs.filter(j => j.closing && daysLeft(j.closing) >= minDays);
+    if (!cap || open.length <= cap) return open.sort(byLocal);
+    const keep = new Set([...open].sort((a, b) => priority(b) - priority(a) || a.closing.localeCompare(b.closing)).slice(0, cap));
+    return open.filter(j => keep.has(j)).sort(byLocal);
+  };
+  const [J, A, NEW] = await Promise.all([load("jobs"), load("apps"), get("../new.json", {})]);
+  const lists = { jobs: tvList(J), apps: tvList(A) };
+  const newIds = new Set(NEW.ids || []);
+  $("n-jobs").textContent = `(${lists.jobs.length})`; $("n-apps").textContent = `(${lists.apps.length})`;
+
+  // ---- "last updated" line
+  const upd = new Date(J.updated || info.made || "");
+  if (!isNaN(upd)) {
+    const f = $("fresh"), hours = (Date.now() - upd) / 36e5;
+    const d = upd.toDateString() === new Date().toDateString() ? "today" : upd.toDateString() === new Date(Date.now() - 864e5).toDateString() ? "yesterday" : upd.toLocaleDateString("en-GB", { weekday: "long", day: "numeric", month: "long" });
+    if (hours > 30) { f.className = "fresh old"; f.innerHTML = `<b>These jobs were last updated ${esc(d)}.</b> Some may have closed – check the closing date before you apply.`; }
+    else f.textContent = `Updated ${d} at ${upd.toLocaleTimeString("en-GB", { hour: "numeric", minute: "2-digit", hour12: true }).replace(":00", "").replace(/\s/g, "")}.`;
+  }
+
+  // ---- drawing
+  const BANDS = ["In Thanet (up to 20 min)", "Nearby – Herne Bay, Whitstable, Canterbury, Sandwich", "A bit further – about 35–40 min", "Further out – 45 min or more"];
+  let tab = "jobs", shown = 80;
+  const fillTowns = () => {
+    const towns = [...new Set(lists[tab].map(j => j.town).filter(Boolean))].sort(), cur = $("town").value;
+    $("town").innerHTML = `<option value="">Anywhere</option>` + towns.map(t => `<option ${t === cur ? "selected" : ""}>${esc(t)}</option>`).join("");
+  };
+  const row = j => {
+    const left = daysLeft(j.closing), saved = !!getSaved()[j.go];
+    const when = new Date(j.closing + "T00:00:00").toLocaleDateString("en-GB", { day: "numeric", month: "short" });
+    return `<div class="jw"><a class="j" href="../go.html?j=${encodeURIComponent(j.go || "")}"><b>${esc(j.title)}${j.no_experience ? `<span class="tag ne">NO EXPERIENCE NEEDED</span>` : ""}${newIds.has(j.go) ? `<span class="tag new">NEW TODAY</span>` : ""}</b>
+      <small>${esc(j.employer)} · ${esc(j.town)} · ${esc(j.pay || "See advert")} · ${left <= 7 ? `<span class="tag soon" style="margin:0">closes ${when}</span>` : `closes ${when}`}</small></a>
+      <button class="star" type="button" data-go="${esc(j.go)}" aria-pressed="${saved}" aria-label="${saved ? "Remove from saved jobs" : "Save job"}: ${esc(j.title)}">${STAR}</button></div>`;
+  };
+  const draw = () => {
+    const words = $("q").value.trim().toLowerCase().split(/\s+/).filter(Boolean), town = $("town").value;
+    const l = lists[tab].filter(j => (!town || j.town === town) && words.every(w => `${j.title} ${j.employer} ${j.town}`.toLowerCase().includes(w)));
+    const noun = tab === "jobs" ? "job" : "apprenticeship";
+    $("cnt").textContent = `${l.length} ${noun}${l.length === 1 ? "" : "s"}${town || words.length ? " match" : " on the TV today"}`;
+    if (!l.length) { $("list").innerHTML = `<p class="status">${lists[tab].length ? "Nothing matches. Try fewer words or another town." : `No ${noun}s on the TV today – check back tomorrow morning.`}</p>`; return; }
+    let html = "", last = -1;
+    l.slice(0, shown).forEach(j => { const b = band(j); if (b !== last) { const n = l.filter(x => band(x) === b).length; html += `<h2 class="band">${BANDS[b]} <span>${n}</span></h2>`; last = b; } html += row(j); });
+    if (l.length > shown) html += `<button class="more" id="more" type="button">Show more (${l.length - shown} left)</button>`;
+    $("list").innerHTML = html;
+    const m = $("more"); if (m) m.onclick = () => { shown += 80; draw(); };
+  };
+  const setTab = t => { tab = t; shown = 80; $("t-jobs").setAttribute("aria-selected", t === "jobs"); $("t-apps").setAttribute("aria-selected", t === "apps"); $("town").value = ""; fillTowns(); draw(); };
+  $("t-jobs").onclick = () => setTab("jobs"); $("t-apps").onclick = () => setTab("apps");
+  $("q").oninput = () => { shown = 80; draw(); }; $("town").onchange = () => { shown = 80; draw(); };
+  $("list").onclick = e => {
+    const b = e.target.closest(".star"); if (!b) return;
+    const go = b.dataset.go, s = getSaved(), j = [...lists.jobs, ...lists.apps].find(x => x.go === go);
+    if (s[go]) delete s[go]; else if (j) s[go] = { at: todayISO(), job: { title: j.title, employer: j.employer, town: j.town, pay: j.pay, closing: j.closing, nodate: false, go, url: j.url || "", level: "entry level", entry: true } };
+    try { localStorage.setItem("pwSaved", JSON.stringify(s)); } catch (e) {}
+    const on = !!s[go]; b.setAttribute("aria-pressed", on); b.setAttribute("aria-label", (on ? "Remove from saved jobs: " : "Save job: ") + (j ? j.title : "")); savedCount();
+  };
+  if (location.hash === "#apps") setTab("apps"); else { fillTowns(); draw(); }
+})();
+</script>
+<script src="../install.js" data-app="East Kent Jobs" defer></script>
+</body>
+</html>

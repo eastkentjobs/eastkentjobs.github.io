@@ -150,3 +150,11 @@ https://docs.github.com/en/rest/about-the-rest-api/api-versions and press *Test 
 - At 09:00 cron-job.org starts `send-daily-alert.yml`. It proves who it is to the server with GitHub's built-in sign-in (OIDC, `id-token: write`), so there is **no password or secret** to store. Only `send-daily-alert.yml` and `send-test-alert.yml` on `main` are let in.
 - Phones that turned alerts off are removed from the list automatically.
 - `send-test-alert.yml` never reaches the public: once more than 3 phones are signed up it only sends to the `PUSH_TEST` phone.
+
+## The two phone apps
+
+- **East Kent Jobs** (`docs/jobs/`): only the jobs and apprenticeships on today's TV video (same snapshot, days-open rule, cap and nearest-first order). Yellow pin icon.
+- **Pathway** (`docs/pathway/`): career-change tool, every job, remote jobs, saved jobs, 9am alerts.
+- `docs/install.js` shows an "Add to your phone" bar in both (install button on Android, Share → Add to Home Screen steps on iPhone). `?install=1` shows it straight away.
+- `docs/get/` is the "Get the apps" page; `docs/get/poster.html` is the printable A4 poster with a QR code for each app.
+- The old `week.html` "TV Jobs" page is still the staff video download page.

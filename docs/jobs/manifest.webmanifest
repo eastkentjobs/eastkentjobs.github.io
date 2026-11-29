@@ -1,0 +1,15 @@
+{
+  "id": "/jobs/",
+  "name": "East Kent Jobs",
+  "short_name": "East Kent Jobs",
+  "description": "The jobs on the Jobcentre TV board, nearest to Thanet first.",
+  "start_url": "/jobs/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#0b2a4a",
+  "theme_color": "#0b2a4a",
+  "icons": [
+    {"src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable"},
+    {"src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}
+  ]
+}
