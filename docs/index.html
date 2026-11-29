@@ -91,7 +91,7 @@
   #stage.pq .sub{padding-right:232px}
   #pageqr span{display:block;font-size:15px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;color:#0b0c0c;margin-top:4px;line-height:1.15}
   /* phone view of a TV page */
-  html.phone,body.phone{overflow-x:hidden;overflow-y:auto;height:auto;background:#0c2340}
+  html.phone,body.phone{overflow:hidden;height:100%;background:#0c2340;overscroll-behavior:none}
   body.phone #stage{left:0;top:0;transform-origin:0 0;z-index:0}
   body.phone .bar{display:none}
   body.phone .job{cursor:pointer}
@@ -99,7 +99,7 @@
     padding:10px 12px calc(10px + env(safe-area-inset-bottom));align-items:center;justify-content:space-between;gap:8px;
     font:700 16px/1.2 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:#fff}
   body.phone #pnav{display:flex}
-  #pnav button{font:inherit;background:#ffd400;color:#0b0c0c;border:0;border-radius:10px;padding:12px 16px;min-width:96px}
+  #pnav button{font:inherit;background:var(--accent);color:#0b0c0c;border:0;border-radius:10px;padding:12px 16px;min-width:96px}
   #pnav button:disabled{opacity:.35}
   #pnav .psel{position:relative;flex:1;max-width:190px}
   #pnav select{width:100%;font:inherit;color:#fff;background:transparent;border:2px solid rgba(255,255,255,.45);border-radius:10px;padding:11px 26px 11px 10px;text-align:center;text-align-last:center;-webkit-appearance:none;appearance:none}
@@ -112,7 +112,7 @@
 <body>
 <div id="stage">
   <header>
-    <div class="brandrow"><svg width="58" height="58" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#ffdd00"/><path d="M20 24.5s7-6.1 7-11a7 7 0 0 0-14 0c0 4.9 7 11 7 11z" fill="none" stroke="#0b2a4a" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="20" cy="13.5" r="2.7" fill="#0b2a4a"/><path d="M9 30.5q2.75-2.6 5.5 0t5.5 0 5.5 0 5.5 0" fill="none" stroke="#0b2a4a" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>East Kent <b>Jobs</b></span></div>
+    <div class="brandrow"><svg width="58" height="58" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" style="fill:var(--accent)"/><path d="M20 24.5s7-6.1 7-11a7 7 0 0 0-14 0c0 4.9 7 11 7 11z" fill="none" stroke="#0b2a4a" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="20" cy="13.5" r="2.7" fill="#0b2a4a"/><path d="M9 30.5q2.75-2.6 5.5 0t5.5 0 5.5 0 5.5 0" fill="none" stroke="#0b2a4a" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>East Kent <b>Jobs</b></span></div>
     <span class="kicker" id="area">Hiring now · Thanet &amp; East Kent</span>
     <h1 id="heading">Local jobs</h1>
     <p class="sub" id="subline">No experience needed · all within 90 mins of Thanet by bus or train. Point your <b>phone camera</b> at a code to apply.</p>
@@ -164,8 +164,11 @@
   function fit() {
     const W = innerWidth, H = innerHeight;
     if (PHONE) {
-      const sp = Math.min(document.documentElement.clientWidth || W, screen.width || W, W) / 1080; stage.style.transform = `scale(${sp})`;
-      document.body.style.height = (1920 * sp + 80) + "px"; return;
+      const navH = (document.getElementById("pnav") || {}).offsetHeight || 72;
+      const w = Math.min(document.documentElement.clientWidth || W, W), h = H - navH;
+      const sp = Math.min(w / 1080, h / 1920);
+      stage.style.transform = `translate(${Math.max(0, (w - 1080 * sp) / 2)}px, ${Math.max(0, (h - 1920 * sp) / 2)}px) scale(${sp})`;
+      document.body.style.height = H + "px"; return;
     }
     const sideways = ROTATE % 180 !== 0;
     const s = sideways ? Math.min(W / 1920, H / 1080) : Math.min(W / 1080, H / 1920);
