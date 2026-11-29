@@ -3153,5 +3153,74 @@
   "seen": [
    "careers.smartrecruiters.com"
   ]
+ },
+ "HRGO Recruitment": {
+  "status": "no readable job feed",
+  "checked": "2026-11-29",
+  "sector": "recruitment",
+  "careers": "https://www.hrgo.co.uk/jobs-in-kent",
+  "next_check": "2026-12-13",
+  "seen": []
+ },
+ "Hays (Kent)": {
+  "status": "no readable job feed",
+  "checked": "2026-11-29",
+  "sector": "recruitment",
+  "careers": "https://www.hays.co.uk/job-search/jobs-in-kent-uk",
+  "next_check": "2026-12-13",
+  "seen": []
+ },
+ "Orbit Group": {
+  "status": "no readable job feed",
+  "checked": "2026-11-29",
+  "sector": "construction",
+  "careers": "https://www.orbitgroup.org.uk/careers/vacancies/",
+  "next_check": "2026-12-13",
+  "seen": []
+ },
+ "WW Martin": {
+  "status": "no readable job feed",
+  "checked": "2026-11-29",
+  "sector": "construction",
+  "careers": "https://www.wwmartin.co.uk/careers/",
+  "next_check": "2026-12-13",
+  "seen": [
+   "wwmartin.co.uk"
+  ]
+ },
+ "Ian Williams": {
+  "status": "no readable job feed",
+  "checked": "2026-11-29",
+  "sector": "construction",
+  "careers": "https://www.ianwilliams.co.uk/careers/",
+  "next_check": "2026-12-13",
+  "seen": [
+   "careers.ianwilliams.co.uk",
+   "postingpanda.blob.core.windows.net:443"
+  ]
+ },
+ "LNT Construction": {
+  "status": "error: SSLError",
+  "checked": "2026-11-29",
+  "sector": "construction",
+  "careers": "https://www.lntconstruction.co.uk/careers/",
+  "next_check": "2026-12-06",
+  "seen": []
+ },
+ "CR Construction": {
+  "status": "no readable job feed",
+  "checked": "2026-11-29",
+  "sector": "construction",
+  "careers": "https://www.crconstruction.co.uk/careers/",
+  "next_check": "2026-12-13",
+  "seen": []
+ },
+ "AXS": {
+  "status": "error: ConnectTimeout",
+  "checked": "2026-11-29",
+  "sector": "construction",
+  "careers": "https://www.axs-group.co.uk/careers/",
+  "next_check": "2026-12-06",
+  "seen": []
  }
 }
