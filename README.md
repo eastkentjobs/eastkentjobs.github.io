@@ -136,3 +136,7 @@ and the **Actions: read and write** permission only (plus the automatic Metadata
 workflows. Never paste it anywhere else; if it leaks, regenerate it on GitHub and paste the new one into both
 cron-job.org jobs. GitHub's own timers and the "Update now" button still work as extra backups - the update
 skips itself if today's run already happened, so extra starts are harmless.
+
+**Before 10 March 2028:** GitHub ends support for API version `2022-11-28` then. Change the
+`X-GitHub-Api-Version` header in both cron-job.org jobs to the current version (see
+https://docs.github.com/en/rest/about-the-rest-api/api-versions) and press *Test run* - expect a success answer.
