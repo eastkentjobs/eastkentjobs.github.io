@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="icons/icon-192.png">
+<title>Hot jobs today – print for the desk</title>
+<style>
+  @page{size:A4 portrait;margin:0}
+  *{box-sizing:border-box}
+  body{margin:0;background:#e9ecef;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:#0b0c0c}
+  .bar{max-width:210mm;margin:16px auto 0;display:flex;gap:10px;align-items:center;flex-wrap:wrap;font-size:16px}
+  .bar button{font:inherit;font-weight:800;background:#00703c;color:#fff;border:0;border-radius:10px;padding:12px 20px;cursor:pointer;box-shadow:0 2px 0 #002d18}
+  .bar span{color:#505a5f}
+  .sheet{width:210mm;height:297mm;margin:12px auto 20px;background:#fff;padding:11mm 11mm 8mm;display:flex;flex-direction:column;box-shadow:0 4px 20px rgba(0,0,0,.15);overflow:hidden}
+  @media print{body{background:#fff}.bar{display:none}.sheet{margin:0;box-shadow:none}}
+  .head{display:flex;align-items:center;gap:5mm;background:#0b2a4a;color:#fff;border-radius:5mm;padding:5mm 6mm;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .head svg{width:19mm;height:19mm;flex:0 0 19mm}
+  .head h1{margin:0;font-size:31pt;line-height:1}
+  .head h1 span{color:#ffdd00}
+  .head p{margin:1.5mm 0 0;font-size:13pt;color:#d6e2f0}
+  .grid{flex:1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:repeat(3,minmax(0,1fr));gap:4.5mm;margin-top:5mm}
+  .job{border:0.9mm solid #0b2a4a;border-left:4mm solid #ffdd00;border-radius:4mm;padding:4.5mm 4.5mm 4mm;display:flex;flex-direction:column;min-height:0;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .job .tags{display:flex;gap:1.5mm;flex-wrap:wrap;margin-bottom:2mm}
+  .tag{font-size:8.5pt;font-weight:800;letter-spacing:.03em;text-transform:uppercase;border-radius:1.5mm;padding:.6mm 2mm;background:#e6f4ea;color:#0b4f2a}
+  .tag.new{background:#0b2a4a;color:#fff}.tag.soon{background:#fde8e7;color:#8a1c14}
+  .job h2{margin:0;font-size:16pt;line-height:1.12;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+  .job .emp{font-size:11.5pt;color:#333;margin:1mm 0 2.5mm;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .job .row{display:flex;gap:4mm;align-items:flex-end;margin-top:auto}
+  .job dl{margin:0;font-size:11pt;line-height:1.35;flex:1;min-width:0}
+  .job dt{display:none}.job dd{margin:0}
+  .job dd.pay{font-weight:800;font-size:13pt}.job dd.close{font-weight:800}
+  .job .q{width:25mm;flex:0 0 25mm;text-align:center;font-size:7.5pt;font-weight:700;color:#333}
+  .job .q svg{width:25mm;height:25mm;display:block}
+  .foot{margin-top:4mm;display:flex;align-items:center;gap:5mm;border-top:0.6mm solid #d8dde3;padding-top:3mm;flex:0 0 auto}
+  .foot svg.qr{width:20mm;height:20mm;flex:0 0 20mm}
+  .foot p{margin:0;font-size:11pt;line-height:1.4;color:#222}
+  .foot b{font-size:13pt;color:#0b0c0c}
+  .empty{flex:1;display:grid;place-items:center;font-size:18pt;color:#505a5f;text-align:center}
+</style>
+</head>
+<body>
+<div class="bar"><button onclick="print()">Print (A4) or save as PDF</button><span id="made"></span></div>
+<div class="sheet">
+  <div class="head">
+    <svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#ffdd00"/><path d="M20 24.5s7-6.1 7-11a7 7 0 0 0-14 0c0 4.9 7 11 7 11z" fill="none" stroke="#0b2a4a" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="20" cy="13.5" r="2.7" fill="#0b2a4a"/><path d="M9 30.5q2.75-2.6 5.5 0t5.5 0 5.5 0 5.5 0" fill="none" stroke="#0b2a4a" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <div><h1>Hot jobs <span id="day">today</span></h1><p>Local, no experience needed and open now. Scan a code with your phone camera to see the job and apply.</p></div>
+  </div>
+  <div class="grid" id="grid"><div class="empty">Loading today's jobs…</div></div>
+  <div class="foot">
+    <svg class="qr" id="appqr" viewBox="0 0 10 10"></svg>
+    <p><b>See every job on the TV on your phone</b><br>Scan for the free East Kent Jobs app – or go to eastkentjobs.github.io/get. Ask a member of staff if you'd like help applying.</p>
+  </div>
+</div>
+<script>
+(async () => {
+  // Picks the 6 "hottest" jobs from this morning's local entry-level jobs:
+  // close to Thanet, no experience needed, new this week, pay shown, closing soon (but still time to apply),
+  // no licence or card needed – and only one job per employer so the sheet stays varied.
+  const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  const get = u => fetch(u, { cache: "no-store" }).then(r => r.json()).catch(() => ({}));
+  const [data, nw] = await Promise.all([get("jobs.json"), get("new.json")]);
+  const today = new Date(); today.setHours(0, 0, 0, 0);
+  const days = iso => Math.round((new Date(iso + "T00:00:00") - today) / 864e5);
+  const newIds = new Set(nw.ids || []);
+  const band = j => { const m = j.travel_minutes || 99; return m <= 20 ? 0 : m <= 30 ? 1 : m <= 40 ? 2 : 3; };
+  const hourly = p => { const m = String(p).match(/£([\d.]+)(?:–£[\d.]+)?\/hr/); return m ? +m[1] : 0; };
+  const fresh = j => newIds.has(j.go) || (j.posted && days(j.posted) >= -7);
+  const score = j => {
+    const left = days(j.closing);
+    return [30, 20, 8, 0][band(j)]
+      + (j.no_experience ? 12 : 0)
+      + (newIds.has(j.go) ? 10 : fresh(j) ? 6 : 0)
+      + (/£/.test(j.pay || "") ? 6 : 0) + (hourly(j.pay) >= 12.71 ? 3 : 0)
+      + (!j.closing_estimated && !j.listed_only && left <= 14 ? 5 : 0)
+      + (!j.closing_estimated && !j.listed_only ? 3 : 0)
+      - (j.licence || j.card ? 10 : 0);
+  };
+  const open = (data.jobs || []).filter(j => j.go && j.closing && days(j.closing) >= 3);
+  const picked = [], seenEmp = new Set(), seenTitle = new Set();
+  for (const j of [...open].sort((a, b) => score(b) - score(a) || a.closing.localeCompare(b.closing))) {
+    const e = (j.employer || "").toLowerCase().replace(/\b(ltd|limited|plc|group|uk)\b|[^a-z]/g, "");
+    const t = (j.title || "").toLowerCase().replace(/[^a-z]/g, "");
+    if (seenEmp.has(e) || seenTitle.has(t)) continue;
+    seenEmp.add(e); seenTitle.add(t); picked.push(j);
+    if (picked.length === 6) break;
+  }
+  const made = new Date(data.generated || Date.now());
+  document.getElementById("day").textContent = today.toLocaleDateString("en-GB", { weekday: "long", day: "numeric", month: "short" });
+  document.getElementById("made").textContent = `Picked from ${open.length} local jobs updated ${made.toLocaleString("en-GB", { weekday: "short", hour: "numeric", minute: "2-digit" })}. Prints on one A4 page.`;
+  const fmt = iso => new Date(iso + "T00:00:00").toLocaleDateString("en-GB", { weekday: "short", day: "numeric", month: "short" });
+  const qr = j => { const n = j.qr.size + 8; return `<svg viewBox="0 0 ${n} ${n}" shape-rendering="crispEdges"><rect width="${n}" height="${n}" fill="#fff"/><path transform="translate(4,4)" d="${j.qr.path}" fill="#000"/></svg>`; };
+  document.getElementById("grid").innerHTML = picked.length ? picked.map(j => {
+    const left = days(j.closing), real = !j.closing_estimated && !j.listed_only;
+    const tags = [j.no_experience ? `<span class="tag">No experience needed</span>` : "",
+      newIds.has(j.go) ? `<span class="tag new">New today</span>` : fresh(j) ? `<span class="tag new">New this week</span>` : "",
+      real && left <= 7 ? `<span class="tag soon">Closing soon</span>` : ""].join("");
+    return `<article class="job"><div class="tags">${tags}</div><h2>${esc(j.title)}</h2><div class="emp">${esc(j.employer)}</div>
+      <div class="row"><dl><dt>Where</dt><dd>${esc(j.town)}${j.travel_minutes ? ` · ~${j.travel_minutes} min away` : ""}</dd>
+        <dt>Pay</dt><dd class="pay">${esc(/£/.test(j.pay || "") ? j.pay : "Pay: see advert")}${j.hours ? ` · ${esc(j.hours)}` : ""}</dd>
+        <dt>Closing</dt><dd class="close">${real ? "Apply by " + fmt(j.closing) : "No closing date – apply soon"}</dd></dl>
+        <div class="q">${qr(j)}Scan to apply</div></div></article>`;
+  }).join("") : `<div class="empty" style="grid-column:1/-1;grid-row:1/-1">No jobs to show today – check back tomorrow morning.</div>`;
+  // the app QR (made on the page so it always points at the app)
+  const a = await get("get/app-qr.json");
+  if (a.path) { const n = a.size + 2; const s = document.getElementById("appqr"); s.setAttribute("viewBox", `-1 -1 ${n} ${n}`); s.innerHTML = `<rect x="-1" y="-1" width="${n}" height="${n}" fill="#fff"/><path d="${a.path}" fill="#000"/>`; }
+})();
+</script>
+</body>
+</html>
