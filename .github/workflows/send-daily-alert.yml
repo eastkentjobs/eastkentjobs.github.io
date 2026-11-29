@@ -7,6 +7,8 @@ on:
 
 permissions:
   contents: read
+  actions: read
+  id-token: write   # lets this workflow prove to the alert server that it really is us (no password stored)
 
 concurrency:
   group: daily-alert
@@ -15,7 +17,7 @@ concurrency:
 jobs:
   alert:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
       - name: Only once a day, and only after today's update
@@ -36,6 +38,4 @@ jobs:
         if: steps.guard.outputs.go == '1'
         env:
           PUSH_TEST: ${{ secrets.PUSH_TEST }}
-        run: |
-          [ -z "$PUSH_TEST" ] && { echo "No alert subscribers yet."; exit 0; }
-          pip install -q pywebpush && python scripts/push.py
+        run: pip install -q pywebpush && python scripts/push.py

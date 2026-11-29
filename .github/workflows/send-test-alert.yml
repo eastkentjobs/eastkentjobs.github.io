@@ -1,11 +1,13 @@
 name: Send test alert
 
-# Sends a test "new jobs" notification to the phone(s) in the PUSH_TEST secret.
+# Sends a test notification to the PUSH_TEST phone, and to the alert list while it has 3 phones or fewer
+# (so a test can never reach the public).
 on:
   workflow_dispatch:
 
 permissions:
   contents: read
+  id-token: write
 
 jobs:
   alert:

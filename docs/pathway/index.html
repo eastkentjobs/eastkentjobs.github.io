@@ -322,9 +322,62 @@
         <label for="hq"><b style="font-size:19px;display:inline-flex;gap:8px;align-items:center"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg> Search every job in East Kent</b><br><span class="muted">First jobs and experienced roles – try a job, a company or a town.</span></label>
         <div class="row" style="margin-top:10px;flex-wrap:nowrap"><input id="hq" type="search" placeholder="e.g. driver, nurse, Canterbury" autocomplete="off">
         <button class="btn" type="submit">Search</button></div></form>
+      <div class="panel noprint" id="alertcard" hidden style="margin-top:14px"></div>
       <h2>Or look at a sector</h2>
       ${grid()}`;
-    bindHomeSearch(); fillCounts();
+    bindHomeSearch(); fillCounts(); alertCard();
+  }
+
+  // ---------------------------------------------------------------- daily job alerts (one tap, for everyone)
+  async function alertCard() {
+    const card = document.getElementById("alertcard"); if (!card) return;
+    let server = "";
+    try { server = ((await (await fetch("../alerts.json", { cache: "no-store" })).json()).server || "").replace(/\/$/, ""); } catch (e) {}
+    const ok = "serviceWorker" in navigator && "PushManager" in window && "Notification" in window;
+    const iphone = /iPhone|iPad/.test(navigator.userAgent);
+    const inApp = window.navigator.standalone || matchMedia("(display-mode: standalone)").matches;
+    if (!server || (!ok && !iphone)) return;
+    const bell = `<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg>`;
+    const title = `<b style="font-size:19px;display:inline-flex;gap:8px;align-items:center">${bell} Daily job alerts</b>`;
+    const privacy = `<p class="muted" style="margin:8px 0 0">We only keep your phone's anonymous alert address – no name, email or location. Turn it off here any time.</p>`;
+    const unb64u = s => Uint8Array.from(atob(s.replace(/-/g, "+").replace(/_/g, "/") + "===".slice((s.length + 3) % 4)), c => c.charCodeAt(0));
+    const post = (path, body) => fetch(server + path, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) });
+    let isOn = false;
+    try { const r = await navigator.serviceWorker.getRegistration(); isOn = !!(r && await r.pushManager.getSubscription()) && localStorage.getItem("pwAlerts") === "on"; } catch (e) {}
+    const draw = (msg) => {
+      card.hidden = false;
+      if (!ok || (iphone && !inApp)) {
+        card.innerHTML = `${title}<p style="margin:8px 0 0">Get one message at 9am on days with new local jobs. On an iPhone, first add Pathway to your Home Screen: in Safari tap <b>Share</b>, then <b>Add to Home Screen</b>. Then open Pathway from its icon and tap <b>Turn on alerts</b> here.</p>${!ok && inApp ? `<p class="muted">This phone needs iOS 16.4 or newer for alerts.</p>` : ""}`;
+        return;
+      }
+      card.innerHTML = isOn
+        ? `${title}<p style="margin:8px 0 10px"><b>Alerts are on.</b> You'll get one message at 9am on days when new local jobs are added.</p><button class="btn alt small" id="aloff">Turn off alerts</button>${msg || ""}${privacy}`
+        : `${title}<p style="margin:8px 0 10px">Get one message at 9am telling you how many new local jobs were added that day.</p><button class="btn" id="alon">Turn on alerts</button>${msg || ""}${privacy}`;
+      const on = document.getElementById("alon"), off = document.getElementById("aloff");
+      if (on) on.onclick = async () => {
+        on.disabled = true; on.textContent = "Turning on…";
+        try {
+          const perm = await Notification.requestPermission();
+          if (perm !== "granted") return draw(`<p><b>Notifications weren't allowed.</b> Turn them on for Pathway in your phone's Settings, then try again.</p>`);
+          const reg = await navigator.serviceWorker.register("sw.js"); await navigator.serviceWorker.ready;
+          const key = (await (await fetch(server + "/key")).json()).key;
+          const old = await reg.pushManager.getSubscription(); if (old) await old.unsubscribe();
+          const sub = await reg.pushManager.subscribe({ userVisibleOnly: true, applicationServerKey: unb64u(key) });
+          const r = await post("/sub", { sub: sub.toJSON() });
+          if (!r.ok) throw new Error("the alert list said " + r.status);
+          try { localStorage.setItem("pwAlerts", "on"); localStorage.removeItem("pwAlertBlob"); } catch (e) {}
+          isOn = true; draw(`<p style="margin:10px 0 0">Done – see you at 9am.</p>`);
+        } catch (e) { draw(`<p><b>Sorry, that didn't work:</b> ${esc(e.message || e)}. Please try again later.</p>`); }
+      };
+      if (off) off.onclick = async () => {
+        off.disabled = true;
+        try { const reg = await navigator.serviceWorker.getRegistration(); const sub = reg && await reg.pushManager.getSubscription();
+          if (sub) { await post("/unsub", { endpoint: sub.endpoint }).catch(() => {}); await sub.unsubscribe(); } } catch (e) {}
+        try { localStorage.removeItem("pwAlerts"); } catch (e) {}
+        isOn = false; draw(`<p style="margin:10px 0 0">Alerts are off.</p>`);
+      };
+    };
+    draw();
   }
   function grid() {
     return `<div class="grid">${[...P.SECTORS].sort((a, b) => a.name.localeCompare(b.name)).map(s => `<a class="tile" href="#sector/${s.id}${qs()}"><span>${esc(s.name)}</span><span class="ct" data-sec="${s.id}"></span></a>`).join("")}<a class="tile" href="#alljobs?sector=other"><span>Other jobs</span><span class="ct" data-sec="other"></span></a><a class="tile" href="#alljobs?remote=1"><span>Remote jobs (UK-wide)</span></a></div>

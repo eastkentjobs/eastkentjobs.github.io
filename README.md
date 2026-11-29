@@ -142,3 +142,11 @@ skips itself if today's run already happened, so extra starts are harmless.
 **API version:** `2026-03-10` has no end date yet. If GitHub ever announces one (a `Sunset:` line appears in the
 cron-job.org test answer), change the `X-GitHub-Api-Version` header in both jobs to the newest version listed at
 https://docs.github.com/en/rest/about-the-rest-api/api-versions and press *Test run*.
+
+## Daily job alerts (one tap)
+
+- Pathway's home page shows **Daily job alerts → Turn on alerts** once `docs/alerts.json` has the alert server address.
+- The alert server is `alerts-server/worker.js`, a free Cloudflare Worker with one KV namespace bound as `SUBS`. It keeps only each phone's anonymous push address and makes its own alert key.
+- At 09:00 cron-job.org starts `send-daily-alert.yml`. It proves who it is to the server with GitHub's built-in sign-in (OIDC, `id-token: write`), so there is **no password or secret** to store. Only `send-daily-alert.yml` and `send-test-alert.yml` on `main` are let in.
+- Phones that turned alerts off are removed from the list automatically.
+- `send-test-alert.yml` never reaches the public: once more than 3 phones are signed up it only sends to the `PUSH_TEST` phone.
