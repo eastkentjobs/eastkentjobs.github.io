@@ -1,0 +1,24 @@
+name: Test one employer (temporary)
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q -r requirements.txt
+      - run: |
+          echo "=== robots ==="; curl -sL -A "Mozilla/5.0 (compatible; EastKentJobsBot/1.0)" -m 20 https://www.hrgo.co.uk/robots.txt | head -30
+          cd scripts && python - <<'P'
+          import json, datetime as dt, sources
+          cfg=json.load(open('../config.json'))
+          emp=[e for e in cfg['employers'] if e['name']=='HRGO Recruitment'][0]
+          jobs=sources.employer_site(emp, cfg['allowed_places'], dt.date.today(), {}, log=print)
+          print("LOCAL JOBS FOUND:", len(jobs))
+          for j in jobs[:30]: print(" -", j.get('title'), "|", j.get('location'), "|", j.get('pay'), "|", j.get('closing'))
+          P
