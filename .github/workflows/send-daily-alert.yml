@@ -1,0 +1,41 @@
+name: Send daily job alert
+
+# The morning "N new local jobs today" notification. Started at 09:00 (Europe/London) by cron-job.org,
+# so everyone gets it at the same fair time, well after the 05:00 update has finished.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: daily-alert
+  cancel-in-progress: false
+
+jobs:
+  alert:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Only once a day, and only after today's update
+        id: guard
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          today=$(TZ=Europe/London date +%F)
+          gen=$(python3 -c "import json;print(json.load(open('docs/new.json')).get('date',''))")
+          if [ "$gen" != "$today" ]; then echo "Today's update hasn't finished yet (new.json is from $gen) - no alert."; echo "go=0" >> $GITHUB_OUTPUT; exit 0; fi
+          done=$(gh run list -R "$GITHUB_REPOSITORY" -w send-daily-alert.yml --json createdAt,conclusion,databaseId -q "[.[] | select(.databaseId != ${{ github.run_id }}) | select(.conclusion==\"success\") | select(.createdAt | startswith(\"$today\"))] | length")
+          if [ "${done:-0}" != "0" ]; then echo "Already sent today."; echo "go=0" >> $GITHUB_OUTPUT; exit 0; fi
+          echo "go=1" >> $GITHUB_OUTPUT
+      - uses: actions/setup-python@v5
+        if: steps.guard.outputs.go == '1'
+        with: {python-version: "3.12"}
+      - name: Send
+        if: steps.guard.outputs.go == '1'
+        env:
+          PUSH_TEST: ${{ secrets.PUSH_TEST }}
+        run: |
+          [ -z "$PUSH_TEST" ] && { echo "No alert subscribers yet."; exit 0; }
+          pip install -q pywebpush && python scripts/push.py
