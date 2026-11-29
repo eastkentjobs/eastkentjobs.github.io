@@ -89,7 +89,11 @@
   // how many sources the robot reads, and how close to its limit it is
   fetch("sources.json?t=" + Date.now()).then(r => r.json()).then(x => {
     document.getElementById("srcs").innerHTML = `<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20v-3M9 20v-7M14 20V9M19 20V4"/></svg> Reading <b>${x.manual_sources + x.auto_sources} company websites</b> plus Reed, NHS Jobs, Teaching Vacancies and Find an apprenticeship. ` +
-      `${x.auto_sources} were found automatically; ${x.still_to_check} more are queued to be tested. Morning time used: ${x.time_used_pct}% of the safe limit.`;
+      `${x.auto_sources} were found automatically. ` +
+      (x.still_to_check ? `${x.still_to_check} more employers are queued to be tested. ` : `Every employer on the list (${x.candidates}) has been tested. `) +
+      (x.waiting_for_room ? `${x.waiting_for_room} working site${x.waiting_for_room === 1 ? " is" : "s are"} waiting for room in the morning time limit (tried again every night). ` : "") +
+      (x.unreadable != null ? `${x.unreadable} have no job list we can read (their jobs usually arrive through Reed)${x.errors ? `, ${x.errors} need their careers page address checking` : ""}. ` : "") +
+      `Morning time used: ${x.time_used_pct}% of the safe limit.`;
   }).catch(() => {});
   // weekly health check: company sites that have found nothing for 7+ days probably changed their website
   fetch("health.json?t=" + Date.now()).then(r => r.json()).then(h => {
