@@ -3192,5 +3192,102 @@
   "careers": "https://www.axs-group.co.uk/careers/",
   "next_check": "2026-12-06",
   "seen": []
+ },
+ "Wildwood Trust": {
+  "status": "ok: vacancy list - waiting: time limit reached",
+  "checked": "2026-11-29",
+  "sector": "animal-care",
+  "careers": "https://employmenthero.com/uk/jobs/organisations/bmbwdhf478/",
+  "next_check": "2026-11-30",
+  "seen": [
+   "jobs.employmenthero.com"
+  ]
+ },
+ "Regis / Supercuts": {
+  "status": "no readable job feed",
+  "checked": "2026-11-29",
+  "sector": "beauty",
+  "careers": "https://regissalons.co.uk/pages/job-listing",
+  "next_check": "2026-12-13",
+  "seen": []
+ },
+ "Pro-Force (Thanet Earth)": {
+  "status": "no readable job feed",
+  "checked": "2026-11-29",
+  "sector": "agriculture",
+  "careers": "https://www.pro-force.co.uk/jobs",
+  "next_check": "2026-12-13",
+  "seen": [
+   "facebook.com",
+   "linkedin.com"
+  ]
+ },
+ "Pets at Home (stores, Groom Room, Vets4Pets)": {
+  "status": "no readable job feed",
+  "checked": "2026-11-29",
+  "sector": "animal-care",
+  "careers": "https://www.petsathomejobs.com/",
+  "next_check": "2026-12-13",
+  "seen": []
+ },
+ "Turner Contemporary": {
+  "status": "no readable job feed",
+  "checked": "2026-11-29",
+  "sector": "leisure",
+  "careers": "https://turnercontemporary.org/people-policies/jobs-opportunities",
+  "next_check": "2026-12-13",
+  "seen": []
+ },
+ "Stagecoach South East": {
+  "status": "no readable job feed",
+  "checked": "2026-11-29",
+  "sector": "passenger-transport",
+  "careers": "https://www.stagecoachbus.com/careers/job-search-results/south-east/all",
+  "next_check": "2026-12-13",
+  "seen": []
+ },
+ "Southeastern Railway": {
+  "status": "can't read: workday",
+  "checked": "2026-11-29",
+  "sector": "passenger-transport",
+  "careers": "https://jobs.southeasternrailway.co.uk/",
+  "next_check": "2027-02-27",
+  "seen": [
+   "careers.southeasternrailway.co.uk",
+   "facebook.com",
+   "southeasternrailway.co.uk",
+   "tribepad.com",
+   "www.facebook.com",
+   "www.linkedin.com",
+   "x.com"
+  ]
+ },
+ "Your Leisure (Thanet leisure centres)": {
+  "status": "no readable job feed",
+  "checked": "2026-11-29",
+  "sector": "sport",
+  "careers": "https://yourleisure.uk.com/vacancies",
+  "next_check": "2026-12-13",
+  "seen": []
+ },
+ "PureGym": {
+  "status": "ok: sitemap - waiting: time limit reached",
+  "checked": "2026-11-29",
+  "sector": "sport",
+  "careers": "https://careers.puregym.com/",
+  "next_check": "2026-11-30",
+  "seen": []
+ },
+ "East Kent Colleges Group": {
+  "status": "ok: sitemap - waiting: time limit reached",
+  "checked": "2026-11-29",
+  "sector": "education",
+  "careers": "https://jobs.ekcgroup.ac.uk/",
+  "next_check": "2026-11-30",
+  "seen": [
+   "https:",
+   "jobsaware.co.uk",
+   "www.jobsaware.co.uk"
+  ]
  }
 }
