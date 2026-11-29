@@ -1,4 +1,4 @@
-Run 2026-11-28T08:42:48Z  kept 194 of 757
+Run 2026-11-29T10:14:32Z  kept 188 of 772
 
 KEEP | Traffic Marshall                                             | ok | https://www.reed.co.uk/jobs/traffic-marshall/57492714
 KEEP | Labourer                                                     | ok | https://www.reed.co.uk/jobs/labourer/57500932
@@ -59,6 +59,9 @@ KEEP | Postal Delivery Driver (Postie)                              | ok | https
 KEEP | Care Professional-                                           | ok | https://www.reed.co.uk/jobs/care-professional/57530252
 KEEP | Care Professional- Canterbury                                | ok | https://www.reed.co.uk/jobs/care-professional-canterbury/57529392
 KEEP | Chef Apprenticeship                                          | ok | https://www.reed.co.uk/jobs/chef-apprenticeship/57527429
+KEEP | SEN Teaching Assistant                                       | ok | https://www.reed.co.uk/jobs/sen-teaching-assistant/57581243
+KEEP | Temporary Office Support | 9.30am to 4pm | Must drive!       | ok | https://www.reed.co.uk/jobs/temporary-office-support--930am-to-4pm--must-drive/57572696
+KEEP | Administrator                                                | ok | https://www.reed.co.uk/jobs/administrator/57571925
 KEEP | SEN Teaching Assistant                                       | ok | https://www.reed.co.uk/jobs/sen-teaching-assistant/57620900
 KEEP | Outreach Recovery Worker                                     | ok | https://www.reed.co.uk/jobs/outreach-recovery-worker/57601717
 KEEP | Hub Volunteer Support Worker                                 | ok | https://www.reed.co.uk/jobs/hub-volunteer-support-worker/57619135
@@ -67,9 +70,6 @@ KEEP | Production Operative // Deal, Kent                           | ok | https
 KEEP | Sea Freight Administrator                                    | ok | https://www.reed.co.uk/jobs/sea-freight-administrator/57583988
 KEEP | Warehouse Operative // Faversham                             | ok | https://www.reed.co.uk/jobs/warehouse-operative-faversham/57582970
 KEEP | Exhibition Labourer / Driver / Warehouse Operative           | ok | https://www.reed.co.uk/jobs/exhibition-labourer-driver-warehouse-operative/57582261
-KEEP | SEN Teaching Assistant                                       | ok | https://www.reed.co.uk/jobs/sen-teaching-assistant/57581243
-KEEP | Temporary Office Support | 9.30am to 4pm | Must drive!       | ok | https://www.reed.co.uk/jobs/temporary-office-support--930am-to-4pm--must-drive/57572696
-KEEP | Administrator                                                | ok | https://www.reed.co.uk/jobs/administrator/57571925
 KEEP | Family Connections Worker                                    | ok | https://www.reed.co.uk/jobs/family-connections-worker/57561036
 KEEP | SEND TA                                                      | ok | https://www.reed.co.uk/jobs/send-ta/57558683
 KEEP | SEN Teaching Assistant                                       | ok | https://www.reed.co.uk/jobs/sen-teaching-assistant/57556549
@@ -130,7 +130,6 @@ KEEP | Care Assistant (Morning,Evenings)                            | ok | https
 KEEP | Part-Time, Evenings & Weekend CARE Assistant                 | ok | https://www.reed.co.uk/jobs/part-time-evenings-amp-weekend-care-assistant/57528881
 KEEP | Part Time Bar Staff                                          | ok | https://www.reed.co.uk/jobs/part-time-bar-staff/57599237
 KEEP | Trading Standards Investigator                               | ok | https://www.reed.co.uk/jobs/trading-standards-investigator/57594987
-KEEP | Housekeeping Team Member - Part time                         | ok | https://www.reed.co.uk/jobs/housekeeping-team-member-part-time/57568991
 KEEP | Care Assistant (Weekends)                                    | ok | https://www.reed.co.uk/jobs/care-assistant-weekends/57560453
 KEEP | Care Assistant (Evenings)                                    | ok | https://www.reed.co.uk/jobs/care-assistant-evenings/57560432
 KEEP | Care Assistant (Days)                                        | ok | https://www.reed.co.uk/jobs/care-assistant-days/57560439
@@ -140,37 +139,33 @@ KEEP | Delivery Driver 3.5T                                         | ok | https
 KEEP | Care Assistant (Days)                                        | ok | https://www.reed.co.uk/jobs/care-assistant-days/57528854
 KEEP | Housekeeper                                                  | ok | https://www.reed.co.uk/jobs/housekeeper/57527298
 KEEP | Waiting Staff                                                | ok | https://www.reed.co.uk/jobs/waiting-staff/57527179
-KEEP | Childcare Assistant - Breakfast Club and Pre-school          | ok | https://teaching-vacancies.service.gov.uk/jobs/childcare-assistant-breakfast-club-and-pre-school
 KEEP | Childcare Assistant - After School Club                      | ok | https://teaching-vacancies.service.gov.uk/jobs/childcare-assistant-after-school-club-bysing-wood-primary-school
+KEEP | Childcare Assistant - Breakfast Club and Pre-school          | ok | https://teaching-vacancies.service.gov.uk/jobs/childcare-assistant-breakfast-club-and-pre-school
 KEEP | Exam Invigilator                                             | ok | https://teaching-vacancies.service.gov.uk/jobs/exam-invigilator-0601dea5-1dcc-4d26-a9aa-42198d11f199
 KEEP | Safeguarding Administrator                                   | ok | https://teaching-vacancies.service.gov.uk/jobs/safeguarding-administrator-highworth-grammar-school
-KEEP | Exam Invigilator                                             | ok | https://teaching-vacancies.service.gov.uk/jobs/exam-invigilator-goodwin-academy
 KEEP | SEN Teaching Assistant - linked to funding                   | ok | https://teaching-vacancies.service.gov.uk/jobs/sen-teaching-assistant-linked-to-funding-sandwich-infant-school
 KEEP | SENSA (Special Educational Needs Support Assistant)          | ok | https://teaching-vacancies.service.gov.uk/jobs/sensa-special-educational-needs-support-assistant
-KEEP | 1:1 Teaching Assistant - Linked to Funding                   | ok | https://teaching-vacancies.service.gov.uk/jobs/1-1-teaching-assistant-linked-to-funding-daa00c52-4cb3-49ae-96a7-0b1a26720419
 KEEP | 1:1 Teaching Assistant - linked to funding                   | ok | https://teaching-vacancies.service.gov.uk/jobs/1-1-teaching-assistant-linked-to-funding-kennington-church-of-england-academy-ashford-kent
+KEEP | 1:1 Teaching Assistant - Linked to Funding                   | ok | https://teaching-vacancies.service.gov.uk/jobs/1-1-teaching-assistant-linked-to-funding-daa00c52-4cb3-49ae-96a7-0b1a26720419
 KEEP | Estates Caretaker                                            | ok | https://teaching-vacancies.service.gov.uk/jobs/estates-caretaker-68d43039-a2cf-4b4d-9603-4be5efef9002
-KEEP | Medical receptionist                                         | ok | https://beta.jobs.nhs.uk/candidate/jobadvert/A3025-26-0006
 KEEP | Receptionist                                                 | ok | https://beta.jobs.nhs.uk/candidate/jobadvert/A0624-26-0008
 KEEP | Practice Cleaner                                             | ok | https://beta.jobs.nhs.uk/candidate/jobadvert/A0624-26-0009
 KEEP | Food and Beverage Assistant - Bank                           | ok | https://beta.jobs.nhs.uk/candidate/jobadvert/L0034-26-00196
-KEEP | Care Assistant - Care Home                                   | ok | https://beta.jobs.nhs.uk/candidate/jobadvert/E0177-26-00287
+KEEP | Medical receptionist                                         | ok | https://beta.jobs.nhs.uk/candidate/jobadvert/A3025-26-0006
+KEEP | Reception/ Admin                                             | ok | https://beta.jobs.nhs.uk/candidate/jobadvert/A2988-26-0001
 KEEP | Care Assistant - Bank - Care Home                            | ok | https://beta.jobs.nhs.uk/candidate/jobadvert/E0177-26-00056
 KEEP | Receptionist/Telephonist                                     | ok | https://beta.jobs.nhs.uk/candidate/jobadvert/A0700-26-00000
 KEEP | Healthcare Support Worker - QEQM Hospital                    | ok | https://beta.jobs.nhs.uk/candidate/jobadvert/C9344-26-00023
 KEEP | Care Assistant - Nights                                      | ok | https://beta.jobs.nhs.uk/candidate/jobadvert/L0034-26-00130
 KEEP | Food & Beverage Assistant                                    | ok | https://beta.jobs.nhs.uk/candidate/jobadvert/E0177-26-00285
 KEEP | Care Assistant                                               | ok | https://beta.jobs.nhs.uk/candidate/jobadvert/L0034-26-00177
+KEEP | Care Assistant - Care Home                                   | ok | https://beta.jobs.nhs.uk/candidate/jobadvert/E0177-26-00287
 KEEP | Housekeeping Assistant - Care Home                           | ok | https://beta.jobs.nhs.uk/candidate/jobadvert/E0177-26-00286
 KEEP | Housekeeping Assistant - Bank                                | ok | https://beta.jobs.nhs.uk/candidate/jobadvert/L0034-26-00176
-KEEP | Facilities Operative                                         | ok | https://beta.jobs.nhs.uk/candidate/jobadvert/C9846-26-0712
 KEEP | Prescription Clerk                                           | ok | https://beta.jobs.nhs.uk/candidate/jobadvert/B0082-26-0093
 KEEP | Weekend Receptionist                                         | ok | https://beta.jobs.nhs.uk/candidate/jobadvert/E0177-26-00275
 KEEP | Night Care Assistant                                         | ok | https://beta.jobs.nhs.uk/candidate/jobadvert/E0177-26-00279
-KEEP | Healthcare Assistant - Kestrel Ward                          | ok | https://beta.jobs.nhs.uk/candidate/jobadvert/E0279-26-00009
 KEEP | Care Assistant - Nights                                      | ok | https://beta.jobs.nhs.uk/candidate/jobadvert/L0034-26-00128
-KEEP | Enabler                                                      | ok | https://beta.jobs.nhs.uk/candidate/jobadvert/E0279-26-3098
-KEEP | Care Assistant - Care Home                                   | ok | https://beta.jobs.nhs.uk/candidate/jobadvert/E0177-26-00305
 KEEP | Apprentice Pharmacy Assistant                                | ok | https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000061718
 KEEP | Level 3 SEND Teaching Assistant Apprenticeship – Enterprise  | ok | https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000064351
 KEEP | Apprentice Healthcare Support Worker                         | ok | https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000062218
@@ -185,21 +180,50 @@ KEEP | Apprentice Pharmacy Assistant                                | ok | https
 KEEP | Apprentice Pharmacy Assistant                                | ok | https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000061703
 KEEP | Apprentice Dental Nurse - Whitstable                         | ok | https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000060115
 KEEP | Early Years Apprentice                                       | ok | https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000058759
-KEEP | Administrative Assistant Apprentice                          | ok | https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000061632
 KEEP | Apprentice Dental Nurse - Dover                              | ok | https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000034825
 KEEP | Coffee Packing & Operations Apprentice                       | ok | https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000062948
 KEEP | Business Admin Apprentice - Kent - Ringway                   | ok | https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000065542
 KEEP | Dental Nurse Apprentice - Ashford                            | ok | https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000047934
 KEEP | Apprentice Dental Nurse - Sittingbourne                      | ok | https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000033080
 KEEP | Apprentice Contracts Administrator                           | ok | https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000063408
+KEEP | Arranging Support Placements Team Administrator              | ok | https://jobsearch.kent.gov.uk/jobs/job/Arranging-Support-Placements-Team-Administrator/15647
+KEEP | Enablement Support Worker                                    | ok | https://jobsearch.kent.gov.uk/jobs/job/Enablement-Support-Worker/15587
+KEEP | Kitchen Assistant                                            | ok | https://jobs.smartrecruiters.com/GreeneKing/744000163877089
+KEEP | Bar & Waiting Staff                                          | ok | https://jobs.smartrecruiters.com/GreeneKing/744000163875717
+KEEP | Domiciliary Optometrist                                      | ok | https://careers.specsavers.com/specsavers/job/Canterbury-Domiciliary-Optometrist-ENG-CT1-2SJ/1459229133/
+KEEP | Domiciliary Optometrist                                      | ok | https://careers.specsavers.com/specsavers/job/Herne-Bay-Domiciliary-Optometrist-ENG-CT6-6GZ/1459229233/
+KEEP | Domiciliary Optometrist                                      | ok | https://careers.specsavers.com/specsavers/job/Ashford-Domiciliary-Optometrist-ENG-TN23-1YD/1459229033/
+KEEP | Optometrist - Bybrook, Kent                                  | ok | https://careers.specsavers.com/specsavers/job/Ashford-Optometrist-Bybrook%2C-Kent-ENG-TN24-8YN/1398680633/
+KEEP | Optometrist - Ashford, Kent                                  | ok | https://careers.specsavers.com/specsavers/job/Ashford-Optometrist-Ashford%2C-Kent-ENG-TN23-1YD/1398684933/
+KEEP | Audiologist/Hearing Aid Dispenser - Maidstone (Canterbury) 1 | ok | https://careers.specsavers.com/specsavers/job/Canterbury-AudiologistHearing-Aid-Dispenser-Maidstone-%28Canterbury%29-1-ENG-CT1-2SJ/1452845133/
+KEEP | Waiter/Waitress                                              | ok | https://jobs.pizzaexpress.com/job/930156
+KEEP | Kitchen Team - fixed term contract                           | ok | https://jobs.pizzaexpress.com/job/981921
+KEEP | Bar Team Member                                              | ok | https://www.peoplebank.com/pbank/owa/pbk24w12.main?p=cfcbnZocgegign3oZ0S60SYOWSaKSnaodfkfcdjn
+KEEP | Bar Team Member                                              | ok | https://www.peoplebank.com/pbank/owa/pbk24w12.main?p=cfcfnZocgegign3oZ0S60SYOWSaKSnaodfkdeffn
+KEEP | Kitchen Porter                                               | ok | https://www.peoplebank.com/pbank/owa/pbk24w12.main?p=cfccnZocgegign3oZ0S60SYOWSaKSnaodfkidlcn
+KEEP | Housekeeper                                                  | ok | https://www.peoplebank.com/pbank/owa/pbk24w12.main?p=cfcdnZocgegign3oZ0S60SYOWSaKSnaodfkdkecn
+KEEP | Bar Team Member                                              | ok | https://www.peoplebank.com/pbank/owa/pbk24w12.main?p=cfbjnZocgegign3oZ0S60SYOWSaKSnaodfkdbben
+KEEP | Kitchen Porter                                               | ok | https://careers.zizzi.co.uk/job/7Xf9FwL6aoU65nWSnIJY1H
+KEEP | Cleaner                                                      | ok | https://careers.zizzi.co.uk/job/1d0uvCAYRWtXizZRTLNNZU
+KEEP | Despatch Clerk                                               | ok | https://jobs.smartrecruiters.com/CulinaGroup1/744000158709505
+KEEP | Despatch Clerk                                               | ok | https://jobs.smartrecruiters.com/CulinaGroup1/744000158709709
+KEEP | Cleaning Operative                                           | ok | https://www.churchillservices.com/job/cleaning-operative-26/
+KEEP | Cleaning Operative                                           | ok | https://www.churchillservices.com/job/cleaning-operative-48/
+KEEP | BM Caterers - General Assistant                              | ok | https://jobs.smartrecruiters.com/WSHGroup/744000163892159
+KEEP | Caterlink - Catering Assistant                               | ok | https://jobs.smartrecruiters.com/WSHGroup/744000163175509
+KEEP | Caterlink - Catering Assistant                               | ok | https://jobs.smartrecruiters.com/WSHGroup/744000161816059
+KEEP | Caterlink - Catering Assistant                               | ok | https://jobs.smartrecruiters.com/WSHGroup/744000161812210
+KEEP | Caterlink - Catering Assistant covering LTS on a Temp Basis  | ok | https://jobs.smartrecruiters.com/WSHGroup/744000161815279
+KEEP | Caterlink - Catering Assistant                               | ok | https://jobs.smartrecruiters.com/WSHGroup/744000159843289
+KEEP | Caterlink - Catering Assistant                               | ok | https://jobs.smartrecruiters.com/WSHGroup/744000159843009
+KEEP | Caterlink - Catering Assistant                               | ok | https://jobs.smartrecruiters.com/WSHGroup/744000159085784
+KEEP | Caterlink - Catering Assistant                               | ok | https://jobs.smartrecruiters.com/WSHGroup/744000150632342
+KEEP | General Assistant                                            | ok | https://jobs.smartrecruiters.com/WSHGroup/744000147892835
+KEEP | Sample Collector / Phlebotomist (Ad Hoc)                     | ok | https://jobs.smartrecruiters.com/Eurofins/744000150536319
 KEEP | Customer Assistant - Online                                  | ok | https://www.morrisons.jobs/jobs/customer-assistant-online-in-herne-bay.7705
 KEEP | Customer Assistant - Market Street & Cafe                    | ok | https://www.morrisons.jobs/jobs/customer-assistant-market-street-cafe-in-herne-bay.7704
-KEEP | Customer Assistant - Replenishment                           | ok | https://www.morrisons.jobs/jobs/customer-assistant-replenishment-in-herne-bay.7703
-KEEP | Customer Delivery Driver - Whitstable Extra                  | ok | https://careers.tesco.com/sk_SK/careers/JobDetail/Customer-Delivery-Driver-Whitstable-Extra/221600
 KEEP | Customer Team Member                                         | ok | https://jobs.coop.co.uk/job/birchington/customer-team-member/22964/102854499680
 KEEP | Relief Dispenser                                             | ok | https://www.boots.jobs/job/75829382
-KEEP | Customer Assistant                                           | ok | https://www.sainsburys.jobs/jobs/description/400101124/
-KEEP | Customer Assistant                                           | ok | https://www.sainsburys.jobs/jobs/description/400101670/
 KEEP | Maintenance Person                                           | ok | https://people.mcdonalds.co.uk/job-search/restaurant-2105@51.2900767,1.3423337/kent/maintenance-person/pdx-mc-999275ca-8341-4ec9-80dd-c631b5326f7f-82104
 KEEP | Customer Care                                                | ok | https://people.mcdonalds.co.uk/job-search/restaurant-108@51.3867313,1.3813109/kent/customer-care/pdx-mc-2e5e16c8-ebc4-4353-9ac4-0032082873c5-78316
 KEEP | Warehouse Assistant - Part Time                              | ok | https://www.therange.co.uk/careers/?id=68749
@@ -214,13 +238,9 @@ KEEP | Cleaner                                                      | ok | https
 KEEP | Housekeeper                                                  | ok | https://careers.jdwetherspooncareers.com/vacancies/2898/housekeeper.html
 KEEP | Bar staff                                                    | ok | https://careers.jdwetherspooncareers.com/vacancies/2899/bar-staff.html
 KEEP | Kitchen staff                                                | ok | https://careers.jdwetherspooncareers.com/vacancies/3026/kitchen-staff.html
-KEEP | Kitchen staff                                                | ok | https://careers.jdwetherspooncareers.com/vacancies/3182/kitchen-staff.html
 KEEP | Bar staff                                                    | ok | https://careers.jdwetherspooncareers.com/vacancies/3280/bar-staff.html
 KEEP | Santa                                                        | ok | https://www.mbcareersandjobs.com/job/santa-in-toby-carvery-thanet-ramsgate-ct12-5ad-jid-1301393
 KEEP | Part Time Waiting Staff                                      | ok | https://www.mbcareersandjobs.com/job/part-time-waiting-staff-in-toby-carvery-dover-dover-ct15-5fd-jid-1303290
-KEEP | Domestic Assistant (Part-Time)                               | ok | https://vacancies.2gethersupportsolutions.org/jobs/job/Domestic-Assistant-PartTime/867
-KEEP | Service Desk Operator                                        | ok | https://vacancies.2gethersupportsolutions.org/jobs/job/Service-Desk-Operator/866
-KEEP | Porter                                                       | ok | https://vacancies.2gethersupportsolutions.org/jobs/job/Porter/864
 KEEP | Team Member                                                  | ok | https://careers.kfc.co.uk/jobs/team-member-in-whitstable.4923
 KEEP | Postal Delivery Driver (Postie)                              | ok | https://careers.royalmailgroup.com/gb/en/job/345409
 KEEP | Postal Delivery Driver (Postie)                              | ok | https://careers.royalmailgroup.com/gb/en/job/345948
@@ -237,35 +257,10 @@ KEEP | Care Assistant                                               | ok | https
 KEEP | Care Assistant Bank                                          | ok | https://www.careuk.com/careers/vacancies/sys-9350-care-assistant-bank-whitstable-kent
 KEEP | Cleaning Operative                                           | ok | https://jobs.ocs.com/vacancies/64456/cleaning-operative.html
 KEEP | Cleaner                                                      | ok | https://jobs.ocs.com/vacancies/67278/cleaner.html
-KEEP | Domiciliary Optometrist                                      | ok | https://careers.specsavers.com/specsavers/job/Canterbury-Domiciliary-Optometrist-ENG-CT1-2SJ/1459229133/
-KEEP | Domiciliary Optometrist                                      | ok | https://careers.specsavers.com/specsavers/job/Herne-Bay-Domiciliary-Optometrist-ENG-CT6-6GZ/1459229233/
-KEEP | Domiciliary Optometrist                                      | ok | https://careers.specsavers.com/specsavers/job/Ashford-Domiciliary-Optometrist-ENG-TN23-1YD/1459229033/
-KEEP | Optometrist - Ashford, Kent                                  | ok | https://careers.specsavers.com/specsavers/job/Ashford-Optometrist-Ashford%2C-Kent-ENG-TN23-1YD/1398684933/
-KEEP | Optometrist - Bybrook, Kent                                  | ok | https://careers.specsavers.com/specsavers/job/Ashford-Optometrist-Bybrook%2C-Kent-ENG-TN24-8YN/1398680633/
-KEEP | Bar Team Member                                              | ok | https://www.peoplebank.com/pbank/owa/pbk24w12.main?p=cfcbnZocgegign3oZ0S60SYOWSaKSnaodfkfcdjn
-KEEP | Seasonal Bar Team Member                                     | ok | https://www.peoplebank.com/pbank/owa/pbk24w12.main?p=cfdcnZocgegign3oZ0S60SYOWSaKSnaodfkekekn
-KEEP | Bar Team Member                                              | ok | https://www.peoplebank.com/pbank/owa/pbk24w12.main?p=cfcfnZocgegign3oZ0S60SYOWSaKSnaodfkdeffn
-KEEP | Kitchen Porter                                               | ok | https://www.peoplebank.com/pbank/owa/pbk24w12.main?p=cfccnZocgegign3oZ0S60SYOWSaKSnaodfkidlcn
-KEEP | Housekeeper                                                  | ok | https://www.peoplebank.com/pbank/owa/pbk24w12.main?p=cfcdnZocgegign3oZ0S60SYOWSaKSnaodfkdkecn
-KEEP | Bar Team Member                                              | ok | https://www.peoplebank.com/pbank/owa/pbk24w12.main?p=cfbjnZocgegign3oZ0S60SYOWSaKSnaodfkdbben
-KEEP | Despatch Clerk                                               | ok | https://jobs.smartrecruiters.com/CulinaGroup1/744000158709505
-KEEP | Despatch Clerk                                               | ok | https://jobs.smartrecruiters.com/CulinaGroup1/744000158709709
-KEEP | BM Caterers - General Assistant                              | ok | https://jobs.smartrecruiters.com/WSHGroup/744000163892159
-KEEP | Caterlink - Catering Assistant                               | ok | https://jobs.smartrecruiters.com/WSHGroup/744000163175509
-KEEP | Caterlink - Catering Assistant                               | ok | https://jobs.smartrecruiters.com/WSHGroup/744000161816059
-KEEP | Caterlink - Catering Assistant                               | ok | https://jobs.smartrecruiters.com/WSHGroup/744000161812210
-KEEP | Caterlink - Catering Assistant covering LTS on a Temp Basis  | ok | https://jobs.smartrecruiters.com/WSHGroup/744000161815279
-KEEP | Caterlink - Catering Assistant                               | ok | https://jobs.smartrecruiters.com/WSHGroup/744000159843289
-KEEP | Caterlink - Catering Assistant                               | ok | https://jobs.smartrecruiters.com/WSHGroup/744000159843009
-KEEP | Caterlink - Catering Assistant                               | ok | https://jobs.smartrecruiters.com/WSHGroup/744000159085784
-KEEP | Caterlink - Catering Assistant                               | ok | https://jobs.smartrecruiters.com/WSHGroup/744000150632342
-KEEP | General Assistant                                            | ok | https://jobs.smartrecruiters.com/WSHGroup/744000147892835
-KEEP | Sample Collector / Phlebotomist (Ad Hoc)                     | ok | https://jobs.smartrecruiters.com/Eurofins/744000150536319
 SKIP | Medical Education Support Administrator                      | NHS Band 3+ pay - usually needs experience (£25760.00 to £27476.00) (cached) | https://beta.jobs.nhs.uk/candidate/jobadvert/C9344-26-00008
-SKIP | Administrator                                                | NHS Band 3+ pay - usually needs experience (£25760.00 to £27476.00) (cached) | https://beta.jobs.nhs.uk/candidate/jobadvert/C9380-26-0921
 SKIP | Administrator                                                | NHS Band 3+ pay - usually needs experience (£25760.00 to £27476.00) (cached) | https://beta.jobs.nhs.uk/candidate/jobadvert/C9380-26-00007
 SKIP | Payroll Administrator                                        | NHS Band 3+ pay - usually needs experience (£27315.00) (cached) | https://beta.jobs.nhs.uk/candidate/jobadvert/B0214-26-0176
-SKIP | Finance Administrator (Accounts Assistant)                   | NHS Band 3+ pay - usually needs experience (£27550.00 to £29000.00) | https://beta.jobs.nhs.uk/candidate/jobadvert/E0454-26-0420
+SKIP | Finance Administrator (Accounts Assistant)                   | NHS Band 3+ pay - usually needs experience (£27550.00 to £29000.00) (cached) | https://beta.jobs.nhs.uk/candidate/jobadvert/E0454-26-0420
 SKIP | Sen Teaching Assistant                                       | asks for experience ('20 years of experience') (cached) | https://www.reed.co.uk/jobs/sen-teaching-assistant/57554531
 SKIP | Marketing & Community Associate | London | Hybrid - Climate  | asks for experience ('3+ years’ experience') (cached) | https://www.reed.co.uk/jobs/marketing-amp-community-associate--london--hybrid-climate-tech-scale-up/57617761
 SKIP | Telehandler                                                  | asks for experience ('Are you an experienced') (cached) | https://www.reed.co.uk/jobs/telehandler/57500939
@@ -277,12 +272,13 @@ SKIP | Care Assistant                                               | asks for e
 SKIP | Support Worker                                               | asks for experience ('Are you an experienced') (cached) | https://www.reed.co.uk/jobs/support-worker/57410090
 SKIP | Support Worker                                               | asks for experience ('Are you an experienced') (cached) | https://www.reed.co.uk/jobs/support-worker/57410053
 SKIP | Health & Rehabilitation Care Assistant                       | asks for experience ('Band 3') (cached) | https://beta.jobs.nhs.uk/candidate/jobadvert/C9846-26-0707
+SKIP | Cleaning Operative                                           | asks for experience ('EXPERIENCE REQUIRED') | https://www.churchillservices.com/job/cleaning-operative-47/
 SKIP | Maintenance Operative                                        | asks for experience ('Experience Essential') (cached) | https://www.reed.co.uk/jobs/maintenance-operative/57532802
 SKIP | Travel Agent                                                 | asks for experience ('Experience required') (cached) | https://www.reed.co.uk/jobs/travel-agent/57540035
 SKIP | Travel Agent                                                 | asks for experience ('Experience required') (cached) | https://www.reed.co.uk/jobs/travel-agent/57476186
 SKIP | Assembly Operative // Ashford, Kent                          | asks for experience ('Must have previous experience') (cached) | https://www.reed.co.uk/jobs/assembly-operative-ashford-kent/57552224
 SKIP | Assembly Operative // Ashford, Kent                          | asks for experience ('Must have previous experience') (cached) | https://www.reed.co.uk/jobs/assembly-operative-ashford-kent/57521170
-SKIP | School Caretaker                                             | asks for experience ('Previous experience as') | https://www.reed.co.uk/jobs/school-caretaker/57620313
+SKIP | School Caretaker                                             | asks for experience ('Previous experience as') (cached) | https://www.reed.co.uk/jobs/school-caretaker/57620313
 SKIP | Caretaker                                                    | asks for experience ('Previous experience as') (cached) | https://www.reed.co.uk/jobs/caretaker/57565191
 SKIP | Home Visits Optical Assistant                                | asks for experience ('Previous experience in') (cached) | https://www.reed.co.uk/jobs/home-visits-optical-assistant/57604462
 SKIP | Home Visits Optical Assistant                                | asks for experience ('Previous experience in') (cached) | https://www.reed.co.uk/jobs/home-visits-optical-assistant/57604475
@@ -304,10 +300,11 @@ SKIP | Groundworker / Multi                                         | asks for e
 SKIP | Panel Beater - Whitstable                                    | asks for experience ('Proven experience as') (cached) | https://www.reed.co.uk/jobs/panel-beater-whitstable/57545568
 SKIP | Multi Trader                                                 | asks for experience ('Proven experience as') (cached) | https://www.reed.co.uk/jobs/multi-trader/57524417
 SKIP | Panel Beater                                                 | asks for experience ('Proven experience as') (cached) | https://www.reed.co.uk/jobs/panel-beater/57485457
+SKIP |                                                              | asks for experience ('Proven experience in') | https://jobs.ekcgroup.ac.uk/vacancies/4962/project-manager.html
 SKIP | Finance Administrator | Dover | £28k                         | asks for experience ('Proven experience in') (cached) | https://www.reed.co.uk/jobs/finance-administrator--dover--16328k/57589618
+SKIP | Floor Layer                                                  | asks for experience ('Proven experience in') (cached) | https://www.reed.co.uk/jobs/floor-layer/57579972
 SKIP | Book keeper | Ashford | £40k                                 | asks for experience ('Proven experience in') (cached) | https://www.reed.co.uk/jobs/book-keeper--ashford--16340k/57592808
 SKIP | Data Entry Administrator | Sittingbourne | Start ASAP | Temp | asks for experience ('Proven experience in') (cached) | https://www.reed.co.uk/jobs/data-entry-administrator--sittingbourne--start-asap--temp/57586735
-SKIP | Floor Layer                                                  | asks for experience ('Proven experience in') (cached) | https://www.reed.co.uk/jobs/floor-layer/57579972
 SKIP | Refuse Loader                                                | asks for experience ('Proven experience in') (cached) | https://www.reed.co.uk/jobs/refuse-loader/57559473
 SKIP | BUSINESS SUPPORT ADMINISTRATOR                               | asks for experience ('Proven experience in') (cached) | https://www.reed.co.uk/jobs/business-support-administrator/57514763
 SKIP | Administrator                                                | asks for experience ('Proven experience in') (cached) | https://www.reed.co.uk/jobs/administrator/57473680
@@ -320,8 +317,8 @@ SKIP | Accountancy Administrator | Xero Essential                   | asks for e
 SKIP | Production - Assembly Operative - Warehouse Logistics        | asks for experience ('experience required') (cached) | https://www.reed.co.uk/jobs/production-assembly-operative-warehouse-logistics/57617060
 SKIP | Healthcare Assistant                                         | asks for experience ('experienced Support Worker') (cached) | https://www.reed.co.uk/jobs/healthcare-assistant/57410059
 SKIP | Teaching Assistant                                           | asks for experience ('experienced Teaching Assistant') (cached) | https://www.reed.co.uk/jobs/teaching-assistant/57538480
-SKIP | Trainee Payroll Admin - Fantastic Canterbury firm - Great Tr | asks for experience ('experienced professionals') (cached) | https://www.reed.co.uk/jobs/trainee-payroll-admin-fantastic-canterbury-firm-great-training/57617749
 SKIP | Trainee Payroll Admin - Fantastic Canterbury firm - Great Tr | asks for experience ('experienced professionals') (cached) | https://www.reed.co.uk/jobs/trainee-payroll-admin-fantastic-canterbury-firm-great-training/57595580
+SKIP | Trainee Payroll Admin - Fantastic Canterbury firm - Great Tr | asks for experience ('experienced professionals') (cached) | https://www.reed.co.uk/jobs/trainee-payroll-admin-fantastic-canterbury-firm-great-training/57617749
 SKIP | Trainee Payroll Admin - Fantastic Canterbury firm - Great Tr | asks for experience ('experienced professionals') (cached) | https://www.reed.co.uk/jobs/trainee-payroll-admin-fantastic-canterbury-firm-great-training/57546323
 SKIP | Teaching Assistant                                           | asks for experience ('experienced teaching assistant') (cached) | https://teaching-vacancies.service.gov.uk/jobs/wrap-around-care-assistant-charing-church-of-england-primary-school
 SKIP | Children’s Healthcare Assistant                              | asks for experience ('looking for an experienced') (cached) | https://www.reed.co.uk/jobs/childrens-healthcare-assistant/57459382
@@ -336,14 +333,23 @@ SKIP | PMLD Teaching Assistant                                      | asks for e
 SKIP | Temporary Fire Marshall/Waking Watch                         | asks for experience ('previous experience within') (cached) | https://www.reed.co.uk/jobs/temporary-fire-marshall-waking-watch/57566415
 SKIP | Teaching Assistant                                           | asks for experience ('previous experience working') (cached) | https://www.reed.co.uk/jobs/teaching-assistant/57545545
 SKIP | Teaching Assistant                                           | asks for experience ('previous experience working') (cached) | https://www.reed.co.uk/jobs/teaching-assistant/57545474
+SKIP | Operations Assistant                                         | asks for experience ('will have experience') | https://jobs.ekcgroup.ac.uk/vacancies/4968/operations-assistant.html
 SKIP | Academic Note Taker                                          | asks for experience ('will have experience') (cached) | https://www.reed.co.uk/jobs/academic-note-taker/57475887
 SKIP | Recovery Worker                                              | asks for experience ('will have experience') (cached) | https://www.reed.co.uk/jobs/recovery-worker/57520024
-SKIP | Christmas Customer Assistant - Food - Sittingbourne Simply F | expired / closing too soon (2026-11-28) | https://jobs.marksandspencer.com/job-search/in-store/kent-kent/christmas-customer-assistant-food-sittingbourne-simply-food/300008384864101
-SKIP | Bar Team Member                                              | expired / closing too soon (2026-11-28) | https://www.peoplebank.com/pbank/owa/pbk24w12.main?p=cfbinZocgegign3oZ0S60SYOWSaKSnaodfkccgen
+SKIP | Exam Invigilator                                             | expired / closing too soon (2026-11-29) | https://teaching-vacancies.service.gov.uk/jobs/exam-invigilator-goodwin-academy
+SKIP | Facilities Operative                                         | expired / closing too soon (2026-11-29) | https://beta.jobs.nhs.uk/candidate/jobadvert/C9846-26-0712
+SKIP | Consultant Dermatologist                                     | expired / closing too soon (2026-11-29) | https://beta.jobs.nhs.uk/candidate/jobadvert/C9344-26-0639
+SKIP | Enabler                                                      | expired / closing too soon (2026-11-29) | https://beta.jobs.nhs.uk/candidate/jobadvert/E0279-26-3098
+SKIP | Consultant in Obstetrics and Gynaecology                     | expired / closing too soon (2026-11-29) | https://beta.jobs.nhs.uk/candidate/jobadvert/C9344-26-00007
+SKIP | Discharge Practitioner                                       | expired / closing too soon (2026-11-29) | https://beta.jobs.nhs.uk/candidate/jobadvert/C9846-26-0713
+SKIP | Healthcare Assistant - Kestrel Ward                          | expired / closing too soon (2026-11-29) | https://beta.jobs.nhs.uk/candidate/jobadvert/E0279-26-00009
+SKIP | Seasonal Bar Team Member                                     | expired / closing too soon (2026-11-29) | https://www.peoplebank.com/pbank/owa/pbk24w12.main?p=cfdcnZocgegign3oZ0S60SYOWSaKSnaodfkekekn
+SKIP | IT Engineer                                                  | expired / closing too soon (2026-11-29) | https://tsatweb.eploy.net/vacancies/2049/it-engineer.html
+SKIP | Exam Invigilator                                             | expired / closing too soon (2026-11-29) | https://tsatweb.eploy.net/vacancies/2067/exam-invigilator.html
+SKIP | Kitchen staff                                                | expired / closing too soon (2026-11-29) | https://careers.jdwetherspooncareers.com/vacancies/3182/kitchen-staff.html
 SKIP | Audiologist/Hearing Aid Dispenser                            | needs a qualification/licence ('HCPC') (cached) | https://www.reed.co.uk/jobs/audiologist-hearing-aid-dispenser/57509563
-SKIP | Exam Support Worker                                          | needs a qualification/licence ('Must hold a degree') | https://www.reed.co.uk/jobs/exam-support-worker/57621155
-SKIP | ACP Bank Workers                                             | not entry level (title: 'ACP') | https://beta.jobs.nhs.uk/candidate/jobadvert/B0253-26-0008
-SKIP | Personal Tax Accountant                                      | not entry level (title: 'Accountant') | https://www.reed.co.uk/jobs/personal-tax-accountant/57620895
+SKIP | Exam Support Worker                                          | needs a qualification/licence ('Must hold a degree') (cached) | https://www.reed.co.uk/jobs/exam-support-worker/57621155
+SKIP | ACP Bank Workers                                             | not entry level (title: 'ACP') (cached) | https://beta.jobs.nhs.uk/candidate/jobadvert/B0253-26-0008
 SKIP | Management Accountant                                        | not entry level (title: 'Accountant') (cached) | https://www.reed.co.uk/jobs/management-accountant/57602948
 SKIP | Jnr Management Accountant - Canterbury - CIMA Training..     | not entry level (title: 'Accountant') (cached) | https://www.reed.co.uk/jobs/jnr-management-accountant-canterbury-cima-training/57617760
 SKIP | ACA Accountant Training Scheme - Top 50 Accountancy Practice | not entry level (title: 'Accountant') (cached) | https://www.reed.co.uk/jobs/aca-accountant-training-scheme-top-50-accountancy-practice/57617752
@@ -351,7 +357,7 @@ SKIP | ACA / ACCA Accountant - Canterbury Firm - Amazing Growth and | not entry 
 SKIP | Trust Accountant - High Profile Team - Great Progression.... | not entry level (title: 'Accountant') (cached) | https://www.reed.co.uk/jobs/trust-accountant-high-profile-team-great-progression/57595625
 SKIP | Jnr Management Accountant - Canterbury - CIMA Training.      | not entry level (title: 'Accountant') (cached) | https://www.reed.co.uk/jobs/jnr-management-accountant-canterbury-cima-training/57595590
 SKIP | Jnr Management Accountant - Canterbury - CIMA Training       | not entry level (title: 'Accountant') (cached) | https://www.reed.co.uk/jobs/jnr-management-accountant-canterbury-cima-training/57546316
-SKIP | HR Advisor                                                   | not entry level (title: 'Advisor') | https://beta.jobs.nhs.uk/candidate/jobadvert/A0646-26-00001
+SKIP | Personal Tax Accountant                                      | not entry level (title: 'Accountant') (cached) | https://www.reed.co.uk/jobs/personal-tax-accountant/57620895
 SKIP | SHE Advisor - Ramsgate                                       | not entry level (title: 'Advisor') (cached) | https://www.reed.co.uk/jobs/she-advisor-ramsgate/57600688
 SKIP | Payroll Advisor                                              | not entry level (title: 'Advisor') (cached) | https://www.reed.co.uk/jobs/payroll-advisor/57558447
 SKIP | Health And Safety Advisor                                    | not entry level (title: 'Advisor') (cached) | https://www.reed.co.uk/jobs/health-and-safety-advisor/57574709
@@ -359,51 +365,52 @@ SKIP | Service Advisor                                              | not entry 
 SKIP | HR Advisor                                                   | not entry level (title: 'Advisor') (cached) | https://www.reed.co.uk/jobs/hr-advisor/57521625
 SKIP | Service Advisor                                              | not entry level (title: 'Advisor') (cached) | https://www.reed.co.uk/jobs/service-advisor/57513449
 SKIP | Remote Mortgage Advisor                                      | not entry level (title: 'Advisor') (cached) | https://www.reed.co.uk/jobs/remote-mortgage-advisor/57507440
+SKIP | HR Advisor                                                   | not entry level (title: 'Advisor') (cached) | https://beta.jobs.nhs.uk/candidate/jobadvert/A0646-26-00001
 SKIP | No7 Seasonal Advisor                                         | not entry level (title: 'Advisor') (cached) | https://www.boots.jobs/job/75861045
 SKIP | IT Support Analyst                                           | not entry level (title: 'Analyst') (cached) | https://www.reed.co.uk/jobs/it-support-analyst/57471217
 SKIP | Joinery CNC Programmer                                       | not entry level (title: 'CNC') (cached) | https://www.reed.co.uk/jobs/joinery-cnc-programmer/57552147
 SKIP | CNC Programmer                                               | not entry level (title: 'CNC') (cached) | https://www.reed.co.uk/jobs/cnc-programmer/57479415
-SKIP | Chef                                                         | not entry level (title: 'Chef') | https://jobs.smartrecruiters.com/WSHGroup/744000159642741
-SKIP | Chef                                                         | not entry level (title: 'Chef') | https://jobs.smartrecruiters.com/WSHGroup/744000159642634
-SKIP | Relief Chef                                                  | not entry level (title: 'Chef') | https://jobs.smartrecruiters.com/WSHGroup/744000148848279
 SKIP | Pastry Chef                                                  | not entry level (title: 'Chef') (cached) | https://www.reed.co.uk/jobs/pastry-chef/57550050
 SKIP | Chef                                                         | not entry level (title: 'Chef') (cached) | https://www.reed.co.uk/jobs/chef/57527098
 SKIP | Sous Chef                                                    | not entry level (title: 'Chef') (cached) | https://www.reed.co.uk/jobs/sous-chef/57526496
 SKIP | Chef                                                         | not entry level (title: 'Chef') (cached) | https://www.reed.co.uk/jobs/chef/57550041
 SKIP | Chef                                                         | not entry level (title: 'Chef') (cached) | https://www.reed.co.uk/jobs/chef/57550040
+SKIP | Head Chef                                                    | not entry level (title: 'Chef') (cached) | https://www.peoplebank.com/pbank/owa/pbk24w12.main?p=cfgknZocgegign3oZ0S60SYOWSaKSnaodfkccggn
+SKIP | Chef                                                         | not entry level (title: 'Chef') (cached) | https://jobs.smartrecruiters.com/WSHGroup/744000159642741
+SKIP | Chef                                                         | not entry level (title: 'Chef') (cached) | https://jobs.smartrecruiters.com/WSHGroup/744000159642634
+SKIP | Relief Chef                                                  | not entry level (title: 'Chef') (cached) | https://jobs.smartrecruiters.com/WSHGroup/744000148848279
 SKIP | Head Chef - Live in                                          | not entry level (title: 'Chef') (cached) | https://www.mbcareersandjobs.com/job/head-chef-live-in-in-punch-tavern-canterbury-ct3-4nb-jid-1299838
 SKIP | Chef                                                         | not entry level (title: 'Chef') (cached) | https://jobs.compass-group.co.uk/job/75860443
-SKIP | Head Chef                                                    | not entry level (title: 'Chef') (cached) | https://www.peoplebank.com/pbank/owa/pbk24w12.main?p=cfgknZocgegign3oZ0S60SYOWSaKSnaodfkccggn
-SKIP | HGV Class 1 Driver                                           | not entry level (title: 'Class 1 Driver') | https://jobs.smartrecruiters.com/CulinaGroup1/744000163197289
-SKIP | Activities Co-Ordinator                                      | not entry level (title: 'Co-Ordinator') | https://www.careuk.com/careers/vacancies/sys-9253-activities-co-ordinator-mat-cover-whitstable-kent
+SKIP | HGV Class 1 Driver                                           | not entry level (title: 'Class 1 Driver') (cached) | https://jobs.smartrecruiters.com/CulinaGroup1/744000163197289
 SKIP | Clinical Services Care Co-Ordinator                          | not entry level (title: 'Co-Ordinator') (cached) | https://beta.jobs.nhs.uk/candidate/jobadvert/A3620-26-00000
-SKIP | Lifestyle Co-ordinator Bank                                  | not entry level (title: 'Co-ordinator') | https://www.careuk.com/careers/vacancies/sys-8850-lifestyle-co-ordinator-bank-ashford-surrey
+SKIP | Activities Co-Ordinator                                      | not entry level (title: 'Co-Ordinator') (cached) | https://www.careuk.com/careers/vacancies/sys-9253-activities-co-ordinator-mat-cover-whitstable-kent
 SKIP | Safeguarding Co-ordinator                                    | not entry level (title: 'Co-ordinator') (cached) | https://beta.jobs.nhs.uk/candidate/jobadvert/A0700-26-00001
-SKIP | Consultant in Palliative Medicine (QEH)                      | not entry level (title: 'Consultant') | https://beta.jobs.nhs.uk/candidate/jobadvert/C9344-26-00020
+SKIP | Lifestyle Co-ordinator Bank                                  | not entry level (title: 'Co-ordinator') (cached) | https://www.careuk.com/careers/vacancies/sys-8850-lifestyle-co-ordinator-bank-ashford-surrey
+SKIP | Consultant in Diabetes and Endocrinology                     | not entry level (title: 'Consultant') | https://beta.jobs.nhs.uk/candidate/jobadvert/C9344-26-00014
 SKIP | Optical Consultant - Foundation                              | not entry level (title: 'Consultant') (cached) | https://www.reed.co.uk/jobs/optical-consultant-foundation/57547792
 SKIP | Optical Consultant - Foundation                              | not entry level (title: 'Consultant') (cached) | https://www.reed.co.uk/jobs/optical-consultant-foundation/57548069
 SKIP | HR Consultant - Canterbury - Multiple Projects               | not entry level (title: 'Consultant') (cached) | https://www.reed.co.uk/jobs/hr-consultant-canterbury-multiple-projects/57617764
 SKIP | IT Systems & Business Solutions Consultant - Canterbury      | not entry level (title: 'Consultant') (cached) | https://www.reed.co.uk/jobs/it-systems-amp-business-solutions-consultant-canterbury/57587019
 SKIP | IT Systems Consultant - Canterbury                           | not entry level (title: 'Consultant') (cached) | https://www.reed.co.uk/jobs/it-systems-consultant-canterbury/57617754
 SKIP | AI Sales Consultant | Hybrid, £46k OTE, 28 days A/L+BH's     | not entry level (title: 'Consultant') (cached) | https://www.reed.co.uk/jobs/ai-sales-consultant--hybrid-16346k-ote-28-days-a-lbhs/57553126
-SKIP | Consultant Gastroenterologist                                | not entry level (title: 'Consultant') (cached) | https://beta.jobs.nhs.uk/candidate/jobadvert/C9344-26-0620
 SKIP | Consultant Psychiatrist - Thanet Community Older People      | not entry level (title: 'Consultant') (cached) | https://beta.jobs.nhs.uk/candidate/jobadvert/C9380-26-0890
+SKIP | Consultant Gastroenterologist                                | not entry level (title: 'Consultant') (cached) | https://beta.jobs.nhs.uk/candidate/jobadvert/C9344-26-0620
 SKIP | Consultant in Critical Care (QEH)                            | not entry level (title: 'Consultant') (cached) | https://beta.jobs.nhs.uk/candidate/jobadvert/C9344-26-00017
 SKIP | Consultant Psychiatrist - Deal Community                     | not entry level (title: 'Consultant') (cached) | https://beta.jobs.nhs.uk/candidate/jobadvert/C9380-26-0889
+SKIP | Consultant in Palliative Medicine (QEH)                      | not entry level (title: 'Consultant') (cached) | https://beta.jobs.nhs.uk/candidate/jobadvert/C9344-26-00020
+SKIP | Consultant in Intensive Care Medicine and Anaesthetics       | not entry level (title: 'Consultant') (cached) | https://beta.jobs.nhs.uk/candidate/jobadvert/C9344-26-0633
 SKIP | Consultant in Anaesthetics (KCH)                             | not entry level (title: 'Consultant') (cached) | https://beta.jobs.nhs.uk/candidate/jobadvert/C9344-26-00013
+SKIP | Neurophysiology Consultant                                   | not entry level (title: 'Consultant') (cached) | https://beta.jobs.nhs.uk/candidate/jobadvert/C9344-26-00018
 SKIP | Locum Immunology & Allergy Consultant                        | not entry level (title: 'Consultant') (cached) | https://beta.jobs.nhs.uk/candidate/jobadvert/C9344-26-00004
 SKIP | Locum Consultant in Anaesthetics                             | not entry level (title: 'Consultant') (cached) | https://beta.jobs.nhs.uk/candidate/jobadvert/C9344-26-00012
-SKIP | Neurophysiology Consultant                                   | not entry level (title: 'Consultant') (cached) | https://beta.jobs.nhs.uk/candidate/jobadvert/C9344-26-00018
 SKIP | GP Consultant                                                | not entry level (title: 'Consultant') (cached) | https://beta.jobs.nhs.uk/candidate/jobadvert/B0082-26-0089
 SKIP | Locum Consultant in Obstetrics and Gynaecology               | not entry level (title: 'Consultant') (cached) | https://beta.jobs.nhs.uk/candidate/jobadvert/C9344-26-00009
-SKIP | Consultant in Intensive Care Medicine and Anaesthetics       | not entry level (title: 'Consultant') (cached) | https://beta.jobs.nhs.uk/candidate/jobadvert/C9344-26-0633
 SKIP | Consultant Geriatrician                                      | not entry level (title: 'Consultant') (cached) | https://beta.jobs.nhs.uk/candidate/jobadvert/C9846-26-00012
-SKIP | Locum Consultant in Emergency Medicine                       | not entry level (title: 'Consultant') (cached) | https://beta.jobs.nhs.uk/candidate/jobadvert/C9344-26-00005
 SKIP | Consultant Oral & Maxillofacial Surgery (OMFS)               | not entry level (title: 'Consultant') (cached) | https://beta.jobs.nhs.uk/candidate/jobadvert/C9344-26-00019
-SKIP | Credit Controller                                            | not entry level (title: 'Controller') | https://krestonreeves.pinpointhq.com/en/postings/27b51454-aa59-4f36-a941-0aeaf6ec82f0
 SKIP | Credit Controller | Sage line 50/200 | £36k | Dover          | not entry level (title: 'Controller') (cached) | https://www.reed.co.uk/jobs/credit-controller--sage-line-50-200--16336k--dover/57589572
 SKIP | Polish Speaking Credit Controller                            | not entry level (title: 'Controller') (cached) | https://www.reed.co.uk/jobs/polish-speaking-credit-controller/57615252
 SKIP | Credit Controller                                            | not entry level (title: 'Controller') (cached) | https://www.reed.co.uk/jobs/credit-controller/57566535
+SKIP | Credit Controller                                            | not entry level (title: 'Controller') (cached) | https://krestonreeves.pinpointhq.com/en/postings/27b51454-aa59-4f36-a941-0aeaf6ec82f0
 SKIP | Technical Coordinator                                        | not entry level (title: 'Coordinator') (cached) | https://www.reed.co.uk/jobs/technical-coordinator/57475873
 SKIP | Marketing Coordinator - Great B2B Projects - Canterbury      | not entry level (title: 'Coordinator') (cached) | https://www.reed.co.uk/jobs/marketing-coordinator-great-b2b-projects-canterbury/57617765
 SKIP | Complex Care Coordinator                                     | not entry level (title: 'Coordinator') (cached) | https://www.reed.co.uk/jobs/complex-care-coordinator/57410106
@@ -412,16 +419,14 @@ SKIP | Office Coordinator | Marketing company | WFH | £24k          | not entry
 SKIP | H2H Customer Coordinator - Sittingbourne - New               | not entry level (title: 'Coordinator') (cached) | https://www.reed.co.uk/jobs/h2h-customer-coordinator-sittingbourne-new/57521803
 SKIP | Operations – Import Customs Clearance Coordinator            | not entry level (title: 'Coordinator') (cached) | https://www.reed.co.uk/jobs/operations--import-customs-clearance-coordinator/57510679
 SKIP | Activities Coordinator                                       | not entry level (title: 'Coordinator') (cached) | https://beta.jobs.nhs.uk/candidate/jobadvert/L0138-26-0001
-SKIP | Dermatologist                                                | not entry level (title: 'Dermatologist') | https://beta.jobs.nhs.uk/candidate/jobadvert/A1797-26-0359
 SKIP | Dermatologist                                                | not entry level (title: 'Dermatologist') (cached) | https://beta.jobs.nhs.uk/candidate/jobadvert/A1797-26-00010
 SKIP | Dermatologist                                                | not entry level (title: 'Dermatologist') (cached) | https://beta.jobs.nhs.uk/candidate/jobadvert/A1797-26-0387
+SKIP | Dermatologist                                                | not entry level (title: 'Dermatologist') (cached) | https://beta.jobs.nhs.uk/candidate/jobadvert/A1797-26-0359
 SKIP | CAD Designer | Excellent Benefits | Up to £40k               | not entry level (title: 'Designer') (cached) | https://www.reed.co.uk/jobs/cad-designer--excellent-benefits--up-to-16340k/57592787
 SKIP | Fractional IT Director - Canterbury - 75-100k URGENT         | not entry level (title: 'Director') (cached) | https://www.reed.co.uk/jobs/fractional-it-director-canterbury-75-100k-urgent/57617750
 SKIP | IT & Business Technology Consulting Director - Canterbury    | not entry level (title: 'Director') (cached) | https://www.reed.co.uk/jobs/it-amp-business-technology-consulting-director-canterbury/57587036
 SKIP | Accounts & Tax Director                                      | not entry level (title: 'Director') (cached) | https://www.reed.co.uk/jobs/accounts-amp-tax-director/57589620
-SKIP | Business Support PA to the Director of Facilities (Part Time | not entry level (title: 'Director') (cached) | https://vacancies.2gethersupportsolutions.org/jobs/job/Business-Support-PA-to-the-Director-of-Facilities-Part-Time/860
 SKIP | Qualified Electrician                                        | not entry level (title: 'Electrician') (cached) | https://www.reed.co.uk/jobs/qualified-electrician/57473561
-SKIP | Electrician - Hospital Estates                               | not entry level (title: 'Electrician') (cached) | https://vacancies.2gethersupportsolutions.org/jobs/job/Electrician-Hospital-Estates/857
 SKIP | Electrical & Mechanical Maintenance Engineer                 | not entry level (title: 'Engineer') (cached) | https://www.reed.co.uk/jobs/electrical-amp-mechanical-maintenance-engineer/57476520
 SKIP | Manufacturing Engineer                                       | not entry level (title: 'Engineer') (cached) | https://www.reed.co.uk/jobs/manufacturing-engineer/57607001
 SKIP | Industrial Refrigeration Engineer                            | not entry level (title: 'Engineer') (cached) | https://www.reed.co.uk/jobs/industrial-refrigeration-engineer/57598027
@@ -440,11 +445,11 @@ SKIP | Field Sales                                                  | not entry 
 SKIP | Hydraulic Fitter                                             | not entry level (title: 'Fitter') (cached) | https://www.reed.co.uk/jobs/hydraulic-fitter/57557993
 SKIP | Plant Fitter                                                 | not entry level (title: 'Fitter') (cached) | https://www.reed.co.uk/jobs/plant-fitter/57498789
 SKIP | Hire Fitter/Driver                                           | not entry level (title: 'Fitter') (cached) | https://www.tpplccareers.co.uk/job/hire-fitter-driver-in-canterbury-jid-44812
+SKIP | Salaried GP                                                  | not entry level (title: 'GP') | https://beta.jobs.nhs.uk/candidate/jobadvert/A2604-26-0002
 SKIP | Salaried GP - St Peters Surgery                              | not entry level (title: 'GP') (cached) | https://beta.jobs.nhs.uk/candidate/jobadvert/B0082-26-0088
 SKIP | Salaried GP -Birchington Medical Centre                      | not entry level (title: 'GP') (cached) | https://beta.jobs.nhs.uk/candidate/jobadvert/B0082-26-0087
 SKIP | Salaried GP                                                  | not entry level (title: 'GP') (cached) | https://beta.jobs.nhs.uk/candidate/jobadvert/A2757-26-0012
 SKIP | Locum GP                                                     | not entry level (title: 'GP') (cached) | https://beta.jobs.nhs.uk/candidate/jobadvert/A0624-26-0006
-SKIP | Salaried GP, St James Surgery                                | not entry level (title: 'GP') (cached) | https://beta.jobs.nhs.uk/candidate/jobadvert/B0082-26-0091
 SKIP | Bank GP                                                      | not entry level (title: 'GP') (cached) | https://beta.jobs.nhs.uk/candidate/jobadvert/C9846-26-0716
 SKIP | Computer Science Graduate - Systems Support / Consultancy.   | not entry level (title: 'Graduate') (cached) | https://www.reed.co.uk/jobs/computer-science-graduate-systems-support-consultancy/57617757
 SKIP | Computer Science Graduate - Systems Support / Consultancy    | not entry level (title: 'Graduate') (cached) | https://www.reed.co.uk/jobs/computer-science-graduate-systems-support-consultancy/57583239
@@ -459,15 +464,17 @@ SKIP | Head Housekeeper                                             | not entry 
 SKIP | Head Housekeeper                                             | not entry level (title: 'Head') (cached) | https://beta.jobs.nhs.uk/candidate/jobadvert/L0034-26-00139
 SKIP | Bench Joiner                                                 | not entry level (title: 'Joiner') (cached) | https://www.reed.co.uk/jobs/bench-joiner/57593154
 SKIP | Lead Teaching Assistant                                      | not entry level (title: 'Lead') (cached) | https://teaching-vacancies.service.gov.uk/jobs/lead-teaching-assistant-meadhurst-primary-school
+SKIP | Early Years Lecturer                                         | not entry level (title: 'Lecturer') | https://jobs.ekcgroup.ac.uk/vacancies/4954/early-years-lecturer.html
+SKIP | Maths Lecturer                                               | not entry level (title: 'Lecturer') | https://jobs.ekcgroup.ac.uk/vacancies/4966/maths-lecturer.html
 SKIP | Electrical Installations Lecturer                            | not entry level (title: 'Lecturer') (cached) | https://www.reed.co.uk/jobs/electrical-installations-lecturer/57596106
 SKIP | Machinist // Ashford, Kent                                   | not entry level (title: 'Machinist') (cached) | https://www.reed.co.uk/jobs/machinist-ashford-kent/57480091
-SKIP | Assistant Nursery Manager                                    | not entry level (title: 'Manager') | https://www.reed.co.uk/jobs/assistant-nursery-manager/57603467
-SKIP | Assistant Nursery Manager                                    | not entry level (title: 'Manager') | https://www.reed.co.uk/jobs/assistant-nursery-manager/57621260
-SKIP | Nurse Manager Bank                                           | not entry level (title: 'Manager') | https://www.careuk.com/careers/vacancies/sys-9898-nurse-manager-bank-whitstable-kent
-SKIP | Caterlink - Catering Manager                                 | not entry level (title: 'Manager') | https://jobs.smartrecruiters.com/WSHGroup/744000163252536
-SKIP | Caterlink - Catering Manager. Temporary Position             | not entry level (title: 'Manager') | https://jobs.smartrecruiters.com/WSHGroup/744000163253069
-SKIP | Caterlink - Catering Manager                                 | not entry level (title: 'Manager') | https://jobs.smartrecruiters.com/WSHGroup/744000160620889
-SKIP | Caterlink - Catering Manager                                 | not entry level (title: 'Manager') | https://jobs.smartrecruiters.com/WSHGroup/744000160128040
+SKIP | Senior Medical Education Manager KCH                         | not entry level (title: 'Manager') | https://beta.jobs.nhs.uk/candidate/jobadvert/C9344-26-00015
+SKIP | EHC Casework Team Manager                                    | not entry level (title: 'Manager') | https://jobsearch.kent.gov.uk/jobs/job/EHC-Casework-Team-Manager/15635
+SKIP | Multi-Agency Child Protection Team Manager                   | not entry level (title: 'Manager') | https://jobsearch.kent.gov.uk/jobs/job/MultiAgency-Child-Protection-Team-Manager/15602
+SKIP | General Manager                                              | not entry level (title: 'Manager') | https://jobs.smartrecruiters.com/GreeneKing/744000162500429
+SKIP | General Manager                                              | not entry level (title: 'Manager') | https://jobs.smartrecruiters.com/GreeneKing/744000160634865
+SKIP | General Manager                                              | not entry level (title: 'Manager') | https://careers.zizzi.co.uk/job/6hNui3hoH1BZ3vTUrCIdVH
+SKIP | General Manager                                              | not entry level (title: 'Manager') | https://careers.zizzi.co.uk/job/AVyOntDjKczp1d0DR6Jex
 SKIP | Housing Manager (Maternity Cover)                            | not entry level (title: 'Manager') (cached) | https://www.reed.co.uk/jobs/housing-manager-maternity-cover/57597734
 SKIP | General Manager                                              | not entry level (title: 'Manager') (cached) | https://www.reed.co.uk/jobs/general-manager/57594937
 SKIP | Key Account Manager                                          | not entry level (title: 'Manager') (cached) | https://www.reed.co.uk/jobs/key-account-manager/57562716
@@ -493,6 +500,8 @@ SKIP | Service Desk Manager                                         | not entry 
 SKIP | Payroll Manager                                              | not entry level (title: 'Manager') (cached) | https://www.reed.co.uk/jobs/payroll-manager/57582634
 SKIP | Relationship Manager - Complex Care                          | not entry level (title: 'Manager') (cached) | https://www.reed.co.uk/jobs/relationship-manager-complex-care/57410061
 SKIP | General Manager                                              | not entry level (title: 'Manager') (cached) | https://www.reed.co.uk/jobs/general-manager/57578904
+SKIP | Payroll Manager                                              | not entry level (title: 'Manager') (cached) | https://www.reed.co.uk/jobs/payroll-manager/57607263
+SKIP | Payroll Manager                                              | not entry level (title: 'Manager') (cached) | https://www.reed.co.uk/jobs/payroll-manager/57595958
 SKIP | Office Manager                                               | not entry level (title: 'Manager') (cached) | https://www.reed.co.uk/jobs/office-manager/57603688
 SKIP | Store Manager                                                | not entry level (title: 'Manager') (cached) | https://www.reed.co.uk/jobs/store-manager/57600172
 SKIP | Client Manager                                               | not entry level (title: 'Manager') (cached) | https://www.reed.co.uk/jobs/client-manager/57589726
@@ -501,8 +510,6 @@ SKIP | Audit Manager                                                | not entry 
 SKIP | Corporate Tax Manager                                        | not entry level (title: 'Manager') (cached) | https://www.reed.co.uk/jobs/corporate-tax-manager/57615842
 SKIP | Revenue Manager                                              | not entry level (title: 'Manager') (cached) | https://www.reed.co.uk/jobs/revenue-manager/57587066
 SKIP | Finance Manager                                              | not entry level (title: 'Manager') (cached) | https://www.reed.co.uk/jobs/finance-manager/57614427
-SKIP | Payroll Manager                                              | not entry level (title: 'Manager') (cached) | https://www.reed.co.uk/jobs/payroll-manager/57607263
-SKIP | Payroll Manager                                              | not entry level (title: 'Manager') (cached) | https://www.reed.co.uk/jobs/payroll-manager/57595958
 SKIP | Project Manager | Ashford | £40k                             | not entry level (title: 'Manager') (cached) | https://www.reed.co.uk/jobs/project-manager--ashford--16340k/57560161
 SKIP | Client Manager                                               | not entry level (title: 'Manager') (cached) | https://www.reed.co.uk/jobs/client-manager/57557663
 SKIP | New Business Development Manager                             | not entry level (title: 'Manager') (cached) | https://www.reed.co.uk/jobs/new-business-development-manager/57516801
@@ -520,42 +527,47 @@ SKIP | Chef Manager                                                 | not entry 
 SKIP | Estates Site Manager                                         | not entry level (title: 'Manager') (cached) | https://teaching-vacancies.service.gov.uk/jobs/estates-site-manager-1a85bcdf-e84f-4060-8f3f-e4ebd6982f38
 SKIP | Operational Manager                                          | not entry level (title: 'Manager') (cached) | https://beta.jobs.nhs.uk/candidate/jobadvert/C9846-26-00000
 SKIP | Business Manager                                             | not entry level (title: 'Manager') (cached) | https://beta.jobs.nhs.uk/candidate/jobadvert/A3323-26-00000
+SKIP | Safety Manager                                               | not entry level (title: 'Manager') (cached) | https://www.peoplebank.com/pbank/owa/pbk24w12.main?p=cfblnZocgegign3oZ0S60SYOWSaKSnaodfkiegjn
+SKIP | Business Development Manager Tenanted                        | not entry level (title: 'Manager') (cached) | https://www.peoplebank.com/pbank/owa/pbk24w12.main?p=cfcgnZocgegign3oZ0S60SYOWSaKSnaodfkijjcn
+SKIP | Caterlink - Catering Manager                                 | not entry level (title: 'Manager') (cached) | https://jobs.smartrecruiters.com/WSHGroup/744000163252536
+SKIP | Caterlink - Catering Manager. Temporary Position             | not entry level (title: 'Manager') (cached) | https://jobs.smartrecruiters.com/WSHGroup/744000163253069
+SKIP | Caterlink - Catering Manager                                 | not entry level (title: 'Manager') (cached) | https://jobs.smartrecruiters.com/WSHGroup/744000160620889
+SKIP | Caterlink - Catering Manager                                 | not entry level (title: 'Manager') (cached) | https://jobs.smartrecruiters.com/WSHGroup/744000160128040
 SKIP | Market Street Manager                                        | not entry level (title: 'Manager') (cached) | https://www.morrisons.jobs/jobs/market-street-manager-in-sittingbourne.7175
 SKIP | Pharmacy Manager                                             | not entry level (title: 'Manager') (cached) | https://www.morrisons.jobs/jobs/pharmacy-manager-in-canterbury.6882
 SKIP | Store Manager                                                | not entry level (title: 'Manager') (cached) | https://www.asda.jobs/jobs/store-manager-in-dover.40764
 SKIP | Practice Manager                                             | not entry level (title: 'Manager') (cached) | https://www.asda.jobs/jobs/practice-manager-in-ramsgate.40531
-SKIP | Duty Pharmacy Manager - Ashford Crooksfoot P/T               | not entry level (title: 'Manager') (cached) | https://careers.tesco.com/sk_SK/careers/JobDetail/Duty-Pharmacy-Manager-Ashford-Crooksfoot-P-T/198937
-SKIP | Duty Pharmacy Manager - Whitstable Extra                     | not entry level (title: 'Manager') (cached) | https://careers.tesco.com/sk_SK/careers/JobDetail/Duty-Pharmacy-Manager-Whitstable-Extra/200090
-SKIP | Pharmacy Manager - Faversham                                 | not entry level (title: 'Manager') (cached) | https://careers.tesco.com/sk_SK/careers/JobDetail/Pharmacy-Manager-Faversham/220817
 SKIP | Customer and Trading Manager – Online                        | not entry level (title: 'Manager') (cached) | https://www.sainsburys.jobs/jobs/description/400097146/
-SKIP | Shift Manager                                                | not entry level (title: 'Manager') (cached) | https://careerssearch.greggs.co.uk/jobs/job/Shift-Manager/65457
-SKIP | Deputy Manager                                               | not entry level (title: 'Manager') (cached) | https://careers.halfordscareers.com/en/job/569529/deputy-manager
-SKIP | Safety Manager                                               | not entry level (title: 'Manager') (cached) | https://www.peoplebank.com/pbank/owa/pbk24w12.main?p=cfblnZocgegign3oZ0S60SYOWSaKSnaodfkiegjn
-SKIP | Business Development Manager Tenanted                        | not entry level (title: 'Manager') (cached) | https://www.peoplebank.com/pbank/owa/pbk24w12.main?p=cfcgnZocgegign3oZ0S60SYOWSaKSnaodfkijjcn
+SKIP | Nurse Manager Bank                                           | not entry level (title: 'Manager') (cached) | https://www.careuk.com/careers/vacancies/sys-9898-nurse-manager-bank-whitstable-kent
 SKIP | Vehicle Mechanic                                             | not entry level (title: 'Mechanic') (cached) | https://www.reed.co.uk/jobs/vehicle-mechanic/57504500
 SKIP | Machine Minder // Chartham, Kent                             | not entry level (title: 'Minder') (cached) | https://www.reed.co.uk/jobs/machine-minder-chartham-kent/57524017
-SKIP | Operational Navigator                                        | not entry level (title: 'Navigator') | https://beta.jobs.nhs.uk/candidate/jobadvert/B0214-26-00003
-SKIP | Mental Health Together Navigator                             | not entry level (title: 'Navigator') | https://beta.jobs.nhs.uk/candidate/jobadvert/B0347-26-00001
-SKIP | Mental Health Together Navigator                             | not entry level (title: 'Navigator') (cached) | https://beta.jobs.nhs.uk/candidate/jobadvert/B0347-26-00000
+SKIP | Mental Health Together Navigator                             | not entry level (title: 'Navigator') | https://beta.jobs.nhs.uk/candidate/jobadvert/B0347-26-00002
+SKIP | Medical Receptionist (Care Navigator)                        | not entry level (title: 'Navigator') | https://beta.jobs.nhs.uk/candidate/jobadvert/A1340-26-00000
 SKIP | Care Navigator                                               | not entry level (title: 'Navigator') (cached) | https://beta.jobs.nhs.uk/candidate/jobadvert/A2558-03
+SKIP | Mental Health Together Navigator                             | not entry level (title: 'Navigator') (cached) | https://beta.jobs.nhs.uk/candidate/jobadvert/B0347-26-00000
 SKIP | Mental Health Together Navigator                             | not entry level (title: 'Navigator') (cached) | https://beta.jobs.nhs.uk/candidate/jobadvert/B0347-26-00004
-SKIP | Practice Nurse                                               | not entry level (title: 'Nurse') | https://beta.jobs.nhs.uk/candidate/jobadvert/A1686-26-0015
-SKIP | Neighbourhood Nurse                                          | not entry level (title: 'Nurse') | https://beta.jobs.nhs.uk/candidate/jobadvert/C9846-26-00007
-SKIP | Clinical Nurse Specialist - Children's Diabetes              | not entry level (title: 'Nurse') | https://beta.jobs.nhs.uk/candidate/jobadvert/C9344-26-00011
+SKIP | Mental Health Together Navigator                             | not entry level (title: 'Navigator') (cached) | https://beta.jobs.nhs.uk/candidate/jobadvert/B0347-26-00001
+SKIP | Operational Navigator                                        | not entry level (title: 'Navigator') (cached) | https://beta.jobs.nhs.uk/candidate/jobadvert/B0214-26-00003
+SKIP | Staff Nurse Ward Ashford                                     | not entry level (title: 'Nurse') | https://beta.jobs.nhs.uk/candidate/jobadvert/E0005-26-0045
+SKIP | Advanced Nurse Practitioner                                  | not entry level (title: 'Nurse') | https://beta.jobs.nhs.uk/candidate/jobadvert/A3443-26-0006
 SKIP | Rapid Response Nurse                                         | not entry level (title: 'Nurse') (cached) | https://www.reed.co.uk/jobs/rapid-response-nurse/57410086
 SKIP | Registered Nurse                                             | not entry level (title: 'Nurse') (cached) | https://www.reed.co.uk/jobs/registered-nurse/57413746
 SKIP | Band 5 Substance Misuse Nurse                                | not entry level (title: 'Nurse') (cached) | https://www.reed.co.uk/jobs/band-5-substance-misuse-nurse/57616364
 SKIP | Registered General Nurse                                     | not entry level (title: 'Nurse') (cached) | https://beta.jobs.nhs.uk/candidate/jobadvert/B0497-26-00000
 SKIP | Registered Nurse                                             | not entry level (title: 'Nurse') (cached) | https://beta.jobs.nhs.uk/candidate/jobadvert/C9846-26-00015
 SKIP | Registered Nurse                                             | not entry level (title: 'Nurse') (cached) | https://beta.jobs.nhs.uk/candidate/jobadvert/C9846-26-00028
-SKIP | Staff Nurse Ward Canterbury                                  | not entry level (title: 'Nurse') (cached) | https://beta.jobs.nhs.uk/candidate/jobadvert/E0005-26-0046
 SKIP | Practice Nurse with Chronic Disease Management Experience    | not entry level (title: 'Nurse') (cached) | https://beta.jobs.nhs.uk/candidate/jobadvert/A2876-26-00001
-SKIP | Casual Bank Nurse - Medical Devices                          | not entry level (title: 'Nurse') (cached) | https://beta.jobs.nhs.uk/candidate/jobadvert/E0472-26-0116
-SKIP | Practice Nurse                                               | not entry level (title: 'Nurse') (cached) | https://beta.jobs.nhs.uk/candidate/jobadvert/A0646-26-0036
+SKIP | Staff Nurse Ward Canterbury                                  | not entry level (title: 'Nurse') (cached) | https://beta.jobs.nhs.uk/candidate/jobadvert/E0005-26-0046
 SKIP | General Practice Nurse                                       | not entry level (title: 'Nurse') (cached) | https://beta.jobs.nhs.uk/candidate/jobadvert/A5868-26-00000
+SKIP | Practice Nurse                                               | not entry level (title: 'Nurse') (cached) | https://beta.jobs.nhs.uk/candidate/jobadvert/A1686-26-0015
 SKIP | Registered Nurse (RGN) - Care Home                           | not entry level (title: 'Nurse') (cached) | https://beta.jobs.nhs.uk/candidate/jobadvert/E0177-26-00312
+SKIP | Neighbourhood Nurse                                          | not entry level (title: 'Nurse') (cached) | https://beta.jobs.nhs.uk/candidate/jobadvert/C9846-26-00007
 SKIP | Registered Nurse                                             | not entry level (title: 'Nurse') (cached) | https://beta.jobs.nhs.uk/candidate/jobadvert/C9846-26-00027
-SKIP | Loss Prevention Officer                                      | not entry level (title: 'Officer') | https://jobs.tjx.com/global/en/job/REQ176097
+SKIP | Clinical Nurse Specialist - Children's Diabetes              | not entry level (title: 'Nurse') (cached) | https://beta.jobs.nhs.uk/candidate/jobadvert/C9344-26-00011
+SKIP | Practice Nurse                                               | not entry level (title: 'Nurse') (cached) | https://beta.jobs.nhs.uk/candidate/jobadvert/A0646-26-0036
+SKIP | Trading Standards Officer                                    | not entry level (title: 'Officer') | https://jobsearch.kent.gov.uk/jobs/job/Trading-Standards-Officer/15618
+SKIP | Turnaround Education, Training & Employment (ETE) Officer    | not entry level (title: 'Officer') | https://jobsearch.kent.gov.uk/jobs/job/Turnaround-Education-Training-Employment-ETE-Officer/15617
+SKIP | Business and Stakeholder Liaison Officer                     | not entry level (title: 'Officer') | https://jobsearch.kent.gov.uk/jobs/job/Business-and-Stakeholder-Liaison-Officer/15566
 SKIP | Quality Assurance Officer                                    | not entry level (title: 'Officer') (cached) | https://www.reed.co.uk/jobs/quality-assurance-officer/57470748
 SKIP | Part Time Networker & Community Engagement Officer           | not entry level (title: 'Officer') (cached) | https://www.reed.co.uk/jobs/part-time-networker-amp-community-engagement-officer/57529243
 SKIP | Full Time Networker & Community Engagement Officer (Medway,  | not entry level (title: 'Officer') (cached) | https://www.reed.co.uk/jobs/full-time-networker-amp-community-engagement-officer-medway-canterbury-amp-sittingbourne-areas/57528701
@@ -568,23 +580,27 @@ SKIP | Trading Standards Officer                                    | not entry 
 SKIP | Student Engagement & Support Officer                         | not entry level (title: 'Officer') (cached) | https://teaching-vacancies.service.gov.uk/jobs/student-engagement-support-officer
 SKIP | Chief Operating Officer                                      | not entry level (title: 'Officer') (cached) | https://beta.jobs.nhs.uk/candidate/jobadvert/C9344-26-00001
 SKIP | Higher Clerical Officer (Breast Screening)                   | not entry level (title: 'Officer') (cached) | https://beta.jobs.nhs.uk/candidate/jobadvert/C9344-26-0630
-SKIP | Security Officer                                             | not entry level (title: 'Officer') (cached) | https://jobs.bmstores.co.uk/vacancies/23259/security-officer.html
-SKIP | PCN - Paramedic/ANP/ACP                                      | not entry level (title: 'Paramedic') | https://beta.jobs.nhs.uk/candidate/jobadvert/A1480-26-0005
-SKIP | Audiology Partner - Dover                                    | not entry level (title: 'Partner') | https://careers.specsavers.com/specsavers/job/Dover-Audiology-Partner-Dover-ENG-CT16-1BD/1177774501/
-SKIP | Employee Relations & Change Partner                          | not entry level (title: 'Partner') | https://demelza.pinpointhq.com/en/postings/e75335e4-b9a7-4042-a158-52551a4b0206
+SKIP | Loss Prevention Officer                                      | not entry level (title: 'Officer') (cached) | https://jobs.tjx.com/global/en/job/REQ176097
+SKIP | PCN - Paramedic/ANP/ACP                                      | not entry level (title: 'Paramedic') (cached) | https://beta.jobs.nhs.uk/candidate/jobadvert/A1480-26-0005
 SKIP | Audit Partner | Equity Potential | Private Equity-Backed Gro | not entry level (title: 'Partner') (cached) | https://www.reed.co.uk/jobs/audit-partner--equity-potential--private-equity-backed-growth/57595606
 SKIP | Audiology Partner                                            | not entry level (title: 'Partner') (cached) | https://www.reed.co.uk/jobs/audiology-partner/56275866
 SKIP | Information Business Partner                                 | not entry level (title: 'Partner') (cached) | https://beta.jobs.nhs.uk/candidate/jobadvert/C9344-26-00016
-SKIP | Pharmacy Support Worker                                      | not entry level (title: 'Pharmac') | https://beta.jobs.nhs.uk/candidate/jobadvert/M0042-92315
+SKIP | Audiology Partner - Dover                                    | not entry level (title: 'Partner') (cached) | https://careers.specsavers.com/specsavers/job/Dover-Audiology-Partner-Dover-ENG-CT16-1BD/1177774501/
+SKIP | Employee Relations & Change Partner                          | not entry level (title: 'Partner') (cached) | https://demelza.pinpointhq.com/en/postings/e75335e4-b9a7-4042-a158-52551a4b0206
 SKIP | Advanced Pharmacy (Sexual health and HIV services)           | not entry level (title: 'Pharmac') (cached) | https://beta.jobs.nhs.uk/candidate/jobadvert/C9846-26-0714
 SKIP | Pharmacy Colleague                                           | not entry level (title: 'Pharmac') (cached) | https://www.asda.jobs/jobs/pharmacy-colleague-in-sittingbourne.40584
 SKIP | Relief Pharmacist                                            | not entry level (title: 'Pharmacist') (cached) | https://www.reed.co.uk/jobs/relief-pharmacist/57547938
-SKIP | Clinical Pharmacist                                          | not entry level (title: 'Pharmacist') (cached) | https://beta.jobs.nhs.uk/candidate/jobadvert/C9380-26-00004
-SKIP | Onsite Clinical Pharmacist IP - Dover                        | not entry level (title: 'Pharmacist') (cached) | https://beta.jobs.nhs.uk/candidate/jobadvert/E0145-26-0156
 SKIP | PCN Clinical Pharmacist                                      | not entry level (title: 'Pharmacist') (cached) | https://beta.jobs.nhs.uk/candidate/jobadvert/A1480-26-00001
+SKIP | Onsite Clinical Pharmacist IP - Dover                        | not entry level (title: 'Pharmacist') (cached) | https://beta.jobs.nhs.uk/candidate/jobadvert/E0145-26-0156
+SKIP | Clinical Pharmacist                                          | not entry level (title: 'Pharmacist') (cached) | https://beta.jobs.nhs.uk/candidate/jobadvert/C9380-26-00004
 SKIP | Relief Pharmacist                                            | not entry level (title: 'Pharmacist') (cached) | https://www.boots.jobs/job/75827914
 SKIP | Echocardiographer (Cardiac Physiologist)                     | not entry level (title: 'Physiologist') (cached) | https://beta.jobs.nhs.uk/candidate/jobadvert/A2876-26-0027
 SKIP | European Transport Planner                                   | not entry level (title: 'Planner') (cached) | https://www.reed.co.uk/jobs/european-transport-planner/57382792
+SKIP | Mind and Body Practitioner Ref: 0202ZS                       | not entry level (title: 'Practitioner') | https://beta.jobs.nhs.uk/candidate/jobadvert/B0236-26-00014
+SKIP | Liaison Psychiatry Practitioner                              | not entry level (title: 'Practitioner') | https://beta.jobs.nhs.uk/candidate/jobadvert/C9380-26-00005
+SKIP | Community Registered Practitioner / Social Worker            | not entry level (title: 'Practitioner') | https://jobsearch.kent.gov.uk/jobs/job/Community-Registered-Practitioner-Social-Worker/15644
+SKIP | Positive Behaviour Support Practitioner                      | not entry level (title: 'Practitioner') | https://jobsearch.kent.gov.uk/jobs/job/Positive-Behaviour-Support-Practitioner/15556
+SKIP | Learning Support Practitioner                                | not entry level (title: 'Practitioner') | https://jobs.ekcgroup.ac.uk/vacancies/4953/learning-support-practitioner.html
 SKIP | Nursery Practitioner                                         | not entry level (title: 'Practitioner') (cached) | https://www.reed.co.uk/jobs/nursery-practitioner/57563358
 SKIP | Nursery Practitioner                                         | not entry level (title: 'Practitioner') (cached) | https://www.reed.co.uk/jobs/nursery-practitioner/57563331
 SKIP | Bank Practitioner, Urgent Treatment Centre                   | not entry level (title: 'Practitioner') (cached) | https://beta.jobs.nhs.uk/candidate/jobadvert/A5994-26-0006
@@ -598,46 +614,48 @@ SKIP | P/T Client Sales Executive *Dog friendly office*             | not entry 
 SKIP | P/T Client Sales Executive *Dog friendly office*             | not entry level (title: 'Sales Executive') (cached) | https://www.reed.co.uk/jobs/p-t-client-sales-executive-dog-friendly-office/57553131
 SKIP | P/T Client Sales Executive *Dog friendly office*             | not entry level (title: 'Sales Executive') (cached) | https://www.reed.co.uk/jobs/p-t-client-sales-executive-dog-friendly-office/57553099
 SKIP | Car Sales Executive                                          | not entry level (title: 'Sales Executive') (cached) | https://www.reed.co.uk/jobs/car-sales-executive/57073232
-SKIP | Company Secretary - Qualified or PQ - Canterbury - Financial | not entry level (title: 'Secretary') (cached) | https://www.reed.co.uk/jobs/company-secretary-qualified-or-pq-canterbury-financial-services-urgent/57617748
 SKIP | Company Secretary - Qualified or PQ - Canterbury - Financial | not entry level (title: 'Secretary') (cached) | https://www.reed.co.uk/jobs/company-secretary-qualified-or-pq-canterbury-financial-services/57595583
+SKIP | Company Secretary - Qualified or PQ - Canterbury - Financial | not entry level (title: 'Secretary') (cached) | https://www.reed.co.uk/jobs/company-secretary-qualified-or-pq-canterbury-financial-services-urgent/57617748
 SKIP | Company Secretary - Qualified or PQ - Canterbury - Financial | not entry level (title: 'Secretary') (cached) | https://www.reed.co.uk/jobs/company-secretary-qualified-or-pq-canterbury-financial-services/57546319
 SKIP | Company Secretary - Qualified or PQ - Canterbury - Financial | not entry level (title: 'Secretary') (cached) | https://www.reed.co.uk/jobs/company-secretary-qualified-or-pq-canterbury-financial-servicesn/57518727
 SKIP | Family & Childcare Legal Secretary - Canterbury              | not entry level (title: 'Secretary') (cached) | https://www.reed.co.uk/jobs/family-amp-childcare-legal-secretary-canterbury/57544006
 SKIP | Temporary PA/Secretary | Immediate start!                    | not entry level (title: 'Secretary') (cached) | https://www.reed.co.uk/jobs/temporary-pa-secretary--immediate-start/57611884
+SKIP | Senior Transport & Development Planner - Tunbridge Wells & M | not entry level (title: 'Senior') | https://jobsearch.kent.gov.uk/jobs/job/Senior-Transport-Development-Planner-Tunbridge-Wells-Maidstone/15605
+SKIP | Senior Nursery Practitioner                                  | not entry level (title: 'Senior') | https://jobs.ekcgroup.ac.uk/vacancies/4967/senior-nursery-practitioner.html
 SKIP | Senior Software Developer                                    | not entry level (title: 'Senior') (cached) | https://www.reed.co.uk/jobs/senior-software-developer/57581325
 SKIP | Senior Software Developer                                    | not entry level (title: 'Senior') (cached) | https://www.reed.co.uk/jobs/senior-software-developer/57492425
 SKIP | PT Senior Payroll Officer                                    | not entry level (title: 'Senior') (cached) | https://www.reed.co.uk/jobs/pt-senior-payroll-officer/57558881
 SKIP | Senior Finance Assistant                                     | not entry level (title: 'Senior') (cached) | https://www.reed.co.uk/jobs/senior-finance-assistant/57524659
-SKIP | Audit Senior                                                 | not entry level (title: 'Senior') (cached) | https://www.reed.co.uk/jobs/audit-senior/57469169
-SKIP | Mixed Tax Senior                                             | not entry level (title: 'Senior') (cached) | https://www.reed.co.uk/jobs/mixed-tax-senior/57589651
 SKIP | Interim Senior Accountant                                    | not entry level (title: 'Senior') (cached) | https://www.reed.co.uk/jobs/interim-senior-accountant/57576103
+SKIP | Mixed Tax Senior                                             | not entry level (title: 'Senior') (cached) | https://www.reed.co.uk/jobs/mixed-tax-senior/57589651
+SKIP | Senior Finance Business Partner                              | not entry level (title: 'Senior') (cached) | https://www.reed.co.uk/jobs/senior-finance-business-partner/57595964
 SKIP | Corporate Tax Senior                                         | not entry level (title: 'Senior') (cached) | https://www.reed.co.uk/jobs/corporate-tax-senior/57589678
 SKIP | Accounts and Audit Senior                                    | not entry level (title: 'Senior') (cached) | https://www.reed.co.uk/jobs/accounts-and-audit-senior/57615845
 SKIP | Senior Quantity Surveyor                                     | not entry level (title: 'Senior') (cached) | https://www.reed.co.uk/jobs/senior-quantity-surveyor/57581913
-SKIP | Senior Finance Business Partner                              | not entry level (title: 'Senior') (cached) | https://www.reed.co.uk/jobs/senior-finance-business-partner/57595964
 SKIP | Accounts Semi-Senior                                         | not entry level (title: 'Senior') (cached) | https://www.reed.co.uk/jobs/accounts-semi-senior/57533619
 SKIP | Senior Paraplanner                                           | not entry level (title: 'Senior') (cached) | https://www.reed.co.uk/jobs/senior-paraplanner/57514080
+SKIP | Senior Occupational Therapist                                | not entry level (title: 'Senior') (cached) | https://beta.jobs.nhs.uk/candidate/jobadvert/C9846-26-00023
 SKIP | Senior Care Assistant - Nights                               | not entry level (title: 'Senior') (cached) | https://beta.jobs.nhs.uk/candidate/jobadvert/L0034-26-00117
 SKIP | Senior Health Care Assistant                                 | not entry level (title: 'Senior') (cached) | https://beta.jobs.nhs.uk/candidate/jobadvert/L0138-26-0000
-SKIP | Senior Occupational Therapist                                | not entry level (title: 'Senior') (cached) | https://beta.jobs.nhs.uk/candidate/jobadvert/C9846-26-00023
-SKIP | INT Senior General Practitioner (GP)                         | not entry level (title: 'Senior') (cached) | https://beta.jobs.nhs.uk/candidate/jobadvert/B0253-26-0010
 SKIP | Senior Medicines Optimisation Pharmacist                     | not entry level (title: 'Senior') (cached) | https://beta.jobs.nhs.uk/candidate/jobadvert/C9846-26-00011
 SKIP | Senior Store Assistant - Keyholder                           | not entry level (title: 'Senior') (cached) | https://www.tpplccareers.co.uk/job/senior-store-assistant-keyholder-in-canterbury-jid-5849
 SKIP | CNC Setter // Whistable, Kent                                | not entry level (title: 'Setter') (cached) | https://www.reed.co.uk/jobs/cnc-setter-whistable-kent/57488950
 SKIP | CNC Setter                                                   | not entry level (title: 'Setter') (cached) | https://www.reed.co.uk/jobs/cnc-setter/57483501
+SKIP | Social Worker                                                | not entry level (title: 'Social Worker') | https://jobsearch.kent.gov.uk/jobs/job/Social-Worker/15633
+SKIP | Social Worker - Disabled Children’s Team South               | not entry level (title: 'Social Worker') | https://jobsearch.kent.gov.uk/jobs/job/Social-Worker-Disabled-Childrens-Team-South/15608
 SKIP | Aspiring Social Worker                                       | not entry level (title: 'Social Worker') (cached) | https://www.reed.co.uk/jobs/aspiring-social-worker/57565138
 SKIP | Social Worker - UASC / Kent Intake Unit (KIU) - Late Shift   | not entry level (title: 'Social Worker') (cached) | https://www.reed.co.uk/jobs/social-worker-uasc-kent-intake-unit-kiu-late-shift/57516872
 SKIP | Commercial Property Solicitor                                | not entry level (title: 'Solicitor') (cached) | https://www.reed.co.uk/jobs/commercial-property-solicitor/57591296
-SKIP | SRP Inclusion Specialist                                     | not entry level (title: 'Specialist') | https://teaching-vacancies.service.gov.uk/jobs/srp-inclusion-specialist
-SKIP | Clinical Supply Operations Support Specialist                | not entry level (title: 'Specialist') | https://jobs.smartrecruiters.com/Eurofins/744000158252754
 SKIP | IPS Employment Specialist                                    | not entry level (title: 'Specialist') (cached) | https://www.reed.co.uk/jobs/ips-employment-specialist/57619102
 SKIP | SEMH Behaviour Support Specialist                            | not entry level (title: 'Specialist') (cached) | https://www.reed.co.uk/jobs/semh-behaviour-support-specialist/57537277
 SKIP | SEN Intervention Specialist                                  | not entry level (title: 'Specialist') (cached) | https://www.reed.co.uk/jobs/sen-intervention-specialist/57537272
 SKIP | Behaviour Specialist                                         | not entry level (title: 'Specialist') (cached) | https://www.reed.co.uk/jobs/behaviour-specialist/57512924
 SKIP | IPS Employment Specialist                                    | not entry level (title: 'Specialist') (cached) | https://www.reed.co.uk/jobs/ips-employment-specialist/57580312
 SKIP | Compliance & Quality Specialist                              | not entry level (title: 'Specialist') (cached) | https://www.reed.co.uk/jobs/compliance-amp-quality-specialist/57540460
+SKIP | SRP Inclusion Specialist                                     | not entry level (title: 'Specialist') (cached) | https://teaching-vacancies.service.gov.uk/jobs/srp-inclusion-specialist
+SKIP | Clinical Supply Operations Support Specialist                | not entry level (title: 'Specialist') (cached) | https://jobs.smartrecruiters.com/Eurofins/744000158252754
 SKIP | Utilities Technical Sales Specialist - South                 | not entry level (title: 'Specialist') (cached) | https://www.tpplccareers.co.uk/job/utilities-technical-sales-specialist-south-in-ashford-basingstoke-braintree-canning-town-jid-44055
-SKIP | Catering Supervisor                                          | not entry level (title: 'Supervisor') | https://jobs.compass-group.co.uk/job/75858814
+SKIP | Technology Service Desk Supervisor                           | not entry level (title: 'Supervisor') | https://jobs.ekcgroup.ac.uk/vacancies/4964/technology-service-desk-supervisor.html
 SKIP | Cover Supervisor                                             | not entry level (title: 'Supervisor') (cached) | https://www.reed.co.uk/jobs/cover-supervisor/57484384
 SKIP | Cover Supervisor                                             | not entry level (title: 'Supervisor') (cached) | https://www.reed.co.uk/jobs/cover-supervisor/57489397
 SKIP | Payroll Bureau Supervisor                                    | not entry level (title: 'Supervisor') (cached) | https://www.reed.co.uk/jobs/payroll-bureau-supervisor/57487999
@@ -645,14 +663,13 @@ SKIP | Cover Supervisor                                             | not entry 
 SKIP | Part Time Shift Supervisor                                   | not entry level (title: 'Supervisor') (cached) | https://www.reed.co.uk/jobs/part-time-shift-supervisor/57599218
 SKIP | Midday Meal Supervisor                                       | not entry level (title: 'Supervisor') (cached) | https://teaching-vacancies.service.gov.uk/jobs/midday-meal-supervisor-minterne-junior-school
 SKIP | Midday Supervisor                                            | not entry level (title: 'Supervisor') (cached) | https://teaching-vacancies.service.gov.uk/jobs/midday-supervisor-grove-park-primary-school-sittingbourne-kent
-SKIP | Bowel Cancer Screening Administrative Supervisor             | not entry level (title: 'Supervisor') (cached) | https://beta.jobs.nhs.uk/candidate/jobadvert/C9344-26-00002
 SKIP | Enabler Supervisor                                           | not entry level (title: 'Supervisor') (cached) | https://beta.jobs.nhs.uk/candidate/jobadvert/E0279-26-3099
+SKIP | Bowel Cancer Screening Administrative Supervisor             | not entry level (title: 'Supervisor') (cached) | https://beta.jobs.nhs.uk/candidate/jobadvert/C9344-26-00002
 SKIP | Shift Supervisor                                             | not entry level (title: 'Supervisor') (cached) | https://www.mbcareersandjobs.com/job/shift-supervisor-in-miller-and-carter-herne-bay-herne-bay-ct6-6lb-jid-1302567
 SKIP | Catering Supervisor                                          | not entry level (title: 'Supervisor') (cached) | https://jobs.compass-group.co.uk/job/75860415
 SKIP | Catering Supervisor                                          | not entry level (title: 'Supervisor') (cached) | https://jobs.compass-group.co.uk/job/75859736
+SKIP | Catering Supervisor                                          | not entry level (title: 'Supervisor') (cached) | https://jobs.compass-group.co.uk/job/75858814
 SKIP | Kitchen Surveyor                                             | not entry level (title: 'Surveyor') (cached) | https://www.tpplccareers.co.uk/job/kitchen-surveyor-in-ashford-jid-44756
-SKIP | Teacher (0.6 FTE)                                            | not entry level (title: 'Teacher') | https://teaching-vacancies.service.gov.uk/jobs/teacher-0-6-fte-aspire-school
-SKIP | Teacher of DT and Food Technology                            | not entry level (title: 'Teacher') | https://teaching-vacancies.service.gov.uk/jobs/teacher-of-dt-and-food-technology-the-charles-dickens-school
 SKIP | Teacher                                                      | not entry level (title: 'Teacher') (cached) | https://www.reed.co.uk/jobs/teacher/57524530
 SKIP | SEN Teacher                                                  | not entry level (title: 'Teacher') (cached) | https://www.reed.co.uk/jobs/sen-teacher/57565183
 SKIP | Class Teacher                                                | not entry level (title: 'Teacher') (cached) | https://www.reed.co.uk/jobs/class-teacher/57565735
@@ -675,24 +692,20 @@ SKIP | Cover Teacher                                                | not entry 
 SKIP | Primary school Teacher                                       | not entry level (title: 'Teacher') (cached) | https://www.reed.co.uk/jobs/primary-school-teacher/57470989
 SKIP | Maths Teacher                                                | not entry level (title: 'Teacher') (cached) | https://www.reed.co.uk/jobs/maths-teacher/57554918
 SKIP | SEN Teacher                                                  | not entry level (title: 'Teacher') (cached) | https://www.reed.co.uk/jobs/sen-teacher/57537632
-SKIP | Teacher of Physical Education                                | not entry level (title: 'Teacher') (cached) | https://teaching-vacancies.service.gov.uk/jobs/teacher-of-physical-education-st-anselm-s-catholic-school-canterbury-canterbury-kent
+SKIP | Teacher (0.6 FTE)                                            | not entry level (title: 'Teacher') (cached) | https://teaching-vacancies.service.gov.uk/jobs/teacher-0-6-fte-aspire-school
 SKIP | Specialist Teacher                                           | not entry level (title: 'Teacher') (cached) | https://teaching-vacancies.service.gov.uk/jobs/specialist-teacher-meadhurst-primary-school
+SKIP | Teacher of DT and Food Technology                            | not entry level (title: 'Teacher') (cached) | https://teaching-vacancies.service.gov.uk/jobs/teacher-of-dt-and-food-technology-the-charles-dickens-school
 SKIP | Teacher of Geography (Maternity Cover)                       | not entry level (title: 'Teacher') (cached) | https://teaching-vacancies.service.gov.uk/jobs/teacher-of-geography-maternity-cover-the-abbey-school
-SKIP | Teacher of Food Technology                                   | not entry level (title: 'Teacher') (cached) | https://teaching-vacancies.service.gov.uk/jobs/teacher-of-food-technology-the-abbey-school-faversham-kent
 SKIP | Reception Class Teacher                                      | not entry level (title: 'Teacher') (cached) | https://teaching-vacancies.service.gov.uk/jobs/reception-class-teacher-meadhurst-primary-school
+SKIP | Teacher of Food Technology                                   | not entry level (title: 'Teacher') (cached) | https://teaching-vacancies.service.gov.uk/jobs/teacher-of-food-technology-the-abbey-school-faversham-kent
 SKIP | Teacher of English                                           | not entry level (title: 'Teacher') (cached) | https://teaching-vacancies.service.gov.uk/jobs/teacher-of-english-9a5fdbba-17b9-4156-ae5e-1dc6557c2ad0
 SKIP | Team Leader                                                  | not entry level (title: 'Team Leader') (cached) | https://www.reed.co.uk/jobs/team-leader/57618757
 SKIP | Production Team Leader                                       | not entry level (title: 'Team Leader') (cached) | https://www.reed.co.uk/jobs/production-team-leader/57559614
 SKIP | Team Leader                                                  | not entry level (title: 'Team Leader') (cached) | https://www.reed.co.uk/jobs/team-leader/57579318
 SKIP | Team Leader / Senior Employment Specialist                   | not entry level (title: 'Team Leader') (cached) | https://www.reed.co.uk/jobs/team-leader-senior-employment-specialist/57519734
-SKIP | Team Leader                                                  | not entry level (title: 'Team Leader') (cached) | https://www.asda.jobs/jobs/team-leader-in-sittingbourne.40889
-SKIP | Customer Team Leader                                         | not entry level (title: 'Team Leader') (cached) | https://jobs.coop.co.uk/job/ashford/customer-team-leader/22964/103561256592
-SKIP | Domestic Team Leader (Part-Time Weekends)                    | not entry level (title: 'Team Leader') (cached) | https://vacancies.2gethersupportsolutions.org/jobs/job/Domestic-Team-Leader-PartTime-Weekends/856
-SKIP | Mechanical and Electrical Team Leader (12 Month Fixed Term C | not entry level (title: 'Team Leader') (cached) | https://vacancies.2gethersupportsolutions.org/jobs/job/Mechanical-and-Electrical-Team-Leader-12-Month-Fixed-Term-Contract/854
-SKIP | Mechanical and Electrical Team Leader (12 Month Fixed Term C | not entry level (title: 'Team Leader') (cached) | https://vacancies.2gethersupportsolutions.org/jobs/job/Mechanical-and-Electrical-Team-Leader-12-Month-Fixed-Term-Contract/847
-SKIP | Team Leader                                                  | not entry level (title: 'Team Leader') (cached) | https://careers.kfc.co.uk/jobs/team-leader-in-whitstable.4924
 SKIP | Bar Team Leader                                              | not entry level (title: 'Team Leader') (cached) | https://www.peoplebank.com/pbank/owa/pbk24w12.main?p=cfcinZocgegign3oZ0S60SYOWSaKSnaodfkfgjkn
-SKIP | Decontamination Technician                                   | not entry level (title: 'Technician') | https://beta.jobs.nhs.uk/candidate/jobadvert/C9344-26-00010
+SKIP | Team Leader                                                  | not entry level (title: 'Team Leader') (cached) | https://www.asda.jobs/jobs/team-leader-in-sittingbourne.40889
+SKIP | Team Leader                                                  | not entry level (title: 'Team Leader') (cached) | https://careers.kfc.co.uk/jobs/team-leader-in-whitstable.4924
 SKIP | QC Quality Technician                                        | not entry level (title: 'Technician') (cached) | https://www.reed.co.uk/jobs/qc-quality-technician/57537569
 SKIP | Vehicle Technician                                           | not entry level (title: 'Technician') (cached) | https://www.reed.co.uk/jobs/vehicle-technician/57505130
 SKIP | Master Technician                                            | not entry level (title: 'Technician') (cached) | https://www.reed.co.uk/jobs/master-technician/57518331
@@ -700,7 +713,8 @@ SKIP | Diagnostic Vehicle Technician                                | not entry 
 SKIP | Pharmacy Technician                                          | not entry level (title: 'Technician') (cached) | https://beta.jobs.nhs.uk/candidate/jobadvert/M0042-89398
 SKIP | Anatomical Pathology Technician                              | not entry level (title: 'Technician') (cached) | https://beta.jobs.nhs.uk/candidate/jobadvert/M0042-90722
 SKIP | Pharmacy Technician                                          | not entry level (title: 'Technician') (cached) | https://beta.jobs.nhs.uk/candidate/jobadvert/M0042-92314
-SKIP | Mechanical and Electrical Technician (Mechanical Bias)       | not entry level (title: 'Technician') (cached) | https://vacancies.2gethersupportsolutions.org/jobs/job/Mechanical-and-Electrical-Technician-Mechanical-Bias/832
+SKIP | Decontamination Technician                                   | not entry level (title: 'Technician') (cached) | https://beta.jobs.nhs.uk/candidate/jobadvert/C9344-26-00010
+SKIP | Future Pathways Tutor                                        | not entry level (title: 'Tutor') | https://jobsearch.kent.gov.uk/jobs/job/Future-Pathways-Tutor/15591
 SKIP | SEN Tutor                                                    | not entry level (title: 'Tutor') (cached) | https://www.reed.co.uk/jobs/sen-tutor/57560876
 SKIP | SEN Tutor                                                    | not entry level (title: 'Tutor') (cached) | https://www.reed.co.uk/jobs/sen-tutor/57570972
 SKIP | SEN Tutor                                                    | not entry level (title: 'Tutor') (cached) | https://www.reed.co.uk/jobs/sen-tutor/57599079
@@ -708,23 +722,23 @@ SKIP | Year 5 Tutor                                                 | not entry 
 SKIP | Outreach Tutor                                               | not entry level (title: 'Tutor') (cached) | https://www.reed.co.uk/jobs/outreach-tutor/57602734
 SKIP | Welder                                                       | not entry level (title: 'Welder') (cached) | https://www.reed.co.uk/jobs/welder/57606994
 SKIP | MIG Welder                                                   | not entry level (title: 'Welder') (cached) | https://www.reed.co.uk/jobs/mig-welder/57493584
-SKIP | Partner Level Tax accountant - Grow and develop your own tea | not entry level (title: 'accountant') (cached) | https://www.reed.co.uk/jobs/partner-level-tax-accountant-grow-and-develop-your-own-team-pe-backed-300-person-firm-x/57619720
 SKIP | Partner Level Tax accountant - Grow and develop your own tea | not entry level (title: 'accountant') (cached) | https://www.reed.co.uk/jobs/partner-level-tax-accountant-grow-and-develop-your-own-team-pe-backed-300-person-firm/57595619
+SKIP | Partner Level Tax accountant - Grow and develop your own tea | not entry level (title: 'accountant') (cached) | https://www.reed.co.uk/jobs/partner-level-tax-accountant-grow-and-develop-your-own-team-pe-backed-300-person-firm-x/57619720
 SKIP | Partner Level Tax accountant - Grow and develop your own tea | not entry level (title: 'accountant') (cached) | https://www.reed.co.uk/jobs/partner-level-tax-accountant-grow-and-develop-your-own-team-pe-backed-300-person-firmd/57546311
 SKIP | Partner Level Tax accountant - Grow and develop your own tea | not entry level (title: 'accountant') (cached) | https://www.reed.co.uk/jobs/partner-level-tax-accountant-grow-and-develop-your-own-team-pe-backed-300-person-firm/57595600
-SKIP | salaried general practitioner                                | not entry level (title: 'practitioner') (cached) | https://beta.jobs.nhs.uk/candidate/jobadvert/A3443-26-0005
 SKIP | Future Pathways tutor                                        | not entry level (title: 'tutor') (cached) | https://www.reed.co.uk/jobs/future-pathways-tutor/57585608
-SKIP | Team Leader Care Nights                                      | outside the commute area (Willesborough, Kent ?? '') | https://www.careuk.com/careers/vacancies/sys-10571-team-leader-care-nights-kennington-road-willesborough-ashford-kent
-SKIP | Activities Co-ordinator                                      | outside the commute area (Willesborough, Kent ?? '') | https://www.careuk.com/careers/vacancies/sys-10090-activities-co-ordinator-kennington-road-ashford-kent
-SKIP | Care Assistant Nights                                        | outside the commute area (Willesborough, Kent ?? '') | https://www.careuk.com/careers/vacancies/sys-10569-care-assistant-nights-kennington-road-willesborough-ashford-kent
-SKIP | Care Assistant                                               | outside the commute area (Willesborough, Kent ?? '') | https://www.careuk.com/careers/vacancies/sys-10089-care-assistant-kennington-road-willesborough-ashford-kent
-SKIP | Team Leader Care                                             | outside the commute area (Willesborough, Kent ?? '') | https://www.careuk.com/careers/vacancies/sys-10087-team-leader-care-kennington-road-willesborough-ashford-kent
+SKIP | Team Leader Care Nights                                      | outside the commute area (Willesborough, Kent ?? '') (cached) | https://www.careuk.com/careers/vacancies/sys-10571-team-leader-care-nights-kennington-road-willesborough-ashford-kent
+SKIP | Activities Co-ordinator                                      | outside the commute area (Willesborough, Kent ?? '') (cached) | https://www.careuk.com/careers/vacancies/sys-10090-activities-co-ordinator-kennington-road-ashford-kent
+SKIP | Care Assistant Nights                                        | outside the commute area (Willesborough, Kent ?? '') (cached) | https://www.careuk.com/careers/vacancies/sys-10569-care-assistant-nights-kennington-road-willesborough-ashford-kent
+SKIP | Care Assistant                                               | outside the commute area (Willesborough, Kent ?? '') (cached) | https://www.careuk.com/careers/vacancies/sys-10089-care-assistant-kennington-road-willesborough-ashford-kent
+SKIP | Team Leader Care                                             | outside the commute area (Willesborough, Kent ?? '') (cached) | https://www.careuk.com/careers/vacancies/sys-10087-team-leader-care-kennington-road-willesborough-ashford-kent
 SKIP | Customer Team Member                                         | outside the commute area (Wimborne, BH21 3LA) (cached) | https://jobs.coop.co.uk/job/wimborne-minster/customer-team-member/22964/103732726448
 SKIP | Midwifery Practice Education Facilitator                     | pay range suggests commission/senior role (£49387.00 to £56515.00) (cached) | https://beta.jobs.nhs.uk/candidate/jobadvert/C9344-26-0642
-SKIP | Systematic Family Psychotherapist                            | pay range suggests commission/senior role (£57528.00 to £64750.00) (cached) | https://beta.jobs.nhs.uk/candidate/jobadvert/C9294-26-0507
 SKIP | Community Matron                                             | pay range suggests commission/senior role (£57528.00 to £64750.00) (cached) | https://beta.jobs.nhs.uk/candidate/jobadvert/C9380-26-00000
+SKIP | Systematic Family Psychotherapist                            | pay range suggests commission/senior role (£57528.00 to £64750.00) (cached) | https://beta.jobs.nhs.uk/candidate/jobadvert/C9294-26-0507
 SKIP | Optometrist                                                  | pay range suggests commission/senior role (£65000.0 to £65000.0 a year) (cached) | https://www.reed.co.uk/jobs/optometrist/56957895
 SKIP | Merchandiser                                                 | salary too high for entry level (£34000.0 to £34000.0 a year) (cached) | https://www.reed.co.uk/jobs/merchandiser/57519115
+SKIP | Apprenticeship Trainer                                       | salary too high for entry level (£37,374 up to £39,754 (FTE) per annum) | https://jobs.ekcgroup.ac.uk/vacancies/4960/apprenticeship-trainer--electrical-installations.html
 SKIP | Roofer Multi-Trader                                          | salary too high for entry level (£40660.0 to £40660.0 a year) (cached) | https://www.reed.co.uk/jobs/roofer-multi-trader/57579992
 SKIP | Groundworks Multi-Trader                                     | salary too high for entry level (£40660.0 to £40660.0 a year) (cached) | https://www.reed.co.uk/jobs/groundworks-multi-trader/57579985
 SKIP | Full Time Care Assistant **Drivers Only**                    | self-employed ('Franchise') (cached) | https://www.reed.co.uk/jobs/full-time-care-assistant-drivers-only/57594770
@@ -744,10 +758,11 @@ SKIP | Full Time Care Assistant **Drivers Only**                    | self-emplo
 SKIP | Full Time Care Assistant **Drivers Only**                    | self-employed ('Franchise') (cached) | https://www.reed.co.uk/jobs/full-time-care-assistant-drivers-only/57529049
 SKIP | Dispensing Optician                                          | self-employed ('Franchise') (cached) | https://www.boots.jobs/job/75849725
 SKIP | Mobile Optometrist                                           | self-employed ('Franchise') (cached) | https://www.boots.jobs/job/75804938
-SKIP | Self Employed Lottery Sales Advisor                          | self-employed ('Self Employ') | https://demelza.pinpointhq.com/en/postings/2c008176-0012-41ef-9e6d-e32f7caf237c
+SKIP | Self Employed Lottery Sales Advisor                          | self-employed ('Self Employ') (cached) | https://demelza.pinpointhq.com/en/postings/2c008176-0012-41ef-9e6d-e32f7caf237c
 SKIP | Self employed IFA's required                                 | self-employed ('Self employ') (cached) | https://www.reed.co.uk/jobs/self-employed-ifas-required/57029213
 SKIP | Self employed IFA's required                                 | self-employed ('Self employ') (cached) | https://www.reed.co.uk/jobs/self-employed-ifas-required/57029211
 SKIP | Senior Site Manager                                          | self-employed ('Subcontractor') (cached) | https://www.reed.co.uk/jobs/senior-site-manager/57506895
+SKIP | Market Research Field Interviewer Car Required Part-time     | self-employed ('be your own boss') | https://www.reed.co.uk/jobs/market-research-field-interviewer-car-required-part-time/57596986
 SKIP | Commercial Finance / Asset Finance Brokers required (self em | self-employed ('self employ') (cached) | https://www.reed.co.uk/jobs/commercial-finance-asset-finance-brokers-required-self-employed/57029092
 SKIP | Commercial Finance / Asset Finance Brokers required (self em | self-employed ('self employ') (cached) | https://www.reed.co.uk/jobs/commercial-finance-asset-finance-brokers-required-self-employed/57028585
 SKIP | Commercial Finance / Asset Finance Brokers required (self em | self-employed ('self employ') (cached) | https://www.reed.co.uk/jobs/commercial-finance-asset-finance-brokers-required-self-employed/57029098

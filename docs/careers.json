@@ -1,151 +1,7 @@
 {
-"updated": "2026-11-28T08:42:48+00:00",
-"count": 425,
+"updated": "2026-11-29T10:14:32+00:00",
+"count": 420,
 "jobs": [
-{
-"id": "nhs:5733995",
-"title": "Consultant Gastroenterologist",
-"employer": "East Kent Hospitals University NHS Foundation Trust",
-"town": "Margate",
-"pay": "£113,565–£150,569/yr",
-"hours": "",
-"closing": "2026-11-29",
-"url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9344-26-0620",
-"level": "Senior / management",
-"source": "NHS Jobs"
-},
-{
-"id": "nhs:5707556",
-"title": "Consultant Psychiatrist",
-"employer": "Kent and Medway Mental Health NHS Trust",
-"town": "Margate",
-"pay": "£113,565–£150,569/yr",
-"hours": "",
-"closing": "2026-11-29",
-"url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9380-26-0890",
-"level": "Senior / management",
-"source": "NHS Jobs"
-},
-{
-"id": "nhs:5707546",
-"title": "Consultant Psychiatrist - Deal Community",
-"employer": "Kent and Medway Mental Health NHS Trust",
-"town": "Deal",
-"pay": "£113,565–£150,569/yr",
-"hours": "",
-"closing": "2026-11-29",
-"url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9380-26-0889",
-"level": "Senior / management",
-"source": "NHS Jobs"
-},
-{
-"id": "nhs:5740344",
-"title": "Consultant in Anaesthetics (KCH)",
-"employer": "East Kent Hospitals University NHS Foundation Trust",
-"town": "Canterbury",
-"pay": "£113,565–£150,569/yr",
-"hours": "",
-"closing": "2026-11-29",
-"url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9344-26-00013",
-"level": "Senior / management",
-"source": "NHS Jobs"
-},
-{
-"id": "nhs:5737333",
-"title": "Locum Immunology & Allergy Consultant",
-"employer": "East Kent Hospitals University NHS Foundation Trust",
-"town": "Canterbury",
-"pay": "£113,565–£150,569/yr",
-"hours": "",
-"closing": "2026-11-29",
-"url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9344-26-00004",
-"level": "Senior / management",
-"source": "NHS Jobs"
-},
-{
-"id": "nhs:5740295",
-"title": "Locum Consultant in Anaesthetics",
-"employer": "East Kent Hospitals University NHS Foundation Trust",
-"town": "Canterbury",
-"pay": "£113,565–£150,569/yr",
-"hours": "",
-"closing": "2026-11-29",
-"url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9344-26-00012",
-"level": "Senior / management",
-"source": "NHS Jobs"
-},
-{
-"id": "nhs:5717357",
-"title": "Salaried GP, St James Surgery",
-"employer": "Invicta Health CIC",
-"town": "Dover",
-"pay": "£108,261–£113,541/yr",
-"hours": "",
-"closing": "2026-11-29",
-"url": "https://beta.jobs.nhs.uk/candidate/jobadvert/B0082-26-0091",
-"level": "Senior / management",
-"source": "NHS Jobs"
-},
-{
-"id": "nhs:5729359",
-"title": "INT Senior General Practitioner (GP)",
-"employer": "Channel Health Alliance",
-"town": "Dover",
-"pay": "£125,000/yr",
-"hours": "",
-"closing": "2026-11-29",
-"url": "https://beta.jobs.nhs.uk/candidate/jobadvert/B0253-26-0010",
-"level": "Senior / management",
-"source": "NHS Jobs"
-},
-{
-"id": "nhs:5730071",
-"title": "Advanced Pharmacy (Sexual health and HIV services)",
-"employer": "Kent Community Health NHS Foundation Trust",
-"town": "Ashford",
-"pay": "£57,528–£64,750/yr",
-"hours": "",
-"closing": "2026-11-29",
-"url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9846-26-0714",
-"level": "Senior / management",
-"source": "NHS Jobs"
-},
-{
-"id": "nhs:5739001",
-"title": "Locum Consultant in Obstetrics and Gynaecology",
-"employer": "East Kent Hospitals University NHS Foundation Trust",
-"town": "Ashford",
-"pay": "£113,565–£150,569/yr",
-"hours": "",
-"closing": "2026-11-29",
-"url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9344-26-00009",
-"level": "Senior / management",
-"source": "NHS Jobs"
-},
-{
-"id": "nhs:5734002",
-"title": "Consultant in Intensive Care Medicine and Anaesthetics",
-"employer": "East Kent Hospitals University NHS Foundation Trust",
-"town": "Canterbury",
-"pay": "£113,565–£150,569/yr",
-"hours": "",
-"closing": "2026-11-29",
-"url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9344-26-0633",
-"level": "Senior / management",
-"source": "NHS Jobs"
-},
-{
-"id": "nhs:5738051",
-"title": "Locum Consultant in Emergency Medicine",
-"employer": "East Kent Hospitals University NHS Foundation Trust",
-"town": "Ashford",
-"pay": "£113,565–£150,569/yr",
-"hours": "",
-"closing": "2026-11-29",
-"url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9344-26-00005",
-"level": "Senior / management",
-"source": "NHS Jobs"
-},
 {
 "id": "reed:57470748",
 "title": "Quality Assurance Officer",
@@ -267,18 +123,6 @@
 "source": "Teaching Vacancies"
 },
 {
-"id": "tv:ic-school-canterbury-canterbury-kent",
-"title": "Teacher of Physical Education",
-"employer": "St Anselm's Catholic School, Canterbury",
-"town": "Canterbury",
-"pay": "See advert",
-"hours": "Full or part-time",
-"closing": "2026-11-30",
-"url": "https://teaching-vacancies.service.gov.uk/jobs/teacher-of-physical-education-st-anselm-s-catholic-school-canterbury-canterbury-kent",
-"level": "Senior / management",
-"source": "Teaching Vacancies"
-},
-{
 "id": "tv:rk-primary-school-sittingbourne-kent",
 "title": "Midday Supervisor",
 "employer": "Grove Park Primary School",
@@ -339,18 +183,6 @@
 "source": "Teaching Vacancies"
 },
 {
-"id": "nhs:5699663",
-"title": "Salaried GP - St Peters Surgery",
-"employer": "Invicta Health CIC",
-"town": "Broadstairs",
-"pay": "£108,261–£113,541/yr",
-"hours": "",
-"closing": "2026-11-30",
-"url": "https://beta.jobs.nhs.uk/candidate/jobadvert/B0082-26-0088",
-"level": "Senior / management",
-"source": "NHS Jobs"
-},
-{
 "id": "nhs:5634184",
 "title": "ACP Bank Workers",
 "employer": "Channel Health Alliance",
@@ -363,15 +195,27 @@
 "source": "NHS Jobs"
 },
 {
-"id": "nhs:5701956",
-"title": "Finance Administrator (Accounts Assistant)",
-"employer": "DoctorPA Secure",
-"town": "Ramsgate",
-"pay": "£27,550–£29,000/yr",
+"id": "nhs:5741892",
+"title": "Care Navigator",
+"employer": "Sandwich Medical Practice",
+"town": "Sandwich",
+"pay": "£12.71/hr",
 "hours": "",
 "closing": "2026-11-30",
-"url": "https://beta.jobs.nhs.uk/candidate/jobadvert/E0454-26-0420",
-"level": "Needs experience",
+"url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A2558-03",
+"level": "Senior / management",
+"source": "NHS Jobs"
+},
+{
+"id": "nhs:5699663",
+"title": "Salaried GP - St Peters Surgery",
+"employer": "Invicta Health CIC",
+"town": "Broadstairs",
+"pay": "£108,261–£113,541/yr",
+"hours": "",
+"closing": "2026-11-30",
+"url": "https://beta.jobs.nhs.uk/candidate/jobadvert/B0082-26-0088",
+"level": "Senior / management",
 "source": "NHS Jobs"
 },
 {
@@ -395,6 +239,18 @@
 "hours": "",
 "closing": "2026-11-30",
 "url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9846-26-0707",
+"level": "Needs experience",
+"source": "NHS Jobs"
+},
+{
+"id": "nhs:5701956",
+"title": "Finance Administrator (Accounts Assistant)",
+"employer": "DoctorPA Secure",
+"town": "Ramsgate",
+"pay": "£27,550–£29,000/yr",
+"hours": "",
+"closing": "2026-11-30",
+"url": "https://beta.jobs.nhs.uk/candidate/jobadvert/E0454-26-0420",
 "level": "Needs experience",
 "source": "NHS Jobs"
 },
@@ -435,18 +291,6 @@
 "source": "NHS Jobs"
 },
 {
-"id": "nhs:5701608",
-"title": "Casual Bank Nurse - Medical Devices",
-"employer": "Inizio Engage",
-"town": "Canterbury",
-"pay": "See advert",
-"hours": "",
-"closing": "2026-11-30",
-"url": "https://beta.jobs.nhs.uk/candidate/jobadvert/E0472-26-0116",
-"level": "Senior / management",
-"source": "NHS Jobs"
-},
-{
 "id": "nhs:5721257",
 "title": "Higher Clerical Officer (Breast Screening)",
 "employer": "East Kent Hospitals University NHS Foundation Trust",
@@ -459,14 +303,14 @@
 "source": "NHS Jobs"
 },
 {
-"id": "nhs:5741892",
-"title": "Care Navigator",
-"employer": "Sandwich Medical Practice",
-"town": "Sandwich",
-"pay": "£12.71/hr",
+"id": "nhs:5731470",
+"title": "Staff Nurse Ward Ashford",
+"employer": "Spencer Private Hospitals",
+"town": "Ashford",
+"pay": "£33,044–£40,219/yr",
 "hours": "",
 "closing": "2026-11-30",
-"url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A2558-03",
+"url": "https://beta.jobs.nhs.uk/candidate/jobadvert/E0005-26-0045",
 "level": "Senior / management",
 "source": "NHS Jobs"
 },
@@ -519,16 +363,16 @@
 "source": "NHS Jobs"
 },
 {
-"id": "emp:2gether support solutions (east kent hospitals):856",
-"title": "Domestic Team Leader (Part-Time Weekends)",
-"employer": "2gether Support Solutions",
-"town": "Canterbury",
-"pay": "£29,721/yr",
-"hours": "Part-time",
+"id": "emp:kent county council:15566",
+"title": "Business and Stakeholder Liaison Officer",
+"employer": "Kent County Council",
+"town": "Ashford",
+"pay": "£32,140–£35,035/yr",
+"hours": "Full-time",
 "closing": "2026-11-30",
-"url": "https://vacancies.2gethersupportsolutions.org/jobs/job/Domestic-Team-Leader-PartTime-Weekends/856",
+"url": "https://jobsearch.kent.gov.uk/jobs/job/Business-and-Stakeholder-Liaison-Officer/15566",
 "level": "Senior / management",
-"source": "2gether Support Solutions (East Kent hospitals)"
+"source": "Kent County Council"
 },
 {
 "id": "emp:shepherd neame (pubs & hotels):cfcinZocgegign3oZ0S60SYO",
@@ -687,18 +531,6 @@
 "source": "Teaching Vacancies"
 },
 {
-"id": "nhs:5733521",
-"title": "Administrator",
-"employer": "Kent and Medway Mental Health NHS Trust",
-"town": "Ashford",
-"pay": "£25,760–£27,476/yr",
-"hours": "",
-"closing": "2026-12-01",
-"url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9380-26-0921",
-"level": "Needs experience",
-"source": "NHS Jobs"
-},
-{
 "id": "nhs:5735694",
 "title": "Operational Manager",
 "employer": "Kent Community Health NHS Foundation Trust",
@@ -723,16 +555,28 @@
 "source": "NHS Jobs"
 },
 {
-"id": "emp:harvester / toby carvery / miller & carter (m&b):2866711",
-"title": "Shift Supervisor",
-"employer": "Harvester / Toby Carvery / Miller & Carter (M&B)",
-"town": "Herne Bay",
-"pay": "See advert",
-"hours": "",
+"id": "emp:kent county council:15608",
+"title": "Social Worker - Disabled Children’s Team South",
+"employer": "Kent County Council",
+"town": "Ashford",
+"pay": "£36,264–£46,606/yr",
+"hours": "Full-time",
 "closing": "2026-12-01",
-"url": "https://www.mbcareersandjobs.com/job/shift-supervisor-in-miller-and-carter-herne-bay-herne-bay-ct6-6lb-jid-1302567",
+"url": "https://jobsearch.kent.gov.uk/jobs/job/Social-Worker-Disabled-Childrens-Team-South/15608",
 "level": "Senior / management",
-"source": "Harvester / Toby Carvery / Miller & Carter (M&B)"
+"source": "Kent County Council"
+},
+{
+"id": "emp:kent county council:15602",
+"title": "Multi-Agency Child Protection Team Manager",
+"employer": "Kent County Council",
+"town": "Whitstable",
+"pay": "£63,376–£70,007/yr",
+"hours": "Full-time",
+"closing": "2026-12-01",
+"url": "https://jobsearch.kent.gov.uk/jobs/job/MultiAgency-Child-Protection-Team-Manager/15602",
+"level": "Senior / management",
+"source": "Kent County Council"
 },
 {
 "id": "emp:shepherd neame (pubs & hotels):cfgknZocgegign3oZ0S60SYO",
@@ -745,6 +589,30 @@
 "url": "https://www.peoplebank.com/pbank/owa/pbk24w12.main?p=cfgknZocgegign3oZ0S60SYOWSaKSnaodfkccggn",
 "level": "Senior / management",
 "source": "Shepherd Neame (pubs & hotels)"
+},
+{
+"id": "emp:east kent college group:4953learningsupportpractitionerhtml",
+"title": "Learning Support Practitioner",
+"employer": "East Kent College Group",
+"town": "Broadstairs",
+"pay": "£26,626/yr",
+"hours": "",
+"closing": "2026-12-01",
+"url": "https://jobs.ekcgroup.ac.uk/vacancies/4953/learning-support-practitioner.html",
+"level": "Senior / management",
+"source": "East Kent College Group"
+},
+{
+"id": "emp:harvester / toby carvery / miller & carter (m&b):2866711",
+"title": "Shift Supervisor",
+"employer": "Harvester / Toby Carvery / Miller & Carter (M&B)",
+"town": "Herne Bay",
+"pay": "See advert",
+"hours": "",
+"closing": "2026-12-01",
+"url": "https://www.mbcareersandjobs.com/job/shift-supervisor-in-miller-and-carter-herne-bay-herne-bay-ct6-6lb-jid-1302567",
+"level": "Senior / management",
+"source": "Harvester / Toby Carvery / Miller & Carter (M&B)"
 },
 {
 "id": "reed:57585608",
@@ -939,18 +807,6 @@
 "source": "NHS Jobs"
 },
 {
-"id": "nhs:5737054",
-"title": "Bowel Cancer Screening Administrative Supervisor",
-"employer": "East Kent Hospitals University NHS Foundation Trust",
-"town": "Canterbury",
-"pay": "£28,392–£31,157/yr",
-"hours": "",
-"closing": "2026-12-02",
-"url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9344-26-00002",
-"level": "Senior / management",
-"source": "NHS Jobs"
-},
-{
 "id": "nhs:5721303",
 "title": "Onsite Clinical Pharmacist IP - Dover",
 "employer": "The Pharmacist Network",
@@ -959,6 +815,18 @@
 "hours": "",
 "closing": "2026-12-02",
 "url": "https://beta.jobs.nhs.uk/candidate/jobadvert/E0145-26-0156",
+"level": "Senior / management",
+"source": "NHS Jobs"
+},
+{
+"id": "nhs:5737054",
+"title": "Bowel Cancer Screening Administrative Supervisor",
+"employer": "East Kent Hospitals University NHS Foundation Trust",
+"town": "Canterbury",
+"pay": "£28,392–£31,157/yr",
+"hours": "",
+"closing": "2026-12-02",
+"url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9344-26-00002",
 "level": "Senior / management",
 "source": "NHS Jobs"
 },
@@ -1071,14 +939,14 @@
 "source": "NHS Jobs"
 },
 {
-"id": "nhs:5737903",
-"title": "Clinical Pharmacist",
-"employer": "Kent and Medway Mental Health NHS Trust",
-"town": "Canterbury",
-"pay": "£49,387–£56,515/yr",
+"id": "nhs:5743167",
+"title": "Mental Health Together Navigator",
+"employer": "Porchlight",
+"town": "Ramsgate",
+"pay": "£28,675/yr",
 "hours": "",
 "closing": "2026-12-03",
-"url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9380-26-00004",
+"url": "https://beta.jobs.nhs.uk/candidate/jobadvert/B0347-26-00002",
 "level": "Senior / management",
 "source": "NHS Jobs"
 },
@@ -1107,6 +975,30 @@
 "source": "NHS Jobs"
 },
 {
+"id": "nhs:5737903",
+"title": "Clinical Pharmacist",
+"employer": "Kent and Medway Mental Health NHS Trust",
+"town": "Canterbury",
+"pay": "£49,387–£56,515/yr",
+"hours": "",
+"closing": "2026-12-03",
+"url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9380-26-00004",
+"level": "Senior / management",
+"source": "NHS Jobs"
+},
+{
+"id": "nhs:5743166",
+"title": "Mental Health Together Navigator",
+"employer": "Porchlight",
+"town": "Ashford",
+"pay": "£28,675/yr",
+"hours": "",
+"closing": "2026-12-03",
+"url": "https://beta.jobs.nhs.uk/candidate/jobadvert/B0347-26-00001",
+"level": "Senior / management",
+"source": "NHS Jobs"
+},
+{
 "id": "nhs:5739372",
 "title": "Clinical Nurse Specialist - Children's Diabetes",
 "employer": "East Kent Hospitals University NHS Foundation Trust",
@@ -1131,28 +1023,16 @@
 "source": "NHS Jobs"
 },
 {
-"id": "nhs:5743166",
-"title": "Mental Health Together Navigator",
-"employer": "Porchlight",
-"town": "Ashford",
-"pay": "£28,675/yr",
+"id": "emp:east kent college group:vacancies4954earlyyearslecturerhtml",
+"title": "Early Years Lecturer",
+"employer": "East Kent College Group",
+"town": "Broadstairs",
+"pay": "£37,374–£40,945/yr",
 "hours": "",
 "closing": "2026-12-03",
-"url": "https://beta.jobs.nhs.uk/candidate/jobadvert/B0347-26-00001",
+"url": "https://jobs.ekcgroup.ac.uk/vacancies/4954/early-years-lecturer.html",
 "level": "Senior / management",
-"source": "NHS Jobs"
-},
-{
-"id": "emp:2gether support solutions (east kent hospitals):860",
-"title": "Business Support PA to the Director of Facilities (Part Time)",
-"employer": "2gether Support Solutions",
-"town": "Canterbury",
-"pay": "£28,000–£32,000/yr",
-"hours": "Part-time",
-"closing": "2026-12-03",
-"url": "https://vacancies.2gethersupportsolutions.org/jobs/job/Business-Support-PA-to-the-Director-of-Facilities-Part-Time/860",
-"level": "Senior / management",
-"source": "2gether Support Solutions (East Kent hospitals)"
+"source": "East Kent College Group"
 },
 {
 "id": "reed:57595005",
@@ -1311,6 +1191,30 @@
 "source": "NHS Jobs"
 },
 {
+"id": "nhs:5743485",
+"title": "Senior Medical Education Manager KCH",
+"employer": "East Kent Hospitals University NHS Foundation Trust",
+"town": "Canterbury",
+"pay": "£57,528–£64,750/yr",
+"hours": "",
+"closing": "2026-12-04",
+"url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9344-26-00015",
+"level": "Senior / management",
+"source": "NHS Jobs"
+},
+{
+"id": "nhs:5741109",
+"title": "Liaison Psychiatry Practitioner",
+"employer": "Kent and Medway Mental Health NHS Trust",
+"town": "Ashford",
+"pay": "£39,959–£48,117/yr",
+"hours": "",
+"closing": "2026-12-04",
+"url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9380-26-00005",
+"level": "Senior / management",
+"source": "NHS Jobs"
+},
+{
 "id": "reed:57598821",
 "title": "Trading Standards Officer",
 "employer": "Kent County Council",
@@ -1383,18 +1287,6 @@
 "source": "NHS Jobs"
 },
 {
-"id": "nhs:5745682",
-"title": "Clinical Services Care Co-Ordinator",
-"employer": "University Medical Centre",
-"town": "Canterbury",
-"pay": "£12.82/hr",
-"hours": "",
-"closing": "2026-12-06",
-"url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A3620-26-00000",
-"level": "Senior / management",
-"source": "NHS Jobs"
-},
-{
 "id": "nhs:5745247",
 "title": "Neurophysiology Consultant",
 "employer": "East Kent Hospitals University NHS Foundation Trust",
@@ -1407,316 +1299,52 @@
 "source": "NHS Jobs"
 },
 {
-"id": "emp:morrisons:4568",
-"title": "Market Street Manager",
-"employer": "Morrisons",
-"town": "Sittingbourne",
-"pay": "See advert",
-"hours": "Full-time",
-"closing": "2026-12-06",
-"url": "https://www.morrisons.jobs/jobs/market-street-manager-in-sittingbourne.7175",
-"level": "Senior / management",
-"source": "Morrisons"
-},
-{
-"id": "emp:morrisons:3322",
-"title": "Pharmacy Manager",
-"employer": "Morrisons",
+"id": "nhs:5745682",
+"title": "Clinical Services Care Co-Ordinator",
+"employer": "University Medical Centre",
 "town": "Canterbury",
-"pay": "See advert",
-"hours": "Full-time",
+"pay": "£12.82/hr",
+"hours": "",
 "closing": "2026-12-06",
-"url": "https://www.morrisons.jobs/jobs/pharmacy-manager-in-canterbury.6882",
+"url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A3620-26-00000",
 "level": "Senior / management",
-"source": "Morrisons"
+"source": "NHS Jobs"
 },
 {
-"id": "emp:asda:R-112600",
-"title": "Team Leader",
-"employer": "Asda",
-"town": "Sittingbourne",
-"pay": "See advert",
+"id": "emp:kent county council:15617",
+"title": "Turnaround Education, Training & Employment (ETE) Officer",
+"employer": "Kent County Council",
+"town": "Canterbury",
+"pay": "£29,167–£30,934/yr",
 "hours": "Full-time",
 "closing": "2026-12-06",
-"url": "https://www.asda.jobs/jobs/team-leader-in-sittingbourne.40889",
+"url": "https://jobsearch.kent.gov.uk/jobs/job/Turnaround-Education-Training-Employment-ETE-Officer/15617",
 "level": "Senior / management",
-"source": "Asda"
+"source": "Kent County Council"
 },
 {
-"id": "emp:asda:R-112424",
-"title": "Store Manager",
-"employer": "Asda",
+"id": "emp:east kent college group:technologyservicedesksupervisorhtml",
+"title": "Technology Service Desk Supervisor",
+"employer": "East Kent College Group",
+"town": "Broadstairs",
+"pay": "£31,164/yr",
+"hours": "",
+"closing": "2026-12-06",
+"url": "https://jobs.ekcgroup.ac.uk/vacancies/4964/technology-service-desk-supervisor.html",
+"level": "Senior / management",
+"source": "East Kent College Group"
+},
+{
+"id": "emp:east kent college group:acukvacancies4966mathslecturerhtml",
+"title": "Maths Lecturer",
+"employer": "East Kent College Group",
 "town": "Dover",
-"pay": "See advert",
-"hours": "Full-time",
-"closing": "2026-12-06",
-"url": "https://www.asda.jobs/jobs/store-manager-in-dover.40764",
-"level": "Senior / management",
-"source": "Asda"
-},
-{
-"id": "emp:asda:R-111829",
-"title": "Pharmacy Colleague",
-"employer": "Asda",
-"town": "Sittingbourne",
-"pay": "See advert",
-"hours": "Part-time",
-"closing": "2026-12-06",
-"url": "https://www.asda.jobs/jobs/pharmacy-colleague-in-sittingbourne.40584",
-"level": "Senior / management",
-"source": "Asda"
-},
-{
-"id": "emp:asda:R-111793",
-"title": "Practice Manager",
-"employer": "Asda",
-"town": "Ramsgate",
-"pay": "See advert",
-"hours": "Full-time",
-"closing": "2026-12-06",
-"url": "https://www.asda.jobs/jobs/practice-manager-in-ramsgate.40531",
-"level": "Senior / management",
-"source": "Asda"
-},
-{
-"id": "emp:co-op:1074035",
-"title": "Customer Team Leader",
-"employer": "Co-op",
-"town": "Ashford",
-"pay": "£14.48/hr",
+"pay": "£37,374–£40,945/yr",
 "hours": "",
 "closing": "2026-12-06",
-"url": "https://jobs.coop.co.uk/job/ashford/customer-team-leader/22964/103561256592",
+"url": "https://jobs.ekcgroup.ac.uk/vacancies/4966/maths-lecturer.html",
 "level": "Senior / management",
-"source": "Co-op"
-},
-{
-"id": "emp:boots:75861045",
-"title": "No7 Seasonal Advisor",
-"employer": "Boots",
-"town": "Canterbury",
-"pay": "See advert",
-"hours": "Full-time",
-"closing": "2026-12-06",
-"url": "https://www.boots.jobs/job/75861045",
-"level": "Senior / management",
-"source": "Boots"
-},
-{
-"id": "emp:boots:75827914",
-"title": "Relief Pharmacist",
-"employer": "Boots",
-"town": "Canterbury",
-"pay": "See advert",
-"hours": "Part-time",
-"closing": "2026-12-06",
-"url": "https://www.boots.jobs/job/75827914",
-"level": "Senior / management",
-"source": "Boots"
-},
-{
-"id": "emp:sainsbury's:nsburysjobsjobsdescription400097146",
-"title": "Customer and Trading Manager – Online",
-"employer": "Sainsbury's",
-"town": "Hampton",
-"pay": "See advert",
-"hours": "Full-time",
-"closing": "2026-12-06",
-"url": "https://www.sainsburys.jobs/jobs/description/400097146/",
-"level": "Senior / management",
-"source": "Sainsbury's"
-},
-{
-"id": "emp:tk maxx / homesense:REQ176097",
-"title": "Loss Prevention Officer",
-"employer": "TK Maxx",
-"town": "Ashford",
-"pay": "See advert",
-"hours": "Full-time",
-"closing": "2026-12-06",
-"url": "https://jobs.tjx.com/global/en/job/REQ176097",
-"level": "Senior / management",
-"source": "TK Maxx / Homesense"
-},
-{
-"id": "emp:halfords:569529",
-"title": "Deputy Manager",
-"employer": "Halfords",
-"town": "Sittingbourne",
-"pay": "£31,000/yr (part-time)",
-"hours": "",
-"closing": "2026-12-06",
-"url": "https://careers.halfordscareers.com/en/job/569529/deputy-manager",
-"level": "Senior / management",
-"source": "Halfords"
-},
-{
-"id": "emp:2gether support solutions (east kent hospitals):847",
-"title": "Mechanical and Electrical Team Leader (12 Month Fixed Term Contract)",
-"employer": "2gether Support Solutions",
-"town": "Ashford",
-"pay": "£41,000–£45,000/yr",
-"hours": "",
-"closing": "2026-12-06",
-"url": "https://vacancies.2gethersupportsolutions.org/jobs/job/Mechanical-and-Electrical-Team-Leader-12-Month-Fixed-Term-Contract/847",
-"level": "Senior / management",
-"source": "2gether Support Solutions (East Kent hospitals)"
-},
-{
-"id": "emp:kfc:2861474",
-"title": "Team Leader",
-"employer": "KFC",
-"town": "Whitstable",
-"pay": "See advert",
-"hours": "Full-time",
-"closing": "2026-12-06",
-"url": "https://careers.kfc.co.uk/jobs/team-leader-in-whitstable.4924",
-"level": "Senior / management",
-"source": "KFC"
-},
-{
-"id": "emp:compass group (chartwells, eurest, medirest):75860443",
-"title": "Chef",
-"employer": "Compass Group (Chartwells, Eurest, Medirest)",
-"town": "Margate",
-"pay": "£13.90/hr",
-"hours": "Part-time",
-"closing": "2026-12-06",
-"url": "https://jobs.compass-group.co.uk/job/75860443",
-"level": "Senior / management",
-"source": "Compass Group (Chartwells, Eurest, Medirest)"
-},
-{
-"id": "emp:compass group (chartwells, eurest, medirest):75860415",
-"title": "Catering Supervisor",
-"employer": "Compass Group (Chartwells, Eurest, Medirest)",
-"town": "Canterbury",
-"pay": "£13.71/hr",
-"hours": "Full-time",
-"closing": "2026-12-06",
-"url": "https://jobs.compass-group.co.uk/job/75860415",
-"level": "Senior / management",
-"source": "Compass Group (Chartwells, Eurest, Medirest)"
-},
-{
-"id": "emp:specsavers:yPartnerDoverENGCT161BD1177774501",
-"title": "Audiology Partner - Dover",
-"employer": "Specsavers",
-"town": "Dover",
-"pay": "See advert",
-"hours": "",
-"closing": "2026-12-06",
-"url": "https://careers.specsavers.com/specsavers/job/Dover-Audiology-Partner-Dover-ENG-CT16-1BD/1177774501/",
-"level": "Senior / management",
-"source": "Specsavers"
-},
-{
-"id": "emp:fowler welch:744000163197289",
-"title": "HGV Class 1 Driver",
-"employer": "Fowler Welch",
-"town": "Sittingbourne",
-"pay": "See advert",
-"hours": "Full-time",
-"closing": "2026-12-06",
-"url": "https://jobs.smartrecruiters.com/CulinaGroup1/744000163197289",
-"level": "Senior / management",
-"source": "Fowler Welch"
-},
-{
-"id": "emp:caterlink:744000163252536",
-"title": "Caterlink - Catering Manager",
-"employer": "Caterlink",
-"town": "Whitfield",
-"pay": "See advert",
-"hours": "Part-time",
-"closing": "2026-12-06",
-"url": "https://jobs.smartrecruiters.com/WSHGroup/744000163252536",
-"level": "Senior / management",
-"source": "Caterlink"
-},
-{
-"id": "emp:caterlink:744000163253069",
-"title": "Caterlink - Catering Manager. Temporary Position",
-"employer": "Caterlink",
-"town": "Herne Bay",
-"pay": "See advert",
-"hours": "Part-time",
-"closing": "2026-12-06",
-"url": "https://jobs.smartrecruiters.com/WSHGroup/744000163253069",
-"level": "Senior / management",
-"source": "Caterlink"
-},
-{
-"id": "emp:caterlink:744000160620889",
-"title": "Caterlink - Catering Manager",
-"employer": "Caterlink",
-"town": "Monkton",
-"pay": "See advert",
-"hours": "Part-time",
-"closing": "2026-12-06",
-"url": "https://jobs.smartrecruiters.com/WSHGroup/744000160620889",
-"level": "Senior / management",
-"source": "Caterlink"
-},
-{
-"id": "emp:caterlink:744000160128040",
-"title": "Caterlink - Catering Manager",
-"employer": "Caterlink",
-"town": "Ramsgate",
-"pay": "See advert",
-"hours": "Part-time",
-"closing": "2026-12-06",
-"url": "https://jobs.smartrecruiters.com/WSHGroup/744000160128040",
-"level": "Senior / management",
-"source": "Caterlink"
-},
-{
-"id": "emp:caterlink:744000159642741",
-"title": "Chef",
-"employer": "Caterlink",
-"town": "Ashford",
-"pay": "See advert",
-"hours": "Full-time",
-"closing": "2026-12-06",
-"url": "https://jobs.smartrecruiters.com/WSHGroup/744000159642741",
-"level": "Senior / management",
-"source": "Caterlink"
-},
-{
-"id": "emp:caterlink:744000148848279",
-"title": "Relief Chef",
-"employer": "Caterlink",
-"town": "Deal",
-"pay": "See advert",
-"hours": "Full-time",
-"closing": "2026-12-06",
-"url": "https://jobs.smartrecruiters.com/WSHGroup/744000148848279",
-"level": "Senior / management",
-"source": "Caterlink"
-},
-{
-"id": "emp:eurofins uk:744000158252754",
-"title": "Clinical Supply Operations Support Specialist",
-"employer": "Eurofins UK",
-"town": "Sandwich",
-"pay": "See advert",
-"hours": "Full-time",
-"closing": "2026-12-06",
-"url": "https://jobs.smartrecruiters.com/Eurofins/744000158252754",
-"level": "Senior / management",
-"source": "Eurofins UK"
-},
-{
-"id": "emp:kreston reeves:607879",
-"title": "Credit Controller",
-"employer": "Kreston Reeves",
-"town": "Canterbury",
-"pay": "See advert",
-"hours": "Full-time",
-"closing": "2026-12-06",
-"url": "https://krestonreeves.pinpointhq.com/en/postings/27b51454-aa59-4f36-a941-0aeaf6ec82f0",
-"level": "Senior / management",
-"source": "Kreston Reeves"
+"source": "East Kent College Group"
 },
 {
 "id": "reed:57545888",
@@ -1791,18 +1419,6 @@
 "source": "NHS Jobs"
 },
 {
-"id": "nhs:5745293",
-"title": "Consultant Oral & Maxillofacial Surgery (OMFS)",
-"employer": "East Kent Hospitals University NHS Foundation Trust",
-"town": "Ashford",
-"pay": "£113,565–£150,569/yr",
-"hours": "",
-"closing": "2026-12-07",
-"url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9344-26-00019",
-"level": "Senior / management",
-"source": "NHS Jobs"
-},
-{
 "id": "nhs:5744406",
 "title": "Administrator",
 "employer": "Kent and Medway Mental Health NHS Trust",
@@ -1815,28 +1431,340 @@
 "source": "NHS Jobs"
 },
 {
-"id": "emp:greggs:65457",
-"title": "Shift Manager",
-"employer": "Greggs",
-"town": "Westgate",
-"pay": "£13.80/hr",
+"id": "nhs:5745293",
+"title": "Consultant Oral & Maxillofacial Surgery (OMFS)",
+"employer": "East Kent Hospitals University NHS Foundation Trust",
+"town": "Ashford",
+"pay": "£113,565–£150,569/yr",
 "hours": "",
 "closing": "2026-12-07",
-"url": "https://careerssearch.greggs.co.uk/jobs/job/Shift-Manager/65457",
+"url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9344-26-00019",
 "level": "Senior / management",
-"source": "Greggs"
+"source": "NHS Jobs"
 },
 {
-"id": "emp:2gether support solutions (east kent hospitals):854",
-"title": "Mechanical and Electrical Team Leader (12 Month Fixed Term Contract)",
-"employer": "2gether Support Solutions",
-"town": "Canterbury",
-"pay": "£36,000–£39,000/yr",
+"id": "emp:greene king:744000162500429",
+"title": "General Manager",
+"employer": "Greene King",
+"town": "Margate",
+"pay": "See advert",
+"hours": "Full-time",
+"closing": "2026-12-07",
+"url": "https://jobs.smartrecruiters.com/GreeneKing/744000162500429",
+"level": "Senior / management",
+"source": "Greene King"
+},
+{
+"id": "emp:greene king:744000160634865",
+"title": "General Manager",
+"employer": "Greene King",
+"town": "Whitstable",
+"pay": "See advert",
+"hours": "Full-time",
+"closing": "2026-12-07",
+"url": "https://jobs.smartrecruiters.com/GreeneKing/744000160634865",
+"level": "Senior / management",
+"source": "Greene King"
+},
+{
+"id": "emp:specsavers:yPartnerDoverENGCT161BD1177774501",
+"title": "Audiology Partner - Dover",
+"employer": "Specsavers",
+"town": "Dover",
+"pay": "See advert",
 "hours": "",
 "closing": "2026-12-07",
-"url": "https://vacancies.2gethersupportsolutions.org/jobs/job/Mechanical-and-Electrical-Team-Leader-12-Month-Fixed-Term-Contract/854",
+"url": "https://careers.specsavers.com/specsavers/job/Dover-Audiology-Partner-Dover-ENG-CT16-1BD/1177774501/",
 "level": "Senior / management",
-"source": "2gether Support Solutions (East Kent hospitals)"
+"source": "Specsavers"
+},
+{
+"id": "emp:zizzi:6hNui3hoH1BZ3vTUrCIdVH",
+"title": "General Manager",
+"employer": "Zizzi",
+"town": "Whitstable",
+"pay": "£38,110–£45,000/yr",
+"hours": "Full-time",
+"closing": "2026-12-07",
+"url": "https://careers.zizzi.co.uk/job/6hNui3hoH1BZ3vTUrCIdVH",
+"level": "Senior / management",
+"source": "Zizzi"
+},
+{
+"id": "emp:fowler welch:744000163197289",
+"title": "HGV Class 1 Driver",
+"employer": "Fowler Welch",
+"town": "Sittingbourne",
+"pay": "See advert",
+"hours": "Full-time",
+"closing": "2026-12-07",
+"url": "https://jobs.smartrecruiters.com/CulinaGroup1/744000163197289",
+"level": "Senior / management",
+"source": "Fowler Welch"
+},
+{
+"id": "emp:churchill group:https://www.churchillservices.com/job/cleaning-operative-47/",
+"title": "Cleaning Operative",
+"employer": "Churchill Group",
+"town": "Dover",
+"pay": "See advert",
+"hours": "",
+"closing": "2026-12-07",
+"url": "https://www.churchillservices.com/job/cleaning-operative-47/",
+"level": "Needs experience",
+"source": "Churchill Group"
+},
+{
+"id": "emp:caterlink:744000163252536",
+"title": "Caterlink - Catering Manager",
+"employer": "Caterlink",
+"town": "Whitfield",
+"pay": "See advert",
+"hours": "Part-time",
+"closing": "2026-12-07",
+"url": "https://jobs.smartrecruiters.com/WSHGroup/744000163252536",
+"level": "Senior / management",
+"source": "Caterlink"
+},
+{
+"id": "emp:caterlink:744000163253069",
+"title": "Caterlink - Catering Manager. Temporary Position",
+"employer": "Caterlink",
+"town": "Herne Bay",
+"pay": "See advert",
+"hours": "Part-time",
+"closing": "2026-12-07",
+"url": "https://jobs.smartrecruiters.com/WSHGroup/744000163253069",
+"level": "Senior / management",
+"source": "Caterlink"
+},
+{
+"id": "emp:caterlink:744000160620889",
+"title": "Caterlink - Catering Manager",
+"employer": "Caterlink",
+"town": "Monkton",
+"pay": "See advert",
+"hours": "Part-time",
+"closing": "2026-12-07",
+"url": "https://jobs.smartrecruiters.com/WSHGroup/744000160620889",
+"level": "Senior / management",
+"source": "Caterlink"
+},
+{
+"id": "emp:caterlink:744000160128040",
+"title": "Caterlink - Catering Manager",
+"employer": "Caterlink",
+"town": "Ramsgate",
+"pay": "See advert",
+"hours": "Part-time",
+"closing": "2026-12-07",
+"url": "https://jobs.smartrecruiters.com/WSHGroup/744000160128040",
+"level": "Senior / management",
+"source": "Caterlink"
+},
+{
+"id": "emp:caterlink:744000159642741",
+"title": "Chef",
+"employer": "Caterlink",
+"town": "Ashford",
+"pay": "See advert",
+"hours": "Full-time",
+"closing": "2026-12-07",
+"url": "https://jobs.smartrecruiters.com/WSHGroup/744000159642741",
+"level": "Senior / management",
+"source": "Caterlink"
+},
+{
+"id": "emp:caterlink:744000148848279",
+"title": "Relief Chef",
+"employer": "Caterlink",
+"town": "Deal",
+"pay": "See advert",
+"hours": "Full-time",
+"closing": "2026-12-07",
+"url": "https://jobs.smartrecruiters.com/WSHGroup/744000148848279",
+"level": "Senior / management",
+"source": "Caterlink"
+},
+{
+"id": "emp:eurofins uk:744000158252754",
+"title": "Clinical Supply Operations Support Specialist",
+"employer": "Eurofins UK",
+"town": "Sandwich",
+"pay": "See advert",
+"hours": "Full-time",
+"closing": "2026-12-07",
+"url": "https://jobs.smartrecruiters.com/Eurofins/744000158252754",
+"level": "Senior / management",
+"source": "Eurofins UK"
+},
+{
+"id": "emp:kreston reeves:607879",
+"title": "Credit Controller",
+"employer": "Kreston Reeves",
+"town": "Canterbury",
+"pay": "See advert",
+"hours": "Full-time",
+"closing": "2026-12-07",
+"url": "https://krestonreeves.pinpointhq.com/en/postings/27b51454-aa59-4f36-a941-0aeaf6ec82f0",
+"level": "Senior / management",
+"source": "Kreston Reeves"
+},
+{
+"id": "emp:morrisons:4568",
+"title": "Market Street Manager",
+"employer": "Morrisons",
+"town": "Sittingbourne",
+"pay": "See advert",
+"hours": "Full-time",
+"closing": "2026-12-07",
+"url": "https://www.morrisons.jobs/jobs/market-street-manager-in-sittingbourne.7175",
+"level": "Senior / management",
+"source": "Morrisons"
+},
+{
+"id": "emp:morrisons:3322",
+"title": "Pharmacy Manager",
+"employer": "Morrisons",
+"town": "Canterbury",
+"pay": "See advert",
+"hours": "Full-time",
+"closing": "2026-12-07",
+"url": "https://www.morrisons.jobs/jobs/pharmacy-manager-in-canterbury.6882",
+"level": "Senior / management",
+"source": "Morrisons"
+},
+{
+"id": "emp:asda:R-112600",
+"title": "Team Leader",
+"employer": "Asda",
+"town": "Sittingbourne",
+"pay": "See advert",
+"hours": "Full-time",
+"closing": "2026-12-07",
+"url": "https://www.asda.jobs/jobs/team-leader-in-sittingbourne.40889",
+"level": "Senior / management",
+"source": "Asda"
+},
+{
+"id": "emp:asda:R-112424",
+"title": "Store Manager",
+"employer": "Asda",
+"town": "Dover",
+"pay": "See advert",
+"hours": "Full-time",
+"closing": "2026-12-07",
+"url": "https://www.asda.jobs/jobs/store-manager-in-dover.40764",
+"level": "Senior / management",
+"source": "Asda"
+},
+{
+"id": "emp:asda:R-111829",
+"title": "Pharmacy Colleague",
+"employer": "Asda",
+"town": "Sittingbourne",
+"pay": "See advert",
+"hours": "Part-time",
+"closing": "2026-12-07",
+"url": "https://www.asda.jobs/jobs/pharmacy-colleague-in-sittingbourne.40584",
+"level": "Senior / management",
+"source": "Asda"
+},
+{
+"id": "emp:asda:R-111793",
+"title": "Practice Manager",
+"employer": "Asda",
+"town": "Ramsgate",
+"pay": "See advert",
+"hours": "Full-time",
+"closing": "2026-12-07",
+"url": "https://www.asda.jobs/jobs/practice-manager-in-ramsgate.40531",
+"level": "Senior / management",
+"source": "Asda"
+},
+{
+"id": "emp:boots:75861045",
+"title": "No7 Seasonal Advisor",
+"employer": "Boots",
+"town": "Canterbury",
+"pay": "See advert",
+"hours": "Full-time",
+"closing": "2026-12-07",
+"url": "https://www.boots.jobs/job/75861045",
+"level": "Senior / management",
+"source": "Boots"
+},
+{
+"id": "emp:boots:75827914",
+"title": "Relief Pharmacist",
+"employer": "Boots",
+"town": "Canterbury",
+"pay": "See advert",
+"hours": "Part-time",
+"closing": "2026-12-07",
+"url": "https://www.boots.jobs/job/75827914",
+"level": "Senior / management",
+"source": "Boots"
+},
+{
+"id": "emp:sainsbury's:nsburysjobsjobsdescription400097146",
+"title": "Customer and Trading Manager – Online",
+"employer": "Sainsbury's",
+"town": "Hampton",
+"pay": "See advert",
+"hours": "Full-time",
+"closing": "2026-12-07",
+"url": "https://www.sainsburys.jobs/jobs/description/400097146/",
+"level": "Senior / management",
+"source": "Sainsbury's"
+},
+{
+"id": "emp:tk maxx / homesense:REQ176097",
+"title": "Loss Prevention Officer",
+"employer": "TK Maxx",
+"town": "Ashford",
+"pay": "See advert",
+"hours": "Full-time",
+"closing": "2026-12-07",
+"url": "https://jobs.tjx.com/global/en/job/REQ176097",
+"level": "Senior / management",
+"source": "TK Maxx / Homesense"
+},
+{
+"id": "emp:kfc:2861474",
+"title": "Team Leader",
+"employer": "KFC",
+"town": "Whitstable",
+"pay": "See advert",
+"hours": "Full-time",
+"closing": "2026-12-07",
+"url": "https://careers.kfc.co.uk/jobs/team-leader-in-whitstable.4924",
+"level": "Senior / management",
+"source": "KFC"
+},
+{
+"id": "emp:compass group (chartwells, eurest, medirest):75860443",
+"title": "Chef",
+"employer": "Compass Group (Chartwells, Eurest, Medirest)",
+"town": "Margate",
+"pay": "£13.90/hr",
+"hours": "Part-time",
+"closing": "2026-12-07",
+"url": "https://jobs.compass-group.co.uk/job/75860443",
+"level": "Senior / management",
+"source": "Compass Group (Chartwells, Eurest, Medirest)"
+},
+{
+"id": "emp:compass group (chartwells, eurest, medirest):75860415",
+"title": "Catering Supervisor",
+"employer": "Compass Group (Chartwells, Eurest, Medirest)",
+"town": "Canterbury",
+"pay": "£13.71/hr",
+"hours": "Full-time",
+"closing": "2026-12-07",
+"url": "https://jobs.compass-group.co.uk/job/75860415",
+"level": "Senior / management",
+"source": "Compass Group (Chartwells, Eurest, Medirest)"
 },
 {
 "id": "reed:57550050",
@@ -1983,18 +1911,6 @@
 "source": "NHS Jobs"
 },
 {
-"id": "nhs:5747983",
-"title": "Consultant Geriatrician",
-"employer": "Kent Community Health NHS Foundation Trust",
-"town": "Ashford",
-"pay": "£113,565–£150,569/yr",
-"hours": "",
-"closing": "2026-12-08",
-"url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9846-26-00012",
-"level": "Senior / management",
-"source": "NHS Jobs"
-},
-{
 "id": "nhs:5747866",
 "title": "Senior Medicines Optimisation Pharmacist",
 "employer": "Kent Community Health NHS Foundation Trust",
@@ -2003,6 +1919,18 @@
 "hours": "",
 "closing": "2026-12-08",
 "url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9846-26-00011",
+"level": "Senior / management",
+"source": "NHS Jobs"
+},
+{
+"id": "nhs:5747983",
+"title": "Consultant Geriatrician",
+"employer": "Kent Community Health NHS Foundation Trust",
+"town": "Ashford",
+"pay": "£113,565–£150,569/yr",
+"hours": "",
+"closing": "2026-12-08",
+"url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9846-26-00012",
 "level": "Senior / management",
 "source": "NHS Jobs"
 },
@@ -2019,6 +1947,18 @@
 "source": "NHS Jobs"
 },
 {
+"id": "emp:kent county council:15633",
+"title": "Social Worker",
+"employer": "Kent County Council",
+"town": "Whitstable",
+"pay": "£36,264–£46,606/yr",
+"hours": "Full-time",
+"closing": "2026-12-08",
+"url": "https://jobsearch.kent.gov.uk/jobs/job/Social-Worker/15633",
+"level": "Senior / management",
+"source": "Kent County Council"
+},
+{
 "id": "emp:shepherd neame (pubs & hotels):cfcgnZocgegign3oZ0S60SYO",
 "title": "Business Development Manager Tenanted",
 "employer": "Shepherd Neame",
@@ -2029,6 +1969,18 @@
 "url": "https://www.peoplebank.com/pbank/owa/pbk24w12.main?p=cfcgnZocgegign3oZ0S60SYOWSaKSnaodfkijjcn",
 "level": "Senior / management",
 "source": "Shepherd Neame (pubs & hotels)"
+},
+{
+"id": "emp:east kent college group:cukvacancies4962projectmanagerhtml",
+"title": "",
+"employer": "East Kent College Group",
+"town": "Broadstairs",
+"pay": "£41,721/yr",
+"hours": "",
+"closing": "2026-12-08",
+"url": "https://jobs.ekcgroup.ac.uk/vacancies/4962/project-manager.html",
+"level": "Needs experience",
+"source": "East Kent College Group"
 },
 {
 "id": "reed:57500939",
@@ -2151,6 +2103,18 @@
 "source": "NHS Jobs"
 },
 {
+"id": "emp:east kent college group:es4967seniornurserypractitionerhtml",
+"title": "Senior Nursery Practitioner",
+"employer": "East Kent College Group",
+"town": "Canterbury",
+"pay": "£27,414/yr",
+"hours": "",
+"closing": "2026-12-09",
+"url": "https://jobs.ekcgroup.ac.uk/vacancies/4967/senior-nursery-practitioner.html",
+"level": "Senior / management",
+"source": "East Kent College Group"
+},
+{
 "id": "reed:57616669",
 "title": "Corporate Tax Senior Manager",
 "employer": "Michael Page Finance",
@@ -2271,18 +2235,6 @@
 "source": "Reed"
 },
 {
-"id": "nhs:5756614",
-"title": "Registered Nurse",
-"employer": "Kent Community Health NHS Foundation Trust",
-"town": "Canterbury",
-"pay": "£32,073–£39,043/yr",
-"hours": "",
-"closing": "2026-12-10",
-"url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9846-26-00028",
-"level": "Senior / management",
-"source": "NHS Jobs"
-},
-{
 "id": "nhs:5755678",
 "title": "Senior Occupational Therapist",
 "employer": "Kent Community Health NHS Foundation Trust",
@@ -2295,6 +2247,18 @@
 "source": "NHS Jobs"
 },
 {
+"id": "nhs:5756614",
+"title": "Registered Nurse",
+"employer": "Kent Community Health NHS Foundation Trust",
+"town": "Canterbury",
+"pay": "£32,073–£39,043/yr",
+"hours": "",
+"closing": "2026-12-10",
+"url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9846-26-00028",
+"level": "Senior / management",
+"source": "NHS Jobs"
+},
+{
 "id": "nhs:5720377",
 "title": "Enabler Supervisor",
 "employer": "HCRG Care Group",
@@ -2303,6 +2267,18 @@
 "hours": "",
 "closing": "2026-12-10",
 "url": "https://beta.jobs.nhs.uk/candidate/jobadvert/E0279-26-3099",
+"level": "Senior / management",
+"source": "NHS Jobs"
+},
+{
+"id": "nhs:5756680",
+"title": "Medical Receptionist (Care Navigator)",
+"employer": "Kingsnorth Medical Practice",
+"town": "Ashford",
+"pay": "See advert",
+"hours": "",
+"closing": "2026-12-10",
+"url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A1340-26-00000",
 "level": "Senior / management",
 "source": "NHS Jobs"
 },
@@ -2403,6 +2379,18 @@
 "source": "NHS Jobs"
 },
 {
+"id": "nhs:5749231",
+"title": "Mind and Body Practitioner Ref: 0202ZS",
+"employer": "We Are With You",
+"town": "Faversham",
+"pay": "£26,644/yr",
+"hours": "",
+"closing": "2026-12-11",
+"url": "https://beta.jobs.nhs.uk/candidate/jobadvert/B0236-26-00014",
+"level": "Senior / management",
+"source": "NHS Jobs"
+},
+{
 "id": "emp:shepherd neame (pubs & hotels):cfblnZocgegign3oZ0S60SYO",
 "title": "Safety Manager",
 "employer": "Shepherd Neame",
@@ -2413,6 +2401,18 @@
 "url": "https://www.peoplebank.com/pbank/owa/pbk24w12.main?p=cfblnZocgegign3oZ0S60SYOWSaKSnaodfkiegjn",
 "level": "Senior / management",
 "source": "Shepherd Neame (pubs & hotels)"
+},
+{
+"id": "emp:east kent college group:vacancies4968operationsassistanthtml",
+"title": "Operations Assistant",
+"employer": "East Kent College Group",
+"town": "Margate",
+"pay": "£26,398/yr",
+"hours": "",
+"closing": "2026-12-11",
+"url": "https://jobs.ekcgroup.ac.uk/vacancies/4968/operations-assistant.html",
+"level": "Needs experience",
+"source": "East Kent College Group"
 },
 {
 "id": "emp:demelza:592711",
@@ -2427,14 +2427,14 @@
 "source": "Demelza"
 },
 {
-"id": "nhs:5730982",
-"title": "Practice Nurse",
-"employer": "Faversham Medical Practice",
-"town": "Faversham",
-"pay": "£39,959–£48,117/yr",
+"id": "nhs:5757807",
+"title": "Consultant in Diabetes and Endocrinology",
+"employer": "East Kent Hospitals University NHS Foundation Trust",
+"town": "Margate",
+"pay": "£113,565–£150,569/yr",
 "hours": "",
 "closing": "2026-12-13",
-"url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A0646-26-0036",
+"url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9344-26-00014",
 "level": "Senior / management",
 "source": "NHS Jobs"
 },
@@ -2459,6 +2459,18 @@
 "hours": "",
 "closing": "2026-12-13",
 "url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9846-26-00007",
+"level": "Senior / management",
+"source": "NHS Jobs"
+},
+{
+"id": "nhs:5730982",
+"title": "Practice Nurse",
+"employer": "Faversham Medical Practice",
+"town": "Faversham",
+"pay": "£39,959–£48,117/yr",
+"hours": "",
+"closing": "2026-12-13",
+"url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A0646-26-0036",
 "level": "Senior / management",
 "source": "NHS Jobs"
 },
@@ -2653,18 +2665,6 @@
 "url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A2757-26-0012",
 "level": "Senior / management",
 "source": "NHS Jobs"
-},
-{
-"id": "emp:2gether support solutions (east kent hospitals):832",
-"title": "Mechanical and Electrical Technician (Mechanical Bias)",
-"employer": "2gether Support Solutions",
-"town": "Ashford",
-"pay": "£36,000–£39,000/yr",
-"hours": "",
-"closing": "2026-12-14",
-"url": "https://vacancies.2gethersupportsolutions.org/jobs/job/Mechanical-and-Electrical-Technician-Mechanical-Bias/832",
-"level": "Senior / management",
-"source": "2gether Support Solutions (East Kent hospitals)"
 },
 {
 "id": "reed:57518733",
@@ -2943,16 +2943,16 @@
 "source": "NHS Jobs"
 },
 {
-"id": "emp:2gether support solutions (east kent hospitals):857",
-"title": "Electrician - Hospital Estates",
-"employer": "2gether Support Solutions",
-"town": "Margate",
-"pay": "£36,000–£39,000/yr",
-"hours": "",
+"id": "emp:kent county council:15605",
+"title": "Senior Transport & Development Planner - Tunbridge Wells & Maidstone",
+"employer": "Kent County Council",
+"town": "Ashford",
+"pay": "£41,782–£46,606/yr pro rata",
+"hours": "Part-time",
 "closing": "2026-12-16",
-"url": "https://vacancies.2gethersupportsolutions.org/jobs/job/Electrician-Hospital-Estates/857",
+"url": "https://jobsearch.kent.gov.uk/jobs/job/Senior-Transport-Development-Planner-Tunbridge-Wells-Maidstone/15605",
 "level": "Senior / management",
-"source": "2gether Support Solutions (East Kent hospitals)"
+"source": "Kent County Council"
 },
 {
 "id": "reed:57533208",
@@ -3147,6 +3147,18 @@
 "source": "NHS Jobs"
 },
 {
+"id": "emp:kent county council:15556",
+"title": "Positive Behaviour Support Practitioner",
+"employer": "Kent County Council",
+"town": "Herne Bay",
+"pay": "£29,167–£30,934/yr",
+"hours": "Full-time",
+"closing": "2026-12-18",
+"url": "https://jobsearch.kent.gov.uk/jobs/job/Positive-Behaviour-Support-Practitioner/15556",
+"level": "Senior / management",
+"source": "Kent County Council"
+},
+{
 "id": "reed:57591296",
 "title": "Commercial Property Solicitor",
 "employer": "G2 Legal",
@@ -3171,18 +3183,6 @@
 "source": "Reed"
 },
 {
-"id": "nhs:5757435",
-"title": "HR Advisor",
-"employer": "Faversham Medical Practice",
-"town": "Faversham",
-"pay": "£28,392–£31,157/yr",
-"hours": "",
-"closing": "2026-12-20",
-"url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A0646-26-00001",
-"level": "Senior / management",
-"source": "NHS Jobs"
-},
-{
 "id": "nhs:5726222",
 "title": "Echocardiographer (Cardiac Physiologist)",
 "employer": "Whitstable Medical Practice",
@@ -3203,6 +3203,18 @@
 "hours": "",
 "closing": "2026-12-20",
 "url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A2876-26-00001",
+"level": "Senior / management",
+"source": "NHS Jobs"
+},
+{
+"id": "nhs:5757435",
+"title": "HR Advisor",
+"employer": "Faversham Medical Practice",
+"town": "Faversham",
+"pay": "£28,392–£31,157/yr",
+"hours": "",
+"closing": "2026-12-20",
+"url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A0646-26-00001",
 "level": "Senior / management",
 "source": "NHS Jobs"
 },
@@ -3483,18 +3495,6 @@
 "source": "Reed"
 },
 {
-"id": "reed:57594937",
-"title": "General Manager",
-"employer": "Greene King",
-"town": "Margate",
-"pay": "£45,000–£49,000/yr",
-"hours": "Full-time",
-"closing": "2026-12-24",
-"url": "https://www.reed.co.uk/jobs/general-manager/57594937",
-"level": "Senior / management",
-"source": "Reed"
-},
-{
 "id": "reed:57562716",
 "title": "Key Account Manager",
 "employer": "PSM Recruitment",
@@ -3711,18 +3711,6 @@
 "source": "Reed"
 },
 {
-"id": "reed:57578907",
-"title": "General Manager",
-"employer": "Greene King",
-"town": "Whitstable",
-"pay": "£41,000–£45,000/yr",
-"hours": "Full-time",
-"closing": "2026-12-24",
-"url": "https://www.reed.co.uk/jobs/general-manager/57578907",
-"level": "Senior / management",
-"source": "Reed"
-},
-{
 "id": "reed:57550041",
 "title": "Chef",
 "employer": "WSH Group",
@@ -3805,6 +3793,18 @@
 "url": "https://www.reed.co.uk/jobs/operations--import-customs-clearance-coordinator/57510679",
 "level": "Senior / management",
 "source": "Reed"
+},
+{
+"id": "emp:kent county council:15635",
+"title": "EHC Casework Team Manager",
+"employer": "Kent County Council",
+"town": "Whitstable",
+"pay": "£47,990–£53,446/yr",
+"hours": "Full-time",
+"closing": "2026-12-24",
+"url": "https://jobsearch.kent.gov.uk/jobs/job/EHC-Casework-Team-Manager/15635",
+"level": "Senior / management",
+"source": "Kent County Council"
 },
 {
 "id": "reed:57565321",
@@ -3949,6 +3949,18 @@
 "url": "https://www.reed.co.uk/jobs/temporary-fire-marshall-waking-watch/57566415",
 "level": "Needs experience",
 "source": "Reed"
+},
+{
+"id": "emp:kent county council:15644",
+"title": "Community Registered Practitioner/Social Worker",
+"employer": "Kent County Council",
+"town": "Broadstairs",
+"pay": "£36,264–£39,760/yr",
+"hours": "Full-time",
+"closing": "2026-12-25",
+"url": "https://jobsearch.kent.gov.uk/jobs/job/Community-Registered-Practitioner-Social-Worker/15644",
+"level": "Senior / management",
+"source": "Kent County Council"
 },
 {
 "id": "reed:57574709",
@@ -4179,18 +4191,6 @@
 "source": "NHS Jobs"
 },
 {
-"id": "emp:b&m:ukvacancies23259securityofficerhtml",
-"title": "Security Officer",
-"employer": "B&M",
-"town": "Ashford",
-"pay": "See advert",
-"hours": "",
-"closing": "2026-12-30",
-"url": "https://jobs.bmstores.co.uk/vacancies/23259/security-officer.html",
-"level": "Senior / management",
-"source": "B&M"
-},
-{
 "id": "reed:57591148",
 "title": "Car Sales Executive",
 "employer": "Prima Hatfield Associates",
@@ -4263,6 +4263,18 @@
 "source": "Reed"
 },
 {
+"id": "nhs:5579219",
+"title": "Salaried GP",
+"employer": "Westgate Surgery",
+"town": "Westgate",
+"pay": "See advert",
+"hours": "",
+"closing": "2026-12-31",
+"url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A2604-26-0002",
+"level": "Senior / management",
+"source": "NHS Jobs"
+},
+{
 "id": "nhs:5399771",
 "title": "Pharmacy Technician",
 "employer": "NHS Professionals",
@@ -4273,30 +4285,6 @@
 "url": "https://beta.jobs.nhs.uk/candidate/jobadvert/M0042-89398",
 "level": "Senior / management",
 "source": "NHS Jobs"
-},
-{
-"id": "emp:tesco:198937",
-"title": "Duty Pharmacy Manager - Ashford Crooksfoot P/T",
-"employer": "Tesco",
-"town": "Ashford",
-"pay": "See advert",
-"hours": "",
-"closing": "2026-12-31",
-"url": "https://careers.tesco.com/sk_SK/careers/JobDetail/Duty-Pharmacy-Manager-Ashford-Crooksfoot-P-T/198937",
-"level": "Senior / management",
-"source": "Tesco"
-},
-{
-"id": "emp:tesco:200090",
-"title": "Duty Pharmacy Manager - Whitstable Extra",
-"employer": "Tesco",
-"town": "Whitstable",
-"pay": "See advert",
-"hours": "",
-"closing": "2026-12-31",
-"url": "https://careers.tesco.com/sk_SK/careers/JobDetail/Duty-Pharmacy-Manager-Whitstable-Extra/200090",
-"level": "Senior / management",
-"source": "Tesco"
 },
 {
 "id": "reed:57597734",
@@ -4467,14 +4455,14 @@
 "source": "Reed"
 },
 {
-"id": "nhs:5682138",
-"title": "salaried general practitioner",
+"id": "nhs:5682192",
+"title": "Advanced Nurse Practitioner",
 "employer": "High Street Surgery",
 "town": "Dover",
 "pay": "See advert",
 "hours": "",
 "closing": "2027-01-04",
-"url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A3443-26-0005",
+"url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A3443-26-0006",
 "level": "Senior / management",
 "source": "NHS Jobs"
 },
@@ -4827,30 +4815,6 @@
 "source": "Reed"
 },
 {
-"id": "reed:57603467",
-"title": "Assistant Nursery Manager",
-"employer": "Appcastenterprise",
-"town": "Canterbury",
-"pay": "See advert",
-"hours": "Full-time",
-"closing": "2027-01-09",
-"url": "https://www.reed.co.uk/jobs/assistant-nursery-manager/57603467",
-"level": "Senior / management",
-"source": "Reed"
-},
-{
-"id": "reed:57621260",
-"title": "Assistant Nursery Manager",
-"employer": "Appcastenterprise",
-"town": "Sittingbourne",
-"pay": "See advert",
-"hours": "Full-time",
-"closing": "2027-01-09",
-"url": "https://www.reed.co.uk/jobs/assistant-nursery-manager/57621260",
-"level": "Senior / management",
-"source": "Reed"
-},
-{
 "id": "reed:57479160",
 "title": "Service Desk Manager",
 "employer": "MillsHill Recruitment",
@@ -4899,18 +4863,6 @@
 "source": "Teaching Vacancies"
 },
 {
-"id": "emp:tesco:220817",
-"title": "Pharmacy Manager - Faversham",
-"employer": "Tesco",
-"town": "Faversham",
-"pay": "See advert",
-"hours": "",
-"closing": "2027-01-31",
-"url": "https://careers.tesco.com/sk_SK/careers/JobDetail/Pharmacy-Manager-Faversham/220817",
-"level": "Senior / management",
-"source": "Tesco"
-},
-{
 "id": "reed:57614427",
 "title": "Finance Manager",
 "employer": "Elicay Recruitment",
@@ -4955,18 +4907,6 @@
 "hours": "",
 "closing": "2027-06-30",
 "url": "https://beta.jobs.nhs.uk/candidate/jobadvert/M0042-92314",
-"level": "Senior / management",
-"source": "NHS Jobs"
-},
-{
-"id": "nhs:5720651",
-"title": "Pharmacy Support Worker",
-"employer": "NHS Professionals",
-"town": "Ashford",
-"pay": "£14.05/hr",
-"hours": "",
-"closing": "2027-06-30",
-"url": "https://beta.jobs.nhs.uk/candidate/jobadvert/M0042-92315",
 "level": "Senior / management",
 "source": "NHS Jobs"
 },

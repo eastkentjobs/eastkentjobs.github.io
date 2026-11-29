@@ -1,5 +1,5 @@
 {
-"updated": "2026-11-29T00:28:03+00:00",
+"updated": "2026-11-29T10:14:35+00:00",
 "count": 122,
 "jobs": [
 {
@@ -1445,20 +1445,6 @@
 "remote": true
 },
 {
-"id": "reed:57603283",
-"title": "Employment Lawyer (Fully Remote)",
-"employer": "Michael Page Legal",
-"town": "Remote (UK)",
-"pay": "See advert",
-"hours": "",
-"closing": "2027-01-04",
-"url": "https://www.reed.co.uk/jobs/employment-lawyer-fully-remote/57603283",
-"level": "Asks for experience",
-"source": "Reed",
-"entry": false,
-"remote": true
-},
-{
 "id": "reed:57603317",
 "title": "Subsidence Desk Technician (Remote)",
 "employer": "Grace Fredericks Recruitment",
@@ -1468,6 +1454,20 @@
 "closing": "2027-01-04",
 "url": "https://www.reed.co.uk/jobs/subsidence-desk-technician-remote/57603317",
 "level": "Senior / management",
+"source": "Reed",
+"entry": false,
+"remote": true
+},
+{
+"id": "reed:57603283",
+"title": "Employment Lawyer (Fully Remote)",
+"employer": "Michael Page Legal",
+"town": "Remote (UK)",
+"pay": "See advert",
+"hours": "",
+"closing": "2027-01-04",
+"url": "https://www.reed.co.uk/jobs/employment-lawyer-fully-remote/57603283",
+"level": "Asks for experience",
 "source": "Reed",
 "entry": false,
 "remote": true
