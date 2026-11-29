@@ -29,6 +29,7 @@
   .tabs button:focus-visible,.list:focus-visible{outline:3px solid #ffbf47;outline-offset:2px}
   .list{flex:0 0 44px;width:44px;height:44px;padding:0;display:grid;place-items:center;border-radius:10px;border:2px solid rgba(255,255,255,.35);color:#fff;background:transparent;cursor:pointer}
   .list[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#0b0c0c}
+  iframe[hidden]{display:none}
   iframe{position:fixed;left:0;right:0;bottom:0;top:calc(58px + env(safe-area-inset-top));width:100%;height:calc(100% - 58px - env(safe-area-inset-top));border:0;background:#0c2340}
 </style>
 </head>
@@ -42,14 +43,17 @@
   <button class="list" id="bigtxt" type="button" aria-pressed="false" aria-label="Larger text" title="Larger text"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1.5 19l3.5-9 3.5 9M2.8 15.7h4.4"/><path d="M11.5 19l5.25-14L22 19M13.5 14h6.5"/></svg></button>
   <a class="list" href="../pathway/#alljobs?tv=1" aria-label="See these jobs as a list you can search" title="Search these jobs"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg></a>
 </div>
-<iframe id="tv" title="Jobcentre TV job board"></iframe>
+<iframe id="tv-jobs" title="Jobcentre TV: jobs"></iframe>
+<iframe id="tv-apps" title="Jobcentre TV: apprenticeships" hidden></iframe>
 <script>
 (async () => {
   // Shows the same pages as the Jobcentre TV: the phone view of today's TV video (same jobs, same order, same page numbers).
-  // Opens where you left off (same video, same board, same page).
-  const frame = document.getElementById("tv");
+  // Both boards stay loaded once opened, so switching between them is instant. Opens where you left off.
+  const frames = { jobs: document.getElementById("tv-jobs"), apprenticeships: document.getElementById("tv-apps") };
   let info = {};
-  try { info = await (await fetch("../usb/info.json", { cache: "no-store" })).json(); } catch (e) {}
+  for (let i = 0; i < 3 && !info.made; i++) {
+    try { info = await (await fetch("../usb/info.json", { cache: "no-store" })).json(); } catch (e) { await new Promise(ok => setTimeout(ok, 700)); }
+  }
   const v = (info.made || new Date().toISOString()).slice(0, 10);
   let last = {}; try { last = JSON.parse(localStorage.getItem("tvLast") || "{}"); } catch (e) {}
   const pageFor = board => last.v === v ? last[board] || 1 : 1;
@@ -57,16 +61,23 @@
     document.getElementById("t-jobs").setAttribute("aria-selected", board === "jobs");
     document.getElementById("t-apps").setAttribute("aria-selected", board === "apprenticeships");
     document.body.classList.toggle("apps", board === "apprenticeships");
-    try { last = JSON.parse(localStorage.getItem("tvLast") || "{}"); } catch (e) {}
-    frame.src = `../index.html?v=${v}&${board === "apprenticeships" ? "a" : "m"}=${pageFor(board)}`;
+    for (const [b, f] of Object.entries(frames)) {
+      if (b === board && !f.src) f.src = `../index.html?v=${v}&${b === "apprenticeships" ? "a" : "m"}=${pageFor(b)}`;   // first time only
+      f.hidden = b !== board;
+    }
+    try { const t = JSON.parse(localStorage.getItem("tvLast") || "{}"); if (t.v === v) { t.board = board; localStorage.setItem("tvLast", JSON.stringify(t)); } } catch (e) {}
   };
-  // larger text: the same page's jobs as big cards (shared setting with Pathway)
+  // larger text: the same page's jobs as big cards (shared setting with Pathway), switched without reloading
   const bt = document.getElementById("bigtxt");
   const getBig = () => { try { return localStorage.getItem("pwBig") === "1"; } catch (e) { return false; } };
   const paintBig = () => { const on = getBig(); bt.setAttribute("aria-pressed", on); bt.title = on ? "Normal size (as on the TV)" : "Larger text"; };
   paintBig();
-  bt.onclick = () => { try { localStorage.setItem("pwBig", getBig() ? "0" : "1"); } catch (e) {} paintBig();
-    try { frame.contentWindow.location.reload(); } catch (e) { show(document.body.classList.contains("apps") ? "apprenticeships" : "jobs"); } };
+  bt.onclick = () => {
+    const on = !getBig();
+    try { localStorage.setItem("pwBig", on ? "1" : "0"); } catch (e) {}
+    paintBig();
+    for (const f of Object.values(frames)) if (f.src) try { f.contentWindow.postMessage({ type: "big", on }, location.origin); } catch (e) {}
+  };
   document.getElementById("t-jobs").onclick = () => show("jobs");
   document.getElementById("t-apps").onclick = () => show("apprenticeships");
   show(location.hash === "#apps" ? "apprenticeships" : last.v === v && last.board ? last.board : "jobs");
