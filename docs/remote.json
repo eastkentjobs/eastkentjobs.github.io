@@ -14,7 +14,9 @@
 "level": "Entry level",
 "source": "Reed",
 "entry": true,
-"remote": true
+"remote": true,
+"go": "6q46j3ip",
+"place": "Remote (UK)"
 },
 {
 "id": "reed:57564008",
@@ -28,7 +30,9 @@
 "level": "Entry level",
 "source": "Reed",
 "entry": true,
-"remote": true
+"remote": true,
+"go": "bt32l16w",
+"place": "Remote (UK)"
 },
 {
 "id": "reed:57572430",
@@ -42,7 +46,9 @@
 "level": "Entry level",
 "source": "Reed",
 "entry": true,
-"remote": true
+"remote": true,
+"go": "5czyhfdl",
+"place": "Remote (UK)"
 },
 {
 "id": "reed:57536039",
@@ -56,7 +62,9 @@
 "level": "Entry level",
 "source": "Reed",
 "entry": true,
-"remote": true
+"remote": true,
+"go": "15pq8rkc",
+"place": "Remote (UK)"
 },
 {
 "id": "reed:57533928",
@@ -70,7 +78,9 @@
 "level": "Entry level",
 "source": "Reed",
 "entry": true,
-"remote": true
+"remote": true,
+"go": "dvulkqaj",
+"place": "Remote (UK)"
 },
 {
 "id": "reed:56862621",
@@ -84,7 +94,9 @@
 "level": "Entry level",
 "source": "Reed",
 "entry": true,
-"remote": true
+"remote": true,
+"go": "7lka10ma",
+"place": "Remote (UK)"
 },
 {
 "id": "reed:57585081",
@@ -98,7 +110,9 @@
 "level": "Entry level",
 "source": "Reed",
 "entry": true,
-"remote": true
+"remote": true,
+"go": "2t0hlq2t",
+"place": "Remote (UK)"
 },
 {
 "id": "reed:57597258",
@@ -112,7 +126,9 @@
 "level": "Entry level",
 "source": "Reed",
 "entry": true,
-"remote": true
+"remote": true,
+"go": "1dg9azpz",
+"place": "Remote (UK)"
 },
 {
 "id": "reed:57611030",
@@ -126,7 +142,9 @@
 "level": "Entry level",
 "source": "Reed",
 "entry": true,
-"remote": true
+"remote": true,
+"go": "4m5gf2u1",
+"place": "Remote (UK)"
 },
 {
 "id": "reed:57611036",
@@ -140,7 +158,9 @@
 "level": "Entry level",
 "source": "Reed",
 "entry": true,
-"remote": true
+"remote": true,
+"go": "4mhvlpmg",
+"place": "Remote (UK)"
 },
 {
 "id": "reed:57620293",
@@ -154,7 +174,9 @@
 "level": "Entry level",
 "source": "Reed",
 "entry": true,
-"remote": true
+"remote": true,
+"go": "ceo3ettg",
+"place": "Remote (UK)"
 },
 {
 "id": "reed:57621665",
@@ -168,7 +190,9 @@
 "level": "Entry level",
 "source": "Reed",
 "entry": true,
-"remote": true
+"remote": true,
+"go": "4yrqr9ed",
+"place": "Remote (UK)"
 },
 {
 "id": "reed:57473889",
@@ -182,7 +206,9 @@
 "level": "Higher pay",
 "source": "Reed",
 "entry": false,
-"remote": true
+"remote": true,
+"go": "95m9a5nm",
+"place": "Remote (UK)"
 },
 {
 "id": "reed:57473258",
@@ -196,7 +222,9 @@
 "level": "Senior / management",
 "source": "Reed",
 "entry": false,
-"remote": true
+"remote": true,
+"go": "34edkc6m",
+"place": "Remote (UK)"
 },
 {
 "id": "reed:57572332",
@@ -210,7 +238,9 @@
 "level": "Senior / management",
 "source": "Reed",
 "entry": false,
-"remote": true
+"remote": true,
+"go": "8l5uica8",
+"place": "Remote (UK)"
 },
 {
 "id": "reed:57471635",
@@ -224,7 +254,9 @@
 "level": "Senior / management",
 "source": "Reed",
 "entry": false,
-"remote": true
+"remote": true,
+"go": "5h6b4aw",
+"place": "Remote (UK)"
 },
 {
 "id": "reed:57474890",
@@ -238,7 +270,9 @@
 "level": "Senior / management",
 "source": "Reed",
 "entry": false,
-"remote": true
+"remote": true,
+"go": "6rzstldj",
+"place": "Remote (UK)"
 },
 {
 "id": "reed:57478426",
@@ -252,7 +286,9 @@
 "level": "Senior / management",
 "source": "Reed",
 "entry": false,
-"remote": true
+"remote": true,
+"go": "211wz7pm",
+"place": "Remote (UK)"
 },
 {
 "id": "reed:57479401",
@@ -266,7 +302,9 @@
 "level": "Senior / management",
 "source": "Reed",
 "entry": false,
-"remote": true
+"remote": true,
+"go": "9j9mekgb",
+"place": "Remote (UK)"
 },
 {
 "id": "reed:57516977",
@@ -280,7 +318,9 @@
 "level": "Senior / management",
 "source": "Reed",
 "entry": false,
-"remote": true
+"remote": true,
+"go": "7gmktnoh",
+"place": "Remote (UK)"
 },
 {
 "id": "reed:57478961",
@@ -294,7 +334,9 @@
 "level": "Senior / management",
 "source": "Reed",
 "entry": false,
-"remote": true
+"remote": true,
+"go": "443zqeav",
+"place": "Remote (UK)"
 },
 {
 "id": "reed:57517523",
@@ -308,7 +350,9 @@
 "level": "Senior / management",
 "source": "Reed",
 "entry": false,
-"remote": true
+"remote": true,
+"go": "5s7k426m",
+"place": "Remote (UK)"
 },
 {
 "id": "reed:57480067",
@@ -322,7 +366,9 @@
 "level": "Senior / management",
 "source": "Reed",
 "entry": false,
-"remote": true
+"remote": true,
+"go": "xk7yjf9",
+"place": "Remote (UK)"
 },
 {
 "id": "reed:57485791",
@@ -336,7 +382,9 @@
 "level": "Senior / management",
 "source": "Reed",
 "entry": false,
-"remote": true
+"remote": true,
+"go": "c2stl79f",
+"place": "Remote (UK)"
 },
 {
 "id": "reed:57482841",
@@ -350,7 +398,9 @@
 "level": "Senior / management",
 "source": "Reed",
 "entry": false,
-"remote": true
+"remote": true,
+"go": "1foyi93c",
+"place": "Remote (UK)"
 },
 {
 "id": "reed:57489382",
@@ -364,7 +414,9 @@
 "level": "Senior / management",
 "source": "Reed",
 "entry": false,
-"remote": true
+"remote": true,
+"go": "ckw2jz1k",
+"place": "Remote (UK)"
 },
 {
 "id": "reed:57489091",
@@ -378,7 +430,9 @@
 "level": "Senior / management",
 "source": "Reed",
 "entry": false,
-"remote": true
+"remote": true,
+"go": "941w6ls0",
+"place": "Remote (UK)"
 },
 {
 "id": "reed:57531530",
@@ -392,7 +446,9 @@
 "level": "Senior / management",
 "source": "Reed",
 "entry": false,
-"remote": true
+"remote": true,
+"go": "6j8axuch",
+"place": "Remote (UK)"
 },
 {
 "id": "reed:57494527",
@@ -406,7 +462,9 @@
 "level": "Senior / management",
 "source": "Reed",
 "entry": false,
-"remote": true
+"remote": true,
+"go": "5xts3s46",
+"place": "Remote (UK)"
 },
 {
 "id": "reed:57497245",
@@ -420,7 +478,9 @@
 "level": "Senior / management",
 "source": "Reed",
 "entry": false,
-"remote": true
+"remote": true,
+"go": "4ueqmud5",
+"place": "Remote (UK)"
 },
 {
 "id": "reed:57497524",
@@ -434,7 +494,9 @@
 "level": "Higher pay",
 "source": "Reed",
 "entry": false,
-"remote": true
+"remote": true,
+"go": "9a77671i",
+"place": "Remote (UK)"
 },
 {
 "id": "reed:57505269",
@@ -448,7 +510,9 @@
 "level": "Senior / management",
 "source": "Reed",
 "entry": false,
-"remote": true
+"remote": true,
+"go": "3x93o89t",
+"place": "Remote (UK)"
 },
 {
 "id": "reed:57505265",
@@ -462,7 +526,9 @@
 "level": "Higher pay",
 "source": "Reed",
 "entry": false,
-"remote": true
+"remote": true,
+"go": "7hkj45z5",
+"place": "Remote (UK)"
 },
 {
 "id": "reed:57507456",
@@ -476,7 +542,9 @@
 "level": "Senior / management",
 "source": "Reed",
 "entry": false,
-"remote": true
+"remote": true,
+"go": "amyt6p6l",
+"place": "Remote (UK)"
 },
 {
 "id": "reed:57509108",
@@ -490,7 +558,9 @@
 "level": "Senior / management",
 "source": "Reed",
 "entry": false,
-"remote": true
+"remote": true,
+"go": "2jiozk5q",
+"place": "Remote (UK)"
 },
 {
 "id": "reed:57415105",
@@ -504,7 +574,9 @@
 "level": "Senior / management",
 "source": "Reed",
 "entry": false,
-"remote": true
+"remote": true,
+"go": "drqv8xjw",
+"place": "Remote (UK)"
 },
 {
 "id": "reed:57508850",
@@ -518,7 +590,9 @@
 "level": "Senior / management",
 "source": "Reed",
 "entry": false,
-"remote": true
+"remote": true,
+"go": "cjcts0ud",
+"place": "Remote (UK)"
 },
 {
 "id": "reed:57620075",
@@ -532,7 +606,9 @@
 "level": "Senior / management",
 "source": "Reed",
 "entry": false,
-"remote": true
+"remote": true,
+"go": "57sk63tg",
+"place": "Remote (UK)"
 },
 {
 "id": "reed:57508821",
@@ -546,7 +622,9 @@
 "level": "Senior / management",
 "source": "Reed",
 "entry": false,
-"remote": true
+"remote": true,
+"go": "cg7rqcwe",
+"place": "Remote (UK)"
 },
 {
 "id": "reed:57620377",
@@ -560,7 +638,9 @@
 "level": "Senior / management",
 "source": "Reed",
 "entry": false,
-"remote": true
+"remote": true,
+"go": "7ppueef4",
+"place": "Remote (UK)"
 },
 {
 "id": "reed:57513211",
@@ -574,7 +654,9 @@
 "level": "Asks for experience",
 "source": "Reed",
 "entry": false,
-"remote": true
+"remote": true,
+"go": "dgtur5rh",
+"place": "Remote (UK)"
 },
 {
 "id": "reed:50190981",
@@ -588,7 +670,9 @@
 "level": "Senior / management",
 "source": "Reed",
 "entry": false,
-"remote": true
+"remote": true,
+"go": "8rwmkl6u",
+"place": "Remote (UK)"
 },
 {
 "id": "reed:57515140",
@@ -602,7 +686,9 @@
 "level": "Senior / management",
 "source": "Reed",
 "entry": false,
-"remote": true
+"remote": true,
+"go": "65otolt2",
+"place": "Remote (UK)"
 },
 {
 "id": "reed:57513594",
@@ -616,7 +702,9 @@
 "level": "Senior / management",
 "source": "Reed",
 "entry": false,
-"remote": true
+"remote": true,
+"go": "3xa47uml",
+"place": "Remote (UK)"
 },
 {
 "id": "reed:45580216",
@@ -630,7 +718,9 @@
 "level": "Senior / management",
 "source": "Reed",
 "entry": false,
-"remote": true
+"remote": true,
+"go": "29gmq4xh",
+"place": "Remote (UK)"
 },
 {
 "id": "reed:57581992",
@@ -644,7 +734,9 @@
 "level": "Senior / management",
 "source": "Reed",
 "entry": false,
-"remote": true
+"remote": true,
+"go": "2wfyv98b",
+"place": "Remote (UK)"
 },
 {
 "id": "reed:57518436",
@@ -658,7 +750,9 @@
 "level": "Senior / management",
 "source": "Reed",
 "entry": false,
-"remote": true
+"remote": true,
+"go": "7019xp5s",
+"place": "Remote (UK)"
 },
 {
 "id": "reed:46999900",
@@ -672,7 +766,9 @@
 "level": "Senior / management",
 "source": "Reed",
 "entry": false,
-"remote": true
+"remote": true,
+"go": "9rcdvdsd",
+"place": "Remote (UK)"
 },
 {
 "id": "reed:57519894",
@@ -686,7 +782,9 @@
 "level": "Senior / management",
 "source": "Reed",
 "entry": false,
-"remote": true
+"remote": true,
+"go": "6m5ou7n4",
+"place": "Remote (UK)"
 },
 {
 "id": "reed:57524412",
@@ -700,7 +798,9 @@
 "level": "Senior / management",
 "source": "Reed",
 "entry": false,
-"remote": true
+"remote": true,
+"go": "8ech7fk0",
+"place": "Remote (UK)"
 },
 {
 "id": "reed:51735249",
@@ -714,7 +814,9 @@
 "level": "Senior / management",
 "source": "Reed",
 "entry": false,
-"remote": true
+"remote": true,
+"go": "1o7dw7xs",
+"place": "Remote (UK)"
 },
 {
 "id": "reed:57524273",
@@ -728,7 +830,9 @@
 "level": "Asks for experience",
 "source": "Reed",
 "entry": false,
-"remote": true
+"remote": true,
+"go": "7ev32grc",
+"place": "Remote (UK)"
 },
 {
 "id": "reed:57530995",
@@ -742,7 +846,9 @@
 "level": "Asks for experience",
 "source": "Reed",
 "entry": false,
-"remote": true
+"remote": true,
+"go": "3aq2xfet",
+"place": "Remote (UK)"
 },
 {
 "id": "reed:57531373",
@@ -756,7 +862,9 @@
 "level": "Senior / management",
 "source": "Reed",
 "entry": false,
-"remote": true
+"remote": true,
+"go": "aa3c583u",
+"place": "Remote (UK)"
 },
 {
 "id": "reed:57531599",
@@ -770,7 +878,9 @@
 "level": "Senior / management",
 "source": "Reed",
 "entry": false,
-"remote": true
+"remote": true,
+"go": "ao22evp0",
+"place": "Remote (UK)"
 },
 {
 "id": "reed:57586036",
@@ -784,7 +894,9 @@
 "level": "Senior / management",
 "source": "Reed",
 "entry": false,
-"remote": true
+"remote": true,
+"go": "bvbbxb5l",
+"place": "Remote (UK)"
 },
 {
 "id": "reed:57534910",
@@ -798,7 +910,9 @@
 "level": "Senior / management",
 "source": "Reed",
 "entry": false,
-"remote": true
+"remote": true,
+"go": "87mbd9we",
+"place": "Remote (UK)"
 },
 {
 "id": "reed:57533360",
@@ -812,7 +926,9 @@
 "level": "Senior / management",
 "source": "Reed",
 "entry": false,
-"remote": true
+"remote": true,
+"go": "4gzu3wkb",
+"place": "Remote (UK)"
 },
 {
 "id": "reed:57533418",
@@ -826,7 +942,9 @@
 "level": "Needs experience",
 "source": "Reed",
 "entry": false,
-"remote": true
+"remote": true,
+"go": "815vsd3y",
+"place": "Remote (UK)"
 },
 {
 "id": "reed:57582293",
@@ -840,7 +958,9 @@
 "level": "Senior / management",
 "source": "Reed",
 "entry": false,
-"remote": true
+"remote": true,
+"go": "d4emvn18",
+"place": "Remote (UK)"
 },
 {
 "id": "reed:57532797",
@@ -854,7 +974,9 @@
 "level": "Needs experience",
 "source": "Reed",
 "entry": false,
-"remote": true
+"remote": true,
+"go": "1bfrspi9",
+"place": "Remote (UK)"
 },
 {
 "id": "reed:57584556",
@@ -868,7 +990,9 @@
 "level": "Senior / management",
 "source": "Reed",
 "entry": false,
-"remote": true
+"remote": true,
+"go": "6u0jqkwz",
+"place": "Remote (UK)"
 },
 {
 "id": "reed:57541836",
@@ -882,7 +1006,9 @@
 "level": "Senior / management",
 "source": "Reed",
 "entry": false,
-"remote": true
+"remote": true,
+"go": "8dpxi9hv",
+"place": "Remote (UK)"
 },
 {
 "id": "reed:57541838",
@@ -896,7 +1022,9 @@
 "level": "Senior / management",
 "source": "Reed",
 "entry": false,
-"remote": true
+"remote": true,
+"go": "cb4elopz",
+"place": "Remote (UK)"
 },
 {
 "id": "reed:57599507",
@@ -910,7 +1038,9 @@
 "level": "Senior / management",
 "source": "Reed",
 "entry": false,
-"remote": true
+"remote": true,
+"go": "47lfc01x",
+"place": "Remote (UK)"
 },
 {
 "id": "reed:57602916",
@@ -924,7 +1054,9 @@
 "level": "Senior / management",
 "source": "Reed",
 "entry": false,
-"remote": true
+"remote": true,
+"go": "4v3qz48k",
+"place": "Remote (UK)"
 },
 {
 "id": "reed:57552539",
@@ -938,7 +1070,9 @@
 "level": "Needs experience",
 "source": "Reed",
 "entry": false,
-"remote": true
+"remote": true,
+"go": "c2f47zjq",
+"place": "Remote (UK)"
 },
 {
 "id": "reed:57551784",
@@ -952,7 +1086,9 @@
 "level": "Senior / management",
 "source": "Reed",
 "entry": false,
-"remote": true
+"remote": true,
+"go": "5qyvkj0i",
+"place": "Remote (UK)"
 },
 {
 "id": "reed:57552491",
@@ -966,7 +1102,9 @@
 "level": "Senior / management",
 "source": "Reed",
 "entry": false,
-"remote": true
+"remote": true,
+"go": "8yqn0tjk",
+"place": "Remote (UK)"
 },
 {
 "id": "reed:57555044",
@@ -980,7 +1118,9 @@
 "level": "Senior / management",
 "source": "Reed",
 "entry": false,
-"remote": true
+"remote": true,
+"go": "b39ed696",
+"place": "Remote (UK)"
 },
 {
 "id": "reed:57555255",
@@ -994,7 +1134,9 @@
 "level": "Senior / management",
 "source": "Reed",
 "entry": false,
-"remote": true
+"remote": true,
+"go": "1j3dm5ky",
+"place": "Remote (UK)"
 },
 {
 "id": "reed:57557985",
@@ -1008,7 +1150,9 @@
 "level": "Needs experience",
 "source": "Reed",
 "entry": false,
-"remote": true
+"remote": true,
+"go": "avqk8rr5",
+"place": "Remote (UK)"
 },
 {
 "id": "reed:57558448",
@@ -1022,7 +1166,9 @@
 "level": "Senior / management",
 "source": "Reed",
 "entry": false,
-"remote": true
+"remote": true,
+"go": "9pctrhhl",
+"place": "Remote (UK)"
 },
 {
 "id": "reed:57602489",
@@ -1036,7 +1182,9 @@
 "level": "Senior / management",
 "source": "Reed",
 "entry": false,
-"remote": true
+"remote": true,
+"go": "7rzi5n7v",
+"place": "Remote (UK)"
 },
 {
 "id": "reed:57558616",
@@ -1050,7 +1198,9 @@
 "level": "Senior / management",
 "source": "Reed",
 "entry": false,
-"remote": true
+"remote": true,
+"go": "ahrh35bu",
+"place": "Remote (UK)"
 },
 {
 "id": "reed:57559470",
@@ -1064,7 +1214,9 @@
 "level": "Needs experience",
 "source": "Reed",
 "entry": false,
-"remote": true
+"remote": true,
+"go": "5q6eoa8f",
+"place": "Remote (UK)"
 },
 {
 "id": "reed:57603135",
@@ -1078,7 +1230,9 @@
 "level": "Senior / management",
 "source": "Reed",
 "entry": false,
-"remote": true
+"remote": true,
+"go": "chut2nlc",
+"place": "Remote (UK)"
 },
 {
 "id": "reed:57557547",
@@ -1092,7 +1246,9 @@
 "level": "Senior / management",
 "source": "Reed",
 "entry": false,
-"remote": true
+"remote": true,
+"go": "6x9k87pb",
+"place": "Remote (UK)"
 },
 {
 "id": "reed:57562231",
@@ -1106,7 +1262,9 @@
 "level": "Senior / management",
 "source": "Reed",
 "entry": false,
-"remote": true
+"remote": true,
+"go": "3pxj7dh9",
+"place": "Remote (UK)"
 },
 {
 "id": "reed:57561099",
@@ -1120,7 +1278,9 @@
 "level": "Higher pay",
 "source": "Reed",
 "entry": false,
-"remote": true
+"remote": true,
+"go": "9buowg2b",
+"place": "Remote (UK)"
 },
 {
 "id": "reed:57582040",
@@ -1134,7 +1294,9 @@
 "level": "Senior / management",
 "source": "Reed",
 "entry": false,
-"remote": true
+"remote": true,
+"go": "25ggphlp",
+"place": "Remote (UK)"
 },
 {
 "id": "reed:57279702",
@@ -1148,7 +1310,9 @@
 "level": "Senior / management",
 "source": "Reed",
 "entry": false,
-"remote": true
+"remote": true,
+"go": "5qmijaj7",
+"place": "Remote (UK)"
 },
 {
 "id": "reed:57564123",
@@ -1162,7 +1326,9 @@
 "level": "Senior / management",
 "source": "Reed",
 "entry": false,
-"remote": true
+"remote": true,
+"go": "7mnfpxim",
+"place": "Remote (UK)"
 },
 {
 "id": "reed:57565962",
@@ -1176,7 +1342,9 @@
 "level": "Higher pay",
 "source": "Reed",
 "entry": false,
-"remote": true
+"remote": true,
+"go": "7ewqltqn",
+"place": "Remote (UK)"
 },
 {
 "id": "reed:57620918",
@@ -1190,7 +1358,9 @@
 "level": "Senior / management",
 "source": "Reed",
 "entry": false,
-"remote": true
+"remote": true,
+"go": "5ud9rfo4",
+"place": "Remote (UK)"
 },
 {
 "id": "reed:57566650",
@@ -1204,7 +1374,9 @@
 "level": "Higher pay",
 "source": "Reed",
 "entry": false,
-"remote": true
+"remote": true,
+"go": "7btskv9a",
+"place": "Remote (UK)"
 },
 {
 "id": "reed:57572456",
@@ -1218,7 +1390,9 @@
 "level": "Senior / management",
 "source": "Reed",
 "entry": false,
-"remote": true
+"remote": true,
+"go": "3gov2ck4",
+"place": "Remote (UK)"
 },
 {
 "id": "reed:57571029",
@@ -1232,7 +1406,9 @@
 "level": "Senior / management",
 "source": "Reed",
 "entry": false,
-"remote": true
+"remote": true,
+"go": "7rupe7cm",
+"place": "Remote (UK)"
 },
 {
 "id": "reed:57571485",
@@ -1246,7 +1422,9 @@
 "level": "Higher pay",
 "source": "Reed",
 "entry": false,
-"remote": true
+"remote": true,
+"go": "4a499vwx",
+"place": "Remote (UK)"
 },
 {
 "id": "reed:57580404",
@@ -1260,7 +1438,9 @@
 "level": "Senior / management",
 "source": "Reed",
 "entry": false,
-"remote": true
+"remote": true,
+"go": "6dlvjx2j",
+"place": "Remote (UK)"
 },
 {
 "id": "reed:57585090",
@@ -1274,7 +1454,9 @@
 "level": "Senior / management",
 "source": "Reed",
 "entry": false,
-"remote": true
+"remote": true,
+"go": "6dhw9bev",
+"place": "Remote (UK)"
 },
 {
 "id": "reed:56972058",
@@ -1288,7 +1470,9 @@
 "level": "Higher pay",
 "source": "Reed",
 "entry": false,
-"remote": true
+"remote": true,
+"go": "198jmyr5",
+"place": "Remote (UK)"
 },
 {
 "id": "reed:57581609",
@@ -1302,7 +1486,9 @@
 "level": "Senior / management",
 "source": "Reed",
 "entry": false,
-"remote": true
+"remote": true,
+"go": "8rmpb37r",
+"place": "Remote (UK)"
 },
 {
 "id": "reed:57584751",
@@ -1316,7 +1502,9 @@
 "level": "Senior / management",
 "source": "Reed",
 "entry": false,
-"remote": true
+"remote": true,
+"go": "dnorywej",
+"place": "Remote (UK)"
 },
 {
 "id": "reed:57582465",
@@ -1330,7 +1518,9 @@
 "level": "Senior / management",
 "source": "Reed",
 "entry": false,
-"remote": true
+"remote": true,
+"go": "k3myvf8",
+"place": "Remote (UK)"
 },
 {
 "id": "reed:57589741",
@@ -1344,7 +1534,9 @@
 "level": "Senior / management",
 "source": "Reed",
 "entry": false,
-"remote": true
+"remote": true,
+"go": "64mnw191",
+"place": "Remote (UK)"
 },
 {
 "id": "reed:57431945",
@@ -1358,7 +1550,9 @@
 "level": "Needs a qualification",
 "source": "Reed",
 "entry": false,
-"remote": true
+"remote": true,
+"go": "a7fq30ww",
+"place": "Remote (UK)"
 },
 {
 "id": "reed:57591098",
@@ -1372,7 +1566,9 @@
 "level": "Senior / management",
 "source": "Reed",
 "entry": false,
-"remote": true
+"remote": true,
+"go": "cbbkdgys",
+"place": "Remote (UK)"
 },
 {
 "id": "reed:57597599",
@@ -1386,7 +1582,9 @@
 "level": "Senior / management",
 "source": "Reed",
 "entry": false,
-"remote": true
+"remote": true,
+"go": "70ti3iot",
+"place": "Remote (UK)"
 },
 {
 "id": "reed:57596715",
@@ -1400,7 +1598,9 @@
 "level": "Higher pay",
 "source": "Reed",
 "entry": false,
-"remote": true
+"remote": true,
+"go": "8yxjrsg1",
+"place": "Remote (UK)"
 },
 {
 "id": "reed:52419449",
@@ -1414,7 +1614,9 @@
 "level": "Senior / management",
 "source": "Reed",
 "entry": false,
-"remote": true
+"remote": true,
+"go": "d9f5ycqa",
+"place": "Remote (UK)"
 },
 {
 "id": "reed:57463713",
@@ -1428,7 +1630,9 @@
 "level": "Senior / management",
 "source": "Reed",
 "entry": false,
-"remote": true
+"remote": true,
+"go": "bakdom12",
+"place": "Remote (UK)"
 },
 {
 "id": "reed:57451227",
@@ -1442,7 +1646,9 @@
 "level": "Senior / management",
 "source": "Reed",
 "entry": false,
-"remote": true
+"remote": true,
+"go": "cey35q05",
+"place": "Remote (UK)"
 },
 {
 "id": "reed:57603317",
@@ -1456,7 +1662,9 @@
 "level": "Senior / management",
 "source": "Reed",
 "entry": false,
-"remote": true
+"remote": true,
+"go": "7acs19q4",
+"place": "Remote (UK)"
 },
 {
 "id": "reed:57603283",
@@ -1470,7 +1678,9 @@
 "level": "Asks for experience",
 "source": "Reed",
 "entry": false,
-"remote": true
+"remote": true,
+"go": "a2gsv8nn",
+"place": "Remote (UK)"
 },
 {
 "id": "reed:57602396",
@@ -1484,7 +1694,9 @@
 "level": "Senior / management",
 "source": "Reed",
 "entry": false,
-"remote": true
+"remote": true,
+"go": "cs2ughr3",
+"place": "Remote (UK)"
 },
 {
 "id": "reed:57601828",
@@ -1498,7 +1710,9 @@
 "level": "Senior / management",
 "source": "Reed",
 "entry": false,
-"remote": true
+"remote": true,
+"go": "7wpz1ygo",
+"place": "Remote (UK)"
 },
 {
 "id": "reed:57602117",
@@ -1512,7 +1726,9 @@
 "level": "Senior / management",
 "source": "Reed",
 "entry": false,
-"remote": true
+"remote": true,
+"go": "bf8jszm7",
+"place": "Remote (UK)"
 },
 {
 "id": "reed:57453797",
@@ -1526,7 +1742,9 @@
 "level": "Senior / management",
 "source": "Reed",
 "entry": false,
-"remote": true
+"remote": true,
+"go": "902yqmrk",
+"place": "Remote (UK)"
 },
 {
 "id": "reed:57605165",
@@ -1540,7 +1758,9 @@
 "level": "Higher pay",
 "source": "Reed",
 "entry": false,
-"remote": true
+"remote": true,
+"go": "23zdx68m",
+"place": "Remote (UK)"
 },
 {
 "id": "reed:57607408",
@@ -1554,7 +1774,9 @@
 "level": "Higher pay",
 "source": "Reed",
 "entry": false,
-"remote": true
+"remote": true,
+"go": "1nkzi11s",
+"place": "Remote (UK)"
 },
 {
 "id": "reed:57607402",
@@ -1568,7 +1790,9 @@
 "level": "Senior / management",
 "source": "Reed",
 "entry": false,
-"remote": true
+"remote": true,
+"go": "b9kej2cv",
+"place": "Remote (UK)"
 },
 {
 "id": "reed:57190298",
@@ -1582,7 +1806,9 @@
 "level": "Needs experience",
 "source": "Reed",
 "entry": false,
-"remote": true
+"remote": true,
+"go": "135e86ry",
+"place": "Remote (UK)"
 },
 {
 "id": "reed:57612463",
@@ -1596,7 +1822,9 @@
 "level": "Senior / management",
 "source": "Reed",
 "entry": false,
-"remote": true
+"remote": true,
+"go": "17xf6vyk",
+"place": "Remote (UK)"
 },
 {
 "id": "reed:57613421",
@@ -1610,7 +1838,9 @@
 "level": "Senior / management",
 "source": "Reed",
 "entry": false,
-"remote": true
+"remote": true,
+"go": "djq06k3e",
+"place": "Remote (UK)"
 },
 {
 "id": "reed:57616587",
@@ -1624,7 +1854,9 @@
 "level": "Senior / management",
 "source": "Reed",
 "entry": false,
-"remote": true
+"remote": true,
+"go": "1g2xiver",
+"place": "Remote (UK)"
 },
 {
 "id": "reed:57617568",
@@ -1638,7 +1870,9 @@
 "level": "Asks for experience",
 "source": "Reed",
 "entry": false,
-"remote": true
+"remote": true,
+"go": "1jckhk5y",
+"place": "Remote (UK)"
 },
 {
 "id": "reed:57620000",
@@ -1652,7 +1886,9 @@
 "level": "Senior / management",
 "source": "Reed",
 "entry": false,
-"remote": true
+"remote": true,
+"go": "c8l0gnl1",
+"place": "Remote (UK)"
 },
 {
 "id": "reed:57620703",
@@ -1666,7 +1902,9 @@
 "level": "Senior / management",
 "source": "Reed",
 "entry": false,
-"remote": true
+"remote": true,
+"go": "dy2h8dqn",
+"place": "Remote (UK)"
 },
 {
 "id": "reed:57619549",
@@ -1680,7 +1918,9 @@
 "level": "Senior / management",
 "source": "Reed",
 "entry": false,
-"remote": true
+"remote": true,
+"go": "42zoxnyl",
+"place": "Remote (UK)"
 },
 {
 "id": "reed:57563347",
@@ -1694,7 +1934,9 @@
 "level": "Senior / management",
 "source": "Reed",
 "entry": false,
-"remote": true
+"remote": true,
+"go": "80ux87px",
+"place": "Remote (UK)"
 },
 {
 "id": "reed:57558147",
@@ -1708,7 +1950,9 @@
 "level": "Senior / management",
 "source": "Reed",
 "entry": false,
-"remote": true
+"remote": true,
+"go": "8w5qqwbm",
+"place": "Remote (UK)"
 }
 ]
 }
