@@ -1693,5 +1693,95 @@
   "name": "East Kent Colleges Group",
   "sector": "education",
   "careers": "https://jobs.ekcgroup.ac.uk/"
+ },
+ {
+  "name": "Thanet District Council",
+  "sector": "public-sector",
+  "careers": "https://www.thanet.gov.uk/info-pages/job-vacancies/"
+ },
+ {
+  "name": "Port of Dover",
+  "sector": "logistics",
+  "careers": "https://www.portofdover.com/corporate/about/careers"
+ },
+ {
+  "name": "Aldi",
+  "sector": "retail",
+  "careers": "https://www.aldirecruitment.co.uk/"
+ },
+ {
+  "name": "B&Q",
+  "sector": "retail",
+  "careers": "https://careers.diy.com/"
+ },
+ {
+  "name": "Screwfix",
+  "sector": "retail",
+  "careers": "https://jobs.screwfix.com/"
+ },
+ {
+  "name": "Dunelm",
+  "sector": "retail",
+  "careers": "https://careers.dunelm.com/"
+ },
+ {
+  "name": "Homebase",
+  "sector": "retail",
+  "careers": "https://careers.homebase.co.uk/"
+ },
+ {
+  "name": "Superdrug",
+  "sector": "retail",
+  "careers": "https://jobs.superdrug.com/"
+ },
+ {
+  "name": "Stonegate pubs",
+  "sector": "hospitality",
+  "careers": "https://careers.stonegategroup.co.uk/"
+ },
+ {
+  "name": "Burger King UK",
+  "sector": "hospitality",
+  "careers": "https://www.burgerking.co.uk/careers"
+ },
+ {
+  "name": "Domino's UK",
+  "sector": "hospitality",
+  "careers": "https://jobs.dominos.co.uk/"
+ },
+ {
+  "name": "Pizza Hut UK",
+  "sector": "hospitality",
+  "careers": "https://jobs.pizzahut.co.uk/"
+ },
+ {
+  "name": "Evri",
+  "sector": "logistics",
+  "careers": "https://www.evri.com/careers"
+ },
+ {
+  "name": "Mitie",
+  "sector": "security",
+  "careers": "https://careers.mitie.com/"
+ },
+ {
+  "name": "Sodexo UK",
+  "sector": "facilities",
+  "careers": "https://jobs.sodexo.com/"
+ },
+ {
+  "name": "HC-One",
+  "sector": "health-care",
+  "careers": "https://careers.hc-one.co.uk/"
+ },
+ {
+  "name": "Caring Homes",
+  "sector": "health-care",
+  "careers": "https://www.caringhomes.org/careers"
+ },
+ {
+  "name": "Westminster Homecare",
+  "sector": "health-care",
+  "careers": "https://www.whc.uk.com/careers"
  }
 ]
