@@ -250,10 +250,14 @@
   let board = null;   // live jobs from the main site, loaded once
   let adding = false; // keep "add a skill" open while tapping
 
+  let navId = 0;              // goes up on every page change; a page still loading checks it before drawing
+  const cached = {};          // small data files, fetched once per visit
+  const getJSON = (u, dflt) => cached[u] || (cached[u] = fetch(u, { cache: "no-store" }).then(r => r.ok ? r.json() : dflt).catch(() => { delete cached[u]; return dflt; }));
   const loadBoard = () => board || (board = Promise.all(["../jobs.json", "../apprenticeships.json", "../careers.json"].map(u =>
     fetch(u, { cache: "no-store" }).then(r => r.json()).catch(() => ({}))))
     .then(([J, A, C]) => {
       const jobs = J.jobs || [], apps = A.jobs || [], careers = C.jobs || [];
+      if (!jobs.length && !careers.length) board = null;   // a failed download: try again on the next page instead of showing nothing all visit
       showFresh(J.generated || C.updated);
       if ([...jobs, ...apps, ...careers].some(j => j.source === "Adzuna")) document.getElementById("adzcredit").hidden = false;
       return { jobs, apps, careers };
@@ -352,7 +356,9 @@
   async function alertCard() {
     const card = document.getElementById("alertcard"); if (!card) return;
     let server = "";
-    try { server = ((await (await fetch("../alerts.json", { cache: "no-store" })).json()).server || "").replace(/\/$/, ""); } catch (e) {}
+    const me = navId;
+    server = ((await getJSON("../alerts.json", {})).server || "").replace(/\/$/, "");
+    if (me !== navId || !card.isConnected) return;
     const ok = "serviceWorker" in navigator && "PushManager" in window && "Notification" in window;
     const iphone = /iPhone|iPad/.test(navigator.userAgent);
     const inApp = window.navigator.standalone || matchMedia("(display-mode: standalone)").matches;
@@ -363,7 +369,7 @@
     const unb64u = s => Uint8Array.from(atob(s.replace(/-/g, "+").replace(/_/g, "/") + "===".slice((s.length + 3) % 4)), c => c.charCodeAt(0));
     const post = (path, body) => fetch(server + path, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) });
     let isOn = false;
-    try { const r = await navigator.serviceWorker.getRegistration(); isOn = !!(r && await r.pushManager.getSubscription()) && localStorage.getItem("pwAlerts") === "on"; } catch (e) {}
+    try { const r = await navigator.serviceWorker.getRegistration(); if (!card.isConnected) return; isOn = !!(r && await r.pushManager.getSubscription()) && localStorage.getItem("pwAlerts") === "on"; } catch (e) {}
     const draw = (msg) => {
       card.hidden = false;
       if (!ok || (iphone && !inApp)) {
@@ -404,7 +410,7 @@
       <p class="note">Every sector has a full guide: what it is like, what you need, the steps to get in and live local jobs.</p>`;
   }
   async function fillCounts() {
-    const { jobs, careers } = await loadBoard();
+    const { jobs, careers } = await loadBoard();   // only fills tiles still on screen
     document.querySelectorAll(".tile .ct").forEach(el => {
       const s = S(el.dataset.sec), hit = el.dataset.sec === "other" ? j => !sectorsOf(j).length : j => inSector(s, j);
       const n = jobs.filter(hit).length + careers.filter(j => j.entry && hit(j)).length, m = careers.filter(j => !j.entry && hit(j)).length;
@@ -545,7 +551,9 @@
       <div class="row noprint" style="margin-top:20px"><button class="btn alt" onclick="print()"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 9V3h10v6M7 17H5a2 2 0 0 1-2-2v-4a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-2"/><rect x="7" y="14" width="10" height="7"/></svg> Print this pathway</button><a class="btn" href="#alljobs">See all jobs →</a></div>
       </div></div>`;
     window.scrollTo(0, 0);
+    const me = navId;
     const { jobs, apps, careers } = await loadBoard();
+    if (me !== navId) return;
     const hit = j => inSector(s, j);
     const list = [...jobs.filter(hit), ...careers.filter(j => j.entry && hit(j))], alist = apps.filter(hit);
     const live = document.getElementById("live"); if (!live) return;
@@ -608,14 +616,16 @@
         <div class="lvl"><b>Show</b><div class="chips" id="fl">${[["all", "All"], ["entry", "Entry level"], ["exp", "Experienced"]].map(([v, t]) => `<button class="chip" data-v="${v}" aria-pressed="${v === lvl}">${t}</button>`).join("")}</div></div>
       </div>
       <p class="status" id="cnt" role="status" aria-live="polite"></p><div id="all" class="livejobs"><p class="muted">Loading…</p></div>`;
+    const me = navId;
     const rows = remote
-      ? (await fetch("../remote.json", { cache: "no-store" }).then(r => r.json()).then(d => d.jobs || []).catch(() => [])).map(j => ({ ...j, entry: !!j.entry }))
-      : await Promise.all([loadBoard(), fetch("../usb/info.json", { cache: "no-store" }).then(r => r.json()).catch(() => ({}))]).then(([{ jobs, careers }, info]) => {
+      ? ((await getJSON("../remote.json", {})).jobs || []).map(j => ({ ...j, entry: !!j.entry }))
+      : await Promise.all([loadBoard(), getJSON("../usb/info.json", {})]).then(([{ jobs, careers }, info]) => {
           const minDays = info.min_days_open ?? 7, today = new Date(new Date().toDateString());
           const tv = j => j.closing && (new Date(j.closing + "T00:00:00") - today) / 864e5 >= minDays;
           return [...jobs.map(j => ({ ...j, entry: true, tv: !!tv(j) })), ...careers.map(j => ({ ...j, entry: !!j.entry }))];
         });
-    const newIds = new Set(await fetch("../new.json", { cache: "no-store" }).then(r => r.json()).then(d => d.ids || []).catch(() => []));
+    const newIds = new Set((await getJSON("../new.json", {})).ids || []);
+    if (me !== navId) return;   // they've already moved on to another page
     rows.forEach(j => { j.isNew = !!(j.go && newIds.has(j.go)); });
     const onlyNew = params.get("new") === "1";
     let shown = 60;
@@ -786,6 +796,7 @@
 
   // ---------------------------------------------------------------- router (#cv, #tick, #results?s=a,b, #sector/id?s=a,b)
   function route() {
+    navId++;
     const [path, query] = location.hash.slice(1).split("?");
     const s = new URLSearchParams(query || "").get("s");
     if (s !== null) mine = new Set(s.split(",").filter(k => P.SKILLS[k]));
