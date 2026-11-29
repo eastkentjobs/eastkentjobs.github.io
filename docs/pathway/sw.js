@@ -4,7 +4,7 @@ self.addEventListener("activate", e => e.waitUntil(self.clients.claim()));
 self.addEventListener("push", e => {
   let d = {};
   try { d = e.data ? e.data.json() : {}; } catch (err) { d = { body: e.data ? e.data.text() : "" }; }
-  e.waitUntil(self.registration.showNotification(d.title || "East Kent Jobs", {
+  e.waitUntil(self.registration.showNotification(d.title || "Pathway", {
     body: d.body || "New local jobs today.",
     icon: "icons/icon-192.png", badge: "icons/icon-192.png",
     data: { url: d.url || "./#alljobs?new=1" }

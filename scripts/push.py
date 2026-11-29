@@ -69,12 +69,12 @@ def main():
         new = {"count": 0}
     n = int(new.get("count", 0))
     if test:
-        msg = {"title": "East Kent Jobs", "body": "Job alerts are working. You'll get the number of new local jobs at 9am each day.", "url": "./#alljobs"}
+        msg = {"title": "Pathway", "body": "Job alerts are working. You'll get the number of new local jobs at 9am each day.", "url": "./#alljobs"}
     elif n == 0:
         print("No new local jobs today - no alert sent.")
         return 0
     else:
-        msg = {"title": "East Kent Jobs", "body": f"{n} new local job{'s' if n != 1 else ''} today. Tap to see them.", "url": "./#alljobs?new=1"}
+        msg = {"title": "Pathway", "body": f"{n} new local job{'s' if n != 1 else ''} today. Tap to see them.", "url": "./#alljobs?new=1"}
 
     from pywebpush import webpush, WebPushException
     sent, gone, seen = 0, [], set()
