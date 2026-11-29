@@ -235,7 +235,7 @@
       "max_pages": 25,
       "job_link": "/job/",
       "check_detail": true,
-      "max_new_pages_per_run": 60,
+      "max_new_pages_per_run": 300,
       "crawl_delay": 3
     },
     {
