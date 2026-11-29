@@ -333,7 +333,7 @@
     }
     if (data && data.source) {
       const boards = ["Reed", "NHS Jobs", "Teaching Vacancies", "Find an apprenticeship"];
-      const parts = data.source.split(". ")[0].split(", ").map(x => x.replace(/ \(yesterday's\)$/, ""));
+      const parts = data.source.split(". ")[0].split(/, (?![^()]*\))/).map(x => x.replace(/ \(yesterday's\)$/, ""));   // commas inside (…) belong to one name
       const used = boards.filter(b => parts.includes(b));
       const others = parts.filter(x => !boards.includes(x) && x !== "Adzuna").length;
       const ogl = /Open Government Licence/.test(data.source) ? " Contains public sector information licensed under the Open Government Licence v3.0." : "";

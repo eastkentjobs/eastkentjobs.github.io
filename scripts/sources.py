@@ -603,7 +603,7 @@ def costa(emp, places, today, cache, log=print):
     s, base = _session(), emp["base"].rstrip("/")
     jobs, page, pages = [], 0, 1
     while page < pages and page < 30:
-        r = s.post(base + "/wp-json/posts/search", timeout=120,
+        r = s.post(base + "/wp-json/posts/search", timeout=40,     # their site sometimes hangs: give up quickly, try again tomorrow
                    data={"paginate[page]": page, "paginate[per_page]": 50, "status[]": "publish"})
         d = r.json()
         pages = int(d.get("total_pages") or 1)
