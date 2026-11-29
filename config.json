@@ -222,6 +222,12 @@
       "crawl_delay": 5
     },
     {
+      "name": "Greene King",
+      "mode": "smartrecruiters",
+      "slug": "GreeneKing",
+      "sector": "hospitality"
+    },
+    {
       "name": "Costa Coffee",
       "base": "https://costacareers.co.uk",
       "mode": "costa",

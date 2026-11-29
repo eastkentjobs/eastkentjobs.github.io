@@ -266,7 +266,7 @@
   ]
  },
  "Greene King": {
-  "status": "ok: smartrecruiters (4 local now) - waiting: time limit reached",
+  "status": "ok: smartrecruiters - added by hand (cheap API feed)",
   "checked": "2026-11-28",
   "sector": "hospitality",
   "careers": "https://careers.smartrecruiters.com/GreeneKing",
