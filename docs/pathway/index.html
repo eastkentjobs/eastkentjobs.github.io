@@ -160,8 +160,21 @@
   .divider{display:flex;align-items:center;gap:12px;color:var(--muted);font-weight:700;margin:16px 0;font-size:15px}
   .divider:before,.divider:after{content:"";flex:1;height:1px;background:var(--line)}
   @media (max-width:900px){.two,.side,.sector-layout{grid-template-columns:1fr}.sticky{position:static}.toc{display:none}}
+  .fresh{max-width:1040px;margin:12px auto 0;padding:0 20px;font-size:15px;color:var(--muted)}
+  .fresh.old{color:#fff}.fresh.old span{display:block;background:var(--warn);border-radius:10px;padding:10px 14px;font-size:16px}
+  .jw{position:relative}.livejobs .jw a.j{padding-right:60px}
+  .star{position:absolute;right:6px;top:50%;transform:translateY(-50%);width:46px;height:46px;border:0;background:none;border-radius:10px;cursor:pointer;display:grid;place-items:center;color:var(--muted)}
+  .star:hover,.star:focus-visible{background:#eef1f4}.star svg{width:28px;height:28px}
+  .star[aria-pressed="true"]{color:#b8860b}.star[aria-pressed="true"] svg path{fill:#f5c518;stroke:#8a6500}
+  .txtbtn{background:none;border:2px solid rgba(255,255,255,.55);color:#fff;font:inherit;font-weight:700;font-size:15px;border-radius:8px;padding:3px 9px;cursor:pointer}
+  .txtbtn[aria-pressed="true"]{background:var(--yellow);color:var(--ink);border-color:var(--yellow)}
+  html.big body{zoom:1.22}
+  header.top nav a{white-space:nowrap;padding:10px 0;display:inline-block}
+  header.top .txtbtn{order:2}header.top nav{order:3}
+  @media (max-width:720px){header.top .in{gap:10px 14px}header.top .txtbtn{margin-left:auto}header.top nav{margin-left:0;width:100%;flex-wrap:wrap;gap:6px 18px}}
+  a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #ffbf47;outline-offset:2px;box-shadow:0 0 0 6px var(--ink)}
   footer.site{max-width:1040px;margin:0 auto;padding:0 20px 40px;font-size:15px;color:var(--muted)}
-  @media print{header.top,.noprint,footer.site{display:none!important}body{background:#fff;font-size:13px}.card,.fact,.bridge .col,ol.steps li{break-inside:avoid}.sector-head,.hero{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+  @media print{.printonly{display:block!important}header.top,.noprint,footer.site,.star,.fresh{display:none!important}html.big body{zoom:1}body{background:#fff;font-size:13px}.card,.fact,.bridge .col,ol.steps li{break-inside:avoid}.sector-head,.hero{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
   .i{width:1.15em;height:1.15em;vertical-align:-.2em;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:0 0 auto}
   .choice .ic{display:inline-flex;width:52px;height:52px;border-radius:14px;background:#eef3f9;color:var(--navy);align-items:center;justify-content:center;margin-bottom:10px}
   .choice .ic .i{width:28px;height:28px}
@@ -216,8 +229,9 @@
 </script>
 <header class="top"><div class="in">
   <a href="#" class="brand" aria-label="Pathway home"><svg width="38" height="38" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#a4c639"/><path d="M10 31c0-6 5-7 10-7s10-2 10-7-4-6-8-6" fill="none" stroke="#0b2a4a" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="13.5" cy="11" r="3.6" fill="#0b2a4a"/></svg><span class="bn">Pathway</span></a>
-  <nav><a href="#">Start</a><a href="#sectors">All sectors</a><a href="#alljobs">All jobs</a><a href="#alljobs?remote=1">Remote jobs</a></nav>
+  <nav><a href="#">Start</a><a href="#sectors">All sectors</a><a href="#alljobs">All jobs</a><a href="#alljobs?remote=1">Remote jobs</a><a href="#saved">Saved<span id="savedn"></span></a></nav><button class="txtbtn" id="bigtxt" type="button" aria-pressed="false">A+ Larger text</button>
 </div></header>
+<div class="fresh noprint" id="fresh" role="status" hidden></div>
 <main id="app"><p>Loading…</p></main>
 <footer class="site">Pathway gives general guidance for East Kent. Courses, funding and pay change, so always check with your work coach before paying for anything. Live jobs are collected every morning from local employers and job sites.<span id="adzcredit" hidden> <a href="https://www.adzuna.co.uk" target="_blank" rel="noopener" style="display:inline-block;min-width:116px;min-height:23px;line-height:23px;font-weight:700;text-decoration:none;color:inherit">Jobs by <span style="color:#7cb342">Adzuna</span></a></span></footer>
 
@@ -233,8 +247,10 @@
   let adding = false; // keep "add a skill" open while tapping
 
   const loadBoard = () => board || (board = Promise.all(["../jobs.json", "../apprenticeships.json", "../careers.json"].map(u =>
-    fetch(u, { cache: "no-store" }).then(r => r.json()).then(d => d.jobs || []).catch(() => [])))
-    .then(([jobs, apps, careers]) => {
+    fetch(u, { cache: "no-store" }).then(r => r.json()).catch(() => ({}))))
+    .then(([J, A, C]) => {
+      const jobs = J.jobs || [], apps = A.jobs || [], careers = C.jobs || [];
+      showFresh(J.generated || C.updated);
       if ([...jobs, ...apps, ...careers].some(j => j.source === "Adzuna")) document.getElementById("adzcredit").hidden = false;
       return { jobs, apps, careers };
     }));
@@ -574,8 +590,8 @@
   const NEWBADGE = ` <span class="badge" style="background:#0b2a4a;color:#fff">NEW TODAY</span>`;
   const TVBADGE = ` <span class="badge" style="background:#fff3bf;color:#4a3b00;display:inline-flex;align-items:center;gap:4px"><svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>ON TV BOARD</span>`;
   const when = j => j.nodate ? "" : j.closing ? " · closes " + new Date(j.closing + "T00:00:00").toLocaleDateString("en-GB", { day: "numeric", month: "short" }) : "";
-  const careerLink = j => `<a class="j" ${j.go ? `href="../go.html?j=${encodeURIComponent(j.go)}"` : `href="${esc(j.url)}" target="_blank" rel="noopener"`}><b>${esc(j.title)} <span class="badge" style="${j.entry ? "background:#e6f4ea;color:#0b4f2a" : "background:#e3e8ee"}">${esc(j.level).toUpperCase()}</span></b><small>${esc(j.employer)} · ${esc(j.town)} · ${esc(j.pay)}${when(j)}${j.nodate ? " · <b style='display:inline;color:#b42318'>No closing date – apply soon</b>" : ""}</small></a>`;
-  const jobLink = j => j.nodate ? careerLink(j) : `<a class="j" href="../go.html?j=${encodeURIComponent(j.go || "")}" ${j.go ? "" : `onclick="location.href='${esc(j.url)}';return false"`}><b>${esc(j.title)}</b><small>${esc(j.employer)} · ${esc(j.town)} · ${esc(j.pay)}${when(j)}</small></a>`;
+  const careerLink = j => starred(j, `<a class="j" ${j.go ? `href="../go.html?j=${encodeURIComponent(j.go)}"` : `href="${esc(j.url)}" target="_blank" rel="noopener"`}><b>${esc(j.title)} <span class="badge" style="${j.entry ? "background:#e6f4ea;color:#0b4f2a" : "background:#e3e8ee"}">${esc(j.level).toUpperCase()}</span></b><small>${esc(j.employer)} · ${esc(j.town)} · ${esc(j.pay)}${when(j)}${j.nodate ? " · <b style='display:inline;color:#b42318'>No closing date – apply soon</b>" : ""}</small></a>`);
+  const jobLink = j => j.nodate ? careerLink(j) : starred(j, `<a class="j" href="../go.html?j=${encodeURIComponent(j.go || "")}" ${j.go ? "" : `onclick="location.href='${esc(j.url)}';return false"`}><b>${esc(j.title)}</b><small>${esc(j.employer)} · ${esc(j.town)} · ${esc(j.pay)}${when(j)}</small></a>`);
 
   async function allJobsView(params) {
     const sel = params.get("sector") || "", lvl = params.get("level") || "all", q0 = params.get("q") || "";
@@ -656,6 +672,72 @@
       <ol class="steps">${s.steps.map(x => `<li><b>${esc(x.t)}</b>${esc(x.d)}</li>`).join("")}</ol></section>`;
   }
 
+  // ---------------------------------------------------------------- "jobs last updated" line (red if the morning update didn't run)
+  function showFresh(iso) {
+    const el = document.getElementById("fresh"); if (!el || !iso) return;
+    const t = new Date(iso); if (isNaN(t)) return;
+    const hours = (Date.now() - t) / 36e5;
+    const today = new Date().toDateString(), y = new Date(Date.now() - 864e5).toDateString();
+    const day = t.toDateString() === today ? "today" : t.toDateString() === y ? "yesterday" : t.toLocaleDateString("en-GB", { weekday: "long", day: "numeric", month: "long" });
+    const time = t.toLocaleTimeString("en-GB", { hour: "numeric", minute: "2-digit", hour12: true }).replace(":00", "").replace(/\s/g, "");
+    el.hidden = false;
+    if (hours > 30) { el.className = "fresh noprint old"; el.innerHTML = `<span><b>These jobs were last updated ${esc(day)}.</b> Some may have closed or been filled – check the closing date on the employer's advert before you apply.</span>`; }
+    else { el.className = "fresh noprint"; el.textContent = `Jobs last updated ${day} at ${time}. New jobs are added every morning.`; }
+  }
+
+  // ---------------------------------------------------------------- larger text (remembered on this phone)
+  (function bigText() {
+    const b = document.getElementById("bigtxt"); if (!b) return;
+    const set = on => { document.documentElement.classList.toggle("big", on); b.setAttribute("aria-pressed", on); b.textContent = on ? "A– Normal text" : "A+ Larger text"; };
+    let on = false; try { on = localStorage.getItem("pwBig") === "1"; } catch (e) {}
+    set(on);
+    b.onclick = () => { on = !on; set(on); try { localStorage.setItem("pwBig", on ? "1" : "0"); } catch (e) {} };
+  })();
+
+  // ---------------------------------------------------------------- saved jobs (kept only on this phone, nothing is sent anywhere)
+  const STAR = `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.2l2.7 5.6 6.1.8-4.5 4.2 1.1 6-5.4-2.9-5.4 2.9 1.1-6L3.2 9.6l6.1-.8z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>`;
+  const jkey = j => j.go || j.url || (j.title + "|" + j.employer);
+  const getSaved = () => { try { return JSON.parse(localStorage.getItem("pwSaved") || "{}"); } catch (e) { return {}; } };
+  const putSaved = o => { try { localStorage.setItem("pwSaved", JSON.stringify(o)); } catch (e) {} savedCount(); };
+  const savedCount = () => { const n = Object.keys(getSaved()).length, el = document.getElementById("savedn"); if (el) el.textContent = n ? ` (${n})` : ""; };
+  const starIndex = new Map();   // key -> job, for the star buttons on screen
+  function starred(j, html) {
+    const k = jkey(j); starIndex.set(k, j);
+    const on = !!getSaved()[k];
+    return `<div class="jw">${html}<button class="star noprint" type="button" data-k="${esc(k)}" aria-pressed="${on}" aria-label="${on ? "Remove from saved jobs" : "Save job"}: ${esc(j.title)}" title="${on ? "Saved" : "Save this job"}">${STAR}</button></div>`;
+  }
+  document.addEventListener("click", e => {
+    const b = e.target.closest && e.target.closest(".star"); if (!b) return;
+    e.preventDefault(); e.stopPropagation();
+    const k = b.dataset.k, s = getSaved(), j = starIndex.get(k) || (s[k] || {}).job;
+    if (s[k]) delete s[k];
+    else if (j) s[k] = { at: new Date().toISOString().slice(0, 10), job: { title: j.title, employer: j.employer, town: j.town, pay: j.pay, closing: j.closing || "", nodate: !!j.nodate, go: j.go || "", url: j.url || "", level: j.level || "", entry: !!j.entry } };
+    putSaved(s);
+    const on = !!s[k], title = (j && j.title) || "";
+    document.querySelectorAll(".star").forEach(x => { if (x.dataset.k === k) { x.setAttribute("aria-pressed", on); x.setAttribute("aria-label", (on ? "Remove from saved jobs: " : "Save job: ") + title); x.title = on ? "Saved" : "Save this job"; } });
+    if (location.hash.startsWith("#saved")) savedView();
+  });
+  savedCount();
+  addEventListener("storage", e => { if (e.key === "pwSaved") savedCount(); });
+
+  function savedView() {
+    const s = getSaved(), today = new Date().toISOString().slice(0, 10);
+    const items = Object.entries(s).map(([k, v]) => ({ k, ...v })).sort((a, b) => (a.job.closing || "9999").localeCompare(b.job.closing || "9999"));
+    const closed = items.filter(x => x.job.closing && x.job.closing < today);
+    app.innerHTML = `${head("Saved jobs", "Jobs you starred. They are kept only on this phone – nothing is sent anywhere.", "#", "Back")}
+      ${items.length ? `<div class="row noprint" style="margin-bottom:12px"><button class="btn" onclick="print()"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 9V3h10v6M7 17H5a2 2 0 0 1-2-2v-4a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-2"/><rect x="7" y="14" width="10" height="7"/></svg> Print for my work coach</button>${closed.length ? `<button class="btn alt small" id="clrclosed" type="button">Remove ${closed.length} closed job${closed.length === 1 ? "" : "s"}</button>` : ""}</div>
+        <p class="muted noprint" style="margin-top:0">Show this list to your work coach at your next appointment, or print it. Tap the star again to remove a job.</p>
+        <div class="printonly" style="display:none"><p><b>Jobs I'm interested in</b> – saved in Pathway (eastkentjobs.github.io/pathway), printed ${new Date().toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" })}</p></div>
+        <div class="livejobs">${items.map(x => {
+          const j = x.job, gone = j.closing && j.closing < today;
+          const html = j.level ? careerLink(j) : careerLink({ ...j, level: "-" }).replace(/ <span class="badge"[^>]*>-<\/span>/, "");
+          return gone ? html.replace("</b>", ` <span class="badge" style="background:#fde8e7;color:#8a1c14">CLOSED</span></b>`) : html;
+        }).join("")}</div>`
+      : `<div class="panel"><p style="margin-top:0"><b>No saved jobs yet.</b></p><p>Tap the <span style="display:inline-block;width:22px;height:22px;vertical-align:-4px;color:var(--muted)">${STAR}</span> next to any job to save it here. Then you can show the list to your work coach or print it.</p><a class="btn" href="#alljobs">See all jobs</a></div>`}`;
+    const c = document.getElementById("clrclosed");
+    if (c) c.onclick = () => { const s2 = getSaved(); closed.forEach(x => delete s2[x.k]); putSaved(s2); savedView(); };
+  }
+
   // ---------------------------------------------------------------- job alerts (TEST: hidden page, #alerts-test)
   function alertsTestView() {
     const b64u = a => btoa(String.fromCharCode(...a)).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
@@ -720,6 +802,7 @@
     else if (view === "sectors") sectorsView();
     else if (view === "alljobs") allJobsView(new URLSearchParams(query || ""));
     else if (view === "alerts-test") alertsTestView();
+    else if (view === "saved") savedView();
     else home();
     if (view !== "sector") window.scrollTo(0, 0);
   }
