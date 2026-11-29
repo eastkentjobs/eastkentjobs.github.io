@@ -64,29 +64,9 @@
 "reason": "not entry level (title: 'Nurse')",
 "checked": "2026-11-26"
 },
-"nhs:5720848": {
-"title": "Pharmacy Technician",
-"reason": "not entry level (title: 'Technician')",
-"checked": "2026-11-26"
-},
-"nhs:5731476": {
-"title": "Staff Nurse Ward Canterbury",
-"reason": "not entry level (title: 'Nurse')",
-"checked": "2026-11-26"
-},
-"nhs:5740344": {
-"title": "Consultant in Anaesthetics (KCH)",
-"reason": "not entry level (title: 'Consultant')",
-"checked": "2026-11-26"
-},
 "nhs:5715993": {
 "title": "Bank Practitioner, Urgent Treatment Centre",
 "reason": "not entry level (title: 'Practitioner')",
-"checked": "2026-11-26"
-},
-"nhs:5744406": {
-"title": "Administrator",
-"reason": "NHS Band 3+ pay - usually needs experience (\u00a325760.00 to \u00a327476.00)",
 "checked": "2026-11-26"
 },
 "nhs:5749179": {
@@ -259,11 +239,6 @@
 "reason": "not entry level (title: 'GP')",
 "checked": "2026-11-26"
 },
-"nhs:5747145": {
-"title": "Wound Clinic Practitioner",
-"reason": "not entry level (title: 'Practitioner')",
-"checked": "2026-11-26"
-},
 "nhs:5707546": {
 "title": "Consultant Psychiatrist - Deal Community",
 "reason": "not entry level (title: 'Consultant')",
@@ -314,11 +289,6 @@
 "reason": "not entry level (title: 'Nurse')",
 "checked": "2026-11-26"
 },
-"nhs:5743169": {
-"title": "Mental Health Together Navigator",
-"reason": "not entry level (title: 'Navigator')",
-"checked": "2026-11-26"
-},
 "nhs:5721303": {
 "title": "Onsite Clinical Pharmacist IP - Dover",
 "reason": "not entry level (title: 'Pharmacist')",
@@ -334,19 +304,9 @@
 "reason": "not entry level (title: 'Supervisor')",
 "checked": "2026-11-26"
 },
-"nhs:5731294": {
-"title": "Midwifery Practice Education Facilitator",
-"reason": "pay range suggests commission/senior role (\u00a349387.00 to \u00a356515.00)",
-"checked": "2026-11-26"
-},
 "nhs:5730071": {
 "title": "Advanced Pharmacy (Sexual health and HIV services)",
 "reason": "not entry level (title: 'Pharmac')",
-"checked": "2026-11-26"
-},
-"nhs:5739001": {
-"title": "Locum Consultant in Obstetrics and Gynaecology",
-"reason": "not entry level (title: 'Consultant')",
 "checked": "2026-11-26"
 },
 "nhs:5720376": {
@@ -362,11 +322,6 @@
 "nhs:5749840": {
 "title": "Registered Nurse (RGN) - Care Home",
 "reason": "not entry level (title: 'Nurse')",
-"checked": "2026-11-26"
-},
-"nhs:5733302": {
-"title": "Bank GP",
-"reason": "not entry level (title: 'GP')",
 "checked": "2026-11-26"
 },
 "nhs:5751011": {
@@ -2754,11 +2709,6 @@
 "reason": "not entry level (title: 'Nurse')",
 "checked": "2026-11-26"
 },
-"nhs:5745293": {
-"title": "Consultant Oral & Maxillofacial Surgery (OMFS)",
-"reason": "not entry level (title: 'Consultant')",
-"checked": "2026-11-26"
-},
 "faa:VAC2000061718": {
 "title": "Apprentice Pharmacy Assistant",
 "reason": "ok",
@@ -3019,11 +2969,6 @@
 "reason": "not entry level (title: 'Consultant')",
 "checked": "2026-11-27"
 },
-"nhs:5734293": {
-"title": "Payroll Administrator",
-"reason": "NHS Band 3+ pay - usually needs experience (\u00a327315.00)",
-"checked": "2026-11-27"
-},
 "emp:wetherspoon:rscomvacancies3182kitchenstaffhtml": {
 "title": "Kitchen staff",
 "reason": "ok",
@@ -3219,16 +3164,6 @@
 "reason": "not entry level (title: 'Co-ordinator')",
 "checked": "2026-11-27"
 },
-"nhs:5745154": {
-"title": "Consultant in Critical Care (QEH)",
-"reason": "not entry level (title: 'Consultant')",
-"checked": "2026-11-27"
-},
-"nhs:5750210": {
-"title": "Healthcare Support Worker - QEQM Hospital",
-"reason": "ok",
-"checked": "2026-11-29"
-},
 "nhs:5756457": {
 "title": "Housekeeping Assistant - Bank",
 "reason": "ok",
@@ -3251,11 +3186,6 @@
 },
 "nhs:5735632": {
 "title": "General Practice Nurse",
-"reason": "not entry level (title: 'Nurse')",
-"checked": "2026-11-27"
-},
-"nhs:5756606": {
-"title": "Registered Nurse",
 "reason": "not entry level (title: 'Nurse')",
 "checked": "2026-11-27"
 },
@@ -3333,11 +3263,6 @@
 "title": "Food and Beverage Assistant - Bank",
 "reason": "ok",
 "checked": "2026-11-29"
-},
-"nhs:5701956": {
-"title": "Finance Administrator (Accounts Assistant)",
-"reason": "NHS Band 3+ pay - usually needs experience (\u00a327550.00 to \u00a329000.00)",
-"checked": "2026-11-28"
 },
 "nhs:5717065": {
 "title": "Dermatologist",
@@ -3644,83 +3569,8 @@
 "reason": "not entry level (title: 'Nurse')",
 "checked": "2026-11-29"
 },
-"nhs:5682192": {
-"title": "Advanced Nurse Practitioner",
-"reason": "not entry level (title: 'Nurse')",
-"checked": "2026-11-29"
-},
-"nhs:5756680": {
-"title": "Medical Receptionist (Care Navigator)",
-"reason": "not entry level (title: 'Navigator')",
-"checked": "2026-11-29"
-},
 "nhs:5741109": {
 "title": "Liaison Psychiatry Practitioner",
-"reason": "not entry level (title: 'Practitioner')",
-"checked": "2026-11-29"
-},
-"emp:kent county council:15647": {
-"title": "Arranging Support Placements Team Administrator",
-"reason": "ok",
-"checked": "2026-11-29"
-},
-"emp:kent county council:15644": {
-"title": "Community Registered Practitioner / Social Worker",
-"reason": "not entry level (title: 'Practitioner')",
-"checked": "2026-11-29"
-},
-"emp:kent county council:15635": {
-"title": "EHC Casework Team Manager",
-"reason": "not entry level (title: 'Manager')",
-"checked": "2026-11-29"
-},
-"emp:kent county council:15633": {
-"title": "Social Worker",
-"reason": "not entry level (title: 'Social Worker')",
-"checked": "2026-11-29"
-},
-"emp:kent county council:15618": {
-"title": "Trading Standards Officer",
-"reason": "not entry level (title: 'Officer')",
-"checked": "2026-11-29"
-},
-"emp:kent county council:15617": {
-"title": "Turnaround Education, Training & Employment (ETE) Officer",
-"reason": "not entry level (title: 'Officer')",
-"checked": "2026-11-29"
-},
-"emp:kent county council:15608": {
-"title": "Social Worker - Disabled Children\u2019s Team South",
-"reason": "not entry level (title: 'Social Worker')",
-"checked": "2026-11-29"
-},
-"emp:kent county council:15605": {
-"title": "Senior Transport & Development Planner - Tunbridge Wells & Maidstone",
-"reason": "not entry level (title: 'Senior')",
-"checked": "2026-11-29"
-},
-"emp:kent county council:15602": {
-"title": "Multi-Agency Child Protection Team Manager",
-"reason": "not entry level (title: 'Manager')",
-"checked": "2026-11-29"
-},
-"emp:kent county council:15591": {
-"title": "Future Pathways Tutor",
-"reason": "not entry level (title: 'Tutor')",
-"checked": "2026-11-29"
-},
-"emp:kent county council:15587": {
-"title": "Enablement Support Worker",
-"reason": "ok",
-"checked": "2026-11-29"
-},
-"emp:kent county council:15566": {
-"title": "Business and Stakeholder Liaison Officer",
-"reason": "not entry level (title: 'Officer')",
-"checked": "2026-11-29"
-},
-"emp:kent county council:15556": {
-"title": "Positive Behaviour Support Practitioner",
 "reason": "not entry level (title: 'Practitioner')",
 "checked": "2026-11-29"
 },
@@ -3832,6 +3682,241 @@
 "emp:churchill group:https://www.churchillservices.com/job/cleaning-operative-48/": {
 "title": "Cleaning Operative",
 "reason": "ok",
+"checked": "2026-11-29"
+},
+"nhs:5701608": {
+"title": "Casual Bank Nurse - Medical Devices",
+"reason": "not entry level (title: 'Nurse')",
+"checked": "2026-11-29"
+},
+"nhs:5682138": {
+"title": "salaried general practitioner",
+"reason": "not entry level (title: 'practitioner')",
+"checked": "2026-11-29"
+},
+"nhs:5733521": {
+"title": "Administrator",
+"reason": "NHS Band 3+ pay - usually needs experience (\u00a325760.00 to \u00a327476.00)",
+"checked": "2026-11-29"
+},
+"nhs:5746859": {
+"title": "Care Coordinator",
+"reason": "not entry level (title: 'Coordinator')",
+"checked": "2026-11-29"
+},
+"nhs:5738794": {
+"title": "Matron- Emergency Department",
+"reason": "asks for experience ('looking for an experienced')",
+"checked": "2026-11-29"
+},
+"nhs:5736358": {
+"title": "Specialist Screening Practitioner - Bowel Cancer Screening",
+"reason": "not entry level (title: 'Specialist')",
+"checked": "2026-11-29"
+},
+"nhs:5720651": {
+"title": "Pharmacy Support Worker",
+"reason": "not entry level (title: 'Pharmac')",
+"checked": "2026-11-29"
+},
+"emp:hrgo recruitment:rehouseoperativeoscnswj4ZHfkuGqRYYyGQE": {
+"title": "Warehouse Operative",
+"reason": "asks for experience ('Previous experience in')",
+"checked": "2026-11-29"
+},
+"emp:hrgo recruitment:rehouselogisticsuwRD2WtHePRFcnsoYZ62kd": {
+"title": "Production - Assembly Operative - Warehouse Logistics",
+"reason": "asks for experience ('experience required')",
+"checked": "2026-11-29"
+},
+"emp:hrgo recruitment:rceadministratorqxQjBvNjmxFLDZiXojtMhj": {
+"title": "Border Force Administrator",
+"reason": "ok",
+"checked": "2026-11-29"
+},
+"emp:hrgo recruitment:turingoperatives4kUtCe68LR12PjPmUN1rYq": {
+"title": "Manufacturing Operatives",
+"reason": "ok",
+"checked": "2026-11-29"
+},
+"emp:hrgo recruitment:stanthsemanagercGHb33svgRSNyKvU3UUL7f": {
+"title": "Assistant HS&E Manager",
+"reason": "not entry level (title: 'Manager')",
+"checked": "2026-11-29"
+},
+"emp:hrgo recruitment:737": {
+"title": "Purchase Ledger Assistant",
+"reason": "asks for experience ('Previous experience within')",
+"checked": "2026-11-29"
+},
+"emp:hrgo recruitment:rehouseoperativeoA1GUUJHHwarWTFyKCJa2a": {
+"title": "Van driver / Warehouse operative",
+"reason": "asks for experience ('will have experience')",
+"checked": "2026-11-29"
+},
+"emp:hrgo recruitment:aentryassistanteaedKFKL8DAmEEDntGs8zD": {
+"title": "Data Entry Assistant",
+"reason": "ok",
+"checked": "2026-11-29"
+},
+"emp:hrgo recruitment:ntenanceengineers43mJ9jKcnNmhwLpHxSwdP": {
+"title": "Process & Maintenance Engineer",
+"reason": "not entry level (title: 'Engineer')",
+"checked": "2026-11-29"
+},
+"emp:hrgo recruitment:coukjobwelder6EUkc8iY7zptsKJS1WVeaQ": {
+"title": "Welder",
+"reason": "not entry level (title: 'Welder')",
+"checked": "2026-11-29"
+},
+"emp:hrgo recruitment:rehouseoperativemyywwzqQ4yrReEXLtt9er2": {
+"title": "Van driver / Warehouse operative",
+"reason": "asks for experience ('will have experience')",
+"checked": "2026-11-29"
+},
+"emp:hrgo recruitment:machineoperativedQvY39XeKkJ6n7prHPzxYs": {
+"title": "Machine Operative",
+"reason": "ok",
+"checked": "2026-11-29"
+},
+"emp:hrgo recruitment:machineoperativeu5r32oAL1xLX6tmn3suiUm": {
+"title": "Zund Machine Operative",
+"reason": "asks for experience ('will have previous experience')",
+"checked": "2026-11-29"
+},
+"emp:hrgo recruitment:servicesoperatore83VTfbY72vqZwakVDQpsp": {
+"title": "Customer Services Operator",
+"reason": "ok",
+"checked": "2026-11-29"
+},
+"emp:hrgo recruitment:ccountsassistanthJpQm7WL8ER1XWS26KdBvv": {
+"title": "Accounts Assistant",
+"reason": "asks for experience ('1 year experience')",
+"checked": "2026-11-29"
+},
+"emp:hrgo recruitment:coukjobcleanerfWyJh9WzDBc7a7ZDaLdj76": {
+"title": "Cleaner",
+"reason": "ok",
+"checked": "2026-11-29"
+},
+"emp:hrgo recruitment:elpdeskoperativemYudSoUQF3P4WbF9Gz38Ta": {
+"title": "Helpdesk Operative",
+"reason": "ok",
+"checked": "2026-11-29"
+},
+"emp:hrgo recruitment:coukjobcleanerqx7reqsSprpVmGoRah5n7E": {
+"title": "Cleaner",
+"reason": "ok",
+"checked": "2026-11-29"
+},
+"emp:hrgo recruitment:itioningengineertk5NQ3styYCJjUZn5Pnzuy": {
+"title": "F-Gas Refrigeration & Air Conditioning Engineer",
+"reason": "not entry level (title: 'Engineer')",
+"checked": "2026-11-29"
+},
+"emp:hrgo recruitment:mmoniaexperienceuZeSR8j9MG2WPNZzeqHtpz": {
+"title": "Industrial Refrigeration Engineer - Ammonia Experience",
+"reason": "not entry level (title: 'Engineer')",
+"checked": "2026-11-29"
+},
+"emp:hrgo recruitment:bclearanceclerk5u7vuZDZwBWeHhQc7R6X2i": {
+"title": "Clearance Clerk",
+"reason": "asks for experience ('experience is required')",
+"checked": "2026-11-29"
+},
+"emp:hrgo recruitment:ehouseoperativese8VeipVhEyvWvyVBHn5UMr": {
+"title": "Warehouse Operatives",
+"reason": "ok",
+"checked": "2026-11-29"
+},
+"emp:hrgo recruitment:jobrefuseloader64sRfDFZxwywj8TcS6NxyT": {
+"title": "Refuse Loader",
+"reason": "asks for experience ('Proven experience in')",
+"checked": "2026-11-29"
+},
+"emp:hrgo recruitment:ductionoperative4GGwNe6AngYWUEBt4Cn1fj": {
+"title": "Food Production Operative",
+"reason": "ok",
+"checked": "2026-11-29"
+},
+"emp:hrgo recruitment:sclearanceclerk4wTmyvZyzhJxQAnfRPtt5F": {
+"title": "Customs Clearance Clerk",
+"reason": "asks for experience ('3 years' experience')",
+"checked": "2026-11-29"
+},
+"emp:hrgo recruitment:coukjobcleanerbZy7K73XM5B3rTWmfK3znU": {
+"title": "Cleaner",
+"reason": "ok",
+"checked": "2026-11-29"
+},
+"emp:hrgo recruitment:jobadministratormMSvJAS4E2HkAVapHuoKAB": {
+"title": "Administrator",
+"reason": "asks for experience ('experience required')",
+"checked": "2026-11-29"
+},
+"emp:hrgo recruitment:ductionoperativexvxNAqKTbvDJv81pCDBau9": {
+"title": "Food Production Operative",
+"reason": "ok",
+"checked": "2026-11-29"
+},
+"emp:hrgo recruitment:tforkliftdriver8FkguLxfAz2WU6fs6CziVV": {
+"title": "Night - Forklift Driver",
+"reason": "ok",
+"checked": "2026-11-29"
+},
+"emp:hrgo recruitment:yforkliftdriverd9d9EKTPPA5GwLKjX5FUwX": {
+"title": "Day - Forklift driver",
+"reason": "asks for experience ('looking for an experienced')",
+"checked": "2026-11-29"
+},
+"emp:hrgo recruitment:ghtadministratorhN3fjdGMekXYhUC2rpAgMT": {
+"title": "Sea Freight Administrator",
+"reason": "ok",
+"checked": "2026-11-29"
+},
+"emp:english heritage:ncies126facilitiesmanagerdoverhtml": {
+"title": "Facilities Manager - Dover",
+"reason": "not entry level (title: 'Manager')",
+"checked": "2026-11-29"
+},
+"emp:anchor:45881": {
+"title": "Care Assistant (Bank)",
+"reason": "ok",
+"checked": "2026-11-29"
+},
+"emp:avante care and support:1159": {
+"title": "",
+"reason": "asks for experience ('looking for an experienced')",
+"checked": "2026-11-29"
+},
+"emp:boots opticians:75861045": {
+"title": "No7 Seasonal Advisor",
+"reason": "not entry level (title: 'Advisor')",
+"checked": "2026-11-29"
+},
+"emp:marston's:erscoukvacancies46461headchefhtml": {
+"title": "Head Chef, Ashford",
+"reason": "not entry level (title: 'Chef')",
+"checked": "2026-11-29"
+},
+"emp:marston's:cancies46462barandwaitingstaffhtml": {
+"title": "Bar and Waiting Staff, Ashford",
+"reason": "ok",
+"checked": "2026-11-29"
+},
+"emp:marston's:erscoukvacancies46464souschefhtml": {
+"title": "Sous Chef, Ashford",
+"reason": "not entry level (title: 'Chef')",
+"checked": "2026-11-29"
+},
+"emp:marston's:cancies46465barandwaitingstaffhtml": {
+"title": "Bar and Waiting Staff, Ashford",
+"reason": "ok",
+"checked": "2026-11-29"
+},
+"emp:shepherd neame (pubs & hotels):cfcknZocgegign3oZ0S60SYO": {
+"title": "Chef",
+"reason": "not entry level (title: 'Chef')",
 "checked": "2026-11-29"
 }
 }

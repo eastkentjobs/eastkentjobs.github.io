@@ -1,5 +1,5 @@
 {
-"updated": "2026-11-29T10:14:35+00:00",
+"updated": "2026-11-29T13:05:35+00:00",
 "count": 122,
 "jobs": [
 {
@@ -437,20 +437,6 @@
 "remote": true
 },
 {
-"id": "reed:57505265",
-"title": "Executive Assistant - Remote",
-"employer": "BCT Resourcing",
-"town": "Remote (UK)",
-"pay": "£35,000–£45,000/yr",
-"hours": "",
-"closing": "2026-12-10",
-"url": "https://www.reed.co.uk/jobs/executive-assistant-remote/57505265",
-"level": "Higher pay",
-"source": "Reed",
-"entry": false,
-"remote": true
-},
-{
 "id": "reed:57505269",
 "title": "Junior Accountant - Remote",
 "employer": "BCT Resourcing",
@@ -460,6 +446,20 @@
 "closing": "2026-12-10",
 "url": "https://www.reed.co.uk/jobs/junior-accountant-remote/57505269",
 "level": "Senior / management",
+"source": "Reed",
+"entry": false,
+"remote": true
+},
+{
+"id": "reed:57505265",
+"title": "Executive Assistant - Remote",
+"employer": "BCT Resourcing",
+"town": "Remote (UK)",
+"pay": "£35,000–£45,000/yr",
+"hours": "",
+"closing": "2026-12-10",
+"url": "https://www.reed.co.uk/jobs/executive-assistant-remote/57505265",
+"level": "Higher pay",
 "source": "Reed",
 "entry": false,
 "remote": true
@@ -591,20 +591,6 @@
 "remote": true
 },
 {
-"id": "reed:57513594",
-"title": "Supplier Sales Executive",
-"employer": "Working Futures",
-"town": "Remote (UK)",
-"pay": "£27,000–£60,000/yr",
-"hours": "",
-"closing": "2026-12-14",
-"url": "https://www.reed.co.uk/jobs/supplier-sales-executive/57513594",
-"level": "Senior / management",
-"source": "Reed",
-"entry": false,
-"remote": true
-},
-{
 "id": "reed:57515140",
 "title": "Delegate Sales Executive",
 "employer": "Working Futures",
@@ -613,6 +599,20 @@
 "hours": "",
 "closing": "2026-12-14",
 "url": "https://www.reed.co.uk/jobs/delegate-sales-executive/57515140",
+"level": "Senior / management",
+"source": "Reed",
+"entry": false,
+"remote": true
+},
+{
+"id": "reed:57513594",
+"title": "Supplier Sales Executive",
+"employer": "Working Futures",
+"town": "Remote (UK)",
+"pay": "£27,000–£60,000/yr",
+"hours": "",
+"closing": "2026-12-14",
+"url": "https://www.reed.co.uk/jobs/supplier-sales-executive/57513594",
 "level": "Senior / management",
 "source": "Reed",
 "entry": false,
