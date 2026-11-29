@@ -376,7 +376,8 @@ def undated_entry(jid, job, cfg, today):
 
 def career_entry(jid, job, cfg, level):
     return {
-        "id": jid, "title": clean_title(job["title"]), "employer": tidy_employer(job["employer"]),
+        "id": jid, "go": go_id(jid), "place": job.get("location", ""),
+        "title": clean_title(job["title"]), "employer": tidy_employer(job["employer"]),
         "town": nice_town(town_of(job["location"], cfg["allowed_places"]), cfg),
         "pay": tidy_pay(job["pay"], job["description"]), "hours": job["hours"],
         "closing": job["closing"], "url": job["url"], "level": level, "source": job.get("source", ""),
@@ -489,17 +490,25 @@ def write_go_index(today):
         idx = json.load(open(path, encoding="utf-8"))
     except (OSError, ValueError):
         idx = {}
-    for name in ("jobs.json", "apprenticeships.json"):
+    # every job gets its own page: TV board + apprenticeships (QR codes), and Pathway's experienced and remote jobs
+    for name in ("jobs.json", "apprenticeships.json", "careers.json", "remote.json"):
         try:
             jobs = json.load(open(os.path.join(ROOT, "docs", name), encoding="utf-8"))["jobs"]
         except (OSError, ValueError, KeyError):
             continue
         for j in jobs:
-            idx[j.get("go") or go_id(j["id"])] = {
-                "t": j["title"], "e": j["employer"], "town": j["town"], "place": j.get("place") or j["town"],
-                "pay": j["pay"], "hours": j.get("hours", ""), "closing": j["closing"],
-                "est": bool(j.get("closing_estimated") or j.get("listed_only")), "url": j["url"],
-                "app": name.startswith("app"), "src": j.get("source", ""), "seen": str(today)}
+            closing, est = j.get("closing") or "", bool(j.get("closing_estimated") or j.get("listed_only") or j.get("nodate"))
+            if not closing:
+                closing, est = str(today + dt.timedelta(days=28)), True
+            key = j.get("go") or go_id(j["id"])
+            if name in ("careers.json", "remote.json") and key in idx and idx[key].get("seen") == str(today):
+                continue                     # already written from the TV board today
+            e = {"t": j["title"], "e": j["employer"], "town": j["town"], "place": j.get("place") or j["town"],
+                 "pay": j["pay"], "hours": j.get("hours", ""), "closing": closing, "est": est, "url": j["url"],
+                 "app": name.startswith("app"), "src": j.get("source", ""), "seen": str(today)}
+            if name == "remote.json":
+                e["remote"] = True
+            idx[key] = e
     cutoff = str(today - dt.timedelta(days=30))
     idx = {k: v for k, v in idx.items() if v["seen"] >= cutoff}
     with open(path, "w", encoding="utf-8") as fh:

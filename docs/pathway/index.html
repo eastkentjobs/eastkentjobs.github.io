@@ -188,6 +188,8 @@
 (function () {
   var sp = document.getElementById("splash"), path = document.getElementById("spPath"), dot = document.getElementById("spDot");
   var done = function () { sp.style.opacity = "0"; setTimeout(function () { sp.remove(); }, 380); };
+  var inApp = window.navigator.standalone || matchMedia("(display-mode: standalone)").matches;
+  try { if (!inApp && sessionStorage.getItem("pwSplash")) { sp.remove(); return; } sessionStorage.setItem("pwSplash", "1"); } catch (e) {}
   if (matchMedia("(prefers-reduced-motion: reduce)").matches) { dot.setAttribute("cx", 13.5); dot.setAttribute("cy", 11); dot.setAttribute("r", 3.6); setTimeout(done, 500); return; }
   var len = path.getTotalLength(), end = path.getPointAtLength(len), t0 = performance.now();
   path.style.strokeDasharray = len; path.style.strokeDashoffset = len;
@@ -517,7 +519,7 @@
     draw();
   }
   const when = j => j.nodate ? "" : j.closing ? " · closes " + new Date(j.closing + "T00:00:00").toLocaleDateString("en-GB", { day: "numeric", month: "short" }) : "";
-  const careerLink = j => `<a class="j" href="${esc(j.url)}" target="_blank" rel="noopener"><b>${esc(j.title)} <span class="badge" style="${j.entry ? "background:#e6f4ea;color:#0b4f2a" : "background:#e3e8ee"}">${esc(j.level).toUpperCase()}</span></b><small>${esc(j.employer)} · ${esc(j.town)} · ${esc(j.pay)}${when(j)}${j.nodate ? " · <b style='display:inline;color:#b42318'>No closing date – apply soon</b>" : ""}</small></a>`;
+  const careerLink = j => `<a class="j" ${j.go ? `href="../go.html?j=${encodeURIComponent(j.go)}"` : `href="${esc(j.url)}" target="_blank" rel="noopener"`}><b>${esc(j.title)} <span class="badge" style="${j.entry ? "background:#e6f4ea;color:#0b4f2a" : "background:#e3e8ee"}">${esc(j.level).toUpperCase()}</span></b><small>${esc(j.employer)} · ${esc(j.town)} · ${esc(j.pay)}${when(j)}${j.nodate ? " · <b style='display:inline;color:#b42318'>No closing date – apply soon</b>" : ""}</small></a>`;
   const jobLink = j => j.nodate ? careerLink(j) : `<a class="j" href="../go.html?j=${encodeURIComponent(j.go || "")}" ${j.go ? "" : `onclick="location.href='${esc(j.url)}';return false"`}><b>${esc(j.title)}</b><small>${esc(j.employer)} · ${esc(j.town)} · ${esc(j.pay)}${when(j)}</small></a>`;
 
   async function allJobsView(params) {
