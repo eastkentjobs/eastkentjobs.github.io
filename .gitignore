@@ -5,3 +5,4 @@ __pycache__/
 docs/usb/*.mp4
 docs/usb/*.zip
 docs/usb/*.jpg
+docs/usb/*.pdf

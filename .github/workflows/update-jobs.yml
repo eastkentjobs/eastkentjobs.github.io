@@ -88,7 +88,7 @@ jobs:
         run: |
           gh release view media >/dev/null 2>&1 || gh release create media --title "Media (replaced every morning)" \
             --notes "Today's TV videos and slide zips. Replaced by the morning update; the website downloads them from here." --latest=false
-          files=$(ls docs/usb/*.mp4 docs/usb/*.zip 2>/dev/null || true)
+          files=$(ls docs/usb/*.mp4 docs/usb/*.zip docs/usb/*.pdf 2>/dev/null || true)
           if [ -n "$files" ]; then gh release upload media $files --clobber; fi
 
       - name: Save changes

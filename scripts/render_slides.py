@@ -102,6 +102,18 @@ def main():
         exe = os.environ.get("CHROME_PATH")
         browser = p.chromium.launch(executable_path=exe) if exe else p.chromium.launch()
         page = browser.new_page(viewport={"width": w, "height": h})
+        # the weekly "Hot jobs" sheet for the desk, as a ready-made A4 PDF to download
+        try:
+            sheet = browser.new_page()
+            sheet.goto(f"http://127.0.0.1:{port}/hot.html")
+            sheet.wait_for_function("document.querySelectorAll('.job').length > 0 || !document.getElementById('grid').textContent.includes('Loading')", timeout=20000)
+            sheet.emulate_media(media="print")
+            sheet.pdf(path=os.path.join(DOCS, "usb", "hot-jobs-this-week.pdf"), format="A4", print_background=True,
+                      margin={"top": "0", "right": "0", "bottom": "0", "left": "0"})
+            sheet.close()
+            print("Hot jobs sheet saved as PDF")
+        except Exception as e:
+            print("Could not make the hot jobs PDF:", e)
         import datetime as _dt0
         day = str(_dt0.date.today())
         for prefix, extra, video_name, zip_name, info_name, src in boards:

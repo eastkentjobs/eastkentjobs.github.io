@@ -40,7 +40,7 @@
 </style>
 </head>
 <body>
-<div class="bar"><button onclick="print()">Print (A4) or save as PDF</button><span id="made"></span></div>
+<div class="bar"><a id="pdf" href="usb/hot-jobs-this-week.pdf" download="Hot jobs this week.pdf" style="font-weight:800;background:#00703c;color:#fff;border-radius:10px;padding:12px 20px;text-decoration:none;box-shadow:0 2px 0 #002d18">Download PDF</a><button onclick="print()" style="background:#fff;color:#0b2a4a;box-shadow:none;border:2px solid #0b2a4a">Print</button><span id="made"></span></div>
 <div class="sheet">
   <div class="head">
     <svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#ffdd00"/><path d="M20 24.5s7-6.1 7-11a7 7 0 0 0-14 0c0 4.9 7 11 7 11z" fill="none" stroke="#0b2a4a" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="20" cy="13.5" r="2.7" fill="#0b2a4a"/><path d="M9 30.5q2.75-2.6 5.5 0t5.5 0 5.5 0 5.5 0" fill="none" stroke="#0b2a4a" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
@@ -63,6 +63,8 @@
   const fmt = (iso, o) => d(iso).toLocaleDateString("en-GB", o || { weekday: "short", day: "numeric", month: "short" });
   if (hw.week_start) {
     document.getElementById("week").textContent = `Week of ${fmt(hw.week_start, { weekday: "short", day: "numeric", month: "short" })} – ${fmt(hw.week_end, { weekday: "short", day: "numeric", month: "short" })}`;
+    const nm = `Hot jobs w-c ${fmt(hw.week_start, { day: "numeric", month: "short" })}.pdf`;
+    document.getElementById("pdf").setAttribute("download", nm);
     document.getElementById("made").textContent = `This week's sheet – the same all week, picked from ${hw.from} local jobs open until at least ${fmt(hw.week_end)}. A new one is ready every Monday morning.`;
   }
   const qr = j => { const n = j.qr.size + 8; return `<svg viewBox="0 0 ${n} ${n}" shape-rendering="crispEdges"><rect width="${n}" height="${n}" fill="#fff"/><path transform="translate(4,4)" d="${j.qr.path}" fill="#000"/></svg>`; };

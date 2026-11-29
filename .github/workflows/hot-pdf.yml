@@ -1,0 +1,29 @@
+name: Remake hot jobs PDF
+
+# Remakes the weekly "Hot jobs" PDF for the desk and publishes it. The morning update already does this;
+# use this only if the sheet needs remaking in the middle of the week.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+jobs:
+  pdf:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: |
+          pip install -q playwright
+          python -m playwright install --with-deps chromium
+      - run: python scripts/hot_pdf.py
+      - name: Store it with the videos and publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release upload media docs/usb/hot-jobs-this-week.pdf --clobber -R "$GITHUB_REPOSITORY"
+          gh workflow run pages.yml -R "$GITHUB_REPOSITORY" --ref main
