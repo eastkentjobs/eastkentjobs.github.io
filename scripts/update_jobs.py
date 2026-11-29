@@ -849,9 +849,20 @@ def main():
         reed_key = os.environ.get("REED_API_KEY", "").strip()
         if reed_key:
             from reed_source import fetch
-            run("Reed", lambda: [dict(j, id="reed:" + j["id"], source="Reed")
-                                 for loc in cfg.get("search_locations", [cfg["search_location"]])
-                                 for j in fetch(reed_key, loc, 10, places=places)])
+            def reed_all():
+                out, seen_ids = [], set()
+                for loc in cfg.get("search_locations", [cfg["search_location"]]):
+                    out += fetch(reed_key, loc, 10, places=places)
+                # extra searches for roles we want to catch every time (e.g. business analyst), wider than 10 miles
+                # but still only jobs in our East Kent towns
+                for x in cfg.get("reed_extra_searches", []):
+                    out += fetch(reed_key, x.get("location", "Canterbury"), x.get("miles", 30), places=places, keywords=x["keywords"])
+                keep = []
+                for j in out:
+                    if j["id"] not in seen_ids:
+                        seen_ids.add(j["id"]); keep.append(dict(j, id="reed:" + j["id"], source="Reed"))
+                return keep
+            run("Reed", reed_all)
         if cfg.get("use_teaching_vacancies", True):
             run("Teaching Vacancies", lambda: sources.teaching_vacancies(places))
         if cfg.get("use_nhs_jobs", True):

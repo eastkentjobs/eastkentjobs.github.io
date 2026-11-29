@@ -59,7 +59,7 @@ def _hours(d):
     return ""
 
 
-def fetch(api_key, location="Margate", miles=10, delay=0.3, log=print, places=None):
+def fetch(api_key, location="Margate", miles=10, delay=0.3, log=print, places=None, keywords=None):
     """places: only open the full advert for results whose location matches one of these."""
     s = requests.Session()
     s.auth = (api_key, "")
@@ -77,12 +77,14 @@ def fetch(api_key, location="Margate", miles=10, delay=0.3, log=print, places=No
 
     results, skip = [], 0
     while True:
-        data = get(f"{BASE}/search", {"locationName": location, "distanceFromLocation": miles,
-                                      "resultsToTake": 100, "resultsToSkip": skip})
+        params = {"locationName": location, "distanceFromLocation": miles, "resultsToTake": 100, "resultsToSkip": skip}
+        if keywords:
+            params["keywords"] = keywords
+        data = get(f"{BASE}/search", params)
         page = _g(data, "results", default=[]) or []
         results += page
         total = int(_g(data, "totalResults", default=0) or 0)
-        log(f"Reed search: {len(results)} of {total}")
+        log(f"Reed search{' for ' + repr(keywords) if keywords else ''}: {len(results)} of {total}")
         skip += 100
         if not page or skip >= total or skip >= 2000:
             break
