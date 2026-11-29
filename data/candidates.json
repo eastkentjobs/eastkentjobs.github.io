@@ -1610,5 +1610,53 @@
   "sector": "retail",
   "careers": "https://www.mcarthurglen.com/en/careers/",
   "note": "Ashford Designer Outlet brand"
+ },
+ {
+  "name": "HRGO Recruitment",
+  "sector": "recruitment",
+  "careers": "https://www.hrgo.co.uk/jobs-in-kent",
+  "note": "suggested by Jacob"
+ },
+ {
+  "name": "Hays (Kent)",
+  "sector": "recruitment",
+  "careers": "https://www.hays.co.uk/job-search/jobs-in-kent-uk",
+  "note": "suggested by Jacob"
+ },
+ {
+  "name": "Orbit Group",
+  "sector": "construction",
+  "careers": "https://www.orbitgroup.org.uk/careers/vacancies/",
+  "note": "suggested by Jacob"
+ },
+ {
+  "name": "WW Martin",
+  "sector": "construction",
+  "careers": "https://www.wwmartin.co.uk/careers/",
+  "note": "suggested by Jacob"
+ },
+ {
+  "name": "Ian Williams",
+  "sector": "construction",
+  "careers": "https://www.ianwilliams.co.uk/careers/",
+  "note": "suggested by Jacob"
+ },
+ {
+  "name": "LNT Construction",
+  "sector": "construction",
+  "careers": "https://www.lntconstruction.co.uk/careers/",
+  "note": "suggested by Jacob"
+ },
+ {
+  "name": "CR Construction",
+  "sector": "construction",
+  "careers": "https://www.crconstruction.co.uk/careers/",
+  "note": "suggested by Jacob"
+ },
+ {
+  "name": "AXS",
+  "sector": "construction",
+  "careers": "https://www.axs-group.co.uk/careers/",
+  "note": "suggested by Jacob"
  }
 ]
