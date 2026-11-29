@@ -668,21 +668,5 @@
   ],
   "use_apprenticeships": true,
   "video_max_pages": 35,
-  "reed_extra_searches": [
-    {
-      "keywords": "business analyst",
-      "location": "Canterbury",
-      "miles": 30
-    },
-    {
-      "keywords": "business analyst",
-      "location": "Margate",
-      "miles": 30
-    },
-    {
-      "keywords": "business systems analyst",
-      "location": "Canterbury",
-      "miles": 30
-    }
-  ]
+  "reed_extra_searches": []
 }

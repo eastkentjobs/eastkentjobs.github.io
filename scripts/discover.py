@@ -268,9 +268,9 @@ def main():
         first = dt.date.fromisoformat(h.get("first_seen") or str(today))
         if h.get("fail_streak", 0) >= 3:
             why = "failed 3 mornings running"
-        elif not last and (h.get("secs") or 0) >= 60 and (today - first).days >= 3:
+        elif not last and (h.get("secs") or 0) >= 60 and (today - first).days >= 1:
             # slow sites that find nothing local cost the morning run minutes every day: make way for others
-            why = f"slow (~{round(h['secs'])}s a morning) and no local jobs in {(today - first).days} days"
+            why = f"slow (~{round(h['secs'])}s a morning) and no local jobs since {first}"
         elif (today - added).days >= 30 and (not last or (today - dt.date.fromisoformat(last)).days >= 30):
             why = "no local jobs for 30 days"
         else:
