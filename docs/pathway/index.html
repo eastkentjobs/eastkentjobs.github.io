@@ -166,12 +166,12 @@
   .star{position:absolute;right:6px;top:50%;transform:translateY(-50%);width:46px;height:46px;border:0;background:none;border-radius:10px;cursor:pointer;display:grid;place-items:center;color:var(--muted)}
   .star:hover,.star:focus-visible{background:#eef1f4}.star svg{width:28px;height:28px}
   .star[aria-pressed="true"]{color:#b8860b}.star[aria-pressed="true"] svg path{fill:#f5c518;stroke:#8a6500}
-  .txtbtn{background:none;border:2px solid rgba(255,255,255,.55);color:#fff;font:inherit;font-weight:700;font-size:15px;border-radius:8px;padding:3px 9px;cursor:pointer}
+  .txtbtn{background:none;border:2px solid rgba(255,255,255,.45);color:#fff;border-radius:10px;width:44px;height:44px;padding:0;display:grid;place-items:center;cursor:pointer}.txtbtn:hover{border-color:#fff}
   .txtbtn[aria-pressed="true"]{background:var(--yellow);color:var(--ink);border-color:var(--yellow)}
   html.big body{zoom:1.22}
   header.top nav a{white-space:nowrap;padding:10px 0;display:inline-block}
-  header.top .txtbtn{order:2}header.top nav{order:3}
-  @media (max-width:720px){header.top .in{gap:10px 14px}header.top .txtbtn{margin-left:auto}header.top nav{margin-left:0;width:100%;flex-wrap:wrap;gap:6px 18px}}
+  header.top nav{order:2}header.top .txtbtn{order:3}
+  @media (max-width:720px){header.top .in{gap:10px 14px}header.top .txtbtn{margin-left:auto;order:1}header.top nav{margin-left:0;width:100%;flex-wrap:wrap;gap:6px 18px}}
   a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #ffbf47;outline-offset:2px;box-shadow:0 0 0 6px var(--ink)}
   footer.site{max-width:1040px;margin:0 auto;padding:0 20px 40px;font-size:15px;color:var(--muted)}
   @media print{.printonly{display:block!important}header.top,.noprint,footer.site,.star,.fresh{display:none!important}html.big body{zoom:1}body{background:#fff;font-size:13px}.card,.fact,.bridge .col,ol.steps li{break-inside:avoid}.sector-head,.hero{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
@@ -229,7 +229,7 @@
 </script>
 <header class="top"><div class="in">
   <a href="#" class="brand" aria-label="Pathway home"><svg width="38" height="38" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#a4c639"/><path d="M10 31c0-6 5-7 10-7s10-2 10-7-4-6-8-6" fill="none" stroke="#0b2a4a" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="13.5" cy="11" r="3.6" fill="#0b2a4a"/></svg><span class="bn">Pathway</span></a>
-  <nav><a href="#">Start</a><a href="#sectors">All sectors</a><a href="#alljobs">All jobs</a><a href="#alljobs?remote=1">Remote jobs</a><a href="#saved">Saved<span id="savedn"></span></a></nav><button class="txtbtn" id="bigtxt" type="button" aria-pressed="false">A+ Larger text</button>
+  <nav><a href="#">Start</a><a href="#sectors">All sectors</a><a href="#alljobs">All jobs</a><a href="#alljobs?remote=1">Remote jobs</a><a href="#saved">Saved<span id="savedn"></span></a></nav><button class="txtbtn" id="bigtxt" type="button" aria-pressed="false" aria-label="Larger text" title="Larger text"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 19l4-10 4 10M4 15.5h5"/><path d="M11.5 19l5.25-14L22 19M13.5 14h6.5"/></svg></button>
 </div></header>
 <div class="fresh noprint" id="fresh" role="status" hidden></div>
 <main id="app"><p>Loading…</p></main>
@@ -688,7 +688,7 @@
   // ---------------------------------------------------------------- larger text (remembered on this phone)
   (function bigText() {
     const b = document.getElementById("bigtxt"); if (!b) return;
-    const set = on => { document.documentElement.classList.toggle("big", on); b.setAttribute("aria-pressed", on); b.textContent = on ? "A– Normal text" : "A+ Larger text"; };
+    const set = on => { document.documentElement.classList.toggle("big", on); b.setAttribute("aria-pressed", on); b.title = on ? "Normal text size" : "Larger text"; };
     let on = false; try { on = localStorage.getItem("pwBig") === "1"; } catch (e) {}
     set(on);
     b.onclick = () => { on = !on; set(on); try { localStorage.setItem("pwBig", on ? "1" : "0"); } catch (e) {} };
