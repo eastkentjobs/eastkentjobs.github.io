@@ -515,6 +515,39 @@ def write_go_index(today):
         json.dump(idx, fh, ensure_ascii=False, separators=(",", ":"))
 
 
+
+def write_new_today(today):
+    """docs/new.json - local jobs seen for the first time today (TV board + Pathway's experienced jobs).
+    data/first_seen.json remembers when each job was first seen; jobs gone for 30 days are forgotten."""
+    path = os.path.join(ROOT, "data", "first_seen.json")
+    try:
+        seen = json.load(open(path, encoding="utf-8"))
+    except (OSError, ValueError):
+        seen = {}
+    first_run = not seen
+    current, new = set(), []
+    for name in ("jobs.json", "careers.json"):
+        try:
+            jobs = json.load(open(os.path.join(ROOT, "docs", name), encoding="utf-8"))["jobs"]
+        except (OSError, ValueError, KeyError):
+            continue
+        for j in jobs:
+            key = j.get("go") or go_id(j["id"])
+            current.add(key)
+            if key not in seen:
+                seen[key] = str(today - dt.timedelta(days=1)) if first_run else str(today)
+            if seen[key] == str(today):
+                new.append(key)
+    cutoff = str(today - dt.timedelta(days=30))
+    seen = {k: v for k, v in seen.items() if k in current or v >= cutoff}
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    with open(path, "w", encoding="utf-8") as fh:
+        json.dump(seen, fh, separators=(",", ":"))
+    new = sorted(set(new))
+    with open(os.path.join(ROOT, "docs", "new.json"), "w", encoding="utf-8") as fh:
+        json.dump({"date": str(today), "count": len(new), "ids": new}, fh, separators=(",", ":"))
+    print(f"new.json: {len(new)} local jobs new today")
+
 def write_apprenticeships(apps, failed, used, cfg, today):
     """docs/apprenticeships.json - the separate apprenticeship board and video."""
     path = os.path.join(ROOT, "docs", "apprenticeships.json")
@@ -902,6 +935,7 @@ def main():
         write_careers(careers, failed, used, cfg, today)
         write_remote(cfg, today)
     write_go_index(today)
+    write_new_today(today)
     os.makedirs(os.path.join(ROOT, "data"), exist_ok=True)
     cache = {k: v for k, v in cache.items() if k in ids}          # forget adverts that have gone
     if dump is None:

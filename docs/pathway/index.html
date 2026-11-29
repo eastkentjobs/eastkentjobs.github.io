@@ -518,6 +518,7 @@
     el.onchange = e => { const k = e.target.dataset.k; if (k) { st[k] = e.target.value; draw(); } };
     draw();
   }
+  const NEWBADGE = ` <span class="badge" style="background:#0b2a4a;color:#fff">NEW TODAY</span>`;
   const TVBADGE = ` <span class="badge" style="background:#fff3bf;color:#4a3b00;display:inline-flex;align-items:center;gap:4px"><svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>ON TV BOARD</span>`;
   const when = j => j.nodate ? "" : j.closing ? " · closes " + new Date(j.closing + "T00:00:00").toLocaleDateString("en-GB", { day: "numeric", month: "short" }) : "";
   const careerLink = j => `<a class="j" ${j.go ? `href="../go.html?j=${encodeURIComponent(j.go)}"` : `href="${esc(j.url)}" target="_blank" rel="noopener"`}><b>${esc(j.title)} <span class="badge" style="${j.entry ? "background:#e6f4ea;color:#0b4f2a" : "background:#e3e8ee"}">${esc(j.level).toUpperCase()}</span></b><small>${esc(j.employer)} · ${esc(j.town)} · ${esc(j.pay)}${when(j)}${j.nodate ? " · <b style='display:inline;color:#b42318'>No closing date – apply soon</b>" : ""}</small></a>`;
@@ -529,6 +530,7 @@
     app.innerHTML = `${remote
       ? head("Remote jobs", "Work-from-home jobs anywhere in the UK, checked every morning. Hybrid jobs (some days in an office) are left out.", "#", "Back") +
         `<div class="panel" style="border-left:6px solid #b3261e"><b>Stay safe:</b> a real employer will never ask you to pay to apply, buy a starter kit, pay for training or equipment, or move money through your bank account. If an advert asks for any of this, don't apply and tell your work coach. We leave out commission-only, self-employed and pay-to-join adverts.</div>`
+      : params.get("new") === "1" ? head("New jobs today", "Local jobs that appeared for the first time this morning.", "#", "Back")
       : head("All jobs in East Kent", "Every local job we found today – first jobs and the careers they lead to.", "#", "Back")}
       <div class="panel filters">
                 <label><b>Search</b><br><input id="fq" type="search" value="${esc(q0)}" placeholder="Job, company or town" style="width:100%;font:inherit;padding:10px;border:2px solid var(--line);border-radius:10px;margin-top:4px"></label>
@@ -548,6 +550,9 @@
           const tv = j => j.closing && (new Date(j.closing + "T00:00:00") - today) / 864e5 >= minDays;
           return [...jobs.map(j => ({ ...j, entry: true, tv: !!tv(j) })), ...careers.map(j => ({ ...j, entry: !!j.entry }))];
         });
+    const newIds = new Set(await fetch("../new.json", { cache: "no-store" }).then(r => r.json()).then(d => d.ids || []).catch(() => []));
+    rows.forEach(j => { j.isNew = !!(j.go && newIds.has(j.go)); });
+    const onlyNew = params.get("new") === "1";
     let shown = 60;
     const towns = remote ? [] : [...new Set(rows.map(j => j.town).filter(Boolean))].sort();
     if (remote) document.getElementById("ft").closest("label").style.display = "none";
@@ -560,7 +565,7 @@
       const ftv = !remote && document.getElementById("ftv").checked;
       const sec = S(fs);
       const list = rows.filter(j => (fs === "other" ? !sectorsOf(j).length : !sec || inSector(sec, j)) &&
-        (fl === "all" || (fl === "entry") === j.entry) && (!ft || j.town === ft) && (!ftv || j.tv) &&
+        (fl === "all" || (fl === "entry") === j.entry) && (!ft || j.town === ft) && (!ftv || j.tv) && (!onlyNew || j.isNew) &&
         words.every(w => `${j.title} ${j.employer} ${j.town} ${j.level || "entry level"}`.toLowerCase().includes(w)))
         .sort(fo === "payhi" ? (a, b) => yearly(b.pay) - yearly(a.pay) : fo === "paylo" ? (a, b) => (yearly(a.pay) || 1e9) - (yearly(b.pay) || 1e9)
           : fo === "az" ? (a, b) => a.title.localeCompare(b.title)
@@ -569,9 +574,10 @@
       const ne = list.filter(j => j.entry).length;
       const ntv = list.filter(j => j.tv).length;
       document.getElementById("cnt").textContent = `${list.length} job${list.length === 1 ? "" : "s"} · ${ne} entry level · ${list.length - ne} experienced` + (remote ? "" : ` · ${ntv} on the TV board`);
-      if (!list.length) { document.getElementById("all").innerHTML = `<p class="muted">${remote && !rows.length ? "Remote jobs are collected every morning – check back tomorrow." : 'No jobs match. Try fewer words, another town, or "All sectors".'}</p>`; return; }
+      if (!list.length) { document.getElementById("all").innerHTML = `<p class="muted">${remote && !rows.length ? "Remote jobs are collected every morning – check back tomorrow." : onlyNew && !rows.some(j => j.isNew) ? "No new jobs yet today – new jobs are added every morning." : 'No jobs match. Try fewer words, another town, or "All sectors".'}</p>`; return; }
       document.getElementById("all").innerHTML = list.slice(0, shown).map(j => j.entry && !j.nodate
-        ? jobLink(j).replace("</b>", ` <span class="badge" style="background:#e6f4ea;color:#0b4f2a">ENTRY LEVEL</span>${j.tv ? TVBADGE : ""}</b>`) : careerLink(j)).join("") +
+        ? jobLink(j).replace("</b>", ` <span class="badge" style="background:#e6f4ea;color:#0b4f2a">ENTRY LEVEL</span>${j.tv ? TVBADGE : ""}${j.isNew ? NEWBADGE : ""}</b>`)
+        : j.isNew ? careerLink(j).replace("</b>", NEWBADGE + "</b>") : careerLink(j)).join("") +
         (list.length > shown ? `<div class="row" style="justify-content:center;margin-top:12px"><button class="btn alt small" id="more">Show more</button></div>` : "");
       const m = document.getElementById("more"); if (m) m.onclick = () => { shown += 60; draw(); };
     };
@@ -597,6 +603,56 @@
       <ol class="steps">${s.steps.map(x => `<li><b>${esc(x.t)}</b>${esc(x.d)}</li>`).join("")}</ol></section>`;
   }
 
+  // ---------------------------------------------------------------- job alerts (TEST: hidden page, #alerts-test)
+  function alertsTestView() {
+    const b64u = a => btoa(String.fromCharCode(...a)).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
+    const inApp = window.navigator.standalone || matchMedia("(display-mode: standalone)").matches;
+    const ok = "serviceWorker" in navigator && "PushManager" in window && "Notification" in window;
+    const saved = (() => { try { return localStorage.getItem("pwAlertBlob") || ""; } catch (e) { return ""; } })();
+    app.innerHTML = `${head("Daily job alerts (test)", "A notification each morning with the number of new local jobs. This page is for testing only.", "#", "Back")}
+      <div class="panel">
+        ${!ok ? `<p><b>This phone or browser can't show web notifications.</b> On an iPhone you need iOS 16.4 or newer, and Pathway must be opened from its home screen icon.</p>`
+          : !inApp && /iPhone|iPad/.test(navigator.userAgent) ? `<p><b>Open Pathway from its home screen icon first.</b> iPhones only allow notifications for web apps added to the home screen: in Safari tap Share, then Add to Home Screen, then open it from the icon and come back to this page (#alerts-test).</p>`
+          : `<p>Tap the button, then tap <b>Allow</b>. Your phone makes its own keys; nothing is sent anywhere until you paste the code below into GitHub yourself.</p>
+             <p><button class="btn" id="aon">Turn on test alerts</button> <button class="btn alt small" id="aoff">Turn off</button></p>`}
+        <div id="aout"></div>
+      </div>`;
+    const out = document.getElementById("aout");
+    const show = blob => {
+      out.innerHTML = `<h3 style="margin-top:16px">Last step: save this code in GitHub</h3>
+        <ol><li>Tap <b>Copy code</b>.</li>
+        <li>Open <a href="https://github.com/eastkentjobs/eastkentjobs.github.io/settings/secrets/actions/new" target="_blank" rel="noopener">GitHub: new repository secret</a>.</li>
+        <li>Name: <code>PUSH_TEST</code> · Secret: paste the code · <b>Add secret</b>.</li>
+        <li>Then run <a href="https://github.com/eastkentjobs/eastkentjobs.github.io/actions/workflows/send-test-alert.yml" target="_blank" rel="noopener">Send test alert</a> (Run workflow) – the notification should arrive within a minute.</li></ol>
+        <p><button class="btn" id="acopy">Copy code</button> <span id="acopied" class="muted"></span></p>
+        <textarea readonly style="width:100%;height:110px;font:12px monospace;padding:8px;border:2px solid var(--line);border-radius:10px">${esc(blob)}</textarea>
+        <p class="muted">Keep this code private – it lets whoever holds it send notifications to this phone. Don't paste it anywhere except GitHub's secret box.</p>`;
+      document.getElementById("acopy").onclick = async () => { try { await navigator.clipboard.writeText(blob); document.getElementById("acopied").textContent = "Copied"; } catch (e) { out.querySelector("textarea").select(); document.getElementById("acopied").textContent = "Select all and copy"; } };
+    };
+    if (saved) show(saved);
+    const on = document.getElementById("aon"), off = document.getElementById("aoff");
+    if (on) on.onclick = async () => {
+      try {
+        const perm = await Notification.requestPermission();
+        if (perm !== "granted") { out.innerHTML = `<p><b>Notifications were not allowed.</b> Turn them on for Pathway in the phone's Settings, then try again.</p>`; return; }
+        const reg = await navigator.serviceWorker.register("sw.js"); await navigator.serviceWorker.ready;
+        const keys = await crypto.subtle.generateKey({ name: "ECDSA", namedCurve: "P-256" }, true, ["sign"]);
+        const pub = new Uint8Array(await crypto.subtle.exportKey("raw", keys.publicKey));
+        const jwk = await crypto.subtle.exportKey("jwk", keys.privateKey);
+        const old = await reg.pushManager.getSubscription(); if (old) await old.unsubscribe();
+        const sub = await reg.pushManager.subscribe({ userVisibleOnly: true, applicationServerKey: pub });
+        const blob = JSON.stringify({ sub: sub.toJSON(), key: jwk.d, pub: b64u(pub) });
+        try { localStorage.setItem("pwAlertBlob", blob); } catch (e) {}
+        show(blob);
+      } catch (e) { out.innerHTML = `<p><b>Something went wrong:</b> ${esc(e.message || e)}</p>`; }
+    };
+    if (off) off.onclick = async () => {
+      try { const reg = await navigator.serviceWorker.getRegistration(); const sub = reg && await reg.pushManager.getSubscription(); if (sub) await sub.unsubscribe(); } catch (e) {}
+      try { localStorage.removeItem("pwAlertBlob"); } catch (e) {}
+      out.innerHTML = `<p>Alerts are off on this phone. You can also delete the PUSH_TEST secret in GitHub.</p>`;
+    };
+  }
+
   // ---------------------------------------------------------------- router (#cv, #tick, #results?s=a,b, #sector/id?s=a,b)
   function route() {
     const [path, query] = location.hash.slice(1).split("?");
@@ -610,11 +666,13 @@
     else if (view === "sector") sectorView(arg);
     else if (view === "sectors") sectorsView();
     else if (view === "alljobs") allJobsView(new URLSearchParams(query || ""));
+    else if (view === "alerts-test") alertsTestView();
     else home();
     if (view !== "sector") window.scrollTo(0, 0);
   }
   addEventListener("hashchange", route);
   route();
+  if ("serviceWorker" in navigator) navigator.serviceWorker.getRegistration().then(r => { if (r) r.update(); }).catch(() => {});
 })();
 </script>
 </body>

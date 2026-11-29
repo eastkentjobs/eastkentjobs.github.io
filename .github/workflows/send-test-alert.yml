@@ -1,0 +1,21 @@
+name: Send test alert
+
+# Sends a test "new jobs" notification to the phone(s) in the PUSH_TEST secret.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  alert:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q pywebpush
+      - env:
+          PUSH_TEST: ${{ secrets.PUSH_TEST }}
+        run: python scripts/push.py --test
