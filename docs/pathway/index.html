@@ -549,9 +549,7 @@
     const hit = j => inSector(s, j);
     const list = [...jobs.filter(hit), ...careers.filter(j => j.entry && hit(j))], alist = apps.filter(hit);
     const live = document.getElementById("live"); if (!live) return;
-    const hourly = list.map(j => (j.pay.match(/^£([\d.]+)(?:–£([\d.]+))?\/hr/) || []).slice(1).filter(Boolean).map(Number)).filter(x => x.length).map(x => x[0]).sort((a, b) => a - b);
-    const payLine = hourly.length >= 3 ? `<p><b>Typical pay here now:</b> £${hourly[0].toFixed(2)} – £${hourly[hourly.length - 1].toFixed(2)} an hour, most around <b>£${hourly[Math.floor(hourly.length / 2)].toFixed(2)}</b> (from ${hourly.length} adverts on our board). The legal minimum for 21+ is £12.71 an hour.</p>` : "";
-    live.innerHTML = (payLine) + (list.length || alist.length
+    live.innerHTML = (list.length || alist.length
       ? `<p class="note" style="margin-top:0"><b>${list.length} job${list.length === 1 ? "" : "s"}</b>${alist.length ? ` and <b>${alist.length} apprenticeship${alist.length === 1 ? "" : "s"}</b>` : ""} in this sector today.</p>
         <div id="lb-entry"></div>${alist.length ? `<h3 style="margin-top:18px">Apprenticeships</h3><div id="lb-apps"></div>` : ""}`
       : `<p class="muted">None on our board today – new jobs are added every morning. <a href="#alljobs">See all jobs</a>.</p>`);
@@ -560,13 +558,7 @@
     const lad = document.getElementById("ladderlist");
     if (lad) {
       const cl = careers.filter(j => !j.entry && hit(j)).sort((a, b) => yearly(a.pay) - yearly(b.pay));
-      const entryPay = list.map(j => yearly(j.pay)).filter(Boolean).sort((a, b) => a - b);
-      const careerPay = cl.map(j => yearly(j.pay)).filter(Boolean).sort((a, b) => a - b);
-      const mid = a => a[Math.floor(a.length / 2)];
-      const ladder = entryPay.length && careerPay.length >= 2 ? `<div class="card" style="margin-top:0"><b style="display:inline-flex;gap:8px;align-items:center"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M16.5 7.5A3.5 3.5 0 0 0 10 9v10M7 13h7M7 19h10"/></svg> Pay as you progress (full-time, per year)</b>
-          <div class="facts" style="margin-top:10px"><div><span class="muted">Starting out</span><br><b style="font-size:22px">${k(mid(entryPay))}</b><br><span class="note">typical entry-level job</span></div>
-          <div><span class="muted">With experience</span><br><b style="font-size:22px">${k(mid(careerPay))}</b><br><span class="note">typical, up to ${k(careerPay[careerPay.length - 1])}</span></div></div></div>` : "";
-      lad.innerHTML = cl.length ? ladder + `<p class="note"><b>${cl.length} experienced or qualified job${cl.length === 1 ? "" : "s"}</b> in this sector right now.</p><div id="lb-career"></div>`
+      lad.innerHTML = cl.length ? `<p class="note"><b>${cl.length} experienced or qualified job${cl.length === 1 ? "" : "s"}</b> in this sector right now.</p><div id="lb-career"></div>`
         : `<p class="muted">None advertised locally today – check back, this updates every morning.</p>`;
       if (cl.length) listBlock(document.getElementById("lb-career"), cl, careerLink, "experienced jobs");
     }
