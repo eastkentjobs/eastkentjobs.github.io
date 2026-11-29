@@ -8,9 +8,15 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+    inputs:
+      retry:
+        description: "Set by the automatic retry - leave empty"
+        required: false
+        default: ""
 
 permissions:
   contents: write     # only to create the media release the first time
+  actions: write      # to start one fresh retry if GitHub's publishing step has a hiccup
   pages: write
   id-token: write
 
@@ -60,3 +66,18 @@ jobs:
           path: docs
       - id: deploy
         uses: actions/deploy-pages@v4
+
+  # GitHub's own publishing step sometimes fails on their side ("Fetching artifact metadata failed").
+  # Re-running the same run can't fix that, so start ONE fresh publish a couple of minutes later.
+  retry:
+    needs: publish
+    if: failure() && inputs.retry != '1'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          echo "Publishing failed - trying once more in 2 minutes."
+          sleep 120
+          gh workflow run pages.yml -R "$GITHUB_REPOSITORY" --ref main -f retry=1
