@@ -69,12 +69,12 @@ def main():
         new = {"count": 0}
     n = int(new.get("count", 0))
     if test:
-        msg = {"title": "Pathway", "body": "Job alerts are working. You'll get the number of new local jobs at 9am each day.", "url": "./#alljobs"}
+        msg = {"title": "Job alerts are working", "body": "You'll get the number of new local jobs at 9am each day.", "url": "./#alljobs"}
     elif n == 0:
         print("No new local jobs today - no alert sent.")
         return 0
     else:
-        msg = {"title": "Pathway", "body": f"{n} new local job{'s' if n != 1 else ''} today. Tap to see them.", "url": "./#alljobs?new=1"}
+        msg = {"title": f"{n} new local job{'s' if n != 1 else ''} today", "body": "Tap to see them.", "url": "./#alljobs?new=1"}
 
     from pywebpush import webpush, WebPushException
     sent, gone, seen = 0, [], set()
@@ -99,7 +99,7 @@ def main():
             call(server, "/remove", github_id_token(), {"endpoints": gone})   # fresh sign-in: they only last minutes
         except Exception as e:
             print("Could not tidy the list:", str(e)[:160])
-    print(f"Alert sent to {sent} of {len(seen)} phone(s): {msg['body']}" + (f" ({len(gone)} old phone(s) removed from the list)" if gone else ""))
+    print(f"Alert sent to {sent} of {len(seen)} phone(s): {msg['title']} - {msg['body']}" + (f" ({len(gone)} old phone(s) removed from the list)" if gone else ""))
     return 0
 
 
