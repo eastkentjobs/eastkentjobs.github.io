@@ -59,7 +59,7 @@
   @media (hover:none){.desk{display:none}.touch{display:inline}}
   .drop .fake{margin-top:8px;pointer-events:none}
   .drop.over{border-color:var(--green);background:#f1faf4}
-  .drop input{display:none}
+  .drop input{position:absolute;width:1px;height:1px;opacity:0;overflow:hidden}.drop{position:relative}.drop:focus-within{outline:3px solid #ffbf47;outline-offset:3px}
   textarea{width:100%;min-height:140px;font:inherit;font-size:16px;padding:12px;border:2px solid var(--line);border-radius:12px}
   .chips{display:flex;flex-wrap:wrap;gap:8px}
   .chip{border:2px solid var(--line);background:#fff;border-radius:99px;padding:7px 14px;font:inherit;font-size:16px;font-weight:700;cursor:pointer;color:var(--ink)}
@@ -123,13 +123,13 @@
   .stepper{display:flex;gap:0;list-style:none;padding:0;margin:0 0 18px;counter-reset:st;background:#fff;border:1px solid var(--line);border-radius:999px;overflow:hidden;font-size:15px;font-weight:700}
   .stepper li{flex:1;counter-increment:st;padding:10px 14px;color:var(--muted);display:flex;align-items:center;gap:8px;white-space:nowrap;border-right:1px solid var(--line)}
   .stepper li:last-child{border-right:0}
-  .stepper li:before{content:counter(st);width:24px;height:24px;border-radius:50%;border:2px solid currentColor;display:inline-flex;align-items:center;justify-content:center;font-size:13px;flex:0 0 24px}
+  .stepper li:before{content:counter(st) / "";width:24px;height:24px;border-radius:50%;border:2px solid currentColor;display:inline-flex;align-items:center;justify-content:center;font-size:13px;flex:0 0 24px}
   .stepper li.done{color:var(--green)}
-  .stepper li.done:before{content:"✓";background:var(--green);border-color:var(--green);color:#fff}
+  .stepper li.done:before{content:"✓" / "";background:var(--green);border-color:var(--green);color:#fff}
   .stepper li.now{color:#fff;background:var(--navy)}
   .stepper li.now:before{background:var(--yellow);border-color:var(--yellow);color:var(--ink)}
   .stepper a{color:inherit;text-decoration:none}
-  @media (max-width:640px){.stepper li{padding:9px 10px}.stepper li span{display:none}.stepper li.now span{display:inline}}
+  @media (max-width:640px){.stepper li{padding:9px 10px}.stepper li span:not(.sr){display:none}.stepper li.now span{display:inline}}
   .two{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:20px;align-items:start}
   .side{display:grid;grid-template-columns:320px minmax(0,1fr);gap:22px;align-items:start}
   .sector-layout{display:grid;grid-template-columns:210px minmax(0,1fr);gap:28px;align-items:start}
@@ -173,6 +173,8 @@
   header.top nav{order:2}header.top .txtbtn{order:3}
   @media (max-width:720px){header.top .in{gap:10px 14px}header.top .txtbtn{margin-left:auto;order:1}header.top nav{margin-left:0;width:100%;flex-wrap:wrap;gap:6px 18px}}
   a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #ffbf47;outline-offset:2px;box-shadow:0 0 0 6px var(--ink)}
+  .skip{position:absolute;left:-9999px;top:8px;z-index:10000;background:var(--yellow);color:var(--ink);font-weight:800;padding:12px 16px;border-radius:8px}.skip:focus{left:8px}
+  .sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
   footer.site{max-width:1040px;margin:0 auto;padding:0 20px 40px;font-size:15px;color:var(--muted)}
   @media print{.printonly{display:block!important}header.top,.noprint,footer.site,.star,.fresh{display:none!important}html.big body{zoom:1}body{background:#fff;font-size:13px}.card,.fact,.bridge .col,ol.steps li{break-inside:avoid}.sector-head,.hero{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
   .i{width:1.15em;height:1.15em;vertical-align:-.2em;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:0 0 auto}
@@ -227,12 +229,14 @@
   requestAnimationFrame(frame);
 })();
 </script>
+<a class="skip" href="#app" onclick="document.getElementById('app').focus();return false">Skip to main content</a>
 <header class="top"><div class="in">
   <a href="#" class="brand" aria-label="Pathway home"><svg width="38" height="38" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#a4c639"/><path d="M10 31c0-6 5-7 10-7s10-2 10-7-4-6-8-6" fill="none" stroke="#0b2a4a" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="13.5" cy="11" r="3.6" fill="#0b2a4a"/></svg><span class="bn">Pathway</span></a>
-  <nav><a href="#">Start</a><a href="#sectors">All sectors</a><a href="#alljobs">All jobs</a><a href="#alljobs?remote=1">Remote jobs</a><a href="#saved">Saved<span id="savedn"></span></a></nav><button class="txtbtn" id="bigtxt" type="button" aria-pressed="false" aria-label="Larger text" title="Larger text"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1.5 19l3.5-9 3.5 9M2.8 15.7h4.4"/><path d="M11.5 19l5.25-14L22 19M13.5 14h6.5"/></svg></button>
+  <nav aria-label="Main menu"><a href="#">Start</a><a href="#sectors">All sectors</a><a href="#alljobs">All jobs</a><a href="#alljobs?remote=1">Remote jobs</a><a href="#saved">Saved<span id="savedn"></span><span class="sr"> jobs</span></a></nav><button class="txtbtn" id="bigtxt" type="button" aria-pressed="false" aria-label="Larger text" title="Larger text"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1.5 19l3.5-9 3.5 9M2.8 15.7h4.4"/><path d="M11.5 19l5.25-14L22 19M13.5 14h6.5"/></svg></button>
 </div></header>
 <div class="fresh noprint" id="fresh" role="status" hidden></div>
-<main id="app"><p>Loading…</p></main>
+<main id="app" tabindex="-1" style="outline:none"><p>Loading…</p></main>
+<div class="sr" id="announce" aria-live="polite"></div>
 <footer class="site">Pathway gives general guidance for East Kent. Courses, funding and pay change, so always check with your work coach before paying for anything. Live jobs are collected every morning from local employers and job sites.<span id="adzcredit" hidden> <a href="https://www.adzuna.co.uk" target="_blank" rel="noopener" style="display:inline-block;min-width:116px;min-height:23px;line-height:23px;font-weight:700;text-decoration:none;color:inherit">Jobs by <span style="color:#7cb342">Adzuna</span></a></span></footer>
 
 <script src="data.js"></script>
@@ -316,8 +320,8 @@
   const ranked = skills => P.SECTORS.map(s => ({ s, p: score(s, skills) })).sort((a, b) => b.p - a.p || (b.s.full ? 1 : 0) - (a.s.full ? 1 : 0));
   const qs = () => mine.size ? "?s=" + [...mine].join(",") : "";
 
-  const stepper = n => `<ol class="stepper">${["Your experience", "Your matches", "Your pathway"].map((t, i) =>
-    `<li class="${i + 1 < n ? "done" : i + 1 === n ? "now" : ""}">${i + 1 < n && i === 1 && mine.size ? `<a href="#results${qs()}"><span>${t}</span></a>` : `<span>${t}</span>`}</li>`).join("")}</ol>`;
+  const stepper = n => `<ol class="stepper" aria-label="Your progress">${["Your experience", "Your matches", "Your pathway"].map((t, i) =>
+    `<li class="${i + 1 < n ? "done" : i + 1 === n ? "now" : ""}" ${i + 1 === n ? 'aria-current="step"' : ""}><span class="sr">Step ${i + 1} of 3${i + 1 < n ? ", done" : i + 1 === n ? ", you are here" : ""}: ${t}</span>${i + 1 < n && i === 1 && mine.size ? `<a href="#results${qs()}" aria-label="Go back to your matches"><span aria-hidden="true">${t}</span></a>` : `<span aria-hidden="true">${t}</span>`}</li>`).join("")}</ol>`;
   const head = (title, sub, back, backText) => `<a class="back noprint" href="${back}">← ${backText}</a>
     <div class="pagehead"><div><h1>${title}</h1>${sub ? `<p>${sub}</p>` : ""}</div></div>`;
 
@@ -417,7 +421,7 @@
       <div class="two">
         <div class="panel">
           <div class="privacy" style="margin-top:0"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg><span><b>Your CV stays on this device.</b> It is read here in your browser. Nothing is uploaded, sent or saved.</span></div>
-          <label class="drop" id="drop"><input type="file" id="file" accept=".pdf,.docx,.txt,application/pdf,application/vnd.openxmlformats-officedocument.wordprocessingml.document,text/plain">
+          <label class="drop" id="drop"><input type="file" id="file" aria-label="Choose your CV file (PDF or Word)" accept=".pdf,.docx,.txt,application/pdf,application/vnd.openxmlformats-officedocument.wordprocessingml.document,text/plain">
             <span class="big"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg></span><b class="desk">Drag your CV here</b><span class="muted desk">or</span><b class="touch">Add your CV</b>
             <span class="btn small fake">Choose a file</span>
             <span class="note">PDF or Word (.docx)</span></label>
@@ -468,7 +472,7 @@
   function tickView() {
     app.innerHTML = `${stepper(1)}${head("What have you done before?", "Tick anything you have done. Paid work, volunteering, or helping family and friends all count.", "#", "Back")}
       <div class="jobs-tick">${P.JOBS.map(([n], i) => `<label><input type="checkbox" value="${i}"> ${esc(n)}</label>`).join("")}</div>
-      <div class="actionbar"><span class="muted" id="cnt">Nothing ticked yet</span><button class="btn" id="next">See my matches →</button></div>`;
+      <div class="actionbar"><span class="muted" id="cnt" role="status" aria-live="polite">Nothing ticked yet</span><button class="btn" id="next">See my matches →</button></div>`;
     app.querySelector(".jobs-tick").onchange = () => {
       const n = app.querySelectorAll(".jobs-tick input:checked").length;
       document.getElementById("cnt").textContent = n ? `${n} ticked` : "Nothing ticked yet";
@@ -489,8 +493,8 @@
         <aside class="panel sticky" id="sk">
           <h3>Skills you bring</h3>
           <p class="note" style="margin-top:0">Tap a skill to remove it.</p>
-          <div class="chips">${Object.entries(P.SKILLS).filter(([id]) => mine.has(id)).map(([id, sk]) => `<button class="chip" data-id="${id}" aria-pressed="true">✓ ${esc(sk.name)}</button>`).join("") || '<span class="muted">None yet – add some below.</span>'}</div>
-          <details ${adding ? "open" : ""} id="addsk" style="margin-top:14px"><summary><b>+ Add a skill we missed</b></summary><div class="chips" style="margin-top:10px">${Object.entries(P.SKILLS).filter(([id]) => !mine.has(id)).map(([id, sk]) => `<button class="chip" data-id="${id}" aria-pressed="false">+ ${esc(sk.name)}</button>`).join("")}</div></details>
+          <div class="chips">${Object.entries(P.SKILLS).filter(([id]) => mine.has(id)).map(([id, sk]) => `<button class="chip" data-id="${id}" aria-pressed="true"><span aria-hidden="true">✓ </span>${esc(sk.name)}<span class="sr"> – tap to remove</span></button>`).join("") || '<span class="muted">None yet – add some below.</span>'}</div>
+          <details ${adding ? "open" : ""} id="addsk" style="margin-top:14px"><summary><b>+ Add a skill we missed</b></summary><div class="chips" style="margin-top:10px">${Object.entries(P.SKILLS).filter(([id]) => !mine.has(id)).map(([id, sk]) => `<button class="chip" data-id="${id}" aria-pressed="false"><span aria-hidden="true">+ </span>${esc(sk.name)}<span class="sr"> – tap to add</span></button>`).join("")}</div></details>
         </aside>
         <div>
           <div id="list">${top.map(matchRow).join("")}</div>
@@ -509,8 +513,8 @@
     const words = pc >= 70 ? "Strong match" : pc >= 45 ? "Good match – a few things to add" : pc >= 20 ? "Some skills transfer" : "Bigger step – still possible";
     return `<a class="match" href="#sector/${s.id}${qs()}">
       <span class="body"><b>${esc(s.name)}</b>${s.full ? "" : ' <span class="badge" style="background:#e3e8ee">GUIDE SOON</span>'}
-      <span class="meter"><i style="width:${Math.max(pc, 3)}%"></i></span><small>${pc}% · ${words}</small></span>
-      <span class="go">Pathway →</span></a>`;
+      <span class="meter" aria-hidden="true"><i style="width:${Math.max(pc, 3)}%"></i></span><small>${pc}% · ${words}</small></span>
+      <span class="go" aria-hidden="true">Pathway →</span></a>`;
   }
 
   async function sectorView(id) {
@@ -521,7 +525,7 @@
     const pc = Math.round(score(s, mine) * 100);
     const toc = [hasMe && ["bridge", "Your bridge"], s.full && ["about", "What it's like"], s.full && ["steps", "Step by step"], !s.full && ["skills", "Skills wanted"], ["jobs", "Start here"], ["ladder", "Where it can lead"], ["help", "Free help"], s.full && ["links", "Useful links"]].filter(Boolean);
     app.innerHTML = `${hasMe ? `<div class="noprint">${stepper(3)}</div>` : ""}<a class="back noprint" href="${hasMe ? "#results" + qs() : "#sectors"}">← ${hasMe ? "Back to my matches" : "All sectors"}</a>
-      <div class="sector-layout"><nav class="toc sticky noprint"><b>On this page</b>${toc.map(([id, t]) => `<a href="javascript:void document.getElementById('${id}').scrollIntoView({behavior:'smooth'})">${t}</a>`).join("")}
+      <div class="sector-layout"><nav class="toc sticky noprint"><b>On this page</b>${toc.map(([id, t]) => `<a href="#" data-to="${id}" onclick="const t=document.getElementById(this.dataset.to);t.setAttribute('tabindex','-1');t.scrollIntoView({behavior:'smooth'});t.focus({preventScroll:true});return false">${t}</a>`).join("")}
         <div style="margin-top:16px"><button class="btn alt small" onclick="print()"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 9V3h10v6M7 17H5a2 2 0 0 1-2-2v-4a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-2"/><rect x="7" y="14" width="10" height="7"/></svg> Print</button></div></nav><div>
       <div class="sector-head"><div><h1>${esc(s.name)}</h1><p>${hasMe ? `Your match: <b>${pc}%</b>` : "Sector guide for East Kent"}</p></div></div>
       ${hasMe ? `<section id="bridge"><h2>Your bridge into ${esc(s.name)}</h2>
@@ -611,7 +615,7 @@
         ${remote ? "" : `<label class="tvonly" style="display:flex;align-items:center;gap:10px;font-weight:700;cursor:pointer"><input id="ftv" type="checkbox" ${params.get("tv") === "1" ? "checked" : ""} style="width:22px;height:22px;accent-color:#0b2a4a"> Only jobs on the TV board</label>`}
         <div class="lvl"><b>Show</b><div class="chips" id="fl">${[["all", "All"], ["entry", "Entry level"], ["exp", "Experienced"]].map(([v, t]) => `<button class="chip" data-v="${v}" aria-pressed="${v === lvl}">${t}</button>`).join("")}</div></div>
       </div>
-      <p class="status" id="cnt"></p><div id="all" class="livejobs"><p class="muted">Loading…</p></div>`;
+      <p class="status" id="cnt" role="status" aria-live="polite"></p><div id="all" class="livejobs"><p class="muted">Loading…</p></div>`;
     const rows = remote
       ? (await fetch("../remote.json", { cache: "no-store" }).then(r => r.json()).then(d => d.jobs || []).catch(() => [])).map(j => ({ ...j, entry: !!j.entry }))
       : await Promise.all([loadBoard(), fetch("../usb/info.json", { cache: "no-store" }).then(r => r.json()).catch(() => ({}))]).then(([{ jobs, careers }, info]) => {
@@ -805,7 +809,15 @@
     else if (view === "saved") savedView();
     else home();
     if (view !== "sector") window.scrollTo(0, 0);
+    if (routed++) setTimeout(() => {   // not on first load
+      const h = app.querySelector("h1");
+      const name = h ? h.textContent.trim() : "Pathway";
+      document.title = name === "Pathway" ? "Pathway – find your way into a new sector" : name + " – Pathway";
+      if (h) { h.setAttribute("tabindex", "-1"); h.style.outline = "none"; h.focus({ preventScroll: view === "sector" }); }
+      const a = document.getElementById("announce"); a.textContent = ""; setTimeout(() => { a.textContent = name; }, 50);
+    }, 0);
   }
+  let routed = 0;
   addEventListener("hashchange", route);
   route();
   if ("serviceWorker" in navigator) navigator.serviceWorker.getRegistration().then(r => { if (r) r.update(); }).catch(() => {});
