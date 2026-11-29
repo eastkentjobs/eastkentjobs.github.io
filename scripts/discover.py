@@ -265,8 +265,12 @@ def main():
             continue
         added = dt.date.fromisoformat(e.get("added", str(today)))
         last = h.get("last_found") or ""
+        first = dt.date.fromisoformat(h.get("first_seen") or str(today))
         if h.get("fail_streak", 0) >= 3:
             why = "failed 3 mornings running"
+        elif not last and (h.get("secs") or 0) >= 60 and (today - first).days >= 3:
+            # slow sites that find nothing local cost the morning run minutes every day: make way for others
+            why = f"slow (~{round(h['secs'])}s a morning) and no local jobs in {(today - first).days} days"
         elif (today - added).days >= 30 and (not last or (today - dt.date.fromisoformat(last)).days >= 30):
             why = "no local jobs for 30 days"
         else:
@@ -286,7 +290,11 @@ def main():
     due = [c for c in cands if c["name"] not in manual and
            (c["name"] not in state or state[c["name"]].get("next_check", "") <= str(today))
            and not (by_name.get(c["name"]) or {}).get("enabled", False)]
-    due.sort(key=lambda c: (c["name"] in state, state.get(c["name"], {}).get("checked", "")))
+    # sectors with no company site yet (Pathway shows them empty) get tested first
+    covered = {e.get("sector") for e in auto if e.get("enabled", True)}
+    gap = {c.get("sector") for c in cands} - covered
+    due.sort(key=lambda c: (c.get("sector") not in gap, c["name"] in state, state.get(c["name"], {}).get("checked", "")))
+    print("Sectors with no company site yet (tested first):", ", ".join(sorted(x for x in gap if x)) or "none")
     stop = time.time() + NIGHT_MINUTES * 60
     probed = added = 0
     for c in due[:PROBES_PER_NIGHT]:

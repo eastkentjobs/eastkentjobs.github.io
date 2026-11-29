@@ -1072,7 +1072,7 @@
  {
   "name": "Turner Contemporary",
   "sector": "leisure",
-  "careers": "https://turnercontemporary.org/about/jobs/"
+  "careers": "https://turnercontemporary.org/people-policies/jobs-opportunities"
  },
  {
   "name": "Marlowe Theatre",
@@ -1117,7 +1117,7 @@
  {
   "name": "Wildwood Trust",
   "sector": "animal-care",
-  "careers": "https://wildwoodtrust.org/jobs"
+  "careers": "https://employmenthero.com/uk/jobs/organisations/bmbwdhf478/"
  },
  {
   "name": "RSPCA",
@@ -1242,7 +1242,7 @@
  {
   "name": "Regis / Supercuts",
   "sector": "beauty",
-  "careers": "https://www.regissalons.co.uk/careers"
+  "careers": "https://regissalons.co.uk/pages/job-listing"
  },
  {
   "name": "Rush Hair",
@@ -1658,5 +1658,40 @@
   "sector": "construction",
   "careers": "https://www.axs-group.co.uk/careers/",
   "note": "suggested by Jacob"
+ },
+ {
+  "name": "Stagecoach South East",
+  "sector": "passenger-transport",
+  "careers": "https://www.stagecoachbus.com/careers/job-search-results/south-east/all"
+ },
+ {
+  "name": "Southeastern Railway",
+  "sector": "passenger-transport",
+  "careers": "https://jobs.southeasternrailway.co.uk/"
+ },
+ {
+  "name": "Pro-Force (Thanet Earth)",
+  "sector": "agriculture",
+  "careers": "https://www.pro-force.co.uk/jobs"
+ },
+ {
+  "name": "Your Leisure (Thanet leisure centres)",
+  "sector": "sport",
+  "careers": "https://yourleisure.uk.com/vacancies"
+ },
+ {
+  "name": "PureGym",
+  "sector": "sport",
+  "careers": "https://careers.puregym.com/"
+ },
+ {
+  "name": "Pets at Home (stores, Groom Room, Vets4Pets)",
+  "sector": "animal-care",
+  "careers": "https://www.petsathomejobs.com/"
+ },
+ {
+  "name": "East Kent Colleges Group",
+  "sector": "education",
+  "careers": "https://jobs.ekcgroup.ac.uk/"
  }
 ]

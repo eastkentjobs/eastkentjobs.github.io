@@ -2135,16 +2135,6 @@
   "next_check": "2026-12-11",
   "seen": []
  },
- "Turner Contemporary": {
-  "status": "no readable job feed",
-  "checked": "2026-11-27",
-  "sector": "leisure",
-  "careers": "https://turnercontemporary.org/about/jobs/",
-  "next_check": "2026-12-11",
-  "seen": [
-   "turner-contemporary.transforms.svdcdn.com"
-  ]
- },
  "Marlowe Theatre": {
   "status": "no readable job feed",
   "checked": "2026-11-27",
@@ -2224,16 +2214,6 @@
   "careers": "https://www.aspinallfoundation.org/jobs/",
   "next_check": "2026-12-11",
   "seen": []
- },
- "Wildwood Trust": {
-  "status": "no readable job feed",
-  "checked": "2026-11-27",
-  "sector": "animal-care",
-  "careers": "https://wildwoodtrust.org/jobs",
-  "next_check": "2026-12-11",
-  "seen": [
-   "www.wildwoodtrust.org"
-  ]
  },
  "RSPCA": {
   "status": "no readable job feed",
@@ -2470,16 +2450,6 @@
    "rec-marketing-euwe1-customer-files.s3.eu-west-1.amazonaws.com",
    "www.instagram.com",
    "yourfirstbuscareer.co.uk"
-  ]
- },
- "Regis / Supercuts": {
-  "status": "no readable job feed",
-  "checked": "2026-11-27",
-  "sector": "beauty",
-  "careers": "https://www.regissalons.co.uk/careers",
-  "next_check": "2026-12-11",
-  "seen": [
-   "regissalons.co.uk"
   ]
  },
  "Rush Hair": {
