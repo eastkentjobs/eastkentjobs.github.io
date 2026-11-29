@@ -245,7 +245,7 @@
   "max_new_pages_per_run": 60,
   "crawl_delay": 2,
   "name": "Vattenfall UK",
-  "enabled": true,
+  "enabled": false,
   "auto": true,
   "sector": "energy",
   "added": "2026-11-27"
@@ -278,7 +278,7 @@
   "max_new_pages_per_run": 60,
   "crawl_delay": 2,
   "name": "Warburtons",
-  "enabled": true,
+  "enabled": false,
   "auto": true,
   "sector": "manufacturing",
   "added": "2026-11-27"
@@ -302,7 +302,7 @@
   "max_new_pages_per_run": 60,
   "crawl_delay": 2,
   "name": "Better (GLL)",
-  "enabled": true,
+  "enabled": false,
   "auto": true,
   "sector": "sport",
   "added": "2026-11-27"
@@ -332,7 +332,7 @@
   "max_new_pages_per_run": 60,
   "crawl_delay": 2,
   "name": "British Heart Foundation",
-  "enabled": true,
+  "enabled": false,
   "auto": true,
   "sector": "voluntary",
   "added": "2026-11-27"
@@ -347,7 +347,7 @@
   "max_new_pages_per_run": 60,
   "crawl_delay": 2,
   "name": "First Bus",
-  "enabled": true,
+  "enabled": false,
   "auto": true,
   "sector": "passenger-transport",
   "added": "2026-11-27"
@@ -415,7 +415,7 @@
   "row_chars": 600,
   "max_new_pages_per_run": 40,
   "found_local_at_test": 0,
-  "enabled": true,
+  "enabled": false,
   "auto": true,
   "sector": "health-care",
   "added": "2026-11-27"
@@ -495,7 +495,7 @@
   "max_new_pages_per_run": 60,
   "crawl_delay": 2,
   "name": "Turtle Bay",
-  "enabled": true,
+  "enabled": false,
   "auto": true,
   "sector": "hospitality",
   "added": "2026-11-27"
@@ -510,7 +510,7 @@
   "max_new_pages_per_run": 60,
   "crawl_delay": 2,
   "name": "Côte",
-  "enabled": true,
+  "enabled": false,
   "auto": true,
   "sector": "hospitality",
   "added": "2026-11-27"
@@ -525,7 +525,7 @@
   "max_new_pages_per_run": 60,
   "crawl_delay": 2,
   "name": "The Restaurant Group (Frankie & Benny's)",
-  "enabled": true,
+  "enabled": false,
   "auto": true,
   "sector": "hospitality",
   "added": "2026-11-27"
@@ -540,7 +540,7 @@
   "max_new_pages_per_run": 60,
   "crawl_delay": 2,
   "name": "Gail's Bakery",
-  "enabled": true,
+  "enabled": false,
   "auto": true,
   "sector": "hospitality",
   "added": "2026-11-27"
@@ -555,7 +555,7 @@
   "max_new_pages_per_run": 60,
   "crawl_delay": 2,
   "name": "Brewdog",
-  "enabled": true,
+  "enabled": false,
   "auto": true,
   "sector": "hospitality",
   "added": "2026-11-27"
