@@ -48,8 +48,7 @@
   </div>
   <div class="grid" id="grid"><div class="empty">Loading today's jobs…</div></div>
   <div class="foot">
-    <svg class="qr" id="appqr" viewBox="0 0 10 10"></svg>
-    <p><b>See every job on the TV on your phone</b><br>Scan for the free East Kent Jobs app – or go to eastkentjobs.github.io/get. Ask a member of staff if you'd like help applying.</p>
+    <p><b>Each code opens the employer's own advert.</b><br>Ask a member of staff if you'd like help applying, or with your CV.</p>
   </div>
 </div>
 <script>
@@ -58,7 +57,7 @@
   // so it prints the same whichever day it's printed. Every job on it closes after that Sunday.
   const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const get = u => fetch(u, { cache: "no-store" }).then(r => r.json()).catch(() => ({}));
-  const [hw, a] = await Promise.all([get("hot-week.json"), get("get/app-qr.json")]);
+  const hw = await get("hot-week.json");
   const d = iso => new Date(iso + "T00:00:00");
   const fmt = (iso, o) => d(iso).toLocaleDateString("en-GB", o || { weekday: "short", day: "numeric", month: "short" });
   if (hw.week_start) {
@@ -75,9 +74,8 @@
       <div class="row"><dl><dt>Where</dt><dd>${esc(j.town)}${j.travel_minutes ? ` · ~${j.travel_minutes} min away` : ""}</dd>
         <dt>Pay</dt><dd class="pay">${esc(/£/.test(j.pay || "") ? j.pay : "Pay: see advert")}${j.hours ? ` · ${esc(j.hours)}` : ""}</dd>
         <dt>Closing</dt><dd class="close">Apply by ${fmt(j.closing)}</dd></dl>
-        <div class="q">${qr(j)}Scan to apply</div></div></article>`;
+        <div class="q">${qr(j)}Scan for the advert</div></div></article>`;
   }).join("") : `<div class="empty" style="grid-column:1/-1;grid-row:1/-1">This week's hot jobs will be ready after the next morning update.</div>`;
-  if (a.path) { const n = a.size + 2, sv = document.getElementById("appqr"); sv.setAttribute("viewBox", `-1 -1 ${n} ${n}`); sv.innerHTML = `<rect x="-1" y="-1" width="${n}" height="${n}" fill="#fff"/><path d="${a.path}" fill="#000"/>`; }
 })();
 </script>
 </body>

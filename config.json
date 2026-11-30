@@ -668,5 +668,6 @@
   ],
   "use_apprenticeships": true,
   "video_max_pages": 35,
-  "reed_extra_searches": []
+  "reed_extra_searches": [],
+  "qr_links": "employer"
 }

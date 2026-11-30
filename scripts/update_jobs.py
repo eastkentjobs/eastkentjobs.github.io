@@ -312,14 +312,33 @@ def go_id(jid):
     return out
 
 
-def qr_for(jid):
+QR_LINKS = json.load(open(os.path.join(ROOT, "config.json"), encoding="utf-8")).get("qr_links", "employer")
+TRACKING = re.compile(r"^(utm_[a-z]+|gclid|fbclid|source|src|ref|referrer|campaign|channel|mc_[a-z]+)$", re.I)
+
+
+def advert_link(url):
+    """The employer's own advert, without tracking bits, so the QR code stays small and easy to scan."""
+    from urllib.parse import urlsplit, urlunsplit, parse_qsl, urlencode
+    try:
+        u = urlsplit(url)
+        q = [(k, v) for k, v in parse_qsl(u.query, keep_blank_values=True) if not TRACKING.match(k)]
+        return urlunsplit((u.scheme, u.netloc, u.path, urlencode(q), ""))
+    except ValueError:
+        return url
+
+
+def qr_for(jid, url=""):
+    # Nothing shown in the Jobcentre links to our own site (DWP's request), so each job's QR code on the TV and the
+    # hot jobs sheet opens the employer's own advert. "qr_links": "our_page" in config.json goes back to our job pages.
     link = SITE + "go.html?j=" + go_id(jid)
-    m = make_qr(link, "M")
+    if QR_LINKS != "our_page" and url.startswith("http"):
+        link = advert_link(url)
+    m = make_qr(link, "M" if len(link) <= 90 else "L")
     return {"path": to_svg_path(m, border=0), "size": len(m)}, link
 
 
 def board_entry(jid, job, cfg, flags):
-    qr, go_link = qr_for(jid)
+    qr, go_link = qr_for(jid, job.get("url", ""))
     return {
         "id": jid,
         "go": go_id(jid),
@@ -562,6 +581,10 @@ def write_hot_week(today, force=False):
     except (OSError, ValueError):
         old = {}
     if not force and old.get("week_start") == str(start) and old.get("jobs"):
+        for j in old["jobs"]:
+            j["qr"] = qr_for(j["id"], j.get("url", ""))[0]
+        with open(path, "w", encoding="utf-8") as fh:
+            json.dump(old, fh, ensure_ascii=False, separators=(",", ":"))
         print(f"hot-week.json: keeping this week's sheet (w/c {start})")
         return
     try:

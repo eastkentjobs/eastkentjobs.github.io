@@ -120,7 +120,7 @@ def main():
             write_snapshot(src, "apps" if prefix == "APPS" else "jobs", day, min_days, cap)
             files, n, total, track_rgb = [], 1, None, (60, 80, 100)
             while total is None or n <= total:
-                page.goto(f"http://127.0.0.1:{port}/index.html?usb=1&rotate={rotate}&mindays={min_days}&cap={cap}&page={n}{extra}&pq={day}")
+                page.goto(f"http://127.0.0.1:{port}/index.html?usb=1&rotate={rotate}&mindays={min_days}&cap={cap}&page={n}{extra}")   # no "this page on your phone" QR: nothing on the TV links to our own site
                 page.wait_for_function("document.body.dataset.ready === '1' || document.body.dataset.pages === '0'", timeout=20000)
                 total = int(page.evaluate("document.body.dataset.pages") or 0)
                 bar = json.loads(page.evaluate("document.body.dataset.bar || 'null'") or "null")
