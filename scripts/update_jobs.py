@@ -849,7 +849,7 @@ class Fetcher:
 
 
 # --------------------------------------------------------------------------- main
-def employer_order(cfg, today, done):
+def employer_order(cfg, today, done, overnight=False):
     """Every company site to read (hand-added + robot-found), in reading order: sites that found local jobs in the
     last week first (so new or slow national sites can never use up the time before them), then the one
     finished longest ago."""
@@ -865,7 +865,10 @@ def employer_order(cfg, today, done):
         hl = {}
     week_ago = str(today - dt.timedelta(days=7))
     productive = lambda e: (hl.get(e["name"], {}).get("last_found") or "") >= week_ago
-    order = sorted((e for e in allemp if e.get("enabled", True)), key=lambda e: (not productive(e), done.get(e["name"], ""), e["name"]))
+    if overnight:    # overnight rounds: simply the site read longest ago first, so every site gets its turn
+        order = sorted((e for e in allemp if e.get("enabled", True)), key=lambda e: (done.get(e["name"], ""), e["name"]))
+    else:
+        order = sorted((e for e in allemp if e.get("enabled", True)), key=lambda e: (not productive(e), done.get(e["name"], ""), e["name"]))
     return order, hl
 
 
@@ -887,6 +890,8 @@ def main():
     ap.add_argument("--from-dump", help="JSON file {path: html} for offline testing")
     ap.add_argument("--today", help="override today's date (YYYY-MM-DD) for testing")
     ap.add_argument("--shard", help="I/N: only read company site share I of N (a parallel reader machine) and save it")
+    ap.add_argument("--pool", help="overnight store (night/pool.json): reader machines use its site memory and read the sites read longest ago first")
+    ap.add_argument("--night-pool", help="build the board from the overnight store: each company site's latest read tonight")
     ap.add_argument("--employer-results", help="folder of saved shares from the reader machines: use them instead of reading the sites here")
     args = ap.parse_args()
 
@@ -958,9 +963,17 @@ def main():
             emp_cache = json.load(open(emp_cache_path, encoding="utf-8"))
         except (OSError, ValueError):
             emp_cache = {}
+        pool = None
+        pool_path = args.pool or args.night_pool
+        if pool_path and os.path.exists(pool_path):
+            try:
+                pool = json.load(open(pool_path, encoding="utf-8"))
+                emp_cache = pool.get("emp_cache") or emp_cache      # the overnight store's memory is the newest
+            except (OSError, ValueError) as e:
+                print(f"!! could not read the overnight store: {e}")
         # Rotation: sites that were cut off by the time limit (or never finished) go first, so none is missed twice running
         done = emp_cache.setdefault("_finished", {})
-        order, hl = employer_order(cfg, today, done)
+        order, hl = employer_order(cfg, today, done, overnight=bool(args.pool))
         n_shards = int(cfg.get("employer_shards", 1))
 
         def read_sites(sites):
@@ -991,7 +1004,23 @@ def main():
             print(f"Reader {me + 1}: {len(collected)} jobs from {len(used)} sites, {len(failed)} failed, {len(short)} out of time. "
                   f"Took {round((time.time() - (sources.DEADLINE - 60 * float(os.environ.get('EMPLOYER_MINUTES', '70')))) / 60)} min.")
             return
-        if args.employer_results:
+        if args.night_pool:
+            # Morning build from the overnight store: every company site's latest read since yesterday evening.
+            fresh_after = (dt.datetime.now(dt.timezone.utc) - dt.timedelta(hours=18)).isoformat(timespec="seconds")
+            sites = (pool or {}).get("sites", {})
+            for e in order:
+                x = sites.get(e["name"])
+                if x and x.get("read_at", "") >= fresh_after:
+                    collected.extend(x["jobs"]); used.append(e["name"])
+                    found_by[e["name"]] = x.get("found", len(x["jobs"])); secs_by[e["name"]] = x.get("secs") or 0
+                    if x.get("partial"):
+                        short.append(e["name"])
+                else:
+                    failed.append(e["name"])       # not read tonight: keep yesterday's jobs from it
+            reads = sum(x.get("reads", 1) for x in sites.values())
+            print(f"Overnight store: {len(used)} of {len(order)} company sites read since yesterday evening "
+                  f"({reads} reads in all), {len(collected)} jobs; not read: {', '.join(failed) or 'none'}")
+        elif args.employer_results:
             # The main machine: use what the reader machines read (all running at the same time).
             shares = assign_shards(order, n_shards, hl)
             got = set()

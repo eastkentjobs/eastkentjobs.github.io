@@ -1,0 +1,72 @@
+name: Overnight reading
+
+# From 5pm to 5am, every hour: 3 machines read the company websites (the ones read longest ago first)
+# and add what they find to the overnight store (scripts/night_pool.py). Each job is stored once.
+# The morning update (about 6:45) does a last round and builds the board from each site's latest read.
+# Times are UTC (= UK time in winter, an hour earlier in summer).
+on:
+  schedule:
+    - cron: "5 17-23,0-5 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: night-read
+  cancel-in-progress: false
+
+jobs:
+  read:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2]
+    env:
+      PYTHONUNBUFFERED: "1"
+      EMPLOYER_MINUTES: "45"      # so each round ends before the next one starts
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - uses: actions/cache/restore@v4
+        with:
+          path: night
+          key: pool-${{ github.run_id }}
+          restore-keys: pool-
+      - name: Read this machine's share of the company sites
+        run: python scripts/update_jobs.py --shard ${{ matrix.shard }}/3 --pool night/pool.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: shard-${{ matrix.shard }}
+          path: shard-out/
+          retention-days: 1
+          if-no-files-found: warn
+
+  store:
+    needs: read
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/cache/restore@v4
+        with:
+          path: night
+          key: pool-${{ github.run_id }}
+          restore-keys: pool-
+      - uses: actions/download-artifact@v4
+        continue-on-error: true
+        with:
+          pattern: shard-*
+          path: shard-out
+          merge-multiple: true
+      - name: Add this round to the overnight store
+        run: python3 scripts/night_pool.py merge shard-out night/pool.json
+      - uses: actions/cache/save@v4
+        with:
+          path: night
+          key: pool-${{ github.run_id }}-${{ github.run_attempt }}

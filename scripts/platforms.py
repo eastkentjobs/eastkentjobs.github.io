@@ -145,12 +145,75 @@ def teamtailor(emp, places, today, cache, log=print):
     return out
 
 
-MODES = {"lever": lever, "smartrecruiters": smartrecruiters, "workable": workable, "recruitee": recruitee,
+def workday(emp, places, today, cache, log=print):
+    """Workday careers sites (Aldi, Pret, Bupa, Southeastern...). Their robots.txt allows the careers pages and
+    lists every advert in a sitemap whose links carry the place and title ('/job/Canterbury/Team-Member_JR123'),
+    so local adverts are picked out without opening the rest. Each local advert's details come from the data
+    the advert page itself loads. slug = 'tenant.wd3.myworkdayjobs.com/SiteName'."""
+    import time
+    import urllib.robotparser
+    host, site = emp["slug"].split("/", 1)
+    site = re.sub(r"^[a-z]{2}-[A-Z]{2}/", "", site)      # 'en-GB/ALDI_UK' -> 'ALDI_UK'
+    tenant, base, delay = host.split(".")[0], "https://" + host, float(emp.get("crawl_delay", 2))
+    s = _session()
+    rp = urllib.robotparser.RobotFileParser()
+    try:
+        rp.parse(s.get(base + "/robots.txt", timeout=TIMEOUT).text.splitlines())
+    except Exception:
+        rp.parse([])
+    ua = s.headers.get("User-Agent", "*")
+    r = s.get(f"{base}/{site}/siteMap.xml", timeout=TIMEOUT)
+    links = re.findall(r"<loc>\s*([^<\s]+)\s*</loc>", r.text)
+    local = []
+    for u in links:
+        m = re.search(r"/job/([^/]+)/([^/?#]+)", u)
+        if m and _thanet(f"{m.group(1)} {m.group(2)}".replace("-", " "), places):
+            local.append((u, m.group(1), m.group(2)))
+    ecache = cache.setdefault(emp["name"], {})
+    for k in list(ecache):            # forget adverts no longer listed
+        if k not in {u for u, _, _ in local}:
+            del ecache[k]
+    out, opened = [], 0
+    for u, place, slug in local:
+        rest = u.split("/job/", 1)[1]
+        api = f"{base}/wday/cxs/{tenant}/{site}/job/{rest}"
+        c = ecache.get(u)
+        info = c.get("info") if c and sources._fresh(c, today) else None
+        if info is None and rp.can_fetch(ua, api) and time.time() < sources.DEADLINE and opened < int(emp.get("max_new_pages_per_run", 60)):
+            time.sleep(delay)
+            opened += 1
+            try:
+                d = s.get(api, headers={"Accept": "application/json"}, timeout=TIMEOUT).json()
+                j = d.get("jobPostingInfo") or {}
+                info = {k: j.get(k) for k in ("title", "location", "additionalLocations", "timeType", "startDate", "postedOn", "endDate", "jobReqId", "jobDescription")}
+                info["jobDescription"] = _text(info.get("jobDescription"))[:6000]
+                ecache[u] = {"checked": str(today), "info": info}
+            except Exception:
+                info = None
+        title_guess = re.sub(r"_[A-Z]*-?\d[\w-]*$", "", slug).replace("---", "\x00").replace("-", " ").replace("\x00", " - ")
+        ident = (re.findall(r"_([A-Z]*-?\d[\w-]*)$", slug) or [slug[-30:]])[0]
+        if info:
+            loc = " / ".join(x for x in [info.get("location") or ""] + list(info.get("additionalLocations") or []) if x) or place.replace("-", " ")
+            if not _thanet(loc, places) and not _thanet(place.replace("-", " "), places):
+                continue
+            desc = info.get("jobDescription") or ""
+            _keep(emp, places, today, out, info.get("jobReqId") or ident, info.get("title") or title_guess,
+                  loc if _thanet(loc, places) else place.replace("-", " "), u, desc=desc,
+                  closing=_date(info.get("endDate")), posted=str(info.get("startDate") or ""),
+                  hours=_hours(info.get("timeType") or ""))
+        else:
+            _keep(emp, places, today, out, ident, title_guess, place.replace("-", " "), u)
+    log(f"{emp['name']}: {len(links)} adverts (Workday), {len(local)} in our area, {opened} opened, {len(out)} local jobs")
+    return out
+
+
+MODES = {"workday": workday, "lever": lever, "smartrecruiters": smartrecruiters, "workable": workable, "recruitee": recruitee,
          "pinpoint": pinpoint, "ashby": ashby, "personio": personio, "teamtailor": teamtailor}
 sources.SPECIAL_MODES.update(MODES)
 
 # How to spot each system on a careers page: (mode, pattern capturing the company's slug)
 DETECT = [
+    ("workday", r"//([a-z0-9-]+\.wd\d+\.myworkdayjobs\.com/(?:[a-z]{2}-[A-Z]{2}/)?(?!wday\b)[A-Za-z0-9_-]+)"),
     ("greenhouse", r"(?:boards|job-boards)(?:\.eu)?\.greenhouse\.io/(?:embed/job_board\?for=)?([A-Za-z0-9_-]+)"),
     ("lever", r"jobs\.(?:eu\.)?lever\.co/([A-Za-z0-9._-]+)"),
     ("smartrecruiters", r"(?:careers|jobs)\.smartrecruiters\.com/([A-Za-z0-9_-]+)"),
@@ -162,7 +225,7 @@ DETECT = [
     ("teamtailor", r"//([A-Za-z0-9-]+)\.teamtailor\.com"),
 ]
 # Systems we know we cannot read (they block automated reading or need a login)
-UNSUPPORTED = [("workday", r"myworkdayjobs\.com|workday\.com/.*/job"), ("successfactors", r"successfactors\.(?:com|eu)|jobs\.sap\.com"),
+UNSUPPORTED = [("successfactors", r"successfactors\.(?:com|eu)|jobs\.sap\.com"),
                ("taleo", r"taleo\.net"), ("icims", r"icims\.com"), ("oracle", r"oraclecloud\.com/hcmUI"),
                ("avature", r"avature\.net"), ("jobvite", r"jobs\.jobvite\.com")]
 NOISE_SLUGS = {"embed", "js", "css", "static", "api", "www", "jobs", "careers", "assets", "cdn"}

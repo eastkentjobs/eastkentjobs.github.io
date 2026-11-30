@@ -681,5 +681,7 @@
   "video_max_pages": 35,
   "reed_extra_searches": [],
   "qr_links": "employer",
-  "employer_shards": 3
+  "employer_shards": 3,
+  "employer_room_minutes": 450,
+  "_employer_room_note": "Total minutes one full read of every company site may take. Overnight rounds (13 x 3 machines x 45 min) then read each site about 4 times a night."
 }

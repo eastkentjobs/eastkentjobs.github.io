@@ -12,7 +12,7 @@
   "checked": "2026-11-27",
   "sector": "health-care",
   "careers": "https://careers.bupa.co.uk/",
-  "next_check": "2027-02-25"
+  "next_check": "2026-11-30"
  },
  "Hallmark Care Homes": {
   "status": "no readable job feed",
@@ -319,7 +319,7 @@
   "checked": "2026-11-28",
   "sector": "hospitality",
   "careers": "https://www.inploi.com/company/wagamama",
-  "next_check": "2027-02-26",
+  "next_check": "2026-11-30",
   "seen": [
    "facebook.com",
    "jobs.wagamama.uk",
@@ -345,14 +345,14 @@
   "checked": "2026-11-27",
   "sector": "hospitality",
   "careers": "https://fiveguys.co.uk/careers/",
-  "next_check": "2027-02-25"
+  "next_check": "2026-11-30"
  },
  "Pret A Manger": {
   "status": "can't read: workday",
   "checked": "2026-11-27",
   "sector": "hospitality",
   "careers": "https://www.pret.co.uk/en-GB/careers",
-  "next_check": "2027-02-25"
+  "next_check": "2026-11-30"
  },
  "Caffè Nero": {
   "status": "no readable job feed",
@@ -702,7 +702,7 @@
   "checked": "2026-11-27",
   "sector": "retail",
   "careers": "https://careers.claires.com/",
-  "next_check": "2027-02-25",
+  "next_check": "2026-11-30",
   "seen": []
  },
  "Wilko (The Range)": {
@@ -1021,7 +1021,7 @@
   "checked": "2026-11-27",
   "sector": "construction",
   "careers": "https://www.barrattcareers.co.uk/",
-  "next_check": "2027-02-25",
+  "next_check": "2026-11-30",
   "seen": [
    "barrattcareers.co.uk",
    "facebook.com",
@@ -1083,7 +1083,7 @@
   "checked": "2026-11-27",
   "sector": "construction",
   "careers": "https://www.mearsgroup.co.uk/careers/",
-  "next_check": "2027-02-25",
+  "next_check": "2026-11-30",
   "seen": [
    "mearsgroup.wd3.myworkdayjobs.com"
   ]
@@ -1135,7 +1135,7 @@
   "checked": "2026-11-27",
   "sector": "construction",
   "careers": "https://www.clarionhg.com/careers",
-  "next_check": "2027-02-25",
+  "next_check": "2026-11-30",
   "seen": [
    "clarionhg.wd3.myworkdayjobs.com"
   ]
@@ -1686,7 +1686,7 @@
   "checked": "2026-11-27",
   "sector": "green",
   "careers": "https://www.veolia.co.uk/careers",
-  "next_check": "2027-02-25",
+  "next_check": "2026-11-30",
   "seen": [
    "careers.veolia.co.uk",
    "facebook.com",
@@ -1754,7 +1754,7 @@
   "checked": "2026-11-27",
   "sector": "manufacturing",
   "careers": "https://www.dssmith.com/careers",
-  "next_check": "2027-02-25",
+  "next_check": "2026-11-30",
   "seen": [
    "dssmith.wd3.myworkdayjobs.com"
   ]
@@ -1890,7 +1890,7 @@
   "checked": "2026-11-27",
   "sector": "life-sciences",
   "careers": "https://www.viatris.com/en/careers",
-  "next_check": "2027-02-25",
+  "next_check": "2026-11-30",
   "seen": [
    "viatris.wd5.myworkdayjobs.com"
   ]
@@ -1900,7 +1900,7 @@
   "checked": "2026-11-27",
   "sector": "life-sciences",
   "careers": "https://www.pfizer.co.uk/careers",
-  "next_check": "2027-02-25",
+  "next_check": "2026-11-30",
   "seen": [
    "cogentskills.com",
    "pfecpfizercomus.pfizersite.io",
@@ -1977,7 +1977,7 @@
   "checked": "2026-11-27",
   "sector": "customer-services",
   "careers": "https://jobs.concentrix.com/",
-  "next_check": "2027-02-25",
+  "next_check": "2026-11-30",
   "seen": [
    "apply.concentrix.com",
    "forms.daliajobs.com",
@@ -2077,7 +2077,7 @@
   "checked": "2026-11-27",
   "sector": "sport",
   "careers": "https://www.davidlloyd.co.uk/careers",
-  "next_check": "2027-02-25",
+  "next_check": "2026-11-30",
   "seen": [
    "davidlloyd.be",
    "davidlloyd.ch",
@@ -2261,7 +2261,7 @@
   "checked": "2026-11-27",
   "sector": "animal-care",
   "careers": "https://careers.medivet.co.uk/",
-  "next_check": "2027-02-25",
+  "next_check": "2026-11-30",
   "seen": [
    "facebook.com",
    "m.facebook.com",
@@ -2664,7 +2664,7 @@
   "checked": "2026-11-27",
   "sector": "life-sciences",
   "careers": "https://www.pfizer.co.uk/careers",
-  "next_check": "2027-02-25",
+  "next_check": "2026-11-30",
   "seen": [
    "cogentskills.com",
    "pfecpfizercomus.pfizersite.io",
@@ -2677,7 +2677,7 @@
   "checked": "2026-11-28",
   "sector": "retail",
   "careers": "https://jobs.nike.com/",
-  "next_check": "2027-02-26",
+  "next_check": "2026-11-30",
   "seen": [
    "assets.livehire.com",
    "careers.converse.com",
@@ -2719,7 +2719,7 @@
   "checked": "2026-11-28",
   "sector": "retail",
   "careers": "https://about.puma.com/en/careers",
-  "next_check": "2027-02-26",
+  "next_check": "2026-11-30",
   "seen": [
    "puma.wd502.myworkdayjobs.com"
   ]
@@ -2729,7 +2729,7 @@
   "checked": "2026-11-28",
   "sector": "retail",
   "careers": "https://careers.skechers.com/",
-  "next_check": "2027-02-26",
+  "next_check": "2026-11-30",
   "seen": [
    "assets.phenompeople.com",
    "cdn.phenompeople.com"
@@ -2740,7 +2740,7 @@
   "checked": "2026-11-28",
   "sector": "retail",
   "careers": "https://www.gapinc.com/en-us/careers/gap-careers",
-  "next_check": "2027-02-26",
+  "next_check": "2026-11-30",
   "seen": [
    "businessoffashion.com",
    "gapinc-prod-a6bndyfubmc5d9ey.z03.azurefd.net",
@@ -2780,7 +2780,7 @@
   "checked": "2026-11-28",
   "sector": "retail",
   "careers": "https://careers.pvh.com/",
-  "next_check": "2027-02-26",
+  "next_check": "2026-11-30",
   "seen": [
    "cdn-prod-static.phenompeople.com",
    "cdn.phenompeople.com"
@@ -2807,7 +2807,7 @@
   "checked": "2026-11-28",
   "sector": "retail",
   "careers": "https://www.lindt.co.uk/careers",
-  "next_check": "2027-02-26",
+  "next_check": "2026-11-30",
   "seen": [
    "careers.lindtcanada.ca",
    "jobs.lindt.co.nl",
@@ -2898,7 +2898,7 @@
   "checked": "2026-11-28",
   "sector": "retail",
   "careers": "https://corporate.abercrombie.com/careers/",
-  "next_check": "2027-02-26",
+  "next_check": "2026-11-30",
   "seen": [
    "abercrombie.wd108.myworkdayjobs.com",
    "stats.wp.com",
@@ -3025,7 +3025,7 @@
   "checked": "2026-11-28",
   "sector": "retail",
   "careers": "https://about.bestseller.com/jobs",
-  "next_check": "2027-02-26",
+  "next_check": "2026-11-30",
   "seen": [
    "bestseller.com",
    "facebook.com",
@@ -3251,7 +3251,7 @@
   "checked": "2026-11-29",
   "sector": "passenger-transport",
   "careers": "https://jobs.southeasternrailway.co.uk/",
-  "next_check": "2027-02-27",
+  "next_check": "2026-11-30",
   "seen": [
    "careers.southeasternrailway.co.uk",
    "facebook.com",
@@ -3313,7 +3313,7 @@
   "checked": "2026-11-30",
   "sector": "retail",
   "careers": "https://www.aldirecruitment.co.uk/",
-  "next_check": "2027-02-28",
+  "next_check": "2026-11-30",
   "seen": [
    "careers.aldirecruitment.co.uk",
    "facebook.com",
