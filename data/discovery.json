@@ -3458,5 +3458,140 @@
    "careathomeservices.co.uk",
    "whc.uk.com"
   ]
+ },
+ "Mitchells & Butlers": {
+  "status": "no website found",
+  "checked": "2026-11-30",
+  "sector": "",
+  "careers": "",
+  "next_check": "2027-01-29"
+ },
+ "TC Facilities Management": {
+  "status": "no website found",
+  "checked": "2026-11-30",
+  "sector": "",
+  "careers": "",
+  "next_check": "2027-01-29"
+ },
+ "WSH Group": {
+  "status": "no website found",
+  "checked": "2026-11-30",
+  "sector": "",
+  "careers": "",
+  "next_check": "2027-01-29"
+ },
+ "Active Transport": {
+  "status": "no readable job feed",
+  "checked": "2026-11-30",
+  "sector": "",
+  "careers": "https://www.activetransport.co.uk/",
+  "next_check": "2026-12-14",
+  "seen": []
+ },
+ "The Forward Trust": {
+  "status": "ok: vacancy list - added",
+  "checked": "2026-11-30",
+  "sector": "",
+  "careers": "https://forwardtrust.org.uk/recruitment",
+  "next_check": "2026-12-30",
+  "seen": [
+   "careers.forwardtrust.org.uk"
+  ]
+ },
+ "Mann": {
+  "status": "no readable job feed",
+  "checked": "2026-11-30",
+  "sector": "",
+  "careers": "https://www.mann.com/careers",
+  "next_check": "2026-12-14",
+  "seen": []
+ },
+ "Avenues Group": {
+  "status": "no readable job feed",
+  "checked": "2026-11-30",
+  "sector": "",
+  "careers": "https://avenues.org.uk/activity/kickstart-careers-free-skills-courses/",
+  "next_check": "2026-12-14",
+  "seen": []
+ },
+ "MCR Property Group": {
+  "status": "ok: vacancy list - added",
+  "checked": "2026-11-30",
+  "sector": "",
+  "careers": "https://www.mcrproperty.com/careers",
+  "next_check": "2026-12-30",
+  "seen": [
+   "careers.mcrproperty.com",
+   "cdn.prod.website-files.com"
+  ]
+ },
+ "Countrystyle Recycling": {
+  "status": "no readable job feed",
+  "checked": "2026-11-30",
+  "sector": "",
+  "careers": "https://www.countrystylerecycling.co.uk/careers/",
+  "next_check": "2026-12-14",
+  "seen": [
+   "countrystylerecycling.connectats.com"
+  ]
+ },
+ "Flatpay Aps": {
+  "status": "no website found",
+  "checked": "2026-11-30",
+  "sector": "",
+  "careers": "",
+  "next_check": "2027-01-29"
+ },
+ "Brooklands Technical College": {
+  "status": "no website found",
+  "checked": "2026-11-30",
+  "sector": "",
+  "careers": "",
+  "next_check": "2027-01-29"
+ },
+ "Boon Edam": {
+  "status": "no readable job feed",
+  "checked": "2026-11-30",
+  "sector": "",
+  "careers": "https://www.boonedam.com/en-gb/careers",
+  "next_check": "2026-12-14",
+  "seen": [
+   "websaweprd.blob.core.windows.net"
+  ]
+ },
+ "jLiving": {
+  "status": "no readable job feed",
+  "checked": "2026-11-30",
+  "sector": "",
+  "careers": "https://jliving.org.uk/about-us/work-for-us",
+  "next_check": "2026-12-14",
+  "seen": []
+ },
+ "Cast UK": {
+  "status": "no readable job feed",
+  "checked": "2026-11-30",
+  "sector": "",
+  "careers": "https://www.cast.org/about/careers/",
+  "next_check": "2026-12-14",
+  "seen": [
+   "app-na.readspeaker.com",
+   "workforcenow.adp.com"
+  ]
+ },
+ "Alina Homecare": {
+  "status": "ok: sitemap - not added: no local jobs on its own site yet",
+  "checked": "2026-11-30",
+  "sector": "",
+  "careers": "https://jobs.alinahomecare.com/apply-now/",
+  "next_check": "2026-12-30",
+  "seen": [
+   "alinahomecare.com",
+   "madcareers.com",
+   "nationalcareers.service.gov.uk",
+   "oxbridgehomelearning.uk",
+   "standout-cv.com",
+   "totaljobs.com",
+   "uk.indeed.com"
+  ]
  }
 }
