@@ -22,8 +22,21 @@ def _ms(v):
         return str(v or "")[:10]
 
 
+# Big international employers have shops in places that share our town names (Westwood CA, Hampton VA,
+# Broomfield CO, Margate FL, Dover DE, Canterbury NH...). Those locations always carry a country or US/Canadian
+# state/province code; ours never do.
+US_STATES = ("AL|AK|AZ|AR|CA|CO|CT|DE|DC|FL|GA|HI|ID|IL|IN|IA|KS|KY|LA|ME|MD|MA|MI|MN|MS|MO|MT|NE|NV|NH|NJ|NM|NY|NC|ND|OH|OK|OR|"
+             "PA|RI|SC|SD|TN|TX|UT|VT|VA|WA|WV|WI|WY|PR|ON|QC|BC|AB|MB|NS|NB|NSW|VIC|QLD")
+FOREIGN = re.compile(r"\b(?:USA|U\.S\.A?|United States|America|Canada|Australia|New Zealand|Ireland|Jamaica|Tasmania)\b|"
+                     r"(?:^|[\s,/(-])(?:" + US_STATES + r")(?:$|[\s,/)-])|\bUS[-\s]|\b\d{5}(?:-\d{4})?\b")
+
+
+def foreign(loc):
+    return bool(FOREIGN.search(loc or ""))
+
+
 def _keep(emp, places, today, out, ident, title, loc, url, desc="", closing=None, posted="", hours=""):
-    if not title or not _thanet(f"{loc}", places):
+    if not title or not _thanet(f"{loc}", places) or foreign(loc):
         return
     out.append(_job(emp, ident, title, loc, url, today, pay=_pay_in_text(desc), hours=hours or _hours(f"{title} {desc[:300]}"),
                     closing=closing, posted=posted, description=desc))
@@ -171,7 +184,7 @@ def workday(emp, places, today, cache, log=print):
     local = []
     for u in links:
         m = re.search(r"/job/([^/]+)/([^/?#]+)", u)
-        if m and _thanet(f"{m.group(1)} {m.group(2)}".replace("-", " "), places):
+        if m and _thanet(f"{m.group(1)} {m.group(2)}".replace("-", " "), places) and not foreign(m.group(1).replace("-", " ")):
             local.append((u, m.group(1), m.group(2)))
     ecache = cache.setdefault(emp["name"], {})
     for k in list(ecache):            # forget adverts no longer listed
