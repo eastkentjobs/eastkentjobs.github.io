@@ -827,10 +827,45 @@ class Fetcher:
 
 
 # --------------------------------------------------------------------------- main
+def employer_order(cfg, today, done):
+    """Every company site to read (hand-added + robot-found), in reading order: sites that found local jobs in the
+    last week first (so new or slow national sites can never use up the time before them), then the one
+    finished longest ago."""
+    try:      # companies the discovery robot found and switched on (scripts/discover.py)
+        auto = [e for e in json.load(open(os.path.join(ROOT, "data", "auto_employers.json"), encoding="utf-8")) if e.get("enabled", True)]
+    except (OSError, ValueError):
+        auto = []
+    manual = {e["name"] for e in cfg.get("employers", [])}
+    allemp = cfg.get("employers", []) + [e for e in auto if e["name"] not in manual]
+    try:
+        hl = json.load(open(os.path.join(ROOT, "data", "source_health.json"), encoding="utf-8"))
+    except (OSError, ValueError):
+        hl = {}
+    week_ago = str(today - dt.timedelta(days=7))
+    productive = lambda e: (hl.get(e["name"], {}).get("last_found") or "") >= week_ago
+    order = sorted((e for e in allemp if e.get("enabled", True)), key=lambda e: (not productive(e), done.get(e["name"], ""), e["name"]))
+    return order, hl
+
+
+def assign_shards(order, n, hl):
+    """Split the sites between n reader machines so each gets about the same reading time (slowest first, each to
+    the least busy machine). Each machine keeps the overall reading order. Same input -> same split."""
+    if n <= 1:
+        return [list(order)]
+    load, share = [0.0] * n, [[] for _ in range(n)]
+    pos = {e["name"]: k for k, e in enumerate(order)}
+    for e in sorted(order, key=lambda e: (-(hl.get(e["name"], {}).get("secs") or 60), e["name"])):
+        k = min(range(n), key=lambda i: (load[i], i))
+        share[k].append(e); load[k] += hl.get(e["name"], {}).get("secs") or 60
+    return [sorted(s, key=lambda e: pos[e["name"]]) for s in share]
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--from-dump", help="JSON file {path: html} for offline testing")
     ap.add_argument("--today", help="override today's date (YYYY-MM-DD) for testing")
+    ap.add_argument("--shard", help="I/N: only read company site share I of N (a parallel reader machine) and save it")
+    ap.add_argument("--employer-results", help="folder of saved shares from the reader machines: use them instead of reading the sites here")
     args = ap.parse_args()
 
     cfg = json.load(open(os.path.join(ROOT, "config.json")))
@@ -869,8 +904,9 @@ def main():
                 failed.append(name)
                 secs_by[name] = round(time.time() - t0, 1)
 
+        boards = not args.shard        # reader machines only read company sites; the main machine does the job boards
         reed_key = os.environ.get("REED_API_KEY", "").strip()
-        if reed_key:
+        if reed_key and boards:
             from reed_source import fetch
             def reed_all():
                 out, seen_ids = [], set()
@@ -886,13 +922,13 @@ def main():
                         seen_ids.add(j["id"]); keep.append(dict(j, id="reed:" + j["id"], source="Reed"))
                 return keep
             run("Reed", reed_all)
-        if cfg.get("use_teaching_vacancies", True):
+        if cfg.get("use_teaching_vacancies", True) and boards:
             run("Teaching Vacancies", lambda: sources.teaching_vacancies(places))
-        if cfg.get("use_nhs_jobs", True):
+        if cfg.get("use_nhs_jobs", True) and boards:
             run("NHS Jobs", lambda: [j for loc in cfg.get("search_locations", [cfg["search_location"]])
                                      for j in sources.nhs_jobs(places, loc, 10)])
         faa_key = os.environ.get("FAA_API_KEY", "").strip()
-        if cfg.get("use_apprenticeships", True):     # official API if a key is saved, otherwise the public website
+        if cfg.get("use_apprenticeships", True) and boards:     # official API if a key is saved, otherwise the public website
             run("Find an apprenticeship", (lambda: sources.apprenticeships(faa_key, places)) if faa_key
                 else (lambda: sources.apprenticeships_site(places)))
         emp_cache_path = os.path.join(ROOT, "data", "employer_cache.json")
@@ -902,30 +938,63 @@ def main():
             emp_cache = {}
         # Rotation: sites that were cut off by the time limit (or never finished) go first, so none is missed twice running
         done = emp_cache.setdefault("_finished", {})
-        try:      # companies the discovery robot found and switched on (scripts/discover.py)
-            auto = [e for e in json.load(open(os.path.join(ROOT, "data", "auto_employers.json"), encoding="utf-8")) if e.get("enabled", True)]
-        except (OSError, ValueError):
-            auto = []
-        manual = {e["name"] for e in cfg.get("employers", [])}
-        allemp = cfg.get("employers", []) + [e for e in auto if e["name"] not in manual]
-        # Sites that found local jobs in the last week go first, so new or slow national sites can never
-        # use up the morning's time before them. Within each group, the one finished longest ago goes first.
-        try:
-            hl = json.load(open(os.path.join(ROOT, "data", "source_health.json"), encoding="utf-8"))
-        except (OSError, ValueError):
-            hl = {}
-        week_ago = str(today - dt.timedelta(days=7))
-        productive = lambda e: (hl.get(e["name"], {}).get("last_found") or "") >= week_ago
-        order = sorted((e for e in allemp if e.get("enabled", True)), key=lambda e: (not productive(e), done.get(e["name"], "")))
-        for emp in order:
-            if time.time() > sources.DEADLINE:
-                short.append(emp["name"])        # no time left today: keep yesterday's jobs from it (below)
-                continue
-            run(emp["name"], lambda emp=emp: sources.employer_site(emp, places, today, emp_cache))
-            if time.time() <= sources.DEADLINE and emp["name"] not in failed:
-                done[emp["name"]] = dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")
-            elif emp["name"] not in failed:
-                short.append(emp["name"])        # time ran out part-way through this site
+        order, hl = employer_order(cfg, today, done)
+        n_shards = int(cfg.get("employer_shards", 1))
+
+        def read_sites(sites):
+            """Read these company sites in order until the time limit; returns (names finished, names cut short)."""
+            for emp in sites:
+                if time.time() > sources.DEADLINE:
+                    short.append(emp["name"])        # no time left today: keep yesterday's jobs from it (below)
+                    continue
+                run(emp["name"], lambda emp=emp: sources.employer_site(emp, places, today, emp_cache))
+                if time.time() <= sources.DEADLINE and emp["name"] not in failed:
+                    done[emp["name"]] = dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")
+                elif emp["name"] not in failed:
+                    short.append(emp["name"])        # time ran out part-way through this site
+
+        if args.shard:
+            # A reader machine: read only its share of the company sites, save the results for the main machine.
+            me, n = (int(x) for x in args.shard.split("/"))
+            mine = assign_shards(order, n, hl)[me]
+            print(f"Reader {me + 1} of {n}: {len(mine)} company sites - {', '.join(e['name'] for e in mine)}")
+            read_sites(mine)
+            os.makedirs(os.path.join(ROOT, "shard-out"), exist_ok=True)
+            out = {"shard": me, "of": n, "names": [e["name"] for e in mine], "jobs": collected, "found_by": found_by,
+                   "secs_by": secs_by, "failed": failed, "short": short,
+                   "done": {e["name"]: done[e["name"]] for e in mine if e["name"] in done},
+                   "cache": {e["name"]: emp_cache.get(e["name"], {}) for e in mine}}
+            with open(os.path.join(ROOT, "shard-out", f"shard-{me}.json"), "w", encoding="utf-8") as fh:
+                json.dump(out, fh, ensure_ascii=False)
+            print(f"Reader {me + 1}: {len(collected)} jobs from {len(used)} sites, {len(failed)} failed, {len(short)} out of time. "
+                  f"Took {round((time.time() - (sources.DEADLINE - 60 * float(os.environ.get('EMPLOYER_MINUTES', '70')))) / 60)} min.")
+            return
+        if args.employer_results:
+            # The main machine: use what the reader machines read (all running at the same time).
+            shares = assign_shards(order, n_shards, hl)
+            got = set()
+            for fn in sorted(os.listdir(args.employer_results)) if os.path.isdir(args.employer_results) else []:
+                if not fn.endswith(".json"):
+                    continue
+                try:
+                    r = json.load(open(os.path.join(args.employer_results, fn), encoding="utf-8"))
+                except (OSError, ValueError) as e:
+                    print(f"!! could not read {fn}: {e}")
+                    continue
+                got.add(r["shard"])
+                collected.extend(r["jobs"]); found_by.update(r["found_by"]); secs_by.update(r["secs_by"])
+                failed.extend(r["failed"]); short.extend(r["short"]); done.update(r["done"])
+                used.extend(n for n in r["found_by"] if n not in r["failed"])
+                for name, c in r["cache"].items():
+                    emp_cache[name] = c
+                print(f"Reader {r['shard'] + 1}: {len(r['jobs'])} jobs from {len(r['names'])} sites"
+                      + (f"; out of time: {', '.join(r['short'])}" if r["short"] else ""))
+            for k, share in enumerate(shares):
+                if k not in got:       # that reader machine failed: keep yesterday's jobs from its sites
+                    print(f"!! Reader {k + 1} sent nothing - keeping yesterday's jobs for its {len(share)} sites")
+                    failed.extend(e["name"] for e in share)
+        else:
+            read_sites(order)
         os.makedirs(os.path.join(ROOT, "data"), exist_ok=True)
         with open(emp_cache_path, "w", encoding="utf-8") as fh:
             json.dump(emp_cache, fh, indent=0)

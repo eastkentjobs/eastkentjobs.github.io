@@ -23,29 +23,65 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  # GitHub's timer can fire hours late. Any timed run - and any run started by the morning
+  # scheduled task - does nothing if today's update has already happened (protects the Reed limit).
+  # Pressing "Run workflow" by hand on the GitHub page always runs.
+  check:
+    runs-on: ubuntu-latest
+    outputs:
+      go: ${{ steps.c.outputs.go }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: c
+        run: |
+          go=1
+          if [ "${{ github.event_name }}" = "schedule" ] || [ "${{ inputs.only_if_needed }}" = "true" ]; then
+            made=$(python3 -c "import json;print(json.load(open('docs/jobs.json'))['generated'][:10])")
+            if [ "$made" = "$(date -u +%F)" ]; then echo "Today's update has already run - nothing to do."; go=0; fi
+          fi
+          echo "go=$go" >> "$GITHUB_OUTPUT"
+
+  # Three machines read the company websites at the same time, a third each (split so each gets about the
+  # same reading time), so every site is read every morning. config.json "employer_shards" must match.
+  read:
+    needs: check
+    if: needs.check.outputs.go == '1'
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2]
+    env:
+      PYTHONUNBUFFERED: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Read this machine's share of the company sites
+        run: python scripts/update_jobs.py --shard ${{ matrix.shard }}/3
+      - uses: actions/upload-artifact@v4
+        with:
+          name: shard-${{ matrix.shard }}
+          path: shard-out/
+          retention-days: 2
+          if-no-files-found: warn
+
+  # The main machine: job boards (Reed, NHS Jobs...), combines everything, makes the board, videos and Pathway.
   update:
+    needs: [check, read]
+    if: always() && needs.check.outputs.go == '1'
     runs-on: ubuntu-latest
     env:
       PYTHONUNBUFFERED: "1"      # show progress in the log while it runs
-    timeout-minutes: 140
+    timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
 
-      # GitHub's timer can fire hours late. Any timed run - and any run started by the morning
-      # scheduled task - does nothing if today's update has already happened (protects the Reed limit).
-      # Pressing "Run workflow" by hand on the GitHub page always runs.
-      - name: Already updated today?
-        if: github.event_name == 'schedule' || inputs.only_if_needed == true
-        run: |
-          made=$(python3 -c "import json;print(json.load(open('docs/jobs.json'))['generated'][:10])")
-          if [ "$made" = "$(date -u +%F)" ]; then
-            echo "Today's update has already run - nothing to do."
-            echo "SKIP=1" >> "$GITHUB_ENV"
-          fi
-
       # Log what started today's update: GitHub's own timer, the morning scheduled task, or someone pressing "Update now".
       - name: Record who started the update
-        if: env.SKIP != '1'
         run: |
           case "${{ github.event_name }}" in
             schedule) who="GitHub timer (${{ github.event.schedule }})";;
@@ -55,34 +91,37 @@ jobs:
           echo "$(date -u +'%Y-%m-%d %H:%M') UTC  $who" >> data/run_log.txt
 
       - uses: actions/setup-python@v5
-        if: env.SKIP != '1'
         with:
           python-version: "3.12"
 
       - name: Install
-        if: env.SKIP != '1'
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
           pip install -r requirements.txt playwright pillow
           python -m playwright install --with-deps chromium
 
-      - name: Fetch and filter jobs (Reed, Teaching Vacancies, NHS Jobs, Adzuna)
-        if: env.SKIP != '1'
+      # What the 3 reader machines read (if one failed, its sites keep yesterday's jobs)
+      - uses: actions/download-artifact@v4
+        continue-on-error: true
+        with:
+          pattern: shard-*
+          path: shard-out
+          merge-multiple: true
+
+      - name: Fetch and filter jobs (Reed, Teaching Vacancies, NHS Jobs, Adzuna) and combine the company sites
         env:
           REED_API_KEY: ${{ secrets.REED_API_KEY }}
           ADZUNA_APP_ID: ${{ secrets.ADZUNA_APP_ID }}
           ADZUNA_APP_KEY: ${{ secrets.ADZUNA_APP_KEY }}
           FAA_API_KEY: ${{ secrets.FAA_API_KEY }}
-        run: python scripts/update_jobs.py
+        run: python scripts/update_jobs.py --employer-results shard-out
 
       - name: Make slides and MP4
-        if: env.SKIP != '1'
         run: python scripts/render_slides.py
 
       # Videos and slide zips go in the "media" release (replaced each morning), not the project's history,
       # which would otherwise grow by 50-80 MB a day. "Publish website" puts them on the site.
       - name: Store today's videos in the media release
-        if: env.SKIP != '1'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -92,7 +131,6 @@ jobs:
           if [ -n "$files" ]; then gh release upload media $files --clobber; fi
 
       - name: Save changes
-        if: env.SKIP != '1'
         run: |
           git config user.name  "jobs-bot"
           git config user.email "jobs-bot@users.noreply.github.com"
@@ -108,7 +146,6 @@ jobs:
       # Discovery also runs straight after the update, so new employers keep being found even when
       # GitHub's 01:31 timer doesn't fire. It skips if it already ran today and is capped at 20 minutes.
       - name: Discover more employers
-        if: env.SKIP != '1'
         continue-on-error: true
         env:
           DISCOVERY_MINUTES: "20"
@@ -124,7 +161,6 @@ jobs:
           fi
 
       - name: Publish website
-        if: env.SKIP != '1'
         env:
           GH_TOKEN: ${{ github.token }}
         run: gh workflow run pages.yml --ref main

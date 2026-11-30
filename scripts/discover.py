@@ -280,7 +280,8 @@ def main():
         print(f"Parked {e['name']}: {why}")
 
     # 2. governor: how much of the morning time limit company sites use now
-    limit = 0.75 * float(os.environ.get("EMPLOYER_MINUTES", 70)) * 60
+    # several reader machines share the company sites at the same time, so the room grows with them
+    limit = 0.75 * float(os.environ.get("EMPLOYER_MINUTES", 70)) * 60 * int(cfg.get("employer_shards", 1))
     active = [e for e in cfg.get("employers", []) if e.get("enabled", True)] + [e for e in auto if e.get("enabled", True)]
     # measured seconds from the latest morning run; sources not measured yet count as a typical 30s (8s for feeds)
     used = sum((health.get(e["name"]) or {}).get("secs", COST["cheap"] if e.get("mode") in CHEAP else 30.0) for e in active)
@@ -340,7 +341,7 @@ def main():
                "waiting_for_room": sum(1 for v in state.values() if "waiting" in v.get("status", "")),
                "unreadable": sum(1 for v in state.values() if v.get("status", "").startswith(("no readable", "can't read", "blocked", "recruitee found but", "pinpoint found but"))),
                "errors": sum(1 for v in state.values() if v.get("status", "").startswith("error")),
-               "time_used_pct": round(100 * used / (float(os.environ.get("EMPLOYER_MINUTES", 70)) * 60)),
+               "time_used_pct": round(100 * used / (float(os.environ.get("EMPLOYER_MINUTES", 70)) * 60 * int(cfg.get("employer_shards", 1)))),
                "probed_tonight": probed, "added_tonight": added,
                "by_sector": {sec: sum(1 for e in on if e.get("sector") == sec) for sec in sorted({e.get("sector", "") for e in on})},
                # job systems we can't read yet, most common first - the next readers to build
