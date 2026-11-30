@@ -578,14 +578,15 @@
   }
   // A job list that shows 8, then "Show all N" in place; long lists also get town and sort filters.
   function listBlock(el, items, linkFn, noun) {
-    const st = { open: false, town: "", sort: "close" };
+    const st = { open: false, town: "", sort: "near" };
     const towns = [...new Set(items.map(j => j.town).filter(Boolean))].sort();
     const tools = items.length >= 10 ? `<div class="listtools"><label>Town <select data-k="town"><option value="">Anywhere</option>${towns.map(t => `<option>${esc(t)}</option>`).join("")}</select></label>
-      <label>Sort <select data-k="sort"><option value="close">Closing soonest</option><option value="pay">Highest pay</option><option value="az">A–Z</option></select></label></div>` : "";
+      <label>Sort <select data-k="sort"><option value="near">Nearest first</option><option value="close">Closing soonest</option><option value="pay">Highest pay</option><option value="az">A–Z</option></select></label></div>` : "";
     const draw = () => {
       let l = items.filter(j => !st.town || j.town === st.town);
       l = [...l].sort(st.sort === "pay" ? (a, b) => yearly(b.pay) - yearly(a.pay) : st.sort === "az" ? (a, b) => a.title.localeCompare(b.title)
-        : (a, b) => (a.closing || "9999").localeCompare(b.closing || "9999"));
+        : st.sort === "close" ? (a, b) => (a.closing || "9999").localeCompare(b.closing || "9999")
+        : (a, b) => (a.travel_minutes || 99) - (b.travel_minutes || 99) || (a.closing || "9999").localeCompare(b.closing || "9999"));
       const shown = st.open ? l : l.slice(0, 8);
       el.querySelector(".lb-list").innerHTML = shown.map(linkFn).join("") +
         (l.length > 8 ? `<button class="btn alt small lb-more" type="button">${st.open ? "Show fewer" : `Show all ${l.length} ${noun}`}</button>` : "") +
@@ -616,7 +617,7 @@
           <option value="">All sectors</option>${[...P.SECTORS].sort((a, b) => a.name.localeCompare(b.name)).map(x => `<option value="${x.id}" ${x.id === sel ? "selected" : ""}>${esc(x.name)}</option>`).join("")}<option value="other" ${sel === "other" ? "selected" : ""}>Other jobs (no sector)</option></select></label>
         <label><b>Town</b><br><select id="ft" style="width:100%;font:inherit;padding:10px;border:2px solid var(--line);border-radius:10px;margin-top:4px"><option value="">Anywhere</option></select></label>
         <label><b>Sort by</b><br><select id="fo" style="width:100%;font:inherit;padding:10px;border:2px solid var(--line);border-radius:10px;margin-top:4px">
-          <option value="close">Closing soonest</option><option value="near">Nearest first (as on the TV)</option><option value="payhi">Highest pay</option><option value="paylo">Lowest pay</option><option value="az">A–Z</option></select></label>
+          <option value="near" selected>Nearest first</option><option value="close">Closing soonest</option><option value="payhi">Highest pay</option><option value="paylo">Lowest pay</option><option value="az">A–Z</option></select></label>
         ${remote ? "" : `<label class="tvonly" style="display:flex;align-items:center;gap:10px;font-weight:700;cursor:pointer"><input id="ftv" type="checkbox" ${params.get("tv") === "1" ? "checked" : ""} style="width:22px;height:22px;accent-color:#0b2a4a"> Only jobs on the TV board</label>`}
         <div class="lvl"><b>Show</b><div class="chips" id="fl">${[["all", "All"], ["entry", "Entry level"], ["exp", "Experienced"]].map(([v, t]) => `<button class="chip" data-v="${v}" aria-pressed="${v === lvl}">${t}</button>`).join("")}</div></div>
       </div>

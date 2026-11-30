@@ -14,7 +14,8 @@
 "closing": "2026-12-01",
 "url": "https://www.reed.co.uk/jobs/senior-software-developer/57581325",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 15
 },
 {
 "id": "reed:57476520",
@@ -28,7 +29,8 @@
 "closing": "2026-12-01",
 "url": "https://www.reed.co.uk/jobs/electrical-amp-mechanical-maintenance-engineer/57476520",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 25
 },
 {
 "id": "reed:57582214",
@@ -42,7 +44,8 @@
 "closing": "2026-12-01",
 "url": "https://www.reed.co.uk/jobs/interim-client-manager/57582214",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 30
 },
 {
 "id": "reed:57475873",
@@ -56,7 +59,8 @@
 "closing": "2026-12-01",
 "url": "https://www.reed.co.uk/jobs/technical-coordinator/57475873",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 30
 },
 {
 "id": "reed:57475887",
@@ -70,7 +74,8 @@
 "closing": "2026-12-01",
 "url": "https://www.reed.co.uk/jobs/academic-note-taker/57475887",
 "level": "Needs experience",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 30
 },
 {
 "id": "reed:57474596",
@@ -84,7 +89,8 @@
 "closing": "2026-12-01",
 "url": "https://www.reed.co.uk/jobs/history-teacher/57474596",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 45
 },
 {
 "id": "reed:57607263",
@@ -98,7 +104,8 @@
 "closing": "2026-12-01",
 "url": "https://www.reed.co.uk/jobs/payroll-manager/57607263",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 35
 },
 {
 "id": "reed:57519115",
@@ -112,7 +119,8 @@
 "closing": "2026-12-01",
 "url": "https://www.reed.co.uk/jobs/merchandiser/57519115",
 "level": "Higher pay",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 45
 },
 {
 "id": "reed:57476186",
@@ -126,7 +134,8 @@
 "closing": "2026-12-01",
 "url": "https://www.reed.co.uk/jobs/travel-agent/57476186",
 "level": "Needs experience",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 45
 },
 {
 "id": "reed:57475058",
@@ -140,7 +149,8 @@
 "closing": "2026-12-01",
 "url": "https://www.reed.co.uk/jobs/maintenance-engineer/57475058",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 35
 },
 {
 "id": "tv:-anselm-s-catholic-school-canterbury",
@@ -154,7 +164,8 @@
 "closing": "2026-12-01",
 "url": "https://teaching-vacancies.service.gov.uk/jobs/senco-st-anselm-s-catholic-school-canterbury",
 "level": "Senior / management",
-"source": "Teaching Vacancies"
+"source": "Teaching Vacancies",
+"travel_minutes": 30
 },
 {
 "id": "tv:ass-teacher-meadhurst-primary-school",
@@ -168,7 +179,8 @@
 "closing": "2026-12-01",
 "url": "https://teaching-vacancies.service.gov.uk/jobs/reception-class-teacher-meadhurst-primary-school",
 "level": "Senior / management",
-"source": "Teaching Vacancies"
+"source": "Teaching Vacancies",
+"travel_minutes": 45
 },
 {
 "id": "nhs:5735694",
@@ -182,7 +194,8 @@
 "closing": "2026-12-01",
 "url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9846-26-00000",
 "level": "Senior / management",
-"source": "NHS Jobs"
+"source": "NHS Jobs",
+"travel_minutes": 45
 },
 {
 "id": "nhs:5733521",
@@ -196,7 +209,8 @@
 "closing": "2026-12-01",
 "url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9380-26-0921",
 "level": "Needs experience",
-"source": "NHS Jobs"
+"source": "NHS Jobs",
+"travel_minutes": 45
 },
 {
 "id": "emp:east kent college group:4953learningsupportpractitionerhtml",
@@ -210,7 +224,8 @@
 "closing": "2026-12-01",
 "url": "https://ekcgroupweb.eploy.net/vacancies/4953/learning-support-practitioner.html",
 "level": "Senior / management",
-"source": "East Kent College Group"
+"source": "East Kent College Group",
+"travel_minutes": 15
 },
 {
 "id": "emp:harvester / toby carvery / miller & carter (m&b):2866711",
@@ -224,7 +239,8 @@
 "closing": "2026-12-01",
 "url": "https://www.mbcareersandjobs.com/job/shift-supervisor-in-miller-and-carter-herne-bay-herne-bay-ct6-6lb-jid-1302567",
 "level": "Senior / management",
-"source": "Harvester / Toby Carvery / Miller & Carter (M&B)"
+"source": "Harvester / Toby Carvery / Miller & Carter (M&B)",
+"travel_minutes": 20
 },
 {
 "id": "emp:kent county council:15608",
@@ -238,7 +254,8 @@
 "closing": "2026-12-01",
 "url": "https://jobsearch.kent.gov.uk/jobs/job/Social-Worker-Disabled-Childrens-Team-South/15608",
 "level": "Senior / management",
-"source": "Kent County Council"
+"source": "Kent County Council",
+"travel_minutes": 45
 },
 {
 "id": "emp:kent county council:15602",
@@ -252,7 +269,8 @@
 "closing": "2026-12-01",
 "url": "https://jobsearch.kent.gov.uk/jobs/job/MultiAgency-Child-Protection-Team-Manager/15602",
 "level": "Senior / management",
-"source": "Kent County Council"
+"source": "Kent County Council",
+"travel_minutes": 25
 },
 {
 "id": "emp:shepherd neame (pubs & hotels):cfgknZocgegign3oZ0S60SYO",
@@ -266,7 +284,8 @@
 "closing": "2026-12-01",
 "url": "https://www.peoplebank.com/pbank/owa/pbk24w12.main?p=cfgknZocgegign3oZ0S60SYOWSaKSnaodfkccggn",
 "level": "Senior / management",
-"source": "Shepherd Neame (pubs & hotels)"
+"source": "Shepherd Neame (pubs & hotels)",
+"travel_minutes": 30
 },
 {
 "id": "emp:barchester care homes:115103",
@@ -280,7 +299,8 @@
 "closing": "2026-12-01",
 "url": "https://jobs.barchester.com/job/barchester/senior-care-assistant-care-home-bank-in-kent-115103",
 "level": "Senior / management",
-"source": "Barchester care homes"
+"source": "Barchester care homes",
+"travel_minutes": 45
 },
 {
 "id": "reed:57585608",
@@ -294,7 +314,8 @@
 "closing": "2026-12-02",
 "url": "https://www.reed.co.uk/jobs/future-pathways-tutor/57585608",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 10
 },
 {
 "id": "reed:57479118",
@@ -308,7 +329,8 @@
 "closing": "2026-12-02",
 "url": "https://www.reed.co.uk/jobs/welfare-labourer/57479118",
 "level": "Needs experience",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 15
 },
 {
 "id": "reed:57524659",
@@ -322,7 +344,8 @@
 "closing": "2026-12-02",
 "url": "https://www.reed.co.uk/jobs/senior-finance-assistant/57524659",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 30
 },
 {
 "id": "reed:57524648",
@@ -336,7 +359,8 @@
 "closing": "2026-12-02",
 "url": "https://www.reed.co.uk/jobs/finance-amp-administration-assistant/57524648",
 "level": "Needs experience",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 30
 },
 {
 "id": "reed:57589651",
@@ -350,7 +374,8 @@
 "closing": "2026-12-02",
 "url": "https://www.reed.co.uk/jobs/mixed-tax-senior/57589651",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 30
 },
 {
 "id": "reed:57527098",
@@ -364,7 +389,8 @@
 "closing": "2026-12-02",
 "url": "https://www.reed.co.uk/jobs/chef/57527098",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 30
 },
 {
 "id": "reed:57526496",
@@ -378,7 +404,8 @@
 "closing": "2026-12-02",
 "url": "https://www.reed.co.uk/jobs/sous-chef/57526496",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 30
 },
 {
 "id": "reed:57589726",
@@ -392,7 +419,8 @@
 "closing": "2026-12-02",
 "url": "https://www.reed.co.uk/jobs/client-manager/57589726",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 45
 },
 {
 "id": "reed:57589678",
@@ -406,7 +434,8 @@
 "closing": "2026-12-02",
 "url": "https://www.reed.co.uk/jobs/corporate-tax-senior/57589678",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 45
 },
 {
 "id": "reed:57589671",
@@ -420,7 +449,8 @@
 "closing": "2026-12-02",
 "url": "https://www.reed.co.uk/jobs/personal-tax-manager/57589671",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 45
 },
 {
 "id": "reed:57589620",
@@ -434,7 +464,8 @@
 "closing": "2026-12-02",
 "url": "https://www.reed.co.uk/jobs/accounts-amp-tax-director/57589620",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 45
 },
 {
 "id": "reed:57524417",
@@ -448,7 +479,8 @@
 "closing": "2026-12-02",
 "url": "https://www.reed.co.uk/jobs/multi-trader/57524417",
 "level": "Needs experience",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 45
 },
 {
 "id": "reed:57480091",
@@ -462,7 +494,8 @@
 "closing": "2026-12-02",
 "url": "https://www.reed.co.uk/jobs/machinist-ashford-kent/57480091",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 45
 },
 {
 "id": "reed:57479415",
@@ -476,7 +509,8 @@
 "closing": "2026-12-02",
 "url": "https://www.reed.co.uk/jobs/cnc-programmer/57479415",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 45
 },
 {
 "id": "reed:57478852",
@@ -490,7 +524,8 @@
 "closing": "2026-12-02",
 "url": "https://www.reed.co.uk/jobs/workshop-engineer/57478852",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 45
 },
 {
 "id": "nhs:5737054",
@@ -504,7 +539,8 @@
 "closing": "2026-12-02",
 "url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9344-26-00002",
 "level": "Senior / management",
-"source": "NHS Jobs"
+"source": "NHS Jobs",
+"travel_minutes": 30
 },
 {
 "id": "nhs:5721303",
@@ -518,7 +554,8 @@
 "closing": "2026-12-02",
 "url": "https://beta.jobs.nhs.uk/candidate/jobadvert/E0145-26-0156",
 "level": "Senior / management",
-"source": "NHS Jobs"
+"source": "NHS Jobs",
+"travel_minutes": 45
 },
 {
 "id": "reed:57532802",
@@ -532,7 +569,8 @@
 "closing": "2026-12-03",
 "url": "https://www.reed.co.uk/jobs/maintenance-operative/57532802",
 "level": "Needs experience",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 30
 },
 {
 "id": "reed:57482900",
@@ -546,7 +584,8 @@
 "closing": "2026-12-03",
 "url": "https://www.reed.co.uk/jobs/supply-teacher/57482900",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 30
 },
 {
 "id": "reed:57484384",
@@ -560,7 +599,8 @@
 "closing": "2026-12-03",
 "url": "https://www.reed.co.uk/jobs/cover-supervisor/57484384",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 30
 },
 {
 "id": "reed:57533619",
@@ -574,7 +614,8 @@
 "closing": "2026-12-03",
 "url": "https://www.reed.co.uk/jobs/accounts-semi-senior/57533619",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 45
 },
 {
 "id": "reed:57485457",
@@ -588,7 +629,8 @@
 "closing": "2026-12-03",
 "url": "https://www.reed.co.uk/jobs/panel-beater/57485457",
 "level": "Needs experience",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 25
 },
 {
 "id": "reed:57483501",
@@ -602,7 +644,8 @@
 "closing": "2026-12-03",
 "url": "https://www.reed.co.uk/jobs/cnc-setter/57483501",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 45
 },
 {
 "id": "reed:57483437",
@@ -616,7 +659,8 @@
 "closing": "2026-12-03",
 "url": "https://www.reed.co.uk/jobs/refrigeration-maintenance-manager/57483437",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 45
 },
 {
 "id": "reed:57483184",
@@ -630,7 +674,8 @@
 "closing": "2026-12-03",
 "url": "https://www.reed.co.uk/jobs/industrial-refrigeration-engineer-chiller-engineer/57483184",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 45
 },
 {
 "id": "tv:ing-church-of-england-primary-school",
@@ -644,7 +689,8 @@
 "closing": "2026-12-03",
 "url": "https://teaching-vacancies.service.gov.uk/jobs/teaching-assistant-selling-church-of-england-primary-school",
 "level": "Needs experience",
-"source": "Teaching Vacancies"
+"source": "Teaching Vacancies",
+"travel_minutes": 35
 },
 {
 "id": "nhs:5743167",
@@ -658,7 +704,8 @@
 "closing": "2026-12-03",
 "url": "https://beta.jobs.nhs.uk/candidate/jobadvert/B0347-26-00002",
 "level": "Senior / management",
-"source": "NHS Jobs"
+"source": "NHS Jobs",
+"travel_minutes": 15
 },
 {
 "id": "nhs:5737903",
@@ -672,7 +719,8 @@
 "closing": "2026-12-03",
 "url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9380-26-00004",
 "level": "Senior / management",
-"source": "NHS Jobs"
+"source": "NHS Jobs",
+"travel_minutes": 30
 },
 {
 "id": "nhs:5743165",
@@ -686,7 +734,8 @@
 "closing": "2026-12-03",
 "url": "https://beta.jobs.nhs.uk/candidate/jobadvert/B0347-26-00000",
 "level": "Senior / management",
-"source": "NHS Jobs"
+"source": "NHS Jobs",
+"travel_minutes": 30
 },
 {
 "id": "nhs:5743169",
@@ -700,7 +749,8 @@
 "closing": "2026-12-03",
 "url": "https://beta.jobs.nhs.uk/candidate/jobadvert/B0347-26-00004",
 "level": "Senior / management",
-"source": "NHS Jobs"
+"source": "NHS Jobs",
+"travel_minutes": 45
 },
 {
 "id": "nhs:5738794",
@@ -714,7 +764,8 @@
 "closing": "2026-12-03",
 "url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9344-26-00006",
 "level": "Needs experience",
-"source": "NHS Jobs"
+"source": "NHS Jobs",
+"travel_minutes": 45
 },
 {
 "id": "nhs:5743166",
@@ -728,7 +779,8 @@
 "closing": "2026-12-03",
 "url": "https://beta.jobs.nhs.uk/candidate/jobadvert/B0347-26-00001",
 "level": "Senior / management",
-"source": "NHS Jobs"
+"source": "NHS Jobs",
+"travel_minutes": 45
 },
 {
 "id": "nhs:5739227",
@@ -742,7 +794,8 @@
 "closing": "2026-12-03",
 "url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9344-26-00010",
 "level": "Senior / management",
-"source": "NHS Jobs"
+"source": "NHS Jobs",
+"travel_minutes": 45
 },
 {
 "id": "emp:east kent college group:vacancies4954earlyyearslecturerhtml",
@@ -756,7 +809,8 @@
 "closing": "2026-12-03",
 "url": "https://ekcgroupweb.eploy.net/vacancies/4954/early-years-lecturer.html",
 "level": "Senior / management",
-"source": "East Kent College Group"
+"source": "East Kent College Group",
+"travel_minutes": 15
 },
 {
 "id": "emp:2gether support solutions (east kent hospitals):860",
@@ -770,7 +824,8 @@
 "closing": "2026-12-03",
 "url": "https://vacancies.2gethersupportsolutions.org/jobs/job/Business-Support-PA-to-the-Director-of-Facilities-Part-Time/860",
 "level": "Senior / management",
-"source": "2gether Support Solutions (East Kent hospitals)"
+"source": "2gether Support Solutions (East Kent hospitals)",
+"travel_minutes": 30
 },
 {
 "id": "reed:57595005",
@@ -784,7 +839,8 @@
 "closing": "2026-12-04",
 "url": "https://www.reed.co.uk/jobs/head-housekeeper/57595005",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 20
 },
 {
 "id": "reed:57489397",
@@ -798,7 +854,8 @@
 "closing": "2026-12-04",
 "url": "https://www.reed.co.uk/jobs/cover-supervisor/57489397",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 30
 },
 {
 "id": "reed:57619461",
@@ -812,7 +869,8 @@
 "closing": "2026-12-04",
 "url": "https://www.reed.co.uk/jobs/childrens-social-work-team-manager-youth-justice-team-canterbury-area/57619461",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 30
 },
 {
 "id": "reed:57489349",
@@ -826,7 +884,8 @@
 "closing": "2026-12-04",
 "url": "https://www.reed.co.uk/jobs/supply-teacher/57489349",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 30
 },
 {
 "id": "reed:57487999",
@@ -840,7 +899,8 @@
 "closing": "2026-12-04",
 "url": "https://www.reed.co.uk/jobs/payroll-bureau-supervisor/57487999",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 30
 },
 {
 "id": "reed:57537569",
@@ -854,7 +914,8 @@
 "closing": "2026-12-04",
 "url": "https://www.reed.co.uk/jobs/qc-quality-technician/57537569",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 45
 },
 {
 "id": "reed:57489728",
@@ -868,7 +929,8 @@
 "closing": "2026-12-04",
 "url": "https://www.reed.co.uk/jobs/pmld-teaching-assistant/57489728",
 "level": "Needs experience",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 45
 },
 {
 "id": "reed:57489649",
@@ -882,7 +944,8 @@
 "closing": "2026-12-04",
 "url": "https://www.reed.co.uk/jobs/higher-level-teaching-assistant-hlta/57489649",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 45
 },
 {
 "id": "reed:57488950",
@@ -896,7 +959,8 @@
 "closing": "2026-12-04",
 "url": "https://www.reed.co.uk/jobs/cnc-setter-whistable-kent/57488950",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 25
 },
 {
 "id": "reed:57488799",
@@ -910,7 +974,8 @@
 "closing": "2026-12-04",
 "url": "https://www.reed.co.uk/jobs/production-manager-ashford-kent--16345k/57488799",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 45
 },
 {
 "id": "tv:student-engagement-support-officer",
@@ -924,7 +989,8 @@
 "closing": "2026-12-04",
 "url": "https://teaching-vacancies.service.gov.uk/jobs/student-engagement-support-officer",
 "level": "Senior / management",
-"source": "Teaching Vacancies"
+"source": "Teaching Vacancies",
+"travel_minutes": 35
 },
 {
 "id": "tv:bf953559-a8f5-4f43-be00-db9ca0390d4b",
@@ -938,7 +1004,8 @@
 "closing": "2026-12-04",
 "url": "https://teaching-vacancies.service.gov.uk/jobs/class-teacher-bf953559-a8f5-4f43-be00-db9ca0390d4b",
 "level": "Senior / management",
-"source": "Teaching Vacancies"
+"source": "Teaching Vacancies",
+"travel_minutes": 20
 },
 {
 "id": "tv:srp-inclusion-specialist",
@@ -952,7 +1019,8 @@
 "closing": "2026-12-04",
 "url": "https://teaching-vacancies.service.gov.uk/jobs/srp-inclusion-specialist",
 "level": "Senior / management",
-"source": "Teaching Vacancies"
+"source": "Teaching Vacancies",
+"travel_minutes": 35
 },
 {
 "id": "nhs:5743485",
@@ -966,7 +1034,8 @@
 "closing": "2026-12-04",
 "url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9344-26-00015",
 "level": "Senior / management",
-"source": "NHS Jobs"
+"source": "NHS Jobs",
+"travel_minutes": 30
 },
 {
 "id": "nhs:5743504",
@@ -980,7 +1049,8 @@
 "closing": "2026-12-04",
 "url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9344-26-00016",
 "level": "Senior / management",
-"source": "NHS Jobs"
+"source": "NHS Jobs",
+"travel_minutes": 30
 },
 {
 "id": "nhs:5741109",
@@ -994,7 +1064,8 @@
 "closing": "2026-12-04",
 "url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9380-26-00005",
 "level": "Senior / management",
-"source": "NHS Jobs"
+"source": "NHS Jobs",
+"travel_minutes": 45
 },
 {
 "id": "reed:57598821",
@@ -1008,7 +1079,8 @@
 "closing": "2026-12-05",
 "url": "https://www.reed.co.uk/jobs/trading-standards-officer/57598821",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 45
 },
 {
 "id": "reed:57491231",
@@ -1022,7 +1094,8 @@
 "closing": "2026-12-06",
 "url": "https://www.reed.co.uk/jobs/field-service-engineer-full-training-on-compressors/57491231",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 45
 },
 {
 "id": "reed:57490979",
@@ -1036,7 +1109,8 @@
 "closing": "2026-12-06",
 "url": "https://www.reed.co.uk/jobs/heating-engineer/57490979",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 45
 },
 {
 "id": "reed:57599436",
@@ -1050,7 +1124,8 @@
 "closing": "2026-12-06",
 "url": "https://www.reed.co.uk/jobs/ehc-assessment-officer/57599436",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 45
 },
 {
 "id": "tv:-lecturer-ekc-group-broadstairs-kent",
@@ -1064,7 +1139,8 @@
 "closing": "2026-12-06",
 "url": "https://teaching-vacancies.service.gov.uk/jobs/maths-lecturer-ekc-group-broadstairs-kent",
 "level": "Senior / management",
-"source": "Teaching Vacancies"
+"source": "Teaching Vacancies",
+"travel_minutes": 15
 },
 {
 "id": "nhs:5745154",
@@ -1078,7 +1154,8 @@
 "closing": "2026-12-06",
 "url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9344-26-00017",
 "level": "Senior / management",
-"source": "NHS Jobs"
+"source": "NHS Jobs",
+"travel_minutes": 10
 },
 {
 "id": "nhs:5745682",
@@ -1092,7 +1169,8 @@
 "closing": "2026-12-06",
 "url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A3620-26-00000",
 "level": "Senior / management",
-"source": "NHS Jobs"
+"source": "NHS Jobs",
+"travel_minutes": 30
 },
 {
 "id": "nhs:5745247",
@@ -1106,7 +1184,8 @@
 "closing": "2026-12-06",
 "url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9344-26-00018",
 "level": "Senior / management",
-"source": "NHS Jobs"
+"source": "NHS Jobs",
+"travel_minutes": 30
 },
 {
 "id": "nhs:5746859",
@@ -1120,7 +1199,8 @@
 "closing": "2026-12-06",
 "url": "https://beta.jobs.nhs.uk/candidate/jobadvert/B0214-26-00000",
 "level": "Senior / management",
-"source": "NHS Jobs"
+"source": "NHS Jobs",
+"travel_minutes": 45
 },
 {
 "id": "emp:east kent college group:technologyservicedesksupervisorhtml",
@@ -1134,7 +1214,8 @@
 "closing": "2026-12-06",
 "url": "https://ekcgroupweb.eploy.net/vacancies/4964/technology-service-desk-supervisor.html",
 "level": "Senior / management",
-"source": "East Kent College Group"
+"source": "East Kent College Group",
+"travel_minutes": 15
 },
 {
 "id": "emp:east kent college group:ynetvacancies4966mathslecturerhtml",
@@ -1148,7 +1229,8 @@
 "closing": "2026-12-06",
 "url": "https://ekcgroupweb.eploy.net/vacancies/4966/maths-lecturer.html",
 "level": "Senior / management",
-"source": "East Kent College Group"
+"source": "East Kent College Group",
+"travel_minutes": 45
 },
 {
 "id": "emp:2gether support solutions (east kent hospitals):847",
@@ -1162,7 +1244,8 @@
 "closing": "2026-12-06",
 "url": "https://vacancies.2gethersupportsolutions.org/jobs/job/Mechanical-and-Electrical-Team-Leader-12-Month-Fixed-Term-Contract/847",
 "level": "Senior / management",
-"source": "2gether Support Solutions (East Kent hospitals)"
+"source": "2gether Support Solutions (East Kent hospitals)",
+"travel_minutes": 45
 },
 {
 "id": "emp:kent county council:15617",
@@ -1176,7 +1259,8 @@
 "closing": "2026-12-06",
 "url": "https://jobsearch.kent.gov.uk/jobs/job/Turnaround-Education-Training-Employment-ETE-Officer/15617",
 "level": "Senior / management",
-"source": "Kent County Council"
+"source": "Kent County Council",
+"travel_minutes": 30
 },
 {
 "id": "reed:57545888",
@@ -1190,7 +1274,8 @@
 "closing": "2026-12-07",
 "url": "https://www.reed.co.uk/jobs/legal-cashier/57545888",
 "level": "Needs experience",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 30
 },
 {
 "id": "reed:57544006",
@@ -1204,7 +1289,8 @@
 "closing": "2026-12-07",
 "url": "https://www.reed.co.uk/jobs/family-amp-childcare-legal-secretary-canterbury/57544006",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 40
 },
 {
 "id": "reed:57493981",
@@ -1218,7 +1304,8 @@
 "closing": "2026-12-07",
 "url": "https://www.reed.co.uk/jobs/accountancy-administrator--xero-essential/57493981",
 "level": "Needs experience",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 45
 },
 {
 "id": "reed:57493584",
@@ -1232,7 +1319,8 @@
 "closing": "2026-12-07",
 "url": "https://www.reed.co.uk/jobs/mig-welder/57493584",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 45
 },
 {
 "id": "tv:al-supervisor-minterne-junior-school",
@@ -1246,7 +1334,8 @@
 "closing": "2026-12-07",
 "url": "https://teaching-vacancies.service.gov.uk/jobs/midday-meal-supervisor-minterne-junior-school",
 "level": "Senior / management",
-"source": "Teaching Vacancies"
+"source": "Teaching Vacancies",
+"travel_minutes": 45
 },
 {
 "id": "nhs:5745304",
@@ -1260,7 +1349,8 @@
 "closing": "2026-12-07",
 "url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9344-26-00020",
 "level": "Senior / management",
-"source": "NHS Jobs"
+"source": "NHS Jobs",
+"travel_minutes": 10
 },
 {
 "id": "nhs:5745293",
@@ -1274,7 +1364,8 @@
 "closing": "2026-12-07",
 "url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9344-26-00019",
 "level": "Senior / management",
-"source": "NHS Jobs"
+"source": "NHS Jobs",
+"travel_minutes": 45
 },
 {
 "id": "emp:2gether support solutions (east kent hospitals):854",
@@ -1288,7 +1379,8 @@
 "closing": "2026-12-07",
 "url": "https://vacancies.2gethersupportsolutions.org/jobs/job/Mechanical-and-Electrical-Team-Leader-12-Month-Fixed-Term-Contract/854",
 "level": "Senior / management",
-"source": "2gether Support Solutions (East Kent hospitals)"
+"source": "2gether Support Solutions (East Kent hospitals)",
+"travel_minutes": 30
 },
 {
 "id": "emp:greggs:65457",
@@ -1302,7 +1394,8 @@
 "closing": "2026-12-07",
 "url": "https://careerssearch.greggs.co.uk/jobs/job/Shift-Manager/65457",
 "level": "Senior / management",
-"source": "Greggs"
+"source": "Greggs",
+"travel_minutes": 10
 },
 {
 "id": "reed:57550050",
@@ -1316,7 +1409,8 @@
 "closing": "2026-12-08",
 "url": "https://www.reed.co.uk/jobs/pastry-chef/57550050",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 25
 },
 {
 "id": "reed:57549965",
@@ -1330,7 +1424,8 @@
 "closing": "2026-12-08",
 "url": "https://www.reed.co.uk/jobs/caterlink-catering-manager/57549965",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 15
 },
 {
 "id": "reed:57548069",
@@ -1344,7 +1439,8 @@
 "closing": "2026-12-08",
 "url": "https://www.reed.co.uk/jobs/optical-consultant-foundation/57548069",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 25
 },
 {
 "id": "reed:57499163",
@@ -1358,7 +1454,8 @@
 "closing": "2026-12-08",
 "url": "https://www.reed.co.uk/jobs/finance-manager/57499163",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 30
 },
 {
 "id": "reed:57496282",
@@ -1372,7 +1469,8 @@
 "closing": "2026-12-08",
 "url": "https://www.reed.co.uk/jobs/audit-manager-nfp/57496282",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 30
 },
 {
 "id": "reed:57498789",
@@ -1386,7 +1484,8 @@
 "closing": "2026-12-08",
 "url": "https://www.reed.co.uk/jobs/plant-fitter/57498789",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 45
 },
 {
 "id": "reed:57496616",
@@ -1400,7 +1499,8 @@
 "closing": "2026-12-08",
 "url": "https://www.reed.co.uk/jobs/store-manager-ashford-kent/57496616",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 45
 },
 {
 "id": "reed:57495966",
@@ -1414,7 +1514,8 @@
 "closing": "2026-12-08",
 "url": "https://www.reed.co.uk/jobs/2nd-line-service-desk-engineer/57495966",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 45
 },
 {
 "id": "reed:57549874",
@@ -1428,7 +1529,8 @@
 "closing": "2026-12-08",
 "url": "https://www.reed.co.uk/jobs/chef-manager/57549874",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 45
 },
 {
 "id": "nhs:5749749",
@@ -1442,7 +1544,8 @@
 "closing": "2026-12-08",
 "url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9846-26-00015",
 "level": "Senior / management",
-"source": "NHS Jobs"
+"source": "NHS Jobs",
+"travel_minutes": 20
 },
 {
 "id": "nhs:5747145",
@@ -1456,7 +1559,8 @@
 "closing": "2026-12-08",
 "url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9846-26-00010",
 "level": "Senior / management",
-"source": "NHS Jobs"
+"source": "NHS Jobs",
+"travel_minutes": 10
 },
 {
 "id": "nhs:5748312",
@@ -1470,7 +1574,8 @@
 "closing": "2026-12-08",
 "url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9344-26-00022",
 "level": "Senior / management",
-"source": "NHS Jobs"
+"source": "NHS Jobs",
+"travel_minutes": 30
 },
 {
 "id": "nhs:5749809",
@@ -1484,7 +1589,8 @@
 "closing": "2026-12-08",
 "url": "https://beta.jobs.nhs.uk/candidate/jobadvert/B0214-26-00003",
 "level": "Senior / management",
-"source": "NHS Jobs"
+"source": "NHS Jobs",
+"travel_minutes": 45
 },
 {
 "id": "nhs:5747983",
@@ -1498,7 +1604,8 @@
 "closing": "2026-12-08",
 "url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9846-26-00012",
 "level": "Senior / management",
-"source": "NHS Jobs"
+"source": "NHS Jobs",
+"travel_minutes": 45
 },
 {
 "id": "nhs:5747866",
@@ -1512,7 +1619,8 @@
 "closing": "2026-12-08",
 "url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9846-26-00011",
 "level": "Senior / management",
-"source": "NHS Jobs"
+"source": "NHS Jobs",
+"travel_minutes": 45
 },
 {
 "id": "emp:east kent college group:netvacancies4962projectmanagerhtml",
@@ -1526,7 +1634,8 @@
 "closing": "2026-12-08",
 "url": "https://ekcgroupweb.eploy.net/vacancies/4962/project-manager.html",
 "level": "Needs experience",
-"source": "East Kent College Group"
+"source": "East Kent College Group",
+"travel_minutes": 15
 },
 {
 "id": "emp:hrgo recruitment:rehouseoperativeoscnswj4ZHfkuGqRYYyGQE",
@@ -1540,7 +1649,8 @@
 "closing": "2026-12-08",
 "url": "https://www.hrgo.co.uk/job/warehouse-operative/oscnswj4ZHfkuGqRYYyGQE",
 "level": "Needs experience",
-"source": "HRGO Recruitment"
+"source": "HRGO Recruitment",
+"travel_minutes": 45
 },
 {
 "id": "emp:hrgo recruitment:rehouselogisticsuwRD2WtHePRFcnsoYZ62kd",
@@ -1554,7 +1664,8 @@
 "closing": "2026-12-08",
 "url": "https://www.hrgo.co.uk/job/production-assembly-operative-warehouse-logistics/uwRD2WtHePRFcnsoYZ62kd",
 "level": "Needs experience",
-"source": "HRGO Recruitment"
+"source": "HRGO Recruitment",
+"travel_minutes": 45
 },
 {
 "id": "emp:hrgo recruitment:stanthsemanagercGHb33svgRSNyKvU3UUL7f",
@@ -1568,7 +1679,8 @@
 "closing": "2026-12-08",
 "url": "https://www.hrgo.co.uk/job/assistant-hse-manager/cGHb33svgRSNyKvU3UUL7f",
 "level": "Senior / management",
-"source": "HRGO Recruitment"
+"source": "HRGO Recruitment",
+"travel_minutes": 35
 },
 {
 "id": "emp:hrgo recruitment:737",
@@ -1582,7 +1694,8 @@
 "closing": "2026-12-08",
 "url": "https://www.hrgo.co.uk/job/purchase-ledger-assistant/fw737tu2TFbHAVKbGxbdn6",
 "level": "Needs experience",
-"source": "HRGO Recruitment"
+"source": "HRGO Recruitment",
+"travel_minutes": 30
 },
 {
 "id": "emp:hrgo recruitment:rehouseoperativeoA1GUUJHHwarWTFyKCJa2a",
@@ -1596,7 +1709,8 @@
 "closing": "2026-12-08",
 "url": "https://www.hrgo.co.uk/job/van-driver-warehouse-operative/oA1GUUJHHwarWTFyKCJa2a",
 "level": "Needs experience",
-"source": "HRGO Recruitment"
+"source": "HRGO Recruitment",
+"travel_minutes": 35
 },
 {
 "id": "emp:hrgo recruitment:ntenanceengineers43mJ9jKcnNmhwLpHxSwdP",
@@ -1610,7 +1724,8 @@
 "closing": "2026-12-08",
 "url": "https://www.hrgo.co.uk/job/process-maintenance-engineer/s43mJ9jKcnNmhwLpHxSwdP",
 "level": "Senior / management",
-"source": "HRGO Recruitment"
+"source": "HRGO Recruitment",
+"travel_minutes": 15
 },
 {
 "id": "emp:hrgo recruitment:coukjobwelder6EUkc8iY7zptsKJS1WVeaQ",
@@ -1624,7 +1739,8 @@
 "closing": "2026-12-08",
 "url": "https://www.hrgo.co.uk/job/welder/6EUkc8iY7zptsKJS1WVeaQ",
 "level": "Senior / management",
-"source": "HRGO Recruitment"
+"source": "HRGO Recruitment",
+"travel_minutes": 45
 },
 {
 "id": "emp:hrgo recruitment:machineoperativeu5r32oAL1xLX6tmn3suiUm",
@@ -1638,7 +1754,8 @@
 "closing": "2026-12-08",
 "url": "https://www.hrgo.co.uk/job/zund-machine-operative/u5r32oAL1xLX6tmn3suiUm",
 "level": "Needs experience",
-"source": "HRGO Recruitment"
+"source": "HRGO Recruitment",
+"travel_minutes": 45
 },
 {
 "id": "emp:hrgo recruitment:ccountsassistanthJpQm7WL8ER1XWS26KdBvv",
@@ -1652,7 +1769,8 @@
 "closing": "2026-12-08",
 "url": "https://www.hrgo.co.uk/job/accounts-assistant/hJpQm7WL8ER1XWS26KdBvv",
 "level": "Needs experience",
-"source": "HRGO Recruitment"
+"source": "HRGO Recruitment",
+"travel_minutes": 35
 },
 {
 "id": "emp:hrgo recruitment:itioningengineertk5NQ3styYCJjUZn5Pnzuy",
@@ -1666,7 +1784,8 @@
 "closing": "2026-12-08",
 "url": "https://www.hrgo.co.uk/job/fgas-refrigeration-air-conditioning-engineer/tk5NQ3styYCJjUZn5Pnzuy",
 "level": "Senior / management",
-"source": "HRGO Recruitment"
+"source": "HRGO Recruitment",
+"travel_minutes": 45
 },
 {
 "id": "emp:hrgo recruitment:mmoniaexperienceuZeSR8j9MG2WPNZzeqHtpz",
@@ -1680,7 +1799,8 @@
 "closing": "2026-12-08",
 "url": "https://www.hrgo.co.uk/job/industrial-refrigeration-engineer-ammonia-experience/uZeSR8j9MG2WPNZzeqHtpz",
 "level": "Senior / management",
-"source": "HRGO Recruitment"
+"source": "HRGO Recruitment",
+"travel_minutes": 45
 },
 {
 "id": "emp:hrgo recruitment:bclearanceclerk5u7vuZDZwBWeHhQc7R6X2i",
@@ -1694,7 +1814,8 @@
 "closing": "2026-12-08",
 "url": "https://www.hrgo.co.uk/job/clearance-clerk/5u7vuZDZwBWeHhQc7R6X2i",
 "level": "Needs experience",
-"source": "HRGO Recruitment"
+"source": "HRGO Recruitment",
+"travel_minutes": 45
 },
 {
 "id": "emp:hrgo recruitment:jobrefuseloader64sRfDFZxwywj8TcS6NxyT",
@@ -1708,7 +1829,8 @@
 "closing": "2026-12-08",
 "url": "https://www.hrgo.co.uk/job/refuse-loader/64sRfDFZxwywj8TcS6NxyT",
 "level": "Needs experience",
-"source": "HRGO Recruitment"
+"source": "HRGO Recruitment",
+"travel_minutes": 45
 },
 {
 "id": "emp:hrgo recruitment:sclearanceclerk4wTmyvZyzhJxQAnfRPtt5F",
@@ -1722,7 +1844,8 @@
 "closing": "2026-12-08",
 "url": "https://www.hrgo.co.uk/job/customs-clearance-clerk/4wTmyvZyzhJxQAnfRPtt5F",
 "level": "Needs experience",
-"source": "HRGO Recruitment"
+"source": "HRGO Recruitment",
+"travel_minutes": 45
 },
 {
 "id": "emp:hrgo recruitment:jobadministratormMSvJAS4E2HkAVapHuoKAB",
@@ -1736,7 +1859,8 @@
 "closing": "2026-12-08",
 "url": "https://www.hrgo.co.uk/job/administrator/mMSvJAS4E2HkAVapHuoKAB",
 "level": "Needs experience",
-"source": "HRGO Recruitment"
+"source": "HRGO Recruitment",
+"travel_minutes": 45
 },
 {
 "id": "emp:hrgo recruitment:yforkliftdriverd9d9EKTPPA5GwLKjX5FUwX",
@@ -1750,7 +1874,8 @@
 "closing": "2026-12-08",
 "url": "https://www.hrgo.co.uk/job/day-forklift-driver/d9d9EKTPPA5GwLKjX5FUwX",
 "level": "Needs experience",
-"source": "HRGO Recruitment"
+"source": "HRGO Recruitment",
+"travel_minutes": 45
 },
 {
 "id": "emp:asda:22320",
@@ -1764,7 +1889,8 @@
 "closing": "2026-12-08",
 "url": "https://www.asda.jobs/jobs/warehouse-key-operative-in-sittingbourne.41087",
 "level": "Needs experience",
-"source": "Asda"
+"source": "Asda",
+"travel_minutes": 45
 },
 {
 "id": "emp:asda:R-112600",
@@ -1778,7 +1904,8 @@
 "closing": "2026-12-08",
 "url": "https://www.asda.jobs/jobs/team-leader-in-sittingbourne.40889",
 "level": "Senior / management",
-"source": "Asda"
+"source": "Asda",
+"travel_minutes": 45
 },
 {
 "id": "emp:asda:R-112424",
@@ -1792,7 +1919,8 @@
 "closing": "2026-12-08",
 "url": "https://www.asda.jobs/jobs/store-manager-in-dover.40764",
 "level": "Senior / management",
-"source": "Asda"
+"source": "Asda",
+"travel_minutes": 45
 },
 {
 "id": "emp:asda:R-111829",
@@ -1806,7 +1934,8 @@
 "closing": "2026-12-08",
 "url": "https://www.asda.jobs/jobs/pharmacy-colleague-in-sittingbourne.40584",
 "level": "Senior / management",
-"source": "Asda"
+"source": "Asda",
+"travel_minutes": 45
 },
 {
 "id": "emp:asda:R-111793",
@@ -1820,7 +1949,8 @@
 "closing": "2026-12-08",
 "url": "https://www.asda.jobs/jobs/practice-manager-in-ramsgate.40531",
 "level": "Senior / management",
-"source": "Asda"
+"source": "Asda",
+"travel_minutes": 15
 },
 {
 "id": "emp:sainsbury's:nsburysjobsjobsdescription400097146",
@@ -1834,7 +1964,8 @@
 "closing": "2026-12-08",
 "url": "https://www.sainsburys.jobs/jobs/description/400097146/",
 "level": "Senior / management",
-"source": "Sainsbury's"
+"source": "Sainsbury's",
+"travel_minutes": 30
 },
 {
 "id": "emp:kent county council:15633",
@@ -1848,7 +1979,8 @@
 "closing": "2026-12-08",
 "url": "https://jobsearch.kent.gov.uk/jobs/job/Social-Worker/15633",
 "level": "Senior / management",
-"source": "Kent County Council"
+"source": "Kent County Council",
+"travel_minutes": 25
 },
 {
 "id": "emp:greene king:744000162500429",
@@ -1862,7 +1994,8 @@
 "closing": "2026-12-08",
 "url": "https://jobs.smartrecruiters.com/GreeneKing/744000162500429",
 "level": "Senior / management",
-"source": "Greene King"
+"source": "Greene King",
+"travel_minutes": 10
 },
 {
 "id": "emp:greene king:744000160634865",
@@ -1876,7 +2009,8 @@
 "closing": "2026-12-08",
 "url": "https://jobs.smartrecruiters.com/GreeneKing/744000160634865",
 "level": "Senior / management",
-"source": "Greene King"
+"source": "Greene King",
+"travel_minutes": 25
 },
 {
 "id": "emp:shepherd neame (pubs & hotels):cfcgnZocgegign3oZ0S60SYO",
@@ -1890,7 +2024,8 @@
 "closing": "2026-12-08",
 "url": "https://www.peoplebank.com/pbank/owa/pbk24w12.main?p=cfcgnZocgegign3oZ0S60SYOWSaKSnaodfkijjcn",
 "level": "Senior / management",
-"source": "Shepherd Neame (pubs & hotels)"
+"source": "Shepherd Neame (pubs & hotels)",
+"travel_minutes": 35
 },
 {
 "id": "emp:zizzi:AVyOntDjKczp1d0DR6Jex",
@@ -1904,7 +2039,8 @@
 "closing": "2026-12-08",
 "url": "https://careers.zizzi.co.uk/job/AVyOntDjKczp1d0DR6Jex",
 "level": "Senior / management",
-"source": "Zizzi"
+"source": "Zizzi",
+"travel_minutes": 25
 },
 {
 "id": "emp:fowler welch:744000163197289",
@@ -1918,7 +2054,8 @@
 "closing": "2026-12-08",
 "url": "https://jobs.smartrecruiters.com/CulinaGroup1/744000163197289",
 "level": "Senior / management",
-"source": "Fowler Welch"
+"source": "Fowler Welch",
+"travel_minutes": 45
 },
 {
 "id": "emp:kreston reeves:607879",
@@ -1932,7 +2069,8 @@
 "closing": "2026-12-08",
 "url": "https://krestonreeves.pinpointhq.com/en/postings/27b51454-aa59-4f36-a941-0aeaf6ec82f0",
 "level": "Senior / management",
-"source": "Kreston Reeves"
+"source": "Kreston Reeves",
+"travel_minutes": 30
 },
 {
 "id": "emp:boots:75827914",
@@ -1946,7 +2084,8 @@
 "closing": "2026-12-08",
 "url": "https://www.boots.jobs/job/75827914",
 "level": "Senior / management",
-"source": "Boots"
+"source": "Boots",
+"travel_minutes": 30
 },
 {
 "id": "emp:the range:69029",
@@ -1960,7 +2099,8 @@
 "closing": "2026-12-08",
 "url": "https://www.therange.co.uk/careers/?id=69029",
 "level": "Senior / management",
-"source": "The Range"
+"source": "The Range",
+"travel_minutes": 25
 },
 {
 "id": "emp:specsavers:yPartnerDoverENGCT161BD1177774501",
@@ -1974,7 +2114,8 @@
 "closing": "2026-12-08",
 "url": "https://careers.specsavers.com/specsavers/job/Dover-Audiology-Partner-Dover-ENG-CT16-1BD/1177774501/",
 "level": "Senior / management",
-"source": "Specsavers"
+"source": "Specsavers",
+"travel_minutes": 45
 },
 {
 "id": "emp:churchill group:https://www.churchillservices.com/job/cleaning-operative-47/",
@@ -1988,7 +2129,8 @@
 "closing": "2026-12-08",
 "url": "https://www.churchillservices.com/job/cleaning-operative-47/",
 "level": "Needs experience",
-"source": "Churchill Group"
+"source": "Churchill Group",
+"travel_minutes": 45
 },
 {
 "id": "emp:caterlink:744000163252536",
@@ -2002,7 +2144,8 @@
 "closing": "2026-12-08",
 "url": "https://jobs.smartrecruiters.com/WSHGroup/744000163252536",
 "level": "Senior / management",
-"source": "Caterlink"
+"source": "Caterlink",
+"travel_minutes": 55
 },
 {
 "id": "emp:caterlink:744000163253069",
@@ -2016,7 +2159,8 @@
 "closing": "2026-12-08",
 "url": "https://jobs.smartrecruiters.com/WSHGroup/744000163253069",
 "level": "Senior / management",
-"source": "Caterlink"
+"source": "Caterlink",
+"travel_minutes": 20
 },
 {
 "id": "emp:caterlink:744000160620889",
@@ -2030,7 +2174,8 @@
 "closing": "2026-12-08",
 "url": "https://jobs.smartrecruiters.com/WSHGroup/744000160620889",
 "level": "Senior / management",
-"source": "Caterlink"
+"source": "Caterlink",
+"travel_minutes": 25
 },
 {
 "id": "emp:caterlink:744000160128040",
@@ -2044,7 +2189,8 @@
 "closing": "2026-12-08",
 "url": "https://jobs.smartrecruiters.com/WSHGroup/744000160128040",
 "level": "Senior / management",
-"source": "Caterlink"
+"source": "Caterlink",
+"travel_minutes": 15
 },
 {
 "id": "emp:caterlink:744000159642741",
@@ -2058,7 +2204,8 @@
 "closing": "2026-12-08",
 "url": "https://jobs.smartrecruiters.com/WSHGroup/744000159642741",
 "level": "Senior / management",
-"source": "Caterlink"
+"source": "Caterlink",
+"travel_minutes": 45
 },
 {
 "id": "emp:caterlink:744000148848279",
@@ -2072,7 +2219,8 @@
 "closing": "2026-12-08",
 "url": "https://jobs.smartrecruiters.com/WSHGroup/744000148848279",
 "level": "Senior / management",
-"source": "Caterlink"
+"source": "Caterlink",
+"travel_minutes": 35
 },
 {
 "id": "emp:eurofins uk:744000158252754",
@@ -2086,7 +2234,8 @@
 "closing": "2026-12-08",
 "url": "https://jobs.smartrecruiters.com/Eurofins/744000158252754",
 "level": "Senior / management",
-"source": "Eurofins UK"
+"source": "Eurofins UK",
+"travel_minutes": 25
 },
 {
 "id": "emp:morrisons:4568",
@@ -2100,7 +2249,8 @@
 "closing": "2026-12-08",
 "url": "https://www.morrisons.jobs/jobs/market-street-manager-in-sittingbourne.7175",
 "level": "Senior / management",
-"source": "Morrisons"
+"source": "Morrisons",
+"travel_minutes": 45
 },
 {
 "id": "emp:morrisons:3322",
@@ -2114,7 +2264,8 @@
 "closing": "2026-12-08",
 "url": "https://www.morrisons.jobs/jobs/pharmacy-manager-in-canterbury.6882",
 "level": "Senior / management",
-"source": "Morrisons"
+"source": "Morrisons",
+"travel_minutes": 30
 },
 {
 "id": "emp:tk maxx / homesense:REQ176097",
@@ -2128,7 +2279,8 @@
 "closing": "2026-12-08",
 "url": "https://jobs.tjx.com/global/en/job/REQ176097",
 "level": "Senior / management",
-"source": "TK Maxx / Homesense"
+"source": "TK Maxx / Homesense",
+"travel_minutes": 45
 },
 {
 "id": "emp:halfords:569529",
@@ -2142,7 +2294,8 @@
 "closing": "2026-12-08",
 "url": "https://careers.halfordscareers.com/en/job/569529/deputy-manager",
 "level": "Senior / management",
-"source": "Halfords"
+"source": "Halfords",
+"travel_minutes": 45
 },
 {
 "id": "emp:kfc:2861474",
@@ -2156,7 +2309,8 @@
 "closing": "2026-12-08",
 "url": "https://careers.kfc.co.uk/jobs/team-leader-in-whitstable.4924",
 "level": "Senior / management",
-"source": "KFC"
+"source": "KFC",
+"travel_minutes": 25
 },
 {
 "id": "emp:compass group (chartwells, eurest, medirest):75863813",
@@ -2170,7 +2324,8 @@
 "closing": "2026-12-08",
 "url": "https://jobs.compass-group.co.uk/job/75863813",
 "level": "Needs experience",
-"source": "Compass Group (Chartwells, Eurest, Medirest)"
+"source": "Compass Group (Chartwells, Eurest, Medirest)",
+"travel_minutes": 30
 },
 {
 "id": "emp:compass group (chartwells, eurest, medirest):75863811",
@@ -2184,7 +2339,8 @@
 "closing": "2026-12-08",
 "url": "https://jobs.compass-group.co.uk/job/75863811",
 "level": "Senior / management",
-"source": "Compass Group (Chartwells, Eurest, Medirest)"
+"source": "Compass Group (Chartwells, Eurest, Medirest)",
+"travel_minutes": 30
 },
 {
 "id": "emp:compass group (chartwells, eurest, medirest):75860443",
@@ -2198,7 +2354,8 @@
 "closing": "2026-12-08",
 "url": "https://jobs.compass-group.co.uk/job/75860443",
 "level": "Senior / management",
-"source": "Compass Group (Chartwells, Eurest, Medirest)"
+"source": "Compass Group (Chartwells, Eurest, Medirest)",
+"travel_minutes": 10
 },
 {
 "id": "emp:compass group (chartwells, eurest, medirest):75855014",
@@ -2212,7 +2369,8 @@
 "closing": "2026-12-08",
 "url": "https://jobs.compass-group.co.uk/job/75855014",
 "level": "Needs experience",
-"source": "Compass Group (Chartwells, Eurest, Medirest)"
+"source": "Compass Group (Chartwells, Eurest, Medirest)",
+"travel_minutes": 15
 },
 {
 "id": "emp:compass group (chartwells, eurest, medirest):75854343",
@@ -2226,7 +2384,8 @@
 "closing": "2026-12-08",
 "url": "https://jobs.compass-group.co.uk/job/75854343",
 "level": "Higher pay",
-"source": "Compass Group (Chartwells, Eurest, Medirest)"
+"source": "Compass Group (Chartwells, Eurest, Medirest)",
+"travel_minutes": 30
 },
 {
 "id": "reed:57500939",
@@ -2240,7 +2399,8 @@
 "closing": "2026-12-09",
 "url": "https://www.reed.co.uk/jobs/telehandler/57500939",
 "level": "Needs experience",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 10
 },
 {
 "id": "reed:57558447",
@@ -2254,7 +2414,8 @@
 "closing": "2026-12-09",
 "url": "https://www.reed.co.uk/jobs/payroll-advisor/57558447",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 25
 },
 {
 "id": "reed:57558881",
@@ -2268,7 +2429,8 @@
 "closing": "2026-12-09",
 "url": "https://www.reed.co.uk/jobs/pt-senior-payroll-officer/57558881",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 30
 },
 {
 "id": "reed:57502601",
@@ -2282,7 +2444,8 @@
 "closing": "2026-12-09",
 "url": "https://www.reed.co.uk/jobs/year-5-tutor/57502601",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 45
 },
 {
 "id": "reed:57500652",
@@ -2296,7 +2459,8 @@
 "closing": "2026-12-09",
 "url": "https://www.reed.co.uk/jobs/registered-manager/57500652",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 45
 },
 {
 "id": "reed:57500191",
@@ -2310,7 +2474,8 @@
 "closing": "2026-12-09",
 "url": "https://www.reed.co.uk/jobs/order-processor-full-time/57500191",
 "level": "Needs experience",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 45
 },
 {
 "id": "reed:57555960",
@@ -2324,7 +2489,8 @@
 "closing": "2026-12-09",
 "url": "https://www.reed.co.uk/jobs/assistant-manager/57555960",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 45
 },
 {
 "id": "tv:g-assistant-meadhurst-primary-school",
@@ -2338,7 +2504,8 @@
 "closing": "2026-12-09",
 "url": "https://teaching-vacancies.service.gov.uk/jobs/lead-teaching-assistant-meadhurst-primary-school",
 "level": "Senior / management",
-"source": "Teaching Vacancies"
+"source": "Teaching Vacancies",
+"travel_minutes": 45
 },
 {
 "id": "emp:east kent college group:es4967seniornurserypractitionerhtml",
@@ -2352,7 +2519,8 @@
 "closing": "2026-12-09",
 "url": "https://ekcgroupweb.eploy.net/vacancies/4967/senior-nursery-practitioner.html",
 "level": "Senior / management",
-"source": "East Kent College Group"
+"source": "East Kent College Group",
+"travel_minutes": 30
 },
 {
 "id": "reed:57616669",
@@ -2366,7 +2534,8 @@
 "closing": "2026-12-10",
 "url": "https://www.reed.co.uk/jobs/corporate-tax-senior-manager/57616669",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 30
 },
 {
 "id": "reed:57616573",
@@ -2380,7 +2549,8 @@
 "closing": "2026-12-10",
 "url": "https://www.reed.co.uk/jobs/private-client-tax-manager/57616573",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 30
 },
 {
 "id": "reed:57560876",
@@ -2394,7 +2564,8 @@
 "closing": "2026-12-10",
 "url": "https://www.reed.co.uk/jobs/sen-tutor/57560876",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 30
 },
 {
 "id": "reed:57504373",
@@ -2408,7 +2579,8 @@
 "closing": "2026-12-10",
 "url": "https://www.reed.co.uk/jobs/caretaker/57504373",
 "level": "Needs experience",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 45
 },
 {
 "id": "reed:57615952",
@@ -2422,7 +2594,8 @@
 "closing": "2026-12-10",
 "url": "https://www.reed.co.uk/jobs/audit-manager/57615952",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 45
 },
 {
 "id": "reed:57615845",
@@ -2436,7 +2609,8 @@
 "closing": "2026-12-10",
 "url": "https://www.reed.co.uk/jobs/accounts-and-audit-senior/57615845",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 45
 },
 {
 "id": "reed:57615842",
@@ -2450,7 +2624,8 @@
 "closing": "2026-12-10",
 "url": "https://www.reed.co.uk/jobs/corporate-tax-manager/57615842",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 45
 },
 {
 "id": "reed:57505130",
@@ -2464,7 +2639,8 @@
 "closing": "2026-12-10",
 "url": "https://www.reed.co.uk/jobs/vehicle-technician/57505130",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 45
 },
 {
 "id": "reed:57505138",
@@ -2478,7 +2654,8 @@
 "closing": "2026-12-10",
 "url": "https://www.reed.co.uk/jobs/diagnostic-vehicle-technician/57505138",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 45
 },
 {
 "id": "reed:57504500",
@@ -2492,7 +2669,8 @@
 "closing": "2026-12-10",
 "url": "https://www.reed.co.uk/jobs/vehicle-mechanic/57504500",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 45
 },
 {
 "id": "nhs:5756614",
@@ -2506,7 +2684,8 @@
 "closing": "2026-12-10",
 "url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9846-26-00028",
 "level": "Senior / management",
-"source": "NHS Jobs"
+"source": "NHS Jobs",
+"travel_minutes": 30
 },
 {
 "id": "nhs:5755678",
@@ -2520,7 +2699,8 @@
 "closing": "2026-12-10",
 "url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9846-26-00023",
 "level": "Senior / management",
-"source": "NHS Jobs"
+"source": "NHS Jobs",
+"travel_minutes": 25
 },
 {
 "id": "nhs:5720377",
@@ -2534,7 +2714,8 @@
 "closing": "2026-12-10",
 "url": "https://beta.jobs.nhs.uk/candidate/jobadvert/E0279-26-3099",
 "level": "Senior / management",
-"source": "NHS Jobs"
+"source": "NHS Jobs",
+"travel_minutes": 45
 },
 {
 "id": "nhs:5756680",
@@ -2548,7 +2729,8 @@
 "closing": "2026-12-10",
 "url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A1340-26-00000",
 "level": "Senior / management",
-"source": "NHS Jobs"
+"source": "NHS Jobs",
+"travel_minutes": 45
 },
 {
 "id": "nhs:5756606",
@@ -2562,7 +2744,8 @@
 "closing": "2026-12-10",
 "url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9846-26-00027",
 "level": "Senior / management",
-"source": "NHS Jobs"
+"source": "NHS Jobs",
+"travel_minutes": 45
 },
 {
 "id": "emp:anchor:45734",
@@ -2576,7 +2759,8 @@
 "closing": "2026-12-10",
 "url": "http://apply.anchorhanover.org.uk/vacancies/45734/care_team_leader_nights/",
 "level": "Senior / management",
-"source": "Anchor"
+"source": "Anchor",
+"travel_minutes": 30
 },
 {
 "id": "emp:marston's:rscoukvacancies46929supervisorhtml",
@@ -2590,7 +2774,8 @@
 "closing": "2026-12-10",
 "url": "https://apply.marstonscareers.co.uk/vacancies/46929/supervisor.html",
 "level": "Senior / management",
-"source": "Marston's"
+"source": "Marston's",
+"travel_minutes": 45
 },
 {
 "id": "reed:56275866",
@@ -2604,7 +2789,8 @@
 "closing": "2026-12-11",
 "url": "https://www.reed.co.uk/jobs/audiology-partner/56275866",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 45
 },
 {
 "id": "reed:57595964",
@@ -2618,7 +2804,8 @@
 "closing": "2026-12-11",
 "url": "https://www.reed.co.uk/jobs/senior-finance-business-partner/57595964",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 45
 },
 {
 "id": "reed:57507440",
@@ -2632,7 +2819,8 @@
 "closing": "2026-12-11",
 "url": "https://www.reed.co.uk/jobs/remote-mortgage-advisor/57507440",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 35
 },
 {
 "id": "reed:57507082",
@@ -2646,7 +2834,8 @@
 "closing": "2026-12-11",
 "url": "https://www.reed.co.uk/jobs/french-speaking-account-manager/57507082",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 45
 },
 {
 "id": "nhs:5742057",
@@ -2660,7 +2849,8 @@
 "closing": "2026-12-11",
 "url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A0700-26-00001",
 "level": "Senior / management",
-"source": "NHS Jobs"
+"source": "NHS Jobs",
+"travel_minutes": 10
 },
 {
 "id": "nhs:5755718",
@@ -2674,7 +2864,8 @@
 "closing": "2026-12-11",
 "url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9380-26-00012",
 "level": "Senior / management",
-"source": "NHS Jobs"
+"source": "NHS Jobs",
+"travel_minutes": 15
 },
 {
 "id": "nhs:5752535",
@@ -2688,7 +2879,8 @@
 "closing": "2026-12-11",
 "url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9344-26-00001",
 "level": "Senior / management",
-"source": "NHS Jobs"
+"source": "NHS Jobs",
+"travel_minutes": 30
 },
 {
 "id": "nhs:5749231",
@@ -2702,7 +2894,8 @@
 "closing": "2026-12-11",
 "url": "https://beta.jobs.nhs.uk/candidate/jobadvert/B0236-26-00014",
 "level": "Senior / management",
-"source": "NHS Jobs"
+"source": "NHS Jobs",
+"travel_minutes": 35
 },
 {
 "id": "nhs:5736466",
@@ -2716,7 +2909,8 @@
 "closing": "2026-12-11",
 "url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9380-26-00000",
 "level": "Higher pay",
-"source": "NHS Jobs"
+"source": "NHS Jobs",
+"travel_minutes": 30
 },
 {
 "id": "emp:shepherd neame (pubs & hotels):cfblnZocgegign3oZ0S60SYO",
@@ -2730,7 +2924,8 @@
 "closing": "2026-12-11",
 "url": "https://www.peoplebank.com/pbank/owa/pbk24w12.main?p=cfblnZocgegign3oZ0S60SYOWSaKSnaodfkiegjn",
 "level": "Senior / management",
-"source": "Shepherd Neame (pubs & hotels)"
+"source": "Shepherd Neame (pubs & hotels)",
+"travel_minutes": 35
 },
 {
 "id": "emp:demelza:592711",
@@ -2744,7 +2939,8 @@
 "closing": "2026-12-11",
 "url": "https://demelza.pinpointhq.com/en/postings/e75335e4-b9a7-4042-a158-52551a4b0206",
 "level": "Senior / management",
-"source": "Demelza"
+"source": "Demelza",
+"travel_minutes": 45
 },
 {
 "id": "nhs:5758928",
@@ -2758,7 +2954,8 @@
 "closing": "2026-12-13",
 "url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9846-26-00030",
 "level": "Senior / management",
-"source": "NHS Jobs"
+"source": "NHS Jobs",
+"travel_minutes": 15
 },
 {
 "id": "nhs:5757807",
@@ -2772,7 +2969,8 @@
 "closing": "2026-12-13",
 "url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9344-26-00014",
 "level": "Senior / management",
-"source": "NHS Jobs"
+"source": "NHS Jobs",
+"travel_minutes": 10
 },
 {
 "id": "nhs:5730982",
@@ -2786,7 +2984,8 @@
 "closing": "2026-12-13",
 "url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A0646-26-0036",
 "level": "Senior / management",
-"source": "NHS Jobs"
+"source": "NHS Jobs",
+"travel_minutes": 35
 },
 {
 "id": "nhs:5731344",
@@ -2800,7 +2999,8 @@
 "closing": "2026-12-13",
 "url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9294-26-0507",
 "level": "Higher pay",
-"source": "NHS Jobs"
+"source": "NHS Jobs",
+"travel_minutes": 15
 },
 {
 "id": "nhs:5745024",
@@ -2814,7 +3014,8 @@
 "closing": "2026-12-13",
 "url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9846-26-00007",
 "level": "Senior / management",
-"source": "NHS Jobs"
+"source": "NHS Jobs",
+"travel_minutes": 25
 },
 {
 "id": "reed:57576103",
@@ -2828,7 +3029,8 @@
 "closing": "2026-12-14",
 "url": "https://www.reed.co.uk/jobs/interim-senior-accountant/57576103",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 30
 },
 {
 "id": "reed:57517515",
@@ -2842,7 +3044,8 @@
 "closing": "2026-12-14",
 "url": "https://www.reed.co.uk/jobs/p-t-client-sales-executive-dog-friendly-office/57517515",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 30
 },
 {
 "id": "reed:57516367",
@@ -2856,7 +3059,8 @@
 "closing": "2026-12-14",
 "url": "https://www.reed.co.uk/jobs/sen-teacher/57516367",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 25
 },
 {
 "id": "reed:57512924",
@@ -2870,7 +3074,8 @@
 "closing": "2026-12-14",
 "url": "https://www.reed.co.uk/jobs/behaviour-specialist/57512924",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 45
 },
 {
 "id": "reed:57512909",
@@ -2884,7 +3089,8 @@
 "closing": "2026-12-14",
 "url": "https://www.reed.co.uk/jobs/primary-teacher/57512909",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 45
 },
 {
 "id": "reed:57578904",
@@ -2898,7 +3104,8 @@
 "closing": "2026-12-14",
 "url": "https://www.reed.co.uk/jobs/general-manager/57578904",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 30
 },
 {
 "id": "reed:57579997",
@@ -2912,7 +3119,8 @@
 "closing": "2026-12-14",
 "url": "https://www.reed.co.uk/jobs/sittingbourne-roofer/57579997",
 "level": "Needs experience",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 45
 },
 {
 "id": "reed:57579911",
@@ -2926,7 +3134,8 @@
 "closing": "2026-12-14",
 "url": "https://www.reed.co.uk/jobs/groundworker-multi/57579911",
 "level": "Needs experience",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 45
 },
 {
 "id": "reed:57516970",
@@ -2940,7 +3149,8 @@
 "closing": "2026-12-14",
 "url": "https://www.reed.co.uk/jobs/mechanical-design-engineer/57516970",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 45
 },
 {
 "id": "reed:57516801",
@@ -2954,7 +3164,8 @@
 "closing": "2026-12-14",
 "url": "https://www.reed.co.uk/jobs/new-business-development-manager/57516801",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 45
 },
 {
 "id": "reed:57514763",
@@ -2968,7 +3179,8 @@
 "closing": "2026-12-14",
 "url": "https://www.reed.co.uk/jobs/business-support-administrator/57514763",
 "level": "Needs experience",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 45
 },
 {
 "id": "reed:57514080",
@@ -2982,7 +3194,8 @@
 "closing": "2026-12-14",
 "url": "https://www.reed.co.uk/jobs/senior-paraplanner/57514080",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 45
 },
 {
 "id": "reed:57513688",
@@ -2996,7 +3209,8 @@
 "closing": "2026-12-14",
 "url": "https://www.reed.co.uk/jobs/workshop-engineer-plant/57513688",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 45
 },
 {
 "id": "reed:57513449",
@@ -3010,7 +3224,8 @@
 "closing": "2026-12-14",
 "url": "https://www.reed.co.uk/jobs/service-advisor/57513449",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 45
 },
 {
 "id": "reed:57073232",
@@ -3024,7 +3239,8 @@
 "closing": "2026-12-14",
 "url": "https://www.reed.co.uk/jobs/car-sales-executive/57073232",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 45
 },
 {
 "id": "nhs:5720627",
@@ -3038,7 +3254,8 @@
 "closing": "2026-12-14",
 "url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A2757-26-0012",
 "level": "Senior / management",
-"source": "NHS Jobs"
+"source": "NHS Jobs",
+"travel_minutes": 20
 },
 {
 "id": "emp:2gether support solutions (east kent hospitals):832",
@@ -3052,7 +3269,8 @@
 "closing": "2026-12-14",
 "url": "https://vacancies.2gethersupportsolutions.org/jobs/job/Mechanical-and-Electrical-Technician-Mechanical-Bias/832",
 "level": "Senior / management",
-"source": "2gether Support Solutions (East Kent hospitals)"
+"source": "2gether Support Solutions (East Kent hospitals)",
+"travel_minutes": 45
 },
 {
 "id": "reed:57518733",
@@ -3066,7 +3284,8 @@
 "closing": "2026-12-15",
 "url": "https://www.reed.co.uk/jobs/snr-corporate-governance-manager-company-secretary-canterbury-cgi-qualifiedm/57518733",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 30
 },
 {
 "id": "reed:57518727",
@@ -3080,7 +3299,8 @@
 "closing": "2026-12-15",
 "url": "https://www.reed.co.uk/jobs/company-secretary-qualified-or-pq-canterbury-financial-servicesn/57518727",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 30
 },
 {
 "id": "reed:56957895",
@@ -3094,7 +3314,8 @@
 "closing": "2026-12-15",
 "url": "https://www.reed.co.uk/jobs/optometrist/56957895",
 "level": "Higher pay",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 35
 },
 {
 "id": "reed:57608586",
@@ -3108,7 +3329,8 @@
 "closing": "2026-12-15",
 "url": "https://www.reed.co.uk/jobs/ashford-handyman-needed/57608586",
 "level": "Needs experience",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 45
 },
 {
 "id": "reed:57522196",
@@ -3122,7 +3344,8 @@
 "closing": "2026-12-15",
 "url": "https://www.reed.co.uk/jobs/junior-mechanical-design-engineer/57522196",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 45
 },
 {
 "id": "reed:57522194",
@@ -3136,7 +3359,8 @@
 "closing": "2026-12-15",
 "url": "https://www.reed.co.uk/jobs/mechanical-design-engineer/57522194",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 45
 },
 {
 "id": "reed:57521803",
@@ -3150,7 +3374,8 @@
 "closing": "2026-12-15",
 "url": "https://www.reed.co.uk/jobs/h2h-customer-coordinator-sittingbourne-new/57521803",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 45
 },
 {
 "id": "reed:57521625",
@@ -3164,7 +3389,8 @@
 "closing": "2026-12-15",
 "url": "https://www.reed.co.uk/jobs/hr-advisor/57521625",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 45
 },
 {
 "id": "reed:57521170",
@@ -3178,7 +3404,8 @@
 "closing": "2026-12-15",
 "url": "https://www.reed.co.uk/jobs/assembly-operative-ashford-kent/57521170",
 "level": "Needs experience",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 45
 },
 {
 "id": "reed:57520359",
@@ -3192,7 +3419,8 @@
 "closing": "2026-12-15",
 "url": "https://www.reed.co.uk/jobs/reach-truck-operative--night-shift--1631649ph/57520359",
 "level": "Needs experience",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 45
 },
 {
 "id": "reed:57520024",
@@ -3206,7 +3434,8 @@
 "closing": "2026-12-15",
 "url": "https://www.reed.co.uk/jobs/recovery-worker/57520024",
 "level": "Needs experience",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 45
 },
 {
 "id": "reed:57519734",
@@ -3220,7 +3449,8 @@
 "closing": "2026-12-15",
 "url": "https://www.reed.co.uk/jobs/team-leader-senior-employment-specialist/57519734",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 45
 },
 {
 "id": "reed:57518331",
@@ -3234,7 +3464,8 @@
 "closing": "2026-12-15",
 "url": "https://www.reed.co.uk/jobs/master-technician/57518331",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 45
 },
 {
 "id": "nhs:5749798",
@@ -3248,7 +3479,8 @@
 "closing": "2026-12-15",
 "url": "https://beta.jobs.nhs.uk/candidate/jobadvert/L0034-26-00117",
 "level": "Senior / management",
-"source": "NHS Jobs"
+"source": "NHS Jobs",
+"travel_minutes": 25
 },
 {
 "id": "nhs:5748561",
@@ -3262,7 +3494,8 @@
 "closing": "2026-12-15",
 "url": "https://beta.jobs.nhs.uk/candidate/jobadvert/B0497-26-00000",
 "level": "Senior / management",
-"source": "NHS Jobs"
+"source": "NHS Jobs",
+"travel_minutes": 15
 },
 {
 "id": "reed:57524530",
@@ -3276,7 +3509,8 @@
 "closing": "2026-12-16",
 "url": "https://www.reed.co.uk/jobs/teacher/57524530",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 10
 },
 {
 "id": "reed:57524017",
@@ -3290,7 +3524,8 @@
 "closing": "2026-12-16",
 "url": "https://www.reed.co.uk/jobs/machine-minder-chartham-kent/57524017",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 30
 },
 {
 "id": "reed:57524579",
@@ -3304,7 +3539,8 @@
 "closing": "2026-12-16",
 "url": "https://www.reed.co.uk/jobs/teacher/57524579",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 45
 },
 {
 "id": "reed:57586735",
@@ -3318,7 +3554,8 @@
 "closing": "2026-12-16",
 "url": "https://www.reed.co.uk/jobs/data-entry-administrator--sittingbourne--start-asap--temp/57586735",
 "level": "Needs experience",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 45
 },
 {
 "id": "reed:57531258",
@@ -3332,7 +3569,8 @@
 "closing": "2026-12-16",
 "url": "https://www.reed.co.uk/jobs/gas-engineer-amp-plumber/57531258",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 35
 },
 {
 "id": "reed:57523976",
@@ -3346,7 +3584,8 @@
 "closing": "2026-12-16",
 "url": "https://www.reed.co.uk/jobs/sales-amp-commercial-executive-assistant/57523976",
 "level": "Needs experience",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 45
 },
 {
 "id": "reed:57382792",
@@ -3360,7 +3599,8 @@
 "closing": "2026-12-16",
 "url": "https://www.reed.co.uk/jobs/european-transport-planner/57382792",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 45
 },
 {
 "id": "nhs:5731362",
@@ -3374,7 +3614,8 @@
 "closing": "2026-12-16",
 "url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A1797-26-0387",
 "level": "Senior / management",
-"source": "NHS Jobs"
+"source": "NHS Jobs",
+"travel_minutes": 15
 },
 {
 "id": "nhs:5752284",
@@ -3388,7 +3629,8 @@
 "closing": "2026-12-16",
 "url": "https://beta.jobs.nhs.uk/candidate/jobadvert/L0034-26-00139",
 "level": "Senior / management",
-"source": "NHS Jobs"
+"source": "NHS Jobs",
+"travel_minutes": 25
 },
 {
 "id": "emp:2gether support solutions (east kent hospitals):857",
@@ -3402,7 +3644,8 @@
 "closing": "2026-12-16",
 "url": "https://vacancies.2gethersupportsolutions.org/jobs/job/Electrician-Hospital-Estates/857",
 "level": "Senior / management",
-"source": "2gether Support Solutions (East Kent hospitals)"
+"source": "2gether Support Solutions (East Kent hospitals)",
+"travel_minutes": 10
 },
 {
 "id": "emp:kent county council:15605",
@@ -3416,7 +3659,8 @@
 "closing": "2026-12-16",
 "url": "https://jobsearch.kent.gov.uk/jobs/job/Senior-Transport-Development-Planner-Tunbridge-Wells-Maidstone/15605",
 "level": "Senior / management",
-"source": "Kent County Council"
+"source": "Kent County Council",
+"travel_minutes": 45
 },
 {
 "id": "reed:57533208",
@@ -3430,7 +3674,8 @@
 "closing": "2026-12-17",
 "url": "https://www.reed.co.uk/jobs/ecologist/57533208",
 "level": "Needs experience",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 30
 },
 {
 "id": "nhs:5754548",
@@ -3444,7 +3689,8 @@
 "closing": "2026-12-17",
 "url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A3323-26-00000",
 "level": "Senior / management",
-"source": "NHS Jobs"
+"source": "NHS Jobs",
+"travel_minutes": 45
 },
 {
 "id": "reed:57598099",
@@ -3458,7 +3704,8 @@
 "closing": "2026-12-18",
 "url": "https://www.reed.co.uk/jobs/field-sales/57598099",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 10
 },
 {
 "id": "reed:57596106",
@@ -3472,7 +3719,8 @@
 "closing": "2026-12-18",
 "url": "https://www.reed.co.uk/jobs/electrical-installations-lecturer/57596106",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 45
 },
 {
 "id": "reed:57538776",
@@ -3486,7 +3734,8 @@
 "closing": "2026-12-18",
 "url": "https://www.reed.co.uk/jobs/teaching-assistant/57538776",
 "level": "Needs experience",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 45
 },
 {
 "id": "reed:57538480",
@@ -3500,7 +3749,8 @@
 "closing": "2026-12-18",
 "url": "https://www.reed.co.uk/jobs/teaching-assistant/57538480",
 "level": "Needs experience",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 45
 },
 {
 "id": "reed:57538419",
@@ -3514,7 +3764,8 @@
 "closing": "2026-12-18",
 "url": "https://www.reed.co.uk/jobs/teacher/57538419",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 45
 },
 {
 "id": "reed:57537277",
@@ -3528,7 +3779,8 @@
 "closing": "2026-12-18",
 "url": "https://www.reed.co.uk/jobs/semh-behaviour-support-specialist/57537277",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 45
 },
 {
 "id": "reed:57537272",
@@ -3542,7 +3794,8 @@
 "closing": "2026-12-18",
 "url": "https://www.reed.co.uk/jobs/sen-intervention-specialist/57537272",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 45
 },
 {
 "id": "reed:57595958",
@@ -3556,7 +3809,8 @@
 "closing": "2026-12-18",
 "url": "https://www.reed.co.uk/jobs/payroll-manager/57595958",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 45
 },
 {
 "id": "reed:57540460",
@@ -3570,7 +3824,8 @@
 "closing": "2026-12-18",
 "url": "https://www.reed.co.uk/jobs/compliance-amp-quality-specialist/57540460",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 45
 },
 {
 "id": "reed:57537632",
@@ -3584,7 +3839,8 @@
 "closing": "2026-12-18",
 "url": "https://www.reed.co.uk/jobs/sen-teacher/57537632",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 45
 },
 {
 "id": "reed:57537621",
@@ -3598,7 +3854,8 @@
 "closing": "2026-12-18",
 "url": "https://www.reed.co.uk/jobs/psychology-graduate-sen-teaching-assistant/57537621",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 45
 },
 {
 "id": "reed:57394942",
@@ -3612,7 +3869,8 @@
 "closing": "2026-12-18",
 "url": "https://www.reed.co.uk/jobs/french-account-manager--16330k-16332k/57394942",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 45
 },
 {
 "id": "nhs:5734963",
@@ -3626,7 +3884,8 @@
 "closing": "2026-12-18",
 "url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A1480-26-00001",
 "level": "Senior / management",
-"source": "NHS Jobs"
+"source": "NHS Jobs",
+"travel_minutes": 35
 },
 {
 "id": "nhs:5735632",
@@ -3640,7 +3899,8 @@
 "closing": "2026-12-18",
 "url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A5868-26-00000",
 "level": "Senior / management",
-"source": "NHS Jobs"
+"source": "NHS Jobs",
+"travel_minutes": 45
 },
 {
 "id": "emp:kent county council:15556",
@@ -3654,7 +3914,8 @@
 "closing": "2026-12-18",
 "url": "https://jobsearch.kent.gov.uk/jobs/job/Positive-Behaviour-Support-Practitioner/15556",
 "level": "Senior / management",
-"source": "Kent County Council"
+"source": "Kent County Council",
+"travel_minutes": 20
 },
 {
 "id": "reed:57591296",
@@ -3668,7 +3929,8 @@
 "closing": "2026-12-19",
 "url": "https://www.reed.co.uk/jobs/commercial-property-solicitor/57591296",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 30
 },
 {
 "id": "reed:57599218",
@@ -3682,7 +3944,8 @@
 "closing": "2026-12-20",
 "url": "https://www.reed.co.uk/jobs/part-time-shift-supervisor/57599218",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 45
 },
 {
 "id": "nhs:5757435",
@@ -3696,7 +3959,8 @@
 "closing": "2026-12-20",
 "url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A0646-26-00001",
 "level": "Senior / management",
-"source": "NHS Jobs"
+"source": "NHS Jobs",
+"travel_minutes": 35
 },
 {
 "id": "nhs:5759078",
@@ -3710,7 +3974,8 @@
 "closing": "2026-12-20",
 "url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A0646-26-00002",
 "level": "Senior / management",
-"source": "NHS Jobs"
+"source": "NHS Jobs",
+"travel_minutes": 35
 },
 {
 "id": "nhs:5750384",
@@ -3724,7 +3989,8 @@
 "closing": "2026-12-20",
 "url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A2876-26-00001",
 "level": "Senior / management",
-"source": "NHS Jobs"
+"source": "NHS Jobs",
+"travel_minutes": 25
 },
 {
 "id": "nhs:5726222",
@@ -3738,7 +4004,8 @@
 "closing": "2026-12-20",
 "url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A2876-26-0027",
 "level": "Senior / management",
-"source": "NHS Jobs"
+"source": "NHS Jobs",
+"travel_minutes": 25
 },
 {
 "id": "nhs:5759135",
@@ -3752,7 +4019,8 @@
 "closing": "2026-12-20",
 "url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9846-26-00033",
 "level": "Senior / management",
-"source": "NHS Jobs"
+"source": "NHS Jobs",
+"travel_minutes": 45
 },
 {
 "id": "reed:57546323",
@@ -3766,7 +4034,8 @@
 "closing": "2026-12-21",
 "url": "https://www.reed.co.uk/jobs/trainee-payroll-admin-fantastic-canterbury-firm-great-training/57546323",
 "level": "Needs experience",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 30
 },
 {
 "id": "reed:57546311",
@@ -3780,7 +4049,8 @@
 "closing": "2026-12-21",
 "url": "https://www.reed.co.uk/jobs/partner-level-tax-accountant-grow-and-develop-your-own-team-pe-backed-300-person-firmd/57546311",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 30
 },
 {
 "id": "reed:57546316",
@@ -3794,7 +4064,8 @@
 "closing": "2026-12-21",
 "url": "https://www.reed.co.uk/jobs/jnr-management-accountant-canterbury-cima-training/57546316",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 30
 },
 {
 "id": "reed:57546315",
@@ -3808,7 +4079,8 @@
 "closing": "2026-12-21",
 "url": "https://www.reed.co.uk/jobs/pa-leading-professional-services-company-canterbury/57546315",
 "level": "Needs experience",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 30
 },
 {
 "id": "reed:57545545",
@@ -3822,7 +4094,8 @@
 "closing": "2026-12-21",
 "url": "https://www.reed.co.uk/jobs/teaching-assistant/57545545",
 "level": "Needs experience",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 45
 },
 {
 "id": "reed:57545432",
@@ -3836,7 +4109,8 @@
 "closing": "2026-12-21",
 "url": "https://www.reed.co.uk/jobs/supply-teacher/57545432",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 45
 },
 {
 "id": "reed:57545423",
@@ -3850,7 +4124,8 @@
 "closing": "2026-12-21",
 "url": "https://www.reed.co.uk/jobs/supply-teacher/57545423",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 45
 },
 {
 "id": "reed:57602734",
@@ -3864,7 +4139,8 @@
 "closing": "2026-12-21",
 "url": "https://www.reed.co.uk/jobs/outreach-tutor/57602734",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 45
 },
 {
 "id": "reed:57545568",
@@ -3878,7 +4154,8 @@
 "closing": "2026-12-21",
 "url": "https://www.reed.co.uk/jobs/panel-beater-whitstable/57545568",
 "level": "Needs experience",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 25
 },
 {
 "id": "nhs:5759076",
@@ -3892,7 +4169,8 @@
 "closing": "2026-12-21",
 "url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9846-26-00031",
 "level": "Senior / management",
-"source": "NHS Jobs"
+"source": "NHS Jobs",
+"travel_minutes": 45
 },
 {
 "id": "reed:57554885",
@@ -3906,7 +4184,8 @@
 "closing": "2026-12-22",
 "url": "https://www.reed.co.uk/jobs/maths-teacher/57554885",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 30
 },
 {
 "id": "reed:57554918",
@@ -3920,7 +4199,8 @@
 "closing": "2026-12-22",
 "url": "https://www.reed.co.uk/jobs/maths-teacher/57554918",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 45
 },
 {
 "id": "reed:57554531",
@@ -3934,7 +4214,8 @@
 "closing": "2026-12-22",
 "url": "https://www.reed.co.uk/jobs/sen-teaching-assistant/57554531",
 "level": "Needs experience",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 45
 },
 {
 "id": "reed:57553131",
@@ -3948,7 +4229,8 @@
 "closing": "2026-12-22",
 "url": "https://www.reed.co.uk/jobs/p-t-client-sales-executive-dog-friendly-office/57553131",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 45
 },
 {
 "id": "reed:57553126",
@@ -3962,7 +4244,8 @@
 "closing": "2026-12-22",
 "url": "https://www.reed.co.uk/jobs/ai-sales-consultant--hybrid-16346k-ote-28-days-a-lbhs/57553126",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 45
 },
 {
 "id": "reed:57553099",
@@ -3976,7 +4259,8 @@
 "closing": "2026-12-22",
 "url": "https://www.reed.co.uk/jobs/p-t-client-sales-executive-dog-friendly-office/57553099",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 35
 },
 {
 "id": "reed:57552147",
@@ -3990,7 +4274,8 @@
 "closing": "2026-12-22",
 "url": "https://www.reed.co.uk/jobs/joinery-cnc-programmer/57552147",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 45
 },
 {
 "id": "reed:57557993",
@@ -4004,7 +4289,8 @@
 "closing": "2026-12-23",
 "url": "https://www.reed.co.uk/jobs/hydraulic-fitter/57557993",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 15
 },
 {
 "id": "reed:57559614",
@@ -4018,7 +4304,8 @@
 "closing": "2026-12-23",
 "url": "https://www.reed.co.uk/jobs/production-team-leader/57559614",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 30
 },
 {
 "id": "reed:57560161",
@@ -4032,7 +4319,8 @@
 "closing": "2026-12-23",
 "url": "https://www.reed.co.uk/jobs/project-manager--ashford--16340k/57560161",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 45
 },
 {
 "id": "reed:57560058",
@@ -4046,7 +4334,8 @@
 "closing": "2026-12-23",
 "url": "https://www.reed.co.uk/jobs/office-coordinator--marketing-company--wfh--16324k/57560058",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 35
 },
 {
 "id": "reed:57559473",
@@ -4060,7 +4349,8 @@
 "closing": "2026-12-23",
 "url": "https://www.reed.co.uk/jobs/refuse-loader/57559473",
 "level": "Needs experience",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 45
 },
 {
 "id": "reed:57557663",
@@ -4074,7 +4364,8 @@
 "closing": "2026-12-23",
 "url": "https://www.reed.co.uk/jobs/client-manager/57557663",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 45
 },
 {
 "id": "reed:57556553",
@@ -4088,7 +4379,8 @@
 "closing": "2026-12-23",
 "url": "https://www.reed.co.uk/jobs/drama-graduate-teaching-assistant/57556553",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 45
 },
 {
 "id": "reed:57562716",
@@ -4102,7 +4394,8 @@
 "closing": "2026-12-24",
 "url": "https://www.reed.co.uk/jobs/key-account-manager/57562716",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 15
 },
 {
 "id": "reed:57547792",
@@ -4116,7 +4409,8 @@
 "closing": "2026-12-24",
 "url": "https://www.reed.co.uk/jobs/optical-consultant-foundation/57547792",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 15
 },
 {
 "id": "reed:57410086",
@@ -4130,7 +4424,8 @@
 "closing": "2026-12-24",
 "url": "https://www.reed.co.uk/jobs/rapid-response-nurse/57410086",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 30
 },
 {
 "id": "reed:57413746",
@@ -4144,7 +4439,8 @@
 "closing": "2026-12-24",
 "url": "https://www.reed.co.uk/jobs/registered-nurse/57413746",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 45
 },
 {
 "id": "reed:57459382",
@@ -4158,7 +4454,8 @@
 "closing": "2026-12-24",
 "url": "https://www.reed.co.uk/jobs/childrens-healthcare-assistant/57459382",
 "level": "Needs experience",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 25
 },
 {
 "id": "reed:57563358",
@@ -4172,7 +4469,8 @@
 "closing": "2026-12-24",
 "url": "https://www.reed.co.uk/jobs/nursery-practitioner/57563358",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 45
 },
 {
 "id": "reed:57563331",
@@ -4186,7 +4484,8 @@
 "closing": "2026-12-24",
 "url": "https://www.reed.co.uk/jobs/nursery-practitioner/57563331",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 35
 },
 {
 "id": "reed:57487899",
@@ -4200,7 +4499,8 @@
 "closing": "2026-12-24",
 "url": "https://www.reed.co.uk/jobs/care-assistant/57487899",
 "level": "Needs experience",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 45
 },
 {
 "id": "reed:57410106",
@@ -4214,7 +4514,8 @@
 "closing": "2026-12-24",
 "url": "https://www.reed.co.uk/jobs/complex-care-coordinator/57410106",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 25
 },
 {
 "id": "reed:57410090",
@@ -4228,7 +4529,8 @@
 "closing": "2026-12-24",
 "url": "https://www.reed.co.uk/jobs/support-worker/57410090",
 "level": "Needs experience",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 45
 },
 {
 "id": "reed:57410053",
@@ -4242,7 +4544,8 @@
 "closing": "2026-12-24",
 "url": "https://www.reed.co.uk/jobs/support-worker/57410053",
 "level": "Needs experience",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 35
 },
 {
 "id": "reed:57410059",
@@ -4256,7 +4559,8 @@
 "closing": "2026-12-24",
 "url": "https://www.reed.co.uk/jobs/healthcare-assistant/57410059",
 "level": "Needs experience",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 45
 },
 {
 "id": "reed:57410061",
@@ -4270,7 +4574,8 @@
 "closing": "2026-12-24",
 "url": "https://www.reed.co.uk/jobs/relationship-manager-complex-care/57410061",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 25
 },
 {
 "id": "reed:57547938",
@@ -4284,7 +4589,8 @@
 "closing": "2026-12-24",
 "url": "https://www.reed.co.uk/jobs/relief-pharmacist/57547938",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 30
 },
 {
 "id": "reed:57529243",
@@ -4298,7 +4604,8 @@
 "closing": "2026-12-24",
 "url": "https://www.reed.co.uk/jobs/part-time-networker-amp-community-engagement-officer/57529243",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 30
 },
 {
 "id": "reed:57579318",
@@ -4312,7 +4619,8 @@
 "closing": "2026-12-24",
 "url": "https://www.reed.co.uk/jobs/team-leader/57579318",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 30
 },
 {
 "id": "reed:57528701",
@@ -4326,7 +4634,8 @@
 "closing": "2026-12-24",
 "url": "https://www.reed.co.uk/jobs/full-time-networker-amp-community-engagement-officer-medway-canterbury-amp-sittingbourne-areas/57528701",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 30
 },
 {
 "id": "reed:57609560",
@@ -4340,7 +4649,8 @@
 "closing": "2026-12-24",
 "url": "https://www.reed.co.uk/jobs/live-in-care-assistant/57609560",
 "level": "Needs experience",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 45
 },
 {
 "id": "reed:57550041",
@@ -4354,7 +4664,8 @@
 "closing": "2026-12-24",
 "url": "https://www.reed.co.uk/jobs/chef/57550041",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 45
 },
 {
 "id": "reed:57530101",
@@ -4368,7 +4679,8 @@
 "closing": "2026-12-24",
 "url": "https://www.reed.co.uk/jobs/copy-of-deputy-manager/57530101",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 35
 },
 {
 "id": "reed:57529648",
@@ -4382,7 +4694,8 @@
 "closing": "2026-12-24",
 "url": "https://www.reed.co.uk/jobs/full-time-networker-amp-community-engagement-officer-medway-sittingbourne-canterbury-amp-surrounding/57529648",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 45
 },
 {
 "id": "reed:57529624",
@@ -4396,7 +4709,8 @@
 "closing": "2026-12-24",
 "url": "https://www.reed.co.uk/jobs/full-time-networker-amp-community-engagement-officer-medway-canterbury-sittingbourne-amp-surrounding/57529624",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 35
 },
 {
 "id": "reed:57528800",
@@ -4410,7 +4724,8 @@
 "closing": "2026-12-24",
 "url": "https://www.reed.co.uk/jobs/live-in-care-assistant/57528800",
 "level": "Needs experience",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 45
 },
 {
 "id": "reed:57528820",
@@ -4424,7 +4739,8 @@
 "closing": "2026-12-24",
 "url": "https://www.reed.co.uk/jobs/copy-of-part-time-networker-amp-community-engagement-officer/57528820",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 35
 },
 {
 "id": "reed:57510679",
@@ -4438,7 +4754,8 @@
 "closing": "2026-12-24",
 "url": "https://www.reed.co.uk/jobs/operations--import-customs-clearance-coordinator/57510679",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 45
 },
 {
 "id": "emp:kent county council:15635",
@@ -4452,7 +4769,8 @@
 "closing": "2026-12-24",
 "url": "https://jobsearch.kent.gov.uk/jobs/job/EHC-Casework-Team-Manager/15635",
 "level": "Senior / management",
-"source": "Kent County Council"
+"source": "Kent County Council",
+"travel_minutes": 25
 },
 {
 "id": "emp:avante care and support:1159",
@@ -4466,7 +4784,8 @@
 "closing": "2026-12-24",
 "url": "https://careers.avantecare.org.uk/jobs/job/Regional-Recruiter-Fulltime/1159",
 "level": "Needs experience",
-"source": "Avante Care and Support"
+"source": "Avante Care and Support",
+"travel_minutes": 35
 },
 {
 "id": "reed:57565321",
@@ -4480,7 +4799,8 @@
 "closing": "2026-12-25",
 "url": "https://www.reed.co.uk/jobs/teaching-assistant/57565321",
 "level": "Needs experience",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 30
 },
 {
 "id": "reed:57565183",
@@ -4494,7 +4814,8 @@
 "closing": "2026-12-25",
 "url": "https://www.reed.co.uk/jobs/sen-teacher/57565183",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 30
 },
 {
 "id": "reed:57565735",
@@ -4508,7 +4829,8 @@
 "closing": "2026-12-25",
 "url": "https://www.reed.co.uk/jobs/class-teacher/57565735",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 30
 },
 {
 "id": "reed:57565775",
@@ -4522,7 +4844,8 @@
 "closing": "2026-12-25",
 "url": "https://www.reed.co.uk/jobs/class-teacher/57565775",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 45
 },
 {
 "id": "reed:57565749",
@@ -4536,7 +4859,8 @@
 "closing": "2026-12-25",
 "url": "https://www.reed.co.uk/jobs/class-teacher/57565749",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 45
 },
 {
 "id": "reed:57565723",
@@ -4550,7 +4874,8 @@
 "closing": "2026-12-25",
 "url": "https://www.reed.co.uk/jobs/class-teacher/57565723",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 35
 },
 {
 "id": "reed:57565340",
@@ -4564,7 +4889,8 @@
 "closing": "2026-12-25",
 "url": "https://www.reed.co.uk/jobs/teaching-assistant/57565340",
 "level": "Needs experience",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 35
 },
 {
 "id": "reed:57565256",
@@ -4578,7 +4904,8 @@
 "closing": "2026-12-25",
 "url": "https://www.reed.co.uk/jobs/teacher/57565256",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 45
 },
 {
 "id": "reed:57565242",
@@ -4592,7 +4919,8 @@
 "closing": "2026-12-25",
 "url": "https://www.reed.co.uk/jobs/cover-supervisor/57565242",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 45
 },
 {
 "id": "reed:57565138",
@@ -4606,7 +4934,8 @@
 "closing": "2026-12-25",
 "url": "https://www.reed.co.uk/jobs/aspiring-social-worker/57565138",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 45
 },
 {
 "id": "reed:57566415",
@@ -4620,7 +4949,8 @@
 "closing": "2026-12-25",
 "url": "https://www.reed.co.uk/jobs/temporary-fire-marshall-waking-watch/57566415",
 "level": "Needs experience",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 45
 },
 {
 "id": "emp:kent county council:15644",
@@ -4634,7 +4964,8 @@
 "closing": "2026-12-25",
 "url": "https://jobsearch.kent.gov.uk/jobs/job/Community-Registered-Practitioner-Social-Worker/15644",
 "level": "Senior / management",
-"source": "Kent County Council"
+"source": "Kent County Council",
+"travel_minutes": 15
 },
 {
 "id": "reed:57624103",
@@ -4648,7 +4979,8 @@
 "closing": "2026-12-28",
 "url": "https://www.reed.co.uk/jobs/maintenance-operative-plumber/57624103",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 30
 },
 {
 "id": "reed:57574709",
@@ -4662,7 +4994,8 @@
 "closing": "2026-12-28",
 "url": "https://www.reed.co.uk/jobs/health-and-safety-advisor/57574709",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 30
 },
 {
 "id": "reed:57572360",
@@ -4676,7 +5009,8 @@
 "closing": "2026-12-28",
 "url": "https://www.reed.co.uk/jobs/service-advisor/57572360",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 30
 },
 {
 "id": "reed:57570972",
@@ -4690,7 +5024,8 @@
 "closing": "2026-12-28",
 "url": "https://www.reed.co.uk/jobs/sen-tutor/57570972",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 30
 },
 {
 "id": "reed:57580312",
@@ -4704,7 +5039,8 @@
 "closing": "2026-12-28",
 "url": "https://www.reed.co.uk/jobs/ips-employment-specialist/57580312",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 45
 },
 {
 "id": "reed:57579992",
@@ -4718,7 +5054,8 @@
 "closing": "2026-12-28",
 "url": "https://www.reed.co.uk/jobs/roofer-multi-trader/57579992",
 "level": "Higher pay",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 45
 },
 {
 "id": "reed:57579985",
@@ -4732,7 +5069,8 @@
 "closing": "2026-12-28",
 "url": "https://www.reed.co.uk/jobs/groundworks-multi-trader/57579985",
 "level": "Higher pay",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 45
 },
 {
 "id": "reed:57579972",
@@ -4746,7 +5084,8 @@
 "closing": "2026-12-28",
 "url": "https://www.reed.co.uk/jobs/floor-layer/57579972",
 "level": "Needs experience",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 45
 },
 {
 "id": "reed:57571464",
@@ -4760,7 +5099,8 @@
 "closing": "2026-12-28",
 "url": "https://www.reed.co.uk/jobs/head-housekeeper/57571464",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 45
 },
 {
 "id": "emp:shepherd neame (pubs & hotels):cfcknZocgegign3oZ0S60SYO",
@@ -4774,7 +5114,8 @@
 "closing": "2026-12-28",
 "url": "https://www.peoplebank.com/pbank/owa/pbk24w12.main?p=cfcknZocgegign3oZ0S60SYOWSaKSnaodfkfliin",
 "level": "Senior / management",
-"source": "Shepherd Neame (pubs & hotels)"
+"source": "Shepherd Neame (pubs & hotels)",
+"travel_minutes": 30
 },
 {
 "id": "reed:57509563",
@@ -4788,7 +5129,8 @@
 "closing": "2026-12-29",
 "url": "https://www.reed.co.uk/jobs/audiologist-hearing-aid-dispenser/57509563",
 "level": "Needs a qualification",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 30
 },
 {
 "id": "reed:57583239",
@@ -4802,7 +5144,8 @@
 "closing": "2026-12-29",
 "url": "https://www.reed.co.uk/jobs/computer-science-graduate-systems-support-consultancy/57583239",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 30
 },
 {
 "id": "reed:57582634",
@@ -4816,7 +5159,8 @@
 "closing": "2026-12-29",
 "url": "https://www.reed.co.uk/jobs/payroll-manager/57582634",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 45
 },
 {
 "id": "reed:57581913",
@@ -4830,7 +5174,8 @@
 "closing": "2026-12-29",
 "url": "https://www.reed.co.uk/jobs/senior-quantity-surveyor/57581913",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 45
 },
 {
 "id": "reed:57429763",
@@ -4844,7 +5189,8 @@
 "closing": "2026-12-29",
 "url": "https://www.reed.co.uk/jobs/data-protection-manager--ashford--16355k/57429763",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 45
 },
 {
 "id": "reed:57587019",
@@ -4858,7 +5204,8 @@
 "closing": "2026-12-30",
 "url": "https://www.reed.co.uk/jobs/it-systems-amp-business-solutions-consultant-canterbury/57587019",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 30
 },
 {
 "id": "reed:57589618",
@@ -4872,7 +5219,8 @@
 "closing": "2026-12-30",
 "url": "https://www.reed.co.uk/jobs/finance-administrator--dover--16328k/57589618",
 "level": "Needs experience",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 30
 },
 {
 "id": "reed:57587036",
@@ -4886,7 +5234,8 @@
 "closing": "2026-12-30",
 "url": "https://www.reed.co.uk/jobs/it-amp-business-technology-consulting-director-canterbury/57587036",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 30
 },
 {
 "id": "reed:57589572",
@@ -4900,7 +5249,8 @@
 "closing": "2026-12-30",
 "url": "https://www.reed.co.uk/jobs/credit-controller--sage-line-50-200--16336k--dover/57589572",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 45
 },
 {
 "id": "reed:57587066",
@@ -4914,7 +5264,8 @@
 "closing": "2026-12-30",
 "url": "https://www.reed.co.uk/jobs/revenue-manager/57587066",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 45
 },
 {
 "id": "nhs:5699655",
@@ -4928,7 +5279,8 @@
 "closing": "2026-12-30",
 "url": "https://beta.jobs.nhs.uk/candidate/jobadvert/B0082-26-0087",
 "level": "Senior / management",
-"source": "NHS Jobs"
+"source": "NHS Jobs",
+"travel_minutes": 15
 },
 {
 "id": "emp:b&m:ukvacancies23259securityofficerhtml",
@@ -4942,7 +5294,8 @@
 "closing": "2026-12-30",
 "url": "https://jobs.bmstores.co.uk/vacancies/23259/security-officer.html",
 "level": "Senior / management",
-"source": "B&M"
+"source": "B&M",
+"travel_minutes": 45
 },
 {
 "id": "reed:57591148",
@@ -4956,7 +5309,8 @@
 "closing": "2026-12-31",
 "url": "https://www.reed.co.uk/jobs/car-sales-executive/57591148",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 30
 },
 {
 "id": "reed:57591455",
@@ -4970,7 +5324,8 @@
 "closing": "2026-12-31",
 "url": "https://www.reed.co.uk/jobs/learning-amp-development-manager/57591455",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 30
 },
 {
 "id": "reed:57593154",
@@ -4984,7 +5339,8 @@
 "closing": "2026-12-31",
 "url": "https://www.reed.co.uk/jobs/bench-joiner/57593154",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 35
 },
 {
 "id": "reed:57592848",
@@ -4998,7 +5354,8 @@
 "closing": "2026-12-31",
 "url": "https://www.reed.co.uk/jobs/wedding-amp-events-coordinator/57592848",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 45
 },
 {
 "id": "reed:57592808",
@@ -5012,7 +5369,8 @@
 "closing": "2026-12-31",
 "url": "https://www.reed.co.uk/jobs/book-keeper--ashford--16340k/57592808",
 "level": "Needs experience",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 45
 },
 {
 "id": "reed:57592787",
@@ -5026,7 +5384,8 @@
 "closing": "2026-12-31",
 "url": "https://www.reed.co.uk/jobs/cad-designer--excellent-benefits--up-to-16340k/57592787",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 45
 },
 {
 "id": "nhs:5579219",
@@ -5040,7 +5399,8 @@
 "closing": "2026-12-31",
 "url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A2604-26-0002",
 "level": "Senior / management",
-"source": "NHS Jobs"
+"source": "NHS Jobs",
+"travel_minutes": 10
 },
 {
 "id": "nhs:5399771",
@@ -5054,7 +5414,8 @@
 "closing": "2026-12-31",
 "url": "https://beta.jobs.nhs.uk/candidate/jobadvert/M0042-89398",
 "level": "Senior / management",
-"source": "NHS Jobs"
+"source": "NHS Jobs",
+"travel_minutes": 45
 },
 {
 "id": "emp:barchester care homes:116530",
@@ -5068,7 +5429,8 @@
 "closing": "2026-12-31",
 "url": "https://jobs.barchester.com/job/barchester/registered-nurse-rgn-care-home-in-kent-116530",
 "level": "Senior / management",
-"source": "Barchester care homes"
+"source": "Barchester care homes",
+"travel_minutes": 45
 },
 {
 "id": "reed:57597734",
@@ -5082,7 +5444,8 @@
 "closing": "2027-01-01",
 "url": "https://www.reed.co.uk/jobs/housing-manager-maternity-cover/57597734",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 10
 },
 {
 "id": "reed:57595606",
@@ -5096,7 +5459,8 @@
 "closing": "2027-01-01",
 "url": "https://www.reed.co.uk/jobs/audit-partner--equity-potential--private-equity-backed-growth/57595606",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 30
 },
 {
 "id": "reed:57595619",
@@ -5110,7 +5474,8 @@
 "closing": "2027-01-01",
 "url": "https://www.reed.co.uk/jobs/partner-level-tax-accountant-grow-and-develop-your-own-team-pe-backed-300-person-firm/57595619",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 30
 },
 {
 "id": "reed:57595580",
@@ -5124,7 +5489,8 @@
 "closing": "2027-01-01",
 "url": "https://www.reed.co.uk/jobs/trainee-payroll-admin-fantastic-canterbury-firm-great-training/57595580",
 "level": "Needs experience",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 30
 },
 {
 "id": "reed:57595625",
@@ -5138,7 +5504,8 @@
 "closing": "2027-01-01",
 "url": "https://www.reed.co.uk/jobs/trust-accountant-high-profile-team-great-progression/57595625",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 30
 },
 {
 "id": "reed:57595600",
@@ -5152,7 +5519,8 @@
 "closing": "2027-01-01",
 "url": "https://www.reed.co.uk/jobs/partner-level-tax-accountant-grow-and-develop-your-own-team-pe-backed-300-person-firm/57595600",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 30
 },
 {
 "id": "reed:57439572",
@@ -5166,7 +5534,8 @@
 "closing": "2027-01-01",
 "url": "https://www.reed.co.uk/jobs/business-development-manager-financial-or-professional-services-canterbury/57439572",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 30
 },
 {
 "id": "reed:57598027",
@@ -5180,7 +5549,8 @@
 "closing": "2027-01-01",
 "url": "https://www.reed.co.uk/jobs/industrial-refrigeration-engineer/57598027",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 45
 },
 {
 "id": "reed:57440487",
@@ -5194,7 +5564,8 @@
 "closing": "2027-01-01",
 "url": "https://www.reed.co.uk/jobs/head-of-procurement/57440487",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 45
 },
 {
 "id": "reed:57599079",
@@ -5208,7 +5579,8 @@
 "closing": "2027-01-02",
 "url": "https://www.reed.co.uk/jobs/sen-tutor/57599079",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 45
 },
 {
 "id": "reed:57600688",
@@ -5222,7 +5594,8 @@
 "closing": "2027-01-04",
 "url": "https://www.reed.co.uk/jobs/she-advisor-ramsgate/57600688",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 15
 },
 {
 "id": "reed:57602948",
@@ -5236,7 +5609,8 @@
 "closing": "2027-01-04",
 "url": "https://www.reed.co.uk/jobs/management-accountant/57602948",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 30
 },
 {
 "id": "reed:57603688",
@@ -5250,7 +5624,8 @@
 "closing": "2027-01-04",
 "url": "https://www.reed.co.uk/jobs/office-manager/57603688",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 35
 },
 {
 "id": "reed:57600172",
@@ -5264,7 +5639,8 @@
 "closing": "2027-01-04",
 "url": "https://www.reed.co.uk/jobs/store-manager/57600172",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 45
 },
 {
 "id": "nhs:5682138",
@@ -5278,7 +5654,8 @@
 "closing": "2027-01-04",
 "url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A3443-26-0005",
 "level": "Senior / management",
-"source": "NHS Jobs"
+"source": "NHS Jobs",
+"travel_minutes": 45
 },
 {
 "id": "nhs:5682192",
@@ -5292,7 +5669,8 @@
 "closing": "2027-01-04",
 "url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A3443-26-0006",
 "level": "Senior / management",
-"source": "NHS Jobs"
+"source": "NHS Jobs",
+"travel_minutes": 45
 },
 {
 "id": "reed:57604462",
@@ -5306,7 +5684,8 @@
 "closing": "2027-01-05",
 "url": "https://www.reed.co.uk/jobs/home-visits-optical-assistant/57604462",
 "level": "Needs experience",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 10
 },
 {
 "id": "reed:57604475",
@@ -5320,7 +5699,8 @@
 "closing": "2027-01-05",
 "url": "https://www.reed.co.uk/jobs/home-visits-optical-assistant/57604475",
 "level": "Needs experience",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 30
 },
 {
 "id": "reed:57607001",
@@ -5334,7 +5714,8 @@
 "closing": "2027-01-05",
 "url": "https://www.reed.co.uk/jobs/manufacturing-engineer/57607001",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 30
 },
 {
 "id": "reed:57604474",
@@ -5348,7 +5729,8 @@
 "closing": "2027-01-05",
 "url": "https://www.reed.co.uk/jobs/home-visits-optical-assistant/57604474",
 "level": "Needs experience",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 45
 },
 {
 "id": "reed:57604463",
@@ -5362,7 +5744,8 @@
 "closing": "2027-01-05",
 "url": "https://www.reed.co.uk/jobs/home-visits-optical-assistant/57604463",
 "level": "Needs experience",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 35
 },
 {
 "id": "reed:57606994",
@@ -5376,7 +5759,8 @@
 "closing": "2027-01-05",
 "url": "https://www.reed.co.uk/jobs/welder/57606994",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 45
 },
 {
 "id": "reed:57611884",
@@ -5390,7 +5774,8 @@
 "closing": "2027-01-06",
 "url": "https://www.reed.co.uk/jobs/temporary-pa-secretary--immediate-start/57611884",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 35
 },
 {
 "id": "reed:57617060",
@@ -5404,7 +5789,8 @@
 "closing": "2027-01-07",
 "url": "https://www.reed.co.uk/jobs/production-assembly-operative-warehouse-logistics/57617060",
 "level": "Needs experience",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 45
 },
 {
 "id": "reed:57616364",
@@ -5418,7 +5804,8 @@
 "closing": "2027-01-07",
 "url": "https://www.reed.co.uk/jobs/band-5-substance-misuse-nurse/57616364",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 45
 },
 {
 "id": "reed:57615252",
@@ -5432,7 +5819,8 @@
 "closing": "2027-01-07",
 "url": "https://www.reed.co.uk/jobs/polish-speaking-credit-controller/57615252",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 45
 },
 {
 "id": "reed:57619102",
@@ -5446,7 +5834,8 @@
 "closing": "2027-01-08",
 "url": "https://www.reed.co.uk/jobs/ips-employment-specialist/57619102",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 10
 },
 {
 "id": "reed:57618757",
@@ -5460,7 +5849,8 @@
 "closing": "2027-01-08",
 "url": "https://www.reed.co.uk/jobs/team-leader/57618757",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 10
 },
 {
 "id": "reed:57617764",
@@ -5474,7 +5864,8 @@
 "closing": "2027-01-08",
 "url": "https://www.reed.co.uk/jobs/hr-consultant-canterbury-multiple-projects/57617764",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 30
 },
 {
 "id": "reed:57617752",
@@ -5488,7 +5879,8 @@
 "closing": "2027-01-08",
 "url": "https://www.reed.co.uk/jobs/aca-accountant-training-scheme-top-50-accountancy-practice/57617752",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 30
 },
 {
 "id": "reed:57617750",
@@ -5502,7 +5894,8 @@
 "closing": "2027-01-08",
 "url": "https://www.reed.co.uk/jobs/fractional-it-director-canterbury-75-100k-urgent/57617750",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 30
 },
 {
 "id": "reed:57621155",
@@ -5516,7 +5909,8 @@
 "closing": "2027-01-08",
 "url": "https://www.reed.co.uk/jobs/exam-support-worker/57621155",
 "level": "Needs a qualification",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 30
 },
 {
 "id": "reed:57619720",
@@ -5530,7 +5924,8 @@
 "closing": "2027-01-08",
 "url": "https://www.reed.co.uk/jobs/partner-level-tax-accountant-grow-and-develop-your-own-team-pe-backed-300-person-firm-x/57619720",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 30
 },
 {
 "id": "reed:57617765",
@@ -5544,7 +5939,8 @@
 "closing": "2027-01-08",
 "url": "https://www.reed.co.uk/jobs/marketing-coordinator-great-b2b-projects-canterbury/57617765",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 30
 },
 {
 "id": "reed:57617763",
@@ -5558,7 +5954,8 @@
 "closing": "2027-01-08",
 "url": "https://www.reed.co.uk/jobs/aca-acca-accountant-canterbury-firm-amazing-growth-and-career-progression/57617763",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 30
 },
 {
 "id": "reed:57617758",
@@ -5572,7 +5969,8 @@
 "closing": "2027-01-08",
 "url": "https://www.reed.co.uk/jobs/office-manager-reception-city-asset-management-company/57617758",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 30
 },
 {
 "id": "reed:57617757",
@@ -5586,7 +5984,8 @@
 "closing": "2027-01-08",
 "url": "https://www.reed.co.uk/jobs/computer-science-graduate-systems-support-consultancy/57617757",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 30
 },
 {
 "id": "reed:57617754",
@@ -5600,7 +5999,8 @@
 "closing": "2027-01-08",
 "url": "https://www.reed.co.uk/jobs/it-systems-consultant-canterbury/57617754",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 30
 },
 {
 "id": "reed:57617749",
@@ -5614,7 +6014,8 @@
 "closing": "2027-01-08",
 "url": "https://www.reed.co.uk/jobs/trainee-payroll-admin-fantastic-canterbury-firm-great-training/57617749",
 "level": "Needs experience",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 30
 },
 {
 "id": "reed:57617761",
@@ -5628,7 +6029,8 @@
 "closing": "2027-01-08",
 "url": "https://www.reed.co.uk/jobs/marketing-amp-community-associate--london--hybrid-climate-tech-scale-up/57617761",
 "level": "Needs experience",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 30
 },
 {
 "id": "reed:57617751",
@@ -5642,7 +6044,8 @@
 "closing": "2027-01-08",
 "url": "https://www.reed.co.uk/jobs/law-graduate-corporate-law-corporate-governance/57617751",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 30
 },
 {
 "id": "reed:57620313",
@@ -5656,7 +6059,8 @@
 "closing": "2027-01-08",
 "url": "https://www.reed.co.uk/jobs/school-caretaker/57620313",
 "level": "Needs experience",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 45
 },
 {
 "id": "reed:57620895",
@@ -5670,7 +6074,8 @@
 "closing": "2027-01-08",
 "url": "https://www.reed.co.uk/jobs/personal-tax-accountant/57620895",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 45
 },
 {
 "id": "reed:57622429",
@@ -5684,7 +6089,8 @@
 "closing": "2027-01-10",
 "url": "https://www.reed.co.uk/jobs/vehicle-technician/57622429",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 30
 },
 {
 "id": "reed:57625027",
@@ -5698,7 +6104,8 @@
 "closing": "2027-01-11",
 "url": "https://www.reed.co.uk/jobs/performance-marketing-manager/57625027",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 10
 },
 {
 "id": "reed:57625404",
@@ -5712,7 +6119,8 @@
 "closing": "2027-01-11",
 "url": "https://www.reed.co.uk/jobs/registered-manager/57625404",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 30
 },
 {
 "id": "reed:57625747",
@@ -5726,7 +6134,8 @@
 "closing": "2027-01-11",
 "url": "https://www.reed.co.uk/jobs/line-leader/57625747",
 "level": "Needs experience",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 30
 },
 {
 "id": "reed:57625721",
@@ -5740,7 +6149,8 @@
 "closing": "2027-01-11",
 "url": "https://www.reed.co.uk/jobs/assembly-operative/57625721",
 "level": "Needs experience",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 45
 },
 {
 "id": "reed:57624812",
@@ -5754,7 +6164,8 @@
 "closing": "2027-01-11",
 "url": "https://www.reed.co.uk/jobs/customs-clearance-operator--dover/57624812",
 "level": "Needs experience",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 45
 },
 {
 "id": "reed:57623010",
@@ -5768,7 +6179,8 @@
 "closing": "2027-01-11",
 "url": "https://www.reed.co.uk/jobs/service-advisor/57623010",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 45
 },
 {
 "id": "reed:57479160",
@@ -5782,7 +6194,8 @@
 "closing": "2027-01-13",
 "url": "https://www.reed.co.uk/jobs/service-desk-manager/57479160",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 30
 },
 {
 "id": "nhs:5749840",
@@ -5796,7 +6209,8 @@
 "closing": "2027-01-24",
 "url": "https://beta.jobs.nhs.uk/candidate/jobadvert/E0177-26-00312",
 "level": "Senior / management",
-"source": "NHS Jobs"
+"source": "NHS Jobs",
+"travel_minutes": 45
 },
 {
 "id": "tv:logy-the-abbey-school-faversham-kent",
@@ -5810,7 +6224,8 @@
 "closing": "2027-01-31",
 "url": "https://teaching-vacancies.service.gov.uk/jobs/teacher-of-food-technology-the-abbey-school-faversham-kent",
 "level": "Senior / management",
-"source": "Teaching Vacancies"
+"source": "Teaching Vacancies",
+"travel_minutes": 35
 },
 {
 "id": "tv:9a5fdbba-17b9-4156-ae5e-1dc6557c2ad0",
@@ -5824,7 +6239,8 @@
 "closing": "2027-01-31",
 "url": "https://teaching-vacancies.service.gov.uk/jobs/teacher-of-english-9a5fdbba-17b9-4156-ae5e-1dc6557c2ad0",
 "level": "Senior / management",
-"source": "Teaching Vacancies"
+"source": "Teaching Vacancies",
+"travel_minutes": 35
 },
 {
 "id": "reed:57614427",
@@ -5838,7 +6254,8 @@
 "closing": "2027-02-18",
 "url": "https://www.reed.co.uk/jobs/finance-manager/57614427",
 "level": "Senior / management",
-"source": "Reed"
+"source": "Reed",
+"travel_minutes": 35
 },
 {
 "id": "nhs:5543563",
@@ -5852,7 +6269,8 @@
 "closing": "2027-02-28",
 "url": "https://beta.jobs.nhs.uk/candidate/jobadvert/M0042-90722",
 "level": "Senior / management",
-"source": "NHS Jobs"
+"source": "NHS Jobs",
+"travel_minutes": 15
 },
 {
 "id": "emp:care uk:SYS-8850",
@@ -5866,7 +6284,8 @@
 "closing": "2027-05-08",
 "url": "https://www.careuk.com/careers/vacancies/sys-8850-lifestyle-co-ordinator-bank-ashford-surrey",
 "level": "Senior / management",
-"source": "Care UK"
+"source": "Care UK",
+"travel_minutes": 45
 },
 {
 "id": "nhs:5720848",
@@ -5880,7 +6299,8 @@
 "closing": "2027-06-30",
 "url": "https://beta.jobs.nhs.uk/candidate/jobadvert/M0042-92314",
 "level": "Senior / management",
-"source": "NHS Jobs"
+"source": "NHS Jobs",
+"travel_minutes": 30
 },
 {
 "id": "nhs:5720651",
@@ -5894,7 +6314,8 @@
 "closing": "2027-06-30",
 "url": "https://beta.jobs.nhs.uk/candidate/jobadvert/M0042-92315",
 "level": "Senior / management",
-"source": "NHS Jobs"
+"source": "NHS Jobs",
+"travel_minutes": 45
 },
 {
 "id": "nhs:5571159",
@@ -5908,7 +6329,8 @@
 "closing": "2027-09-01",
 "url": "https://beta.jobs.nhs.uk/candidate/jobadvert/L0138-26-0000",
 "level": "Senior / management",
-"source": "NHS Jobs"
+"source": "NHS Jobs",
+"travel_minutes": 35
 },
 {
 "id": "nhs:5577088",
@@ -5922,7 +6344,8 @@
 "closing": "2027-09-03",
 "url": "https://beta.jobs.nhs.uk/candidate/jobadvert/L0138-26-0001",
 "level": "Senior / management",
-"source": "NHS Jobs"
+"source": "NHS Jobs",
+"travel_minutes": 35
 },
 {
 "id": "tv:ksc-teaching-assistant",
@@ -5936,7 +6359,8 @@
 "closing": "2027-10-04",
 "url": "https://teaching-vacancies.service.gov.uk/jobs/ksc-teaching-assistant",
 "level": "Needs experience",
-"source": "Teaching Vacancies"
+"source": "Teaching Vacancies",
+"travel_minutes": 15
 },
 {
 "id": "emp:care uk:SYS-9898",
@@ -5950,7 +6374,8 @@
 "closing": "2027-10-22",
 "url": "https://www.careuk.com/careers/vacancies/sys-9898-nurse-manager-bank-whitstable-kent",
 "level": "Senior / management",
-"source": "Care UK"
+"source": "Care UK",
+"travel_minutes": 25
 },
 {
 "id": "emp:care uk:SYS-9253",
@@ -5964,7 +6389,8 @@
 "closing": "2027-11-20",
 "url": "https://www.careuk.com/careers/vacancies/sys-9253-activities-co-ordinator-mat-cover-whitstable-kent",
 "level": "Senior / management",
-"source": "Care UK"
+"source": "Care UK",
+"travel_minutes": 25
 },
 {
 "id": "emp:wickes / toolstation / travis perkins:75408",
@@ -5978,7 +6404,8 @@
 "closing": "2036-11-10",
 "url": "https://www.tpplccareers.co.uk/job/kitchen-surveyor-in-ashford-jid-44756",
 "level": "Senior / management",
-"source": "Wickes / Toolstation / Travis Perkins"
+"source": "Wickes / Toolstation / Travis Perkins",
+"travel_minutes": 45
 },
 {
 "id": "emp:wickes / toolstation / travis perkins:75500",
@@ -5992,7 +6419,8 @@
 "closing": "2036-11-16",
 "url": "https://www.tpplccareers.co.uk/job/hire-fitter-driver-in-canterbury-jid-44812",
 "level": "Senior / management",
-"source": "Wickes / Toolstation / Travis Perkins"
+"source": "Wickes / Toolstation / Travis Perkins",
+"travel_minutes": 30
 },
 {
 "id": "emp:wickes / toolstation / travis perkins:53159",
@@ -6006,7 +6434,8 @@
 "closing": "2036-11-18",
 "url": "https://www.tpplccareers.co.uk/job/utilities-technical-sales-specialist-south-in-ashford-basingstoke-braintree-canning-town-jid-44055",
 "level": "Senior / management",
-"source": "Wickes / Toolstation / Travis Perkins"
+"source": "Wickes / Toolstation / Travis Perkins",
+"travel_minutes": 45
 },
 {
 "id": "emp:wickes / toolstation / travis perkins:32025",
@@ -6020,7 +6449,8 @@
 "closing": "2036-11-19",
 "url": "https://www.tpplccareers.co.uk/job/senior-store-assistant-keyholder-in-canterbury-jid-5849",
 "level": "Senior / management",
-"source": "Wickes / Toolstation / Travis Perkins"
+"source": "Wickes / Toolstation / Travis Perkins",
+"travel_minutes": 30
 },
 {
 "id": "emp:wickes / toolstation / travis perkins:75505",
@@ -6034,7 +6464,8 @@
 "closing": "2036-11-20",
 "url": "https://www.tpplccareers.co.uk/job/area-sales-representative-in-ashford-jid-44849",
 "level": "Needs experience",
-"source": "Wickes / Toolstation / Travis Perkins"
+"source": "Wickes / Toolstation / Travis Perkins",
+"travel_minutes": 45
 },
 {
 "id": "emp:harvester / toby carvery / miller & carter (m&b):2851341",
@@ -6048,7 +6479,8 @@
 "closing": "9999-01-01",
 "url": "https://www.mbcareersandjobs.com/job/head-chef-live-in-in-punch-tavern-canterbury-ct3-4nb-jid-1299838",
 "level": "Senior / management",
-"source": "Harvester / Toby Carvery / Miller & Carter (M&B)"
+"source": "Harvester / Toby Carvery / Miller & Carter (M&B)",
+"travel_minutes": 30
 }
 ]
 }

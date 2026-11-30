@@ -400,6 +400,7 @@ def career_entry(jid, job, cfg, level):
         "town": nice_town(town_of(job["location"], cfg["allowed_places"]), cfg),
         "pay": tidy_pay(job["pay"], job["description"]), "hours": job["hours"],
         "closing": job["closing"], "url": job["url"], "level": level, "source": job.get("source", ""),
+        "travel_minutes": shown_minutes(nice_town(town_of(job["location"], cfg["allowed_places"]), cfg), cfg),
     }
 
 
