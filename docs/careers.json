@@ -1,443 +1,11 @@
 {
-"updated": "2026-11-29T13:05:32+00:00",
-"count": 426,
+"updated": "2026-11-30T06:12:54+00:00",
+"count": 375,
 "jobs": [
 {
-"id": "reed:57470748",
-"title": "Quality Assurance Officer",
-"employer": "New Appointments Group",
-"town": "Sandwich",
-"pay": "£29,000–£35,000/yr",
-"hours": "Full-time",
-"closing": "2026-11-30",
-"url": "https://www.reed.co.uk/jobs/quality-assurance-officer/57470748",
-"level": "Senior / management",
-"source": "Reed",
-"go": "2ybkl5k",
-"place": "Sandwich"
-},
-{
-"id": "reed:57471016",
-"title": "Cover Teacher",
-"employer": "Academics",
-"town": "Ashford",
-"pay": "£120–£140/day",
-"hours": "Full-time",
-"closing": "2026-11-30",
-"url": "https://www.reed.co.uk/jobs/cover-teacher/57471016",
-"level": "Senior / management",
-"source": "Reed",
-"go": "1wvvntpn",
-"place": "Ashford"
-},
-{
-"id": "reed:57470989",
-"title": "Primary school Teacher",
-"employer": "Academics",
-"town": "Ashford",
-"pay": "£32,916–£45,352/yr",
-"hours": "Full-time",
-"closing": "2026-11-30",
-"url": "https://www.reed.co.uk/jobs/primary-school-teacher/57470989",
-"level": "Senior / management",
-"source": "Reed",
-"go": "7z59ntjp",
-"place": "Ashford"
-},
-{
-"id": "reed:57516872",
-"title": "Social Worker - UASC/Kent Intake Unit (KIU) - Late Shift",
-"employer": "Eden Brown Synergy",
-"town": "Dover",
-"pay": "£38.00/hr",
-"hours": "Full-time",
-"closing": "2026-11-30",
-"url": "https://www.reed.co.uk/jobs/social-worker-uasc-kent-intake-unit-kiu-late-shift/57516872",
-"level": "Senior / management",
-"source": "Reed",
-"go": "84mkmnw0",
-"place": "Dover"
-},
-{
-"id": "reed:57473680",
-"title": "Administrator",
-"employer": "HR GO Recruitment",
-"town": "Ashford",
-"pay": "£27,000–£30,000/yr",
-"hours": "Full-time",
-"closing": "2026-11-30",
-"url": "https://www.reed.co.uk/jobs/administrator/57473680",
-"level": "Needs experience",
-"source": "Reed",
-"go": "bklr9bzv",
-"place": "Ashford"
-},
-{
-"id": "reed:57473561",
-"title": "Qualified Electrician",
-"employer": "Streamline Search",
-"town": "Whitstable",
-"pay": "£40,000–£45,000/yr",
-"hours": "Full-time",
-"closing": "2026-11-30",
-"url": "https://www.reed.co.uk/jobs/qualified-electrician/57473561",
-"level": "Senior / management",
-"source": "Reed",
-"go": "1ifxvsoj",
-"place": "Whitstable"
-},
-{
-"id": "reed:57473114",
-"title": "Facilities Officer",
-"employer": "Noble Recruiting",
-"town": "Sittingbourne",
-"pay": "£15.91/hr",
-"hours": "Full-time",
-"closing": "2026-11-30",
-"url": "https://www.reed.co.uk/jobs/facilities-officer/57473114",
-"level": "Senior / management",
-"source": "Reed",
-"go": "2z6c6cu",
-"place": "Sittingbourne"
-},
-{
-"id": "reed:57472840",
-"title": "Paraplanner",
-"employer": "Templegate Recruitment",
-"town": "Ashford",
-"pay": "£40,000/yr",
-"hours": "Full-time",
-"closing": "2026-11-30",
-"url": "https://www.reed.co.uk/jobs/paraplanner/57472840",
-"level": "Needs experience",
-"source": "Reed",
-"go": "3vqubca3",
-"place": "Ashford"
-},
-{
-"id": "reed:57471217",
-"title": "IT Support Analyst",
-"employer": "Michael Page Finance",
-"town": "Ashford",
-"pay": "See advert",
-"hours": "Full-time",
-"closing": "2026-11-30",
-"url": "https://www.reed.co.uk/jobs/it-support-analyst/57471217",
-"level": "Senior / management",
-"source": "Reed",
-"go": "1ax00tui",
-"place": "Ashford"
-},
-{
-"id": "tv:ing-church-of-england-primary-school",
-"title": "Wrap Around Care Assistant",
-"employer": "Charing Church of England Primary School",
-"town": "Ashford",
-"pay": "£7,652/yr (part-time)",
-"hours": "Part-time",
-"closing": "2026-11-30",
-"url": "https://teaching-vacancies.service.gov.uk/jobs/wrap-around-care-assistant-charing-church-of-england-primary-school",
-"level": "Needs experience",
-"source": "Teaching Vacancies",
-"go": "99qghwzw",
-"place": "Ashford"
-},
-{
-"id": "tv:rk-primary-school-sittingbourne-kent",
-"title": "Midday Supervisor",
-"employer": "Grove Park Primary School",
-"town": "Sittingbourne",
-"pay": "£4,534–£25,949/yr pro rata",
-"hours": "Part-time",
-"closing": "2026-11-30",
-"url": "https://teaching-vacancies.service.gov.uk/jobs/midday-supervisor-grove-park-primary-school-sittingbourne-kent",
-"level": "Senior / management",
-"source": "Teaching Vacancies",
-"go": "cayy9k8y",
-"place": "Sittingbourne"
-},
-{
-"id": "tv:echnology-the-charles-dickens-school",
-"title": "Teacher of DT and Food Technology",
-"employer": "The Charles Dickens School",
-"town": "Broadstairs",
-"pay": "See advert",
-"hours": "Full-time",
-"closing": "2026-11-30",
-"url": "https://teaching-vacancies.service.gov.uk/jobs/teacher-of-dt-and-food-technology-the-charles-dickens-school",
-"level": "Senior / management",
-"source": "Teaching Vacancies",
-"go": "aaxiir4",
-"place": "Broadstairs"
-},
-{
-"id": "tv:phy-maternity-cover-the-abbey-school",
-"title": "Teacher of Geography",
-"employer": "The Abbey School",
-"town": "Faversham",
-"pay": "£34,069–£52,835/yr",
-"hours": "Full-time",
-"closing": "2026-11-30",
-"url": "https://teaching-vacancies.service.gov.uk/jobs/teacher-of-geography-maternity-cover-the-abbey-school",
-"level": "Senior / management",
-"source": "Teaching Vacancies",
-"go": "26sqsuw2",
-"place": "Faversham"
-},
-{
-"id": "tv:kennington-church-of-england-academy",
-"title": "SENCO Assistant",
-"employer": "Kennington Church of England Academy",
-"town": "Ashford",
-"pay": "£20,497/yr (part-time)",
-"hours": "Full-time",
-"closing": "2026-11-30",
-"url": "https://teaching-vacancies.service.gov.uk/jobs/senco-assistant-kennington-church-of-england-academy",
-"level": "Senior / management",
-"source": "Teaching Vacancies",
-"go": "26vwse2d",
-"place": "Ashford"
-},
-{
-"id": "tv:1a85bcdf-e84f-4060-8f3f-e4ebd6982f38",
-"title": "Estates Site Manager",
-"employer": "Thomas Knyvett College",
-"town": "Ashford",
-"pay": "£35,135–£38,224/yr",
-"hours": "Full-time",
-"closing": "2026-11-30",
-"url": "https://teaching-vacancies.service.gov.uk/jobs/estates-site-manager-1a85bcdf-e84f-4060-8f3f-e4ebd6982f38",
-"level": "Senior / management",
-"source": "Teaching Vacancies",
-"go": "23rmc1y1",
-"place": "Ashford"
-},
-{
-"id": "nhs:5699663",
-"title": "Salaried GP - St Peters Surgery",
-"employer": "Invicta Health CIC",
-"town": "Broadstairs",
-"pay": "£108,261–£113,541/yr",
-"hours": "",
-"closing": "2026-11-30",
-"url": "https://beta.jobs.nhs.uk/candidate/jobadvert/B0082-26-0088",
-"level": "Senior / management",
-"source": "NHS Jobs",
-"go": "q9x6umr",
-"place": "Broadstairs"
-},
-{
-"id": "nhs:5634184",
-"title": "ACP Bank Workers",
-"employer": "Channel Health Alliance",
-"town": "Dover",
-"pay": "See advert",
-"hours": "",
-"closing": "2026-11-30",
-"url": "https://beta.jobs.nhs.uk/candidate/jobadvert/B0253-26-0008",
-"level": "Senior / management",
-"source": "NHS Jobs",
-"go": "5qfn78g",
-"place": "Dover"
-},
-{
-"id": "nhs:5741892",
-"title": "Care Navigator",
-"employer": "Sandwich Medical Practice",
-"town": "Sandwich",
-"pay": "£12.71/hr",
-"hours": "",
-"closing": "2026-11-30",
-"url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A2558-03",
-"level": "Senior / management",
-"source": "NHS Jobs",
-"go": "6aqtfxqw",
-"place": "Sandwich"
-},
-{
-"id": "nhs:5715634",
-"title": "PCN - Paramedic/ANP/ACP",
-"employer": "Deal & Sandwich Primary Care Network",
-"town": "Deal",
-"pay": "See advert",
-"hours": "",
-"closing": "2026-11-30",
-"url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A1480-26-0005",
-"level": "Senior / management",
-"source": "NHS Jobs",
-"go": "2epmyc5y",
-"place": "Deal"
-},
-{
-"id": "nhs:5724184",
-"title": "Health & Rehabilitation Care Assistant",
-"employer": "Kent Community Health NHS Foundation Trust",
-"town": "Margate",
-"pay": "£25,760–£27,476/yr",
-"hours": "",
-"closing": "2026-11-30",
-"url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9846-26-0707",
-"level": "Needs experience",
-"source": "NHS Jobs",
-"go": "dtpkztkg",
-"place": "Margate"
-},
-{
-"id": "nhs:5576406",
-"title": "Locum GP",
-"employer": "Newington Road Surgery",
-"town": "Ramsgate",
-"pay": "See advert",
-"hours": "",
-"closing": "2026-11-30",
-"url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A0624-26-0006",
-"level": "Senior / management",
-"source": "NHS Jobs",
-"go": "2gp0ngu3",
-"place": "Ramsgate"
-},
-{
-"id": "nhs:5715993",
-"title": "Bank Practitioner, Urgent Treatment Centre",
-"employer": "Herne bay Health Care",
-"town": "Herne Bay",
-"pay": "£33.10/hr",
-"hours": "",
-"closing": "2026-11-30",
-"url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A5994-26-0006",
-"level": "Senior / management",
-"source": "NHS Jobs",
-"go": "bbye4tdt",
-"place": "Herne Bay"
-},
-{
-"id": "nhs:5701608",
-"title": "Casual Bank Nurse - Medical Devices",
-"employer": "Inizio Engage",
-"town": "Canterbury",
-"pay": "See advert",
-"hours": "",
-"closing": "2026-11-30",
-"url": "https://beta.jobs.nhs.uk/candidate/jobadvert/E0472-26-0116",
-"level": "Senior / management",
-"source": "NHS Jobs",
-"go": "2ivdk4x9",
-"place": "Canterbury"
-},
-{
-"id": "nhs:5731470",
-"title": "Staff Nurse Ward Ashford",
-"employer": "Spencer Private Hospitals",
-"town": "Ashford",
-"pay": "£33,044–£40,219/yr",
-"hours": "",
-"closing": "2026-11-30",
-"url": "https://beta.jobs.nhs.uk/candidate/jobadvert/E0005-26-0045",
-"level": "Senior / management",
-"source": "NHS Jobs",
-"go": "b0ojxme0",
-"place": "Ashford"
-},
-{
-"id": "nhs:5699686",
-"title": "GP Consultant",
-"employer": "Invicta Health CIC",
-"town": "Dover",
-"pay": "£118,811/yr",
-"hours": "",
-"closing": "2026-11-30",
-"url": "https://beta.jobs.nhs.uk/candidate/jobadvert/B0082-26-0089",
-"level": "Senior / management",
-"source": "NHS Jobs",
-"go": "cb81xxty",
-"place": "Dover"
-},
-{
-"id": "nhs:5695721",
-"title": "Practice Nurse",
-"employer": "Ashford Medical Partnership",
-"town": "Ashford",
-"pay": "See advert",
-"hours": "",
-"closing": "2026-11-30",
-"url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A1686-26-0015",
-"level": "Senior / management",
-"source": "NHS Jobs",
-"go": "3w0gcime",
-"place": "Ashford"
-},
-{
-"id": "nhs:5721257",
-"title": "Higher Clerical Officer (Breast Screening)",
-"employer": "East Kent Hospitals University NHS Foundation Trust",
-"town": "Canterbury",
-"pay": "£25,760–£27,476/yr",
-"hours": "",
-"closing": "2026-11-30",
-"url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9344-26-0630",
-"level": "Senior / management",
-"source": "NHS Jobs",
-"go": "ab1ore3",
-"place": "Canterbury"
-},
-{
-"id": "emp:english heritage:ncies126facilitiesmanagerdoverhtml",
-"title": "Facilities Manager - Dover",
-"employer": "English Heritage",
-"town": "Dover",
-"pay": "£40,852/yr",
-"hours": "",
-"closing": "2026-11-30",
-"url": "https://englishheritageweb.eploy.net/vacancies/126/facilities-manager--dover.html",
-"level": "Senior / management",
-"source": "English Heritage",
-"go": "2rxtyu0h",
-"place": "Dover"
-},
-{
-"id": "emp:marston's:erscoukvacancies46461headchefhtml",
-"title": "Head Chef, Ashford",
-"employer": "Marston's",
-"town": "Ashford",
-"pay": "£13.01/hr",
-"hours": "",
-"closing": "2026-11-30",
-"url": "https://apply.marstonscareers.co.uk/vacancies/46461/head-chef.html",
-"level": "Senior / management",
-"source": "Marston's",
-"go": "5gvzg0h",
-"place": "Ashford"
-},
-{
-"id": "emp:marston's:erscoukvacancies46464souschefhtml",
-"title": "Sous Chef, Ashford",
-"employer": "Marston's",
-"town": "Ashford",
-"pay": "£12.71/hr",
-"hours": "",
-"closing": "2026-11-30",
-"url": "https://apply.marstonscareers.co.uk/vacancies/46464/sous-chef.html",
-"level": "Senior / management",
-"source": "Marston's",
-"go": "5dhpifte",
-"place": "Ashford"
-},
-{
-"id": "emp:shepherd neame (pubs & hotels):cfcinZocgegign3oZ0S60SYO",
-"title": "Bar Team Leader",
-"employer": "Shepherd Neame",
-"town": "Whitstable",
-"pay": "See advert",
-"hours": "",
-"closing": "2026-11-30",
-"url": "https://www.peoplebank.com/pbank/owa/pbk24w12.main?p=cfcinZocgegign3oZ0S60SYOWSaKSnaodfkfgjkn",
-"level": "Senior / management",
-"source": "Shepherd Neame (pubs & hotels)",
-"go": "e07mvjya",
-"place": "Whitstable"
-},
-{
 "id": "reed:57581325",
+"go": "ai9yvk9c",
+"place": "Ramsgate",
 "title": "Senior Software Developer",
 "employer": "Spectrum IT Recruitment",
 "town": "Ramsgate",
@@ -446,12 +14,12 @@
 "closing": "2026-12-01",
 "url": "https://www.reed.co.uk/jobs/senior-software-developer/57581325",
 "level": "Senior / management",
-"source": "Reed",
-"go": "ai9yvk9c",
-"place": "Ramsgate"
+"source": "Reed"
 },
 {
 "id": "reed:57476520",
+"go": "9kj71j17",
+"place": "Sandwich",
 "title": "Electrical & Mechanical Maintenance Engineer",
 "employer": "Office Angels",
 "town": "Sandwich",
@@ -460,12 +28,12 @@
 "closing": "2026-12-01",
 "url": "https://www.reed.co.uk/jobs/electrical-amp-mechanical-maintenance-engineer/57476520",
 "level": "Senior / management",
-"source": "Reed",
-"go": "9kj71j17",
-"place": "Sandwich"
+"source": "Reed"
 },
 {
 "id": "reed:57582214",
+"go": "c40mnpz6",
+"place": "Canterbury",
 "title": "Interim Client Manager",
 "employer": "Michael Page Finance",
 "town": "Canterbury",
@@ -474,12 +42,12 @@
 "closing": "2026-12-01",
 "url": "https://www.reed.co.uk/jobs/interim-client-manager/57582214",
 "level": "Senior / management",
-"source": "Reed",
-"go": "c40mnpz6",
-"place": "Canterbury"
+"source": "Reed"
 },
 {
 "id": "reed:57475873",
+"go": "5u42s9hn",
+"place": "Canterbury",
 "title": "Technical Coordinator",
 "employer": "New Appointments Group",
 "town": "Canterbury",
@@ -488,12 +56,12 @@
 "closing": "2026-12-01",
 "url": "https://www.reed.co.uk/jobs/technical-coordinator/57475873",
 "level": "Senior / management",
-"source": "Reed",
-"go": "5u42s9hn",
-"place": "Canterbury"
+"source": "Reed"
 },
 {
 "id": "reed:57475887",
+"go": "1r7haeqn",
+"place": "Canterbury",
 "title": "Academic Note Taker",
 "employer": "Randstad Student Support",
 "town": "Canterbury",
@@ -502,12 +70,12 @@
 "closing": "2026-12-01",
 "url": "https://www.reed.co.uk/jobs/academic-note-taker/57475887",
 "level": "Needs experience",
-"source": "Reed",
-"go": "1r7haeqn",
-"place": "Canterbury"
+"source": "Reed"
 },
 {
 "id": "reed:57474596",
+"go": "cttkekee",
+"place": "Dover",
 "title": "History Teacher",
 "employer": "Academics",
 "town": "Dover",
@@ -516,12 +84,12 @@
 "closing": "2026-12-01",
 "url": "https://www.reed.co.uk/jobs/history-teacher/57474596",
 "level": "Senior / management",
-"source": "Reed",
-"go": "cttkekee",
-"place": "Dover"
+"source": "Reed"
 },
 {
 "id": "reed:57607263",
+"go": "4wz1s68d",
+"place": "Faversham",
 "title": "Payroll Manager",
 "employer": "Michael Page Finance",
 "town": "Faversham",
@@ -530,12 +98,12 @@
 "closing": "2026-12-01",
 "url": "https://www.reed.co.uk/jobs/payroll-manager/57607263",
 "level": "Senior / management",
-"source": "Reed",
-"go": "4wz1s68d",
-"place": "Faversham"
+"source": "Reed"
 },
 {
 "id": "reed:57519115",
+"go": "bcsh54zz",
+"place": "Sittingbourne",
 "title": "Merchandiser",
 "employer": "Pearson Whiffin Recruitment",
 "town": "Sittingbourne",
@@ -544,12 +112,12 @@
 "closing": "2026-12-01",
 "url": "https://www.reed.co.uk/jobs/merchandiser/57519115",
 "level": "Higher pay",
-"source": "Reed",
-"go": "bcsh54zz",
-"place": "Sittingbourne"
+"source": "Reed"
 },
 {
 "id": "reed:57476186",
+"go": "csm2jyiz",
+"place": "Ashford",
 "title": "Travel Agent",
 "employer": "Travel Trade Recruitment",
 "town": "Ashford",
@@ -558,12 +126,12 @@
 "closing": "2026-12-01",
 "url": "https://www.reed.co.uk/jobs/travel-agent/57476186",
 "level": "Needs experience",
-"source": "Reed",
-"go": "csm2jyiz",
-"place": "Ashford"
+"source": "Reed"
 },
 {
 "id": "reed:57475058",
+"go": "co4on1k0",
+"place": "Faversham",
 "title": "Maintenance Engineer",
 "employer": "Gap Technical",
 "town": "Faversham",
@@ -572,12 +140,12 @@
 "closing": "2026-12-01",
 "url": "https://www.reed.co.uk/jobs/maintenance-engineer/57475058",
 "level": "Senior / management",
-"source": "Reed",
-"go": "co4on1k0",
-"place": "Faversham"
+"source": "Reed"
 },
 {
 "id": "tv:-anselm-s-catholic-school-canterbury",
+"go": "dg6csiso",
+"place": "Canterbury, CT1 3EN",
 "title": "SENCo",
 "employer": "St Anselm's Catholic School, Canterbury",
 "town": "Canterbury",
@@ -586,12 +154,12 @@
 "closing": "2026-12-01",
 "url": "https://teaching-vacancies.service.gov.uk/jobs/senco-st-anselm-s-catholic-school-canterbury",
 "level": "Senior / management",
-"source": "Teaching Vacancies",
-"go": "dg6csiso",
-"place": "Canterbury"
+"source": "Teaching Vacancies"
 },
 {
 "id": "tv:ass-teacher-meadhurst-primary-school",
+"go": "2lzwregr",
+"place": "Ashford, TW15 1LP",
 "title": "Reception Class Teacher",
 "employer": "Meadhurst Primary School",
 "town": "Ashford",
@@ -600,12 +168,12 @@
 "closing": "2026-12-01",
 "url": "https://teaching-vacancies.service.gov.uk/jobs/reception-class-teacher-meadhurst-primary-school",
 "level": "Senior / management",
-"source": "Teaching Vacancies",
-"go": "2lzwregr",
-"place": "Ashford"
+"source": "Teaching Vacancies"
 },
 {
 "id": "nhs:5733521",
+"go": "7tvo5mk8",
+"place": "Ashford, Kent, TN25 4BY",
 "title": "Administrator",
 "employer": "Kent and Medway Mental Health NHS Trust",
 "town": "Ashford",
@@ -614,12 +182,12 @@
 "closing": "2026-12-01",
 "url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9380-26-0921",
 "level": "Needs experience",
-"source": "NHS Jobs",
-"go": "7tvo5mk8",
-"place": "Ashford"
+"source": "NHS Jobs"
 },
 {
 "id": "nhs:5735694",
+"go": "p3dubj9",
+"place": "Ashford, TN25 4AZ",
 "title": "Operational Manager",
 "employer": "Kent Community Health NHS Foundation Trust",
 "town": "Ashford",
@@ -628,12 +196,12 @@
 "closing": "2026-12-01",
 "url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9846-26-00000",
 "level": "Senior / management",
-"source": "NHS Jobs",
-"go": "p3dubj9",
-"place": "Ashford"
+"source": "NHS Jobs"
 },
 {
 "id": "emp:harvester / toby carvery / miller & carter (m&b):2866711",
+"go": "dp05b0uu",
+"place": "Miller and Carter - Herne Bay, Herne Bay, CT6 6LB",
 "title": "Shift Supervisor",
 "employer": "Harvester / Toby Carvery / Miller & Carter (M&B)",
 "town": "Herne Bay",
@@ -642,12 +210,12 @@
 "closing": "2026-12-01",
 "url": "https://www.mbcareersandjobs.com/job/shift-supervisor-in-miller-and-carter-herne-bay-herne-bay-ct6-6lb-jid-1302567",
 "level": "Senior / management",
-"source": "Harvester / Toby Carvery / Miller & Carter (M&B)",
-"go": "dp05b0uu",
-"place": "Herne Bay"
+"source": "Harvester / Toby Carvery / Miller & Carter (M&B)"
 },
 {
 "id": "emp:shepherd neame (pubs & hotels):cfgknZocgegign3oZ0S60SYO",
+"go": "7ogwz2ql",
+"place": "The Shakespeare, Canterbury",
 "title": "Head Chef",
 "employer": "Shepherd Neame",
 "town": "Canterbury",
@@ -656,26 +224,12 @@
 "closing": "2026-12-01",
 "url": "https://www.peoplebank.com/pbank/owa/pbk24w12.main?p=cfgknZocgegign3oZ0S60SYOWSaKSnaodfkccggn",
 "level": "Senior / management",
-"source": "Shepherd Neame (pubs & hotels)",
-"go": "7ogwz2ql",
-"place": "Canterbury"
-},
-{
-"id": "emp:east kent college group:4953learningsupportpractitionerhtml",
-"title": "Learning Support Practitioner",
-"employer": "East Kent College Group",
-"town": "Broadstairs",
-"pay": "£26,626/yr",
-"hours": "",
-"closing": "2026-12-01",
-"url": "https://jobs.ekcgroup.ac.uk/vacancies/4953/learning-support-practitioner.html",
-"level": "Senior / management",
-"source": "East Kent College Group",
-"go": "7rfps5je",
-"place": "Broadstairs"
+"source": "Shepherd Neame (pubs & hotels)"
 },
 {
 "id": "reed:57585608",
+"go": "2pjcsiz3",
+"place": "Margate",
 "title": "Future Pathways tutor",
 "employer": "Kent County Council",
 "town": "Margate",
@@ -684,12 +238,12 @@
 "closing": "2026-12-02",
 "url": "https://www.reed.co.uk/jobs/future-pathways-tutor/57585608",
 "level": "Senior / management",
-"source": "Reed",
-"go": "2pjcsiz3",
-"place": "Margate"
+"source": "Reed"
 },
 {
 "id": "reed:57479118",
+"go": "4edzpd2q",
+"place": "Ramsgate",
 "title": "Welfare Labourer",
 "employer": "Randstad Construction & Property",
 "town": "Ramsgate",
@@ -698,12 +252,12 @@
 "closing": "2026-12-02",
 "url": "https://www.reed.co.uk/jobs/welfare-labourer/57479118",
 "level": "Needs experience",
-"source": "Reed",
-"go": "4edzpd2q",
-"place": "Ramsgate"
+"source": "Reed"
 },
 {
 "id": "reed:57524659",
+"go": "1lewcbcs",
+"place": "Canterbury",
 "title": "Senior Finance Assistant",
 "employer": "Farrer Barnes",
 "town": "Canterbury",
@@ -712,12 +266,12 @@
 "closing": "2026-12-02",
 "url": "https://www.reed.co.uk/jobs/senior-finance-assistant/57524659",
 "level": "Senior / management",
-"source": "Reed",
-"go": "1lewcbcs",
-"place": "Canterbury"
+"source": "Reed"
 },
 {
 "id": "reed:57524648",
+"go": "7oavabdi",
+"place": "Canterbury",
 "title": "Finance & Administration Assistant",
 "employer": "Farrer Barnes",
 "town": "Canterbury",
@@ -726,12 +280,12 @@
 "closing": "2026-12-02",
 "url": "https://www.reed.co.uk/jobs/finance-amp-administration-assistant/57524648",
 "level": "Needs experience",
-"source": "Reed",
-"go": "7oavabdi",
-"place": "Canterbury"
+"source": "Reed"
 },
 {
 "id": "reed:57589651",
+"go": "1zfcoagg",
+"place": "Canterbury",
 "title": "Mixed Tax Senior",
 "employer": "Michael Page Finance",
 "town": "Canterbury",
@@ -740,12 +294,12 @@
 "closing": "2026-12-02",
 "url": "https://www.reed.co.uk/jobs/mixed-tax-senior/57589651",
 "level": "Senior / management",
-"source": "Reed",
-"go": "1zfcoagg",
-"place": "Canterbury"
+"source": "Reed"
 },
 {
 "id": "reed:57527098",
+"go": "am6gjv29",
+"place": "Canterbury",
 "title": "Chef",
 "employer": "Mitchells & Butlers",
 "town": "Canterbury",
@@ -754,12 +308,12 @@
 "closing": "2026-12-02",
 "url": "https://www.reed.co.uk/jobs/chef/57527098",
 "level": "Senior / management",
-"source": "Reed",
-"go": "am6gjv29",
-"place": "Canterbury"
+"source": "Reed"
 },
 {
 "id": "reed:57526496",
+"go": "9zenjmxj",
+"place": "Canterbury",
 "title": "Sous Chef",
 "employer": "Mitchells & Butlers",
 "town": "Canterbury",
@@ -768,12 +322,12 @@
 "closing": "2026-12-02",
 "url": "https://www.reed.co.uk/jobs/sous-chef/57526496",
 "level": "Senior / management",
-"source": "Reed",
-"go": "9zenjmxj",
-"place": "Canterbury"
+"source": "Reed"
 },
 {
 "id": "reed:57589726",
+"go": "7ulq5xo4",
+"place": "Ashford",
 "title": "Client Manager",
 "employer": "Michael Page Finance",
 "town": "Ashford",
@@ -782,12 +336,12 @@
 "closing": "2026-12-02",
 "url": "https://www.reed.co.uk/jobs/client-manager/57589726",
 "level": "Senior / management",
-"source": "Reed",
-"go": "7ulq5xo4",
-"place": "Ashford"
+"source": "Reed"
 },
 {
 "id": "reed:57589678",
+"go": "8z8mc798",
+"place": "Sittingbourne",
 "title": "Corporate Tax Senior",
 "employer": "Michael Page Finance",
 "town": "Sittingbourne",
@@ -796,12 +350,12 @@
 "closing": "2026-12-02",
 "url": "https://www.reed.co.uk/jobs/corporate-tax-senior/57589678",
 "level": "Senior / management",
-"source": "Reed",
-"go": "8z8mc798",
-"place": "Sittingbourne"
+"source": "Reed"
 },
 {
 "id": "reed:57589671",
+"go": "cumfwt24",
+"place": "Sittingbourne",
 "title": "Personal Tax Manager",
 "employer": "Michael Page Finance",
 "town": "Sittingbourne",
@@ -810,12 +364,12 @@
 "closing": "2026-12-02",
 "url": "https://www.reed.co.uk/jobs/personal-tax-manager/57589671",
 "level": "Senior / management",
-"source": "Reed",
-"go": "cumfwt24",
-"place": "Sittingbourne"
+"source": "Reed"
 },
 {
 "id": "reed:57589620",
+"go": "8wgj7du7",
+"place": "Sittingbourne",
 "title": "Accounts & Tax Director",
 "employer": "Michael Page Finance",
 "town": "Sittingbourne",
@@ -824,12 +378,12 @@
 "closing": "2026-12-02",
 "url": "https://www.reed.co.uk/jobs/accounts-amp-tax-director/57589620",
 "level": "Senior / management",
-"source": "Reed",
-"go": "8wgj7du7",
-"place": "Sittingbourne"
+"source": "Reed"
 },
 {
 "id": "reed:57524417",
+"go": "ds9fxr3a",
+"place": "Sittingbourne",
 "title": "Multi Trader",
 "employer": "Howells Recruitment",
 "town": "Sittingbourne",
@@ -838,12 +392,12 @@
 "closing": "2026-12-02",
 "url": "https://www.reed.co.uk/jobs/multi-trader/57524417",
 "level": "Needs experience",
-"source": "Reed",
-"go": "ds9fxr3a",
-"place": "Sittingbourne"
+"source": "Reed"
 },
 {
 "id": "reed:57480091",
+"go": "1ojf0i5m",
+"place": "Ashford",
 "title": "Machinist/Ashford, Kent",
 "employer": "Office Angels",
 "town": "Ashford",
@@ -852,12 +406,12 @@
 "closing": "2026-12-02",
 "url": "https://www.reed.co.uk/jobs/machinist-ashford-kent/57480091",
 "level": "Senior / management",
-"source": "Reed",
-"go": "1ojf0i5m",
-"place": "Ashford"
+"source": "Reed"
 },
 {
 "id": "reed:57479415",
+"go": "a7u0s5g8",
+"place": "Ashford",
 "title": "CNC Programmer",
 "employer": "Office Angels",
 "town": "Ashford",
@@ -866,12 +420,12 @@
 "closing": "2026-12-02",
 "url": "https://www.reed.co.uk/jobs/cnc-programmer/57479415",
 "level": "Senior / management",
-"source": "Reed",
-"go": "a7u0s5g8",
-"place": "Ashford"
+"source": "Reed"
 },
 {
 "id": "reed:57478852",
+"go": "5u0xsygu",
+"place": "Sittingbourne",
 "title": "Workshop Engineer",
 "employer": "Shorterm Group",
 "town": "Sittingbourne",
@@ -880,40 +434,12 @@
 "closing": "2026-12-02",
 "url": "https://www.reed.co.uk/jobs/workshop-engineer/57478852",
 "level": "Senior / management",
-"source": "Reed",
-"go": "5u0xsygu",
-"place": "Sittingbourne"
-},
-{
-"id": "nhs:5737054",
-"title": "Bowel Cancer Screening Administrative Supervisor",
-"employer": "East Kent Hospitals University NHS Foundation Trust",
-"town": "Canterbury",
-"pay": "£28,392–£31,157/yr",
-"hours": "",
-"closing": "2026-12-02",
-"url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9344-26-00002",
-"level": "Senior / management",
-"source": "NHS Jobs",
-"go": "7r232ovq",
-"place": "Canterbury"
-},
-{
-"id": "nhs:5721303",
-"title": "Onsite Clinical Pharmacist IP - Dover",
-"employer": "The Pharmacist Network",
-"town": "Dover",
-"pay": "See advert",
-"hours": "",
-"closing": "2026-12-02",
-"url": "https://beta.jobs.nhs.uk/candidate/jobadvert/E0145-26-0156",
-"level": "Senior / management",
-"source": "NHS Jobs",
-"go": "1noq1yub",
-"place": "Dover"
+"source": "Reed"
 },
 {
 "id": "nhs:5736466",
+"go": "carkjjqe",
+"place": "Canterbury, CT1 1TD",
 "title": "Community Matron",
 "employer": "Kent and Medway Mental Health NHS Trust",
 "town": "Canterbury",
@@ -922,26 +448,26 @@
 "closing": "2026-12-02",
 "url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9380-26-00000",
 "level": "Higher pay",
-"source": "NHS Jobs",
-"go": "carkjjqe",
-"place": "Canterbury"
+"source": "NHS Jobs"
 },
 {
-"id": "nhs:5736358",
-"title": "Specialist Screening Practitioner - Bowel Cancer Screening",
+"id": "nhs:5737054",
+"go": "7r232ovq",
+"place": "Canterbury, CT1 3NG",
+"title": "Bowel Cancer Screening Administrative Supervisor",
 "employer": "East Kent Hospitals University NHS Foundation Trust",
-"town": "Ashford",
-"pay": "£39,959–£48,117/yr",
+"town": "Canterbury",
+"pay": "£28,392–£31,157/yr",
 "hours": "",
 "closing": "2026-12-02",
-"url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9344-26-00000",
+"url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9344-26-00002",
 "level": "Senior / management",
-"source": "NHS Jobs",
-"go": "2uqrp60u",
-"place": "Ashford"
+"source": "NHS Jobs"
 },
 {
 "id": "reed:57532802",
+"go": "6lt86rvb",
+"place": "Canterbury",
 "title": "Maintenance Operative",
 "employer": "MCR Property Group",
 "town": "Canterbury",
@@ -950,12 +476,12 @@
 "closing": "2026-12-03",
 "url": "https://www.reed.co.uk/jobs/maintenance-operative/57532802",
 "level": "Needs experience",
-"source": "Reed",
-"go": "6lt86rvb",
-"place": "Canterbury"
+"source": "Reed"
 },
 {
 "id": "reed:57482900",
+"go": "b04qm34f",
+"place": "Canterbury",
 "title": "Supply Teacher",
 "employer": "Academics",
 "town": "Canterbury",
@@ -964,12 +490,12 @@
 "closing": "2026-12-03",
 "url": "https://www.reed.co.uk/jobs/supply-teacher/57482900",
 "level": "Senior / management",
-"source": "Reed",
-"go": "b04qm34f",
-"place": "Canterbury"
+"source": "Reed"
 },
 {
 "id": "reed:57484384",
+"go": "dfv40yaf",
+"place": "Canterbury",
 "title": "Cover Supervisor",
 "employer": "Academics",
 "town": "Canterbury",
@@ -978,12 +504,12 @@
 "closing": "2026-12-03",
 "url": "https://www.reed.co.uk/jobs/cover-supervisor/57484384",
 "level": "Senior / management",
-"source": "Reed",
-"go": "dfv40yaf",
-"place": "Canterbury"
+"source": "Reed"
 },
 {
 "id": "reed:57533619",
+"go": "5i5cmpjv",
+"place": "Ashford",
 "title": "Accounts Semi-Senior",
 "employer": "Farrer Barnes",
 "town": "Ashford",
@@ -992,12 +518,12 @@
 "closing": "2026-12-03",
 "url": "https://www.reed.co.uk/jobs/accounts-semi-senior/57533619",
 "level": "Senior / management",
-"source": "Reed",
-"go": "5i5cmpjv",
-"place": "Ashford"
+"source": "Reed"
 },
 {
 "id": "reed:57485457",
+"go": "5ml98rdp",
+"place": "Whitstable",
 "title": "Panel Beater",
 "employer": "Streamline Search",
 "town": "Whitstable",
@@ -1006,12 +532,12 @@
 "closing": "2026-12-03",
 "url": "https://www.reed.co.uk/jobs/panel-beater/57485457",
 "level": "Needs experience",
-"source": "Reed",
-"go": "5ml98rdp",
-"place": "Whitstable"
+"source": "Reed"
 },
 {
 "id": "reed:57483501",
+"go": "8ddfladt",
+"place": "Ashford",
 "title": "CNC Setter",
 "employer": "Office Angels",
 "town": "Ashford",
@@ -1020,12 +546,12 @@
 "closing": "2026-12-03",
 "url": "https://www.reed.co.uk/jobs/cnc-setter/57483501",
 "level": "Senior / management",
-"source": "Reed",
-"go": "8ddfladt",
-"place": "Ashford"
+"source": "Reed"
 },
 {
 "id": "reed:57483437",
+"go": "941y8vwj",
+"place": "Ashford",
 "title": "Refrigeration Maintenance Manager",
 "employer": "Effective Recruitment Solutions",
 "town": "Ashford",
@@ -1034,12 +560,12 @@
 "closing": "2026-12-03",
 "url": "https://www.reed.co.uk/jobs/refrigeration-maintenance-manager/57483437",
 "level": "Senior / management",
-"source": "Reed",
-"go": "941y8vwj",
-"place": "Ashford"
+"source": "Reed"
 },
 {
 "id": "reed:57483184",
+"go": "wcjefxh",
+"place": "Ashford",
 "title": "Industrial Refrigeration Engineer/Chiller Engineer",
 "employer": "Effective Recruitment Solutions",
 "town": "Ashford",
@@ -1048,12 +574,12 @@
 "closing": "2026-12-03",
 "url": "https://www.reed.co.uk/jobs/industrial-refrigeration-engineer-chiller-engineer/57483184",
 "level": "Senior / management",
-"source": "Reed",
-"go": "wcjefxh",
-"place": "Ashford"
+"source": "Reed"
 },
 {
 "id": "nhs:5738961",
+"go": "awwlh3j",
+"place": "Margate, CT9 4AN",
 "title": "Medical Education Support Administrator",
 "employer": "East Kent Hospitals University NHS Foundation Trust",
 "town": "Margate",
@@ -1062,26 +588,12 @@
 "closing": "2026-12-03",
 "url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9344-26-00008",
 "level": "Needs experience",
-"source": "NHS Jobs",
-"go": "awwlh3j",
-"place": "Margate"
-},
-{
-"id": "nhs:5743167",
-"title": "Mental Health Together Navigator",
-"employer": "Porchlight",
-"town": "Ramsgate",
-"pay": "£28,675/yr",
-"hours": "",
-"closing": "2026-12-03",
-"url": "https://beta.jobs.nhs.uk/candidate/jobadvert/B0347-26-00002",
-"level": "Senior / management",
-"source": "NHS Jobs",
-"go": "7qdt8lfn",
-"place": "Ramsgate"
+"source": "NHS Jobs"
 },
 {
 "id": "nhs:5737903",
+"go": "8ewto7ev",
+"place": "Canterbury, Kent,, CT1 1AZ",
 "title": "Clinical Pharmacist",
 "employer": "Kent and Medway Mental Health NHS Trust",
 "town": "Canterbury",
@@ -1090,12 +602,12 @@
 "closing": "2026-12-03",
 "url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9380-26-00004",
 "level": "Senior / management",
-"source": "NHS Jobs",
-"go": "8ewto7ev",
-"place": "Canterbury"
+"source": "NHS Jobs"
 },
 {
 "id": "nhs:5743165",
+"go": "1u28d6n3",
+"place": "Canterbury, CT1 3HH",
 "title": "Mental Health Together Navigator",
 "employer": "Porchlight",
 "town": "Canterbury",
@@ -1104,82 +616,40 @@
 "closing": "2026-12-03",
 "url": "https://beta.jobs.nhs.uk/candidate/jobadvert/B0347-26-00000",
 "level": "Senior / management",
-"source": "NHS Jobs",
-"go": "1u28d6n3",
-"place": "Canterbury"
+"source": "NHS Jobs"
 },
 {
-"id": "nhs:5738794",
-"title": "Matron- Emergency Department",
-"employer": "East Kent Hospitals University NHS Foundation Trust",
-"town": "Ashford",
-"pay": "£57,528–£64,750/yr",
-"hours": "",
-"closing": "2026-12-03",
-"url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9344-26-00006",
-"level": "Needs experience",
-"source": "NHS Jobs",
-"go": "es9tmqa",
-"place": "Ashford"
-},
-{
-"id": "nhs:5743166",
+"id": "nhs:5743169",
+"go": "4gfijes5",
+"place": "Dover, CT16 2AH",
 "title": "Mental Health Together Navigator",
 "employer": "Porchlight",
-"town": "Ashford",
+"town": "Dover",
 "pay": "£28,675/yr",
 "hours": "",
 "closing": "2026-12-03",
-"url": "https://beta.jobs.nhs.uk/candidate/jobadvert/B0347-26-00001",
+"url": "https://beta.jobs.nhs.uk/candidate/jobadvert/B0347-26-00004",
 "level": "Senior / management",
-"source": "NHS Jobs",
-"go": "3d0av26p",
-"place": "Ashford"
+"source": "NHS Jobs"
 },
 {
-"id": "nhs:5739372",
-"title": "Clinical Nurse Specialist - Children's Diabetes",
-"employer": "East Kent Hospitals University NHS Foundation Trust",
-"town": "Ashford",
-"pay": "£49,387–£56,515/yr",
-"hours": "",
+"id": "emp:2gether support solutions (east kent hospitals):860",
+"go": "7hz8f7s",
+"place": "Business Support PA to the Director of Facilities (Part Time) Kent and Canterbury Hospital, Ethelbert Road, Canterbury, United Kingdom £28,000 - £32,000 per annum (pro rata) Permanent Apply by 3 December, 2026 Posted on",
+"title": "Business Support PA to the Director of Facilities (Part Time)",
+"employer": "2gether Support Solutions",
+"town": "Canterbury",
+"pay": "£28,000–£32,000/yr",
+"hours": "Part-time",
 "closing": "2026-12-03",
-"url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9344-26-00011",
+"url": "https://vacancies.2gethersupportsolutions.org/jobs/job/Business-Support-PA-to-the-Director-of-Facilities-Part-Time/860",
 "level": "Senior / management",
-"source": "NHS Jobs",
-"go": "aw212vsu",
-"place": "Ashford"
-},
-{
-"id": "nhs:5739227",
-"title": "Decontamination Technician",
-"employer": "East Kent Hospitals University NHS Foundation Trust",
-"town": "Ashford",
-"pay": "£25,760–£27,476/yr",
-"hours": "",
-"closing": "2026-12-03",
-"url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9344-26-00010",
-"level": "Senior / management",
-"source": "NHS Jobs",
-"go": "b0i65v3v",
-"place": "Ashford"
-},
-{
-"id": "emp:east kent college group:vacancies4954earlyyearslecturerhtml",
-"title": "Early Years Lecturer",
-"employer": "East Kent College Group",
-"town": "Broadstairs",
-"pay": "£37,374–£40,945/yr",
-"hours": "",
-"closing": "2026-12-03",
-"url": "https://jobs.ekcgroup.ac.uk/vacancies/4954/early-years-lecturer.html",
-"level": "Senior / management",
-"source": "East Kent College Group",
-"go": "1ods33ab",
-"place": "Broadstairs"
+"source": "2gether Support Solutions (East Kent hospitals)"
 },
 {
 "id": "reed:57595005",
+"go": "33gze1x8",
+"place": "Herne Bay",
 "title": "Head Housekeeper",
 "employer": "Avery Healthcare Group",
 "town": "Herne Bay",
@@ -1188,12 +658,12 @@
 "closing": "2026-12-04",
 "url": "https://www.reed.co.uk/jobs/head-housekeeper/57595005",
 "level": "Senior / management",
-"source": "Reed",
-"go": "33gze1x8",
-"place": "Herne Bay"
+"source": "Reed"
 },
 {
 "id": "reed:57489397",
+"go": "7u5ecp26",
+"place": "Canterbury",
 "title": "Cover Supervisor",
 "employer": "Tradewind Recruitment",
 "town": "Canterbury",
@@ -1202,12 +672,12 @@
 "closing": "2026-12-04",
 "url": "https://www.reed.co.uk/jobs/cover-supervisor/57489397",
 "level": "Senior / management",
-"source": "Reed",
-"go": "7u5ecp26",
-"place": "Canterbury"
+"source": "Reed"
 },
 {
 "id": "reed:57619461",
+"go": "37zgtiqv",
+"place": "Canterbury",
 "title": "Children’s Social Work Team Manager, Youth Justice Team, Canterbury area",
 "employer": "PPR Social Care",
 "town": "Canterbury",
@@ -1216,12 +686,12 @@
 "closing": "2026-12-04",
 "url": "https://www.reed.co.uk/jobs/childrens-social-work-team-manager-youth-justice-team-canterbury-area/57619461",
 "level": "Senior / management",
-"source": "Reed",
-"go": "37zgtiqv",
-"place": "Canterbury"
+"source": "Reed"
 },
 {
 "id": "reed:57489349",
+"go": "ci54wr2k",
+"place": "Canterbury",
 "title": "Supply Teacher",
 "employer": "Tradewind Recruitment",
 "town": "Canterbury",
@@ -1230,12 +700,12 @@
 "closing": "2026-12-04",
 "url": "https://www.reed.co.uk/jobs/supply-teacher/57489349",
 "level": "Senior / management",
-"source": "Reed",
-"go": "ci54wr2k",
-"place": "Canterbury"
+"source": "Reed"
 },
 {
 "id": "reed:57487999",
+"go": "1wlq9hwd",
+"place": "Canterbury",
 "title": "Payroll Bureau Supervisor",
 "employer": "Fresh People",
 "town": "Canterbury",
@@ -1244,12 +714,12 @@
 "closing": "2026-12-04",
 "url": "https://www.reed.co.uk/jobs/payroll-bureau-supervisor/57487999",
 "level": "Senior / management",
-"source": "Reed",
-"go": "1wlq9hwd",
-"place": "Canterbury"
+"source": "Reed"
 },
 {
 "id": "reed:57537569",
+"go": "2m2hb7uo",
+"place": "Sittingbourne",
 "title": "QC Quality Technician",
 "employer": "Pearson Whiffin Recruitment",
 "town": "Sittingbourne",
@@ -1258,12 +728,12 @@
 "closing": "2026-12-04",
 "url": "https://www.reed.co.uk/jobs/qc-quality-technician/57537569",
 "level": "Senior / management",
-"source": "Reed",
-"go": "2m2hb7uo",
-"place": "Sittingbourne"
+"source": "Reed"
 },
 {
 "id": "reed:57489728",
+"go": "6yuph70h",
+"place": "Ashford",
 "title": "PMLD Teaching Assistant",
 "employer": "Tradewind Recruitment",
 "town": "Ashford",
@@ -1272,12 +742,12 @@
 "closing": "2026-12-04",
 "url": "https://www.reed.co.uk/jobs/pmld-teaching-assistant/57489728",
 "level": "Needs experience",
-"source": "Reed",
-"go": "6yuph70h",
-"place": "Ashford"
+"source": "Reed"
 },
 {
 "id": "reed:57489649",
+"go": "3ryij6nj",
+"place": "Ashford",
 "title": "Higher Level Teaching Assistant (HLTA)",
 "employer": "Tradewind Recruitment",
 "town": "Ashford",
@@ -1286,12 +756,12 @@
 "closing": "2026-12-04",
 "url": "https://www.reed.co.uk/jobs/higher-level-teaching-assistant-hlta/57489649",
 "level": "Senior / management",
-"source": "Reed",
-"go": "3ryij6nj",
-"place": "Ashford"
+"source": "Reed"
 },
 {
 "id": "reed:57488950",
+"go": "cxnuk7et",
+"place": "Whitstable",
 "title": "CNC Setter/Whistable, Kent",
 "employer": "Office Angels",
 "town": "Whitstable",
@@ -1300,12 +770,12 @@
 "closing": "2026-12-04",
 "url": "https://www.reed.co.uk/jobs/cnc-setter-whistable-kent/57488950",
 "level": "Senior / management",
-"source": "Reed",
-"go": "cxnuk7et",
-"place": "Whitstable"
+"source": "Reed"
 },
 {
 "id": "reed:57488799",
+"go": "7sztpkaz",
+"place": "Ashford",
 "title": "Production Manager/Ashford, Kent/£45k",
 "employer": "Office Angels",
 "town": "Ashford",
@@ -1314,26 +784,12 @@
 "closing": "2026-12-04",
 "url": "https://www.reed.co.uk/jobs/production-manager-ashford-kent--16345k/57488799",
 "level": "Senior / management",
-"source": "Reed",
-"go": "7sztpkaz",
-"place": "Ashford"
-},
-{
-"id": "tv:student-engagement-support-officer",
-"title": "Student Engagement & Support Officer",
-"employer": "The Abbey School",
-"town": "Faversham",
-"pay": "£26,956–£27,765/yr",
-"hours": "Part-time",
-"closing": "2026-12-04",
-"url": "https://teaching-vacancies.service.gov.uk/jobs/student-engagement-support-officer",
-"level": "Senior / management",
-"source": "Teaching Vacancies",
-"go": "47lfc72n",
-"place": "Faversham"
+"source": "Reed"
 },
 {
 "id": "tv:srp-inclusion-specialist",
+"go": "6is785mh",
+"place": "Faversham, ME13 7NU",
 "title": "SRP Inclusion Specialist",
 "employer": "Bysing Wood Primary School",
 "town": "Faversham",
@@ -1342,12 +798,12 @@
 "closing": "2026-12-04",
 "url": "https://teaching-vacancies.service.gov.uk/jobs/srp-inclusion-specialist",
 "level": "Senior / management",
-"source": "Teaching Vacancies",
-"go": "6is785mh",
-"place": "Faversham"
+"source": "Teaching Vacancies"
 },
 {
 "id": "nhs:5743504",
+"go": "13121hmy",
+"place": "Canterbury, CT1 3NG",
 "title": "Information Business Partner",
 "employer": "East Kent Hospitals University NHS Foundation Trust",
 "town": "Canterbury",
@@ -1356,12 +812,12 @@
 "closing": "2026-12-04",
 "url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9344-26-00016",
 "level": "Senior / management",
-"source": "NHS Jobs",
-"go": "13121hmy",
-"place": "Canterbury"
+"source": "NHS Jobs"
 },
 {
 "id": "nhs:5743485",
+"go": "2bhc2x3m",
+"place": "Canterbury,, CT1 3NG",
 "title": "Senior Medical Education Manager KCH",
 "employer": "East Kent Hospitals University NHS Foundation Trust",
 "town": "Canterbury",
@@ -1370,26 +826,12 @@
 "closing": "2026-12-04",
 "url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9344-26-00015",
 "level": "Senior / management",
-"source": "NHS Jobs",
-"go": "2bhc2x3m",
-"place": "Canterbury"
-},
-{
-"id": "nhs:5741109",
-"title": "Liaison Psychiatry Practitioner",
-"employer": "Kent and Medway Mental Health NHS Trust",
-"town": "Ashford",
-"pay": "£39,959–£48,117/yr",
-"hours": "",
-"closing": "2026-12-04",
-"url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9380-26-00005",
-"level": "Senior / management",
-"source": "NHS Jobs",
-"go": "c8hs2bpn",
-"place": "Ashford"
+"source": "NHS Jobs"
 },
 {
 "id": "reed:57598821",
+"go": "brfd509h",
+"place": "South Ashford",
 "title": "Trading Standards Officer",
 "employer": "Kent County Council",
 "town": "Ashford",
@@ -1398,12 +840,12 @@
 "closing": "2026-12-05",
 "url": "https://www.reed.co.uk/jobs/trading-standards-officer/57598821",
 "level": "Senior / management",
-"source": "Reed",
-"go": "brfd509h",
-"place": "Ashford"
+"source": "Reed"
 },
 {
 "id": "reed:57491231",
+"go": "8y9z4jzt",
+"place": "Ashford",
 "title": "Field Service Engineer (Full Training on Compressors)",
 "employer": "Ernest Gordon Recruitment",
 "town": "Ashford",
@@ -1412,12 +854,12 @@
 "closing": "2026-12-06",
 "url": "https://www.reed.co.uk/jobs/field-service-engineer-full-training-on-compressors/57491231",
 "level": "Senior / management",
-"source": "Reed",
-"go": "8y9z4jzt",
-"place": "Ashford"
+"source": "Reed"
 },
 {
 "id": "reed:57490979",
+"go": "2erff16k",
+"place": "Ashford",
 "title": "Heating Engineer",
 "employer": "Effective Recruitment Solutions",
 "town": "Ashford",
@@ -1426,12 +868,12 @@
 "closing": "2026-12-06",
 "url": "https://www.reed.co.uk/jobs/heating-engineer/57490979",
 "level": "Senior / management",
-"source": "Reed",
-"go": "2erff16k",
-"place": "Ashford"
+"source": "Reed"
 },
 {
 "id": "reed:57599436",
+"go": "9emo63v5",
+"place": "Ashford",
 "title": "EHC Assessment Officer",
 "employer": "Kent County Council",
 "town": "Ashford",
@@ -1440,12 +882,12 @@
 "closing": "2026-12-06",
 "url": "https://www.reed.co.uk/jobs/ehc-assessment-officer/57599436",
 "level": "Senior / management",
-"source": "Reed",
-"go": "9emo63v5",
-"place": "Ashford"
+"source": "Reed"
 },
 {
 "id": "tv:teacher-0-6-fte-aspire-school",
+"go": "bay3a8mz",
+"place": "Sittingbourne, ME10 5DA",
 "title": "Teacher (0.6 FTE)",
 "employer": "Aspire School",
 "town": "Sittingbourne",
@@ -1454,12 +896,40 @@
 "closing": "2026-12-06",
 "url": "https://teaching-vacancies.service.gov.uk/jobs/teacher-0-6-fte-aspire-school",
 "level": "Senior / management",
-"source": "Teaching Vacancies",
-"go": "bay3a8mz",
-"place": "Sittingbourne"
+"source": "Teaching Vacancies"
+},
+{
+"id": "tv:-lecturer-ekc-group-broadstairs-kent",
+"go": "1ngalacn",
+"place": "Broadstairs, CT10 1PN",
+"title": "Maths Lecturer",
+"employer": "EKC Group",
+"town": "Broadstairs",
+"pay": "£37,374–£40,945/yr",
+"hours": "Full or part-time",
+"closing": "2026-12-06",
+"url": "https://teaching-vacancies.service.gov.uk/jobs/maths-lecturer-ekc-group-broadstairs-kent",
+"level": "Senior / management",
+"source": "Teaching Vacancies"
+},
+{
+"id": "nhs:5745154",
+"go": "8lczhhc3",
+"place": "Margate, CT9 4AN",
+"title": "Consultant in Critical Care (QEH)",
+"employer": "East Kent Hospitals University NHS Foundation Trust",
+"town": "Margate",
+"pay": "£113,565–£150,569/yr",
+"hours": "",
+"closing": "2026-12-06",
+"url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9344-26-00017",
+"level": "Senior / management",
+"source": "NHS Jobs"
 },
 {
 "id": "nhs:5745682",
+"go": "9wlx2vm1",
+"place": "Canterbury, CT2 7PB",
 "title": "Clinical Services Care Co-Ordinator",
 "employer": "University Medical Centre",
 "town": "Canterbury",
@@ -1468,12 +938,12 @@
 "closing": "2026-12-06",
 "url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A3620-26-00000",
 "level": "Senior / management",
-"source": "NHS Jobs",
-"go": "9wlx2vm1",
-"place": "Canterbury"
+"source": "NHS Jobs"
 },
 {
 "id": "nhs:5745247",
+"go": "cm36hfip",
+"place": "Canterbury, CT13NG",
 "title": "Neurophysiology Consultant",
 "employer": "East Kent Hospitals University NHS Foundation Trust",
 "town": "Canterbury",
@@ -1482,12 +952,12 @@
 "closing": "2026-12-06",
 "url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9344-26-00018",
 "level": "Senior / management",
-"source": "NHS Jobs",
-"go": "cm36hfip",
-"place": "Canterbury"
+"source": "NHS Jobs"
 },
 {
 "id": "nhs:5746859",
+"go": "62qn9j7n",
+"place": "Ashford, TN24 0GP",
 "title": "Care Coordinator",
 "employer": "Integrated Care 24",
 "town": "Ashford",
@@ -1496,40 +966,26 @@
 "closing": "2026-12-06",
 "url": "https://beta.jobs.nhs.uk/candidate/jobadvert/B0214-26-00000",
 "level": "Senior / management",
-"source": "NHS Jobs",
-"go": "62qn9j7n",
-"place": "Ashford"
+"source": "NHS Jobs"
 },
 {
-"id": "emp:east kent college group:technologyservicedesksupervisorhtml",
-"title": "Technology Service Desk Supervisor",
-"employer": "East Kent College Group",
-"town": "Broadstairs",
-"pay": "£31,164/yr",
+"id": "emp:2gether support solutions (east kent hospitals):847",
+"go": "9rdo2jdp",
+"place": "Mechanical and Electrical Team Leader (12 Month Fixed Term Contract) William Harvey Hospital, Kennington Road, Ashford, United Kingdom £41,000 to £45,000 per annum Fixed Term Apply by 6 December, 2026 Posted on",
+"title": "Mechanical and Electrical Team Leader (12 Month Fixed Term Contract)",
+"employer": "2gether Support Solutions",
+"town": "Ashford",
+"pay": "£41,000–£45,000/yr",
 "hours": "",
 "closing": "2026-12-06",
-"url": "https://jobs.ekcgroup.ac.uk/vacancies/4964/technology-service-desk-supervisor.html",
+"url": "https://vacancies.2gethersupportsolutions.org/jobs/job/Mechanical-and-Electrical-Team-Leader-12-Month-Fixed-Term-Contract/847",
 "level": "Senior / management",
-"source": "East Kent College Group",
-"go": "ugm8pp4",
-"place": "Broadstairs"
-},
-{
-"id": "emp:east kent college group:acukvacancies4966mathslecturerhtml",
-"title": "Maths Lecturer",
-"employer": "East Kent College Group",
-"town": "Dover",
-"pay": "£37,374–£40,945/yr",
-"hours": "",
-"closing": "2026-12-06",
-"url": "https://jobs.ekcgroup.ac.uk/vacancies/4966/maths-lecturer.html",
-"level": "Senior / management",
-"source": "East Kent College Group",
-"go": "8vswd71j",
-"place": "Dover"
+"source": "2gether Support Solutions (East Kent hospitals)"
 },
 {
 "id": "reed:57545888",
+"go": "3p92tl0h",
+"place": "Canterbury",
 "title": "Legal Cashier",
 "employer": "Farrer Barnes",
 "town": "Canterbury",
@@ -1538,12 +994,12 @@
 "closing": "2026-12-07",
 "url": "https://www.reed.co.uk/jobs/legal-cashier/57545888",
 "level": "Needs experience",
-"source": "Reed",
-"go": "3p92tl0h",
-"place": "Canterbury"
+"source": "Reed"
 },
 {
 "id": "reed:57544006",
+"go": "v2xd6u0",
+"place": "Thanington",
 "title": "Family & Childcare Legal Secretary",
 "employer": "qed legal",
 "town": "Thanington",
@@ -1552,12 +1008,12 @@
 "closing": "2026-12-07",
 "url": "https://www.reed.co.uk/jobs/family-amp-childcare-legal-secretary-canterbury/57544006",
 "level": "Senior / management",
-"source": "Reed",
-"go": "v2xd6u0",
-"place": "Thanington"
+"source": "Reed"
 },
 {
 "id": "reed:57493981",
+"go": "au7elqys",
+"place": "Ashford",
 "title": "Accountancy Administrator",
 "employer": "Office Angels",
 "town": "Ashford",
@@ -1566,12 +1022,12 @@
 "closing": "2026-12-07",
 "url": "https://www.reed.co.uk/jobs/accountancy-administrator--xero-essential/57493981",
 "level": "Needs experience",
-"source": "Reed",
-"go": "au7elqys",
-"place": "Ashford"
+"source": "Reed"
 },
 {
 "id": "reed:57493584",
+"go": "kz7j7v9",
+"place": "Ashford",
 "title": "MIG Welder",
 "employer": "Office Angels",
 "town": "Ashford",
@@ -1580,12 +1036,12 @@
 "closing": "2026-12-07",
 "url": "https://www.reed.co.uk/jobs/mig-welder/57493584",
 "level": "Senior / management",
-"source": "Reed",
-"go": "kz7j7v9",
-"place": "Ashford"
+"source": "Reed"
 },
 {
 "id": "tv:al-supervisor-minterne-junior-school",
+"go": "27jldqm4",
+"place": "Sittingbourne, ME10 1SB",
 "title": "Midday Meal Supervisor",
 "employer": "Minterne Junior School",
 "town": "Sittingbourne",
@@ -1594,12 +1050,12 @@
 "closing": "2026-12-07",
 "url": "https://teaching-vacancies.service.gov.uk/jobs/midday-meal-supervisor-minterne-junior-school",
 "level": "Senior / management",
-"source": "Teaching Vacancies",
-"go": "27jldqm4",
-"place": "Sittingbourne"
+"source": "Teaching Vacancies"
 },
 {
 "id": "nhs:5745304",
+"go": "3m6ub6iy",
+"place": "Margate, CT9 4AN",
 "title": "Consultant in Palliative Medicine (QEH)",
 "employer": "East Kent Hospitals University NHS Foundation Trust",
 "town": "Margate",
@@ -1608,628 +1064,54 @@
 "closing": "2026-12-07",
 "url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9344-26-00020",
 "level": "Senior / management",
-"source": "NHS Jobs",
-"go": "3m6ub6iy",
-"place": "Margate"
+"source": "NHS Jobs"
 },
 {
-"id": "emp:hrgo recruitment:rehouseoperativeoscnswj4ZHfkuGqRYYyGQE",
-"title": "Warehouse Operative",
-"employer": "HRGO Recruitment",
+"id": "nhs:5745293",
+"go": "4ce33shs",
+"place": "Ashford, TN24 0LZ",
+"title": "Consultant Oral & Maxillofacial Surgery (OMFS)",
+"employer": "East Kent Hospitals University NHS Foundation Trust",
 "town": "Ashford",
-"pay": "£12.71/hr",
+"pay": "£113,565–£150,569/yr",
 "hours": "",
 "closing": "2026-12-07",
-"url": "https://www.hrgo.co.uk/job/warehouse-operative/oscnswj4ZHfkuGqRYYyGQE",
-"level": "Needs experience",
-"source": "HRGO Recruitment",
-"go": "24ss9jcd",
-"place": "Ashford"
-},
-{
-"id": "emp:hrgo recruitment:rehouselogisticsuwRD2WtHePRFcnsoYZ62kd",
-"title": "Production - Assembly Operative - Warehouse Logistics",
-"employer": "HRGO Recruitment",
-"town": "Sittingbourne",
-"pay": "£12.71/hr",
-"hours": "",
-"closing": "2026-12-07",
-"url": "https://www.hrgo.co.uk/job/production-assembly-operative-warehouse-logistics/uwRD2WtHePRFcnsoYZ62kd",
-"level": "Needs experience",
-"source": "HRGO Recruitment",
-"go": "7yh8qh8z",
-"place": "Sittingbourne"
-},
-{
-"id": "emp:hrgo recruitment:stanthsemanagercGHb33svgRSNyKvU3UUL7f",
-"title": "Assistant HS&E Manager",
-"employer": "HRGO Recruitment",
-"town": "Deal",
-"pay": "£50,000–£55,000/yr",
-"hours": "",
-"closing": "2026-12-07",
-"url": "https://www.hrgo.co.uk/job/assistant-hse-manager/cGHb33svgRSNyKvU3UUL7f",
+"url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9344-26-00019",
 "level": "Senior / management",
-"source": "HRGO Recruitment",
-"go": "akrfpc8u",
-"place": "Deal"
+"source": "NHS Jobs"
 },
 {
-"id": "emp:hrgo recruitment:737",
-"title": "Purchase Ledger Assistant",
-"employer": "HRGO Recruitment",
+"id": "emp:greggs:65457",
+"go": "9n690t1j",
+"place": "Shift Manager 8 Westgate Street Bath, United Kingdom £13.80 per hour. Permanent Apply by 7 December, 2026 Posted on 7 November, 2026",
+"title": "Shift Manager",
+"employer": "Greggs",
+"town": "Westgate",
+"pay": "£13.80/hr",
+"hours": "",
+"closing": "2026-12-07",
+"url": "https://careerssearch.greggs.co.uk/jobs/job/Shift-Manager/65457",
+"level": "Senior / management",
+"source": "Greggs"
+},
+{
+"id": "emp:2gether support solutions (east kent hospitals):854",
+"go": "1dui3mv5",
+"place": "Mechanical and Electrical Team Leader (12 Month Fixed Term Contract) Kent and Canterbury Hospital , Flexible £41000 - £45000 Fixed Term Apply by 7 December, 2026 Posted on 13 November, 2026",
+"title": "Mechanical and Electrical Team Leader (12 Month Fixed Term Contract)",
+"employer": "2gether Support Solutions",
 "town": "Canterbury",
-"pay": "£14.00/hr",
+"pay": "£36,000–£39,000/yr",
 "hours": "",
 "closing": "2026-12-07",
-"url": "https://www.hrgo.co.uk/job/purchase-ledger-assistant/fw737tu2TFbHAVKbGxbdn6",
-"level": "Needs experience",
-"source": "HRGO Recruitment",
-"go": "1hc08sh7",
-"place": "Canterbury"
-},
-{
-"id": "emp:hrgo recruitment:rehouseoperativeoA1GUUJHHwarWTFyKCJa2a",
-"title": "Van driver/Warehouse operative",
-"employer": "HRGO Recruitment",
-"town": "Deal",
-"pay": "See advert",
-"hours": "",
-"closing": "2026-12-07",
-"url": "https://www.hrgo.co.uk/job/van-driver-warehouse-operative/oA1GUUJHHwarWTFyKCJa2a",
-"level": "Needs experience",
-"source": "HRGO Recruitment",
-"go": "czamo8e1",
-"place": "Deal"
-},
-{
-"id": "emp:hrgo recruitment:ntenanceengineers43mJ9jKcnNmhwLpHxSwdP",
-"title": "Process & Maintenance Engineer",
-"employer": "HRGO Recruitment",
-"town": "Ramsgate",
-"pay": "See advert",
-"hours": "",
-"closing": "2026-12-07",
-"url": "https://www.hrgo.co.uk/job/process-maintenance-engineer/s43mJ9jKcnNmhwLpHxSwdP",
+"url": "https://vacancies.2gethersupportsolutions.org/jobs/job/Mechanical-and-Electrical-Team-Leader-12-Month-Fixed-Term-Contract/854",
 "level": "Senior / management",
-"source": "HRGO Recruitment",
-"go": "1cnxzjrk",
-"place": "Ramsgate"
-},
-{
-"id": "emp:hrgo recruitment:coukjobwelder6EUkc8iY7zptsKJS1WVeaQ",
-"title": "Welder",
-"employer": "HRGO Recruitment",
-"town": "Ashford",
-"pay": "£34,000–£37,000/yr",
-"hours": "",
-"closing": "2026-12-07",
-"url": "https://www.hrgo.co.uk/job/welder/6EUkc8iY7zptsKJS1WVeaQ",
-"level": "Senior / management",
-"source": "HRGO Recruitment",
-"go": "a24dlpfu",
-"place": "Ashford"
-},
-{
-"id": "emp:hrgo recruitment:machineoperativeu5r32oAL1xLX6tmn3suiUm",
-"title": "Zund Machine Operative",
-"employer": "HRGO Recruitment",
-"town": "Ashford",
-"pay": "£32,000–£35,000/yr",
-"hours": "",
-"closing": "2026-12-07",
-"url": "https://www.hrgo.co.uk/job/zund-machine-operative/u5r32oAL1xLX6tmn3suiUm",
-"level": "Needs experience",
-"source": "HRGO Recruitment",
-"go": "3smv0z17",
-"place": "Ashford"
-},
-{
-"id": "emp:hrgo recruitment:ccountsassistanthJpQm7WL8ER1XWS26KdBvv",
-"title": "Accounts Assistant",
-"employer": "HRGO Recruitment",
-"town": "Deal",
-"pay": "£28,000–£30,000/yr",
-"hours": "",
-"closing": "2026-12-07",
-"url": "https://www.hrgo.co.uk/job/accounts-assistant/hJpQm7WL8ER1XWS26KdBvv",
-"level": "Needs experience",
-"source": "HRGO Recruitment",
-"go": "26ye267p",
-"place": "Deal"
-},
-{
-"id": "emp:hrgo recruitment:itioningengineertk5NQ3styYCJjUZn5Pnzuy",
-"title": "F-Gas Refrigeration & Air Conditioning Engineer",
-"employer": "HRGO Recruitment",
-"town": "Ashford",
-"pay": "See advert",
-"hours": "",
-"closing": "2026-12-07",
-"url": "https://www.hrgo.co.uk/job/fgas-refrigeration-air-conditioning-engineer/tk5NQ3styYCJjUZn5Pnzuy",
-"level": "Senior / management",
-"source": "HRGO Recruitment",
-"go": "3qy6hlss",
-"place": "Ashford"
-},
-{
-"id": "emp:hrgo recruitment:mmoniaexperienceuZeSR8j9MG2WPNZzeqHtpz",
-"title": "Industrial Refrigeration Engineer - Ammonia Experience",
-"employer": "HRGO Recruitment",
-"town": "Ashford",
-"pay": "£65,000–£100,000/yr",
-"hours": "",
-"closing": "2026-12-07",
-"url": "https://www.hrgo.co.uk/job/industrial-refrigeration-engineer-ammonia-experience/uZeSR8j9MG2WPNZzeqHtpz",
-"level": "Senior / management",
-"source": "HRGO Recruitment",
-"go": "8875nve1",
-"place": "Ashford"
-},
-{
-"id": "emp:hrgo recruitment:bclearanceclerk5u7vuZDZwBWeHhQc7R6X2i",
-"title": "Clearance Clerk",
-"employer": "HRGO Recruitment",
-"town": "Ashford",
-"pay": "£26,000–£29,000/yr",
-"hours": "",
-"closing": "2026-12-07",
-"url": "https://www.hrgo.co.uk/job/clearance-clerk/5u7vuZDZwBWeHhQc7R6X2i",
-"level": "Needs experience",
-"source": "HRGO Recruitment",
-"go": "dkm06u8c",
-"place": "Ashford"
-},
-{
-"id": "emp:hrgo recruitment:jobrefuseloader64sRfDFZxwywj8TcS6NxyT",
-"title": "Refuse Loader",
-"employer": "HRGO Recruitment",
-"town": "Sittingbourne",
-"pay": "£12.71/hr",
-"hours": "",
-"closing": "2026-12-07",
-"url": "https://www.hrgo.co.uk/job/refuse-loader/64sRfDFZxwywj8TcS6NxyT",
-"level": "Needs experience",
-"source": "HRGO Recruitment",
-"go": "779wnv4o",
-"place": "Sittingbourne"
-},
-{
-"id": "emp:hrgo recruitment:sclearanceclerk4wTmyvZyzhJxQAnfRPtt5F",
-"title": "Customs Clearance Clerk",
-"employer": "HRGO Recruitment",
-"town": "Dover",
-"pay": "£28,000–£32,000/yr",
-"hours": "",
-"closing": "2026-12-07",
-"url": "https://www.hrgo.co.uk/job/customs-clearance-clerk/4wTmyvZyzhJxQAnfRPtt5F",
-"level": "Needs experience",
-"source": "HRGO Recruitment",
-"go": "6t0rbxu8",
-"place": "Dover"
-},
-{
-"id": "emp:hrgo recruitment:jobadministratormMSvJAS4E2HkAVapHuoKAB",
-"title": "Administrator",
-"employer": "HRGO Recruitment",
-"town": "Sittingbourne",
-"pay": "£12.74/hr",
-"hours": "",
-"closing": "2026-12-07",
-"url": "https://www.hrgo.co.uk/job/administrator/mMSvJAS4E2HkAVapHuoKAB",
-"level": "Needs experience",
-"source": "HRGO Recruitment",
-"go": "4xmffd8c",
-"place": "Sittingbourne"
-},
-{
-"id": "emp:hrgo recruitment:yforkliftdriverd9d9EKTPPA5GwLKjX5FUwX",
-"title": "Day - Forklift driver",
-"employer": "HRGO Recruitment",
-"town": "Ashford",
-"pay": "£13.00–£43.00/hr",
-"hours": "",
-"closing": "2026-12-07",
-"url": "https://www.hrgo.co.uk/job/day-forklift-driver/d9d9EKTPPA5GwLKjX5FUwX",
-"level": "Needs experience",
-"source": "HRGO Recruitment",
-"go": "b2to3180",
-"place": "Ashford"
-},
-{
-"id": "emp:eurofins uk:744000158252754",
-"title": "Clinical Supply Operations Support Specialist",
-"employer": "Eurofins UK",
-"town": "Sandwich",
-"pay": "See advert",
-"hours": "Full-time",
-"closing": "2026-12-07",
-"url": "https://jobs.smartrecruiters.com/Eurofins/744000158252754",
-"level": "Senior / management",
-"source": "Eurofins UK",
-"go": "cltspb0n",
-"place": "Sandwich"
-},
-{
-"id": "emp:kreston reeves:607879",
-"title": "Credit Controller",
-"employer": "Kreston Reeves",
-"town": "Canterbury",
-"pay": "See advert",
-"hours": "Full-time",
-"closing": "2026-12-07",
-"url": "https://krestonreeves.pinpointhq.com/en/postings/27b51454-aa59-4f36-a941-0aeaf6ec82f0",
-"level": "Senior / management",
-"source": "Kreston Reeves",
-"go": "6ihnli82",
-"place": "Canterbury"
-},
-{
-"id": "emp:boots opticians:75861045",
-"title": "No7 Seasonal Advisor",
-"employer": "Boots Opticians",
-"town": "Canterbury",
-"pay": "See advert",
-"hours": "Full-time",
-"closing": "2026-12-07",
-"url": "https://www.boots.jobs/job/75861045",
-"level": "Senior / management",
-"source": "Boots Opticians",
-"go": "lpjmp6e",
-"place": "Canterbury"
-},
-{
-"id": "emp:morrisons:4568",
-"title": "Market Street Manager",
-"employer": "Morrisons",
-"town": "Sittingbourne",
-"pay": "See advert",
-"hours": "Full-time",
-"closing": "2026-12-07",
-"url": "https://www.morrisons.jobs/jobs/market-street-manager-in-sittingbourne.7175",
-"level": "Senior / management",
-"source": "Morrisons",
-"go": "drm8v4vn",
-"place": "Sittingbourne"
-},
-{
-"id": "emp:morrisons:3322",
-"title": "Pharmacy Manager",
-"employer": "Morrisons",
-"town": "Canterbury",
-"pay": "See advert",
-"hours": "Full-time",
-"closing": "2026-12-07",
-"url": "https://www.morrisons.jobs/jobs/pharmacy-manager-in-canterbury.6882",
-"level": "Senior / management",
-"source": "Morrisons",
-"go": "1fsb5zz3",
-"place": "Canterbury"
-},
-{
-"id": "emp:asda:R-112600",
-"title": "Team Leader",
-"employer": "Asda",
-"town": "Sittingbourne",
-"pay": "See advert",
-"hours": "Full-time",
-"closing": "2026-12-07",
-"url": "https://www.asda.jobs/jobs/team-leader-in-sittingbourne.40889",
-"level": "Senior / management",
-"source": "Asda",
-"go": "ssnqh74",
-"place": "Sittingbourne"
-},
-{
-"id": "emp:asda:R-112424",
-"title": "Store Manager",
-"employer": "Asda",
-"town": "Dover",
-"pay": "See advert",
-"hours": "Full-time",
-"closing": "2026-12-07",
-"url": "https://www.asda.jobs/jobs/store-manager-in-dover.40764",
-"level": "Senior / management",
-"source": "Asda",
-"go": "bfyw8sw3",
-"place": "Dover"
-},
-{
-"id": "emp:asda:R-111829",
-"title": "Pharmacy Colleague",
-"employer": "Asda",
-"town": "Sittingbourne",
-"pay": "See advert",
-"hours": "Part-time",
-"closing": "2026-12-07",
-"url": "https://www.asda.jobs/jobs/pharmacy-colleague-in-sittingbourne.40584",
-"level": "Senior / management",
-"source": "Asda",
-"go": "1ug6zi4e",
-"place": "Sittingbourne"
-},
-{
-"id": "emp:asda:R-111793",
-"title": "Practice Manager",
-"employer": "Asda",
-"town": "Ramsgate",
-"pay": "See advert",
-"hours": "Full-time",
-"closing": "2026-12-07",
-"url": "https://www.asda.jobs/jobs/practice-manager-in-ramsgate.40531",
-"level": "Senior / management",
-"source": "Asda",
-"go": "hm6t6lq",
-"place": "Ramsgate"
-},
-{
-"id": "emp:boots:75861045",
-"title": "No7 Seasonal Advisor",
-"employer": "Boots",
-"town": "Canterbury",
-"pay": "See advert",
-"hours": "Full-time",
-"closing": "2026-12-07",
-"url": "https://www.boots.jobs/job/75861045",
-"level": "Senior / management",
-"source": "Boots",
-"go": "3sk4kvyc",
-"place": "Canterbury"
-},
-{
-"id": "emp:boots:75827914",
-"title": "Relief Pharmacist",
-"employer": "Boots",
-"town": "Canterbury",
-"pay": "See advert",
-"hours": "Part-time",
-"closing": "2026-12-07",
-"url": "https://www.boots.jobs/job/75827914",
-"level": "Senior / management",
-"source": "Boots",
-"go": "dd5sl0uc",
-"place": "Canterbury"
-},
-{
-"id": "emp:sainsbury's:nsburysjobsjobsdescription400097146",
-"title": "Customer and Trading Manager – Online",
-"employer": "Sainsbury's",
-"town": "Hampton",
-"pay": "See advert",
-"hours": "Full-time",
-"closing": "2026-12-07",
-"url": "https://www.sainsburys.jobs/jobs/description/400097146/",
-"level": "Senior / management",
-"source": "Sainsbury's",
-"go": "a8jul5zi",
-"place": "Hampton"
-},
-{
-"id": "emp:tk maxx / homesense:REQ176097",
-"title": "Loss Prevention Officer",
-"employer": "TK Maxx",
-"town": "Ashford",
-"pay": "See advert",
-"hours": "Full-time",
-"closing": "2026-12-07",
-"url": "https://jobs.tjx.com/global/en/job/REQ176097",
-"level": "Senior / management",
-"source": "TK Maxx / Homesense",
-"go": "brwnqb6a",
-"place": "Ashford"
-},
-{
-"id": "emp:kfc:2861474",
-"title": "Team Leader",
-"employer": "KFC",
-"town": "Whitstable",
-"pay": "See advert",
-"hours": "Full-time",
-"closing": "2026-12-07",
-"url": "https://careers.kfc.co.uk/jobs/team-leader-in-whitstable.4924",
-"level": "Senior / management",
-"source": "KFC",
-"go": "8powhq0p",
-"place": "Whitstable"
-},
-{
-"id": "emp:compass group (chartwells, eurest, medirest):75860443",
-"title": "Chef",
-"employer": "Compass Group (Chartwells, Eurest, Medirest)",
-"town": "Margate",
-"pay": "£13.90/hr",
-"hours": "Part-time",
-"closing": "2026-12-07",
-"url": "https://jobs.compass-group.co.uk/job/75860443",
-"level": "Senior / management",
-"source": "Compass Group (Chartwells, Eurest, Medirest)",
-"go": "a5bf4z66",
-"place": "Margate"
-},
-{
-"id": "emp:compass group (chartwells, eurest, medirest):75860415",
-"title": "Catering Supervisor",
-"employer": "Compass Group (Chartwells, Eurest, Medirest)",
-"town": "Canterbury",
-"pay": "£13.71/hr",
-"hours": "Full-time",
-"closing": "2026-12-07",
-"url": "https://jobs.compass-group.co.uk/job/75860415",
-"level": "Senior / management",
-"source": "Compass Group (Chartwells, Eurest, Medirest)",
-"go": "3woo97fa",
-"place": "Canterbury"
-},
-{
-"id": "emp:greene king:744000162500429",
-"title": "General Manager",
-"employer": "Greene King",
-"town": "Margate",
-"pay": "See advert",
-"hours": "Full-time",
-"closing": "2026-12-07",
-"url": "https://jobs.smartrecruiters.com/GreeneKing/744000162500429",
-"level": "Senior / management",
-"source": "Greene King",
-"go": "2c5tfzoa",
-"place": "Margate"
-},
-{
-"id": "emp:greene king:744000160634865",
-"title": "General Manager",
-"employer": "Greene King",
-"town": "Whitstable",
-"pay": "See advert",
-"hours": "Full-time",
-"closing": "2026-12-07",
-"url": "https://jobs.smartrecruiters.com/GreeneKing/744000160634865",
-"level": "Senior / management",
-"source": "Greene King",
-"go": "387ml6zq",
-"place": "Whitstable"
-},
-{
-"id": "emp:specsavers:yPartnerDoverENGCT161BD1177774501",
-"title": "Audiology Partner - Dover",
-"employer": "Specsavers",
-"town": "Dover",
-"pay": "See advert",
-"hours": "",
-"closing": "2026-12-07",
-"url": "https://careers.specsavers.com/specsavers/job/Dover-Audiology-Partner-Dover-ENG-CT16-1BD/1177774501/",
-"level": "Senior / management",
-"source": "Specsavers",
-"go": "2myqlu55",
-"place": "Dover"
-},
-{
-"id": "emp:zizzi:6hNui3hoH1BZ3vTUrCIdVH",
-"title": "General Manager",
-"employer": "Zizzi",
-"town": "Whitstable",
-"pay": "£38,110–£45,000/yr",
-"hours": "Full-time",
-"closing": "2026-12-07",
-"url": "https://careers.zizzi.co.uk/job/6hNui3hoH1BZ3vTUrCIdVH",
-"level": "Senior / management",
-"source": "Zizzi",
-"go": "7f20urcq",
-"place": "Whitstable"
-},
-{
-"id": "emp:fowler welch:744000163197289",
-"title": "HGV Class 1 Driver",
-"employer": "Fowler Welch",
-"town": "Sittingbourne",
-"pay": "See advert",
-"hours": "Full-time",
-"closing": "2026-12-07",
-"url": "https://jobs.smartrecruiters.com/CulinaGroup1/744000163197289",
-"level": "Senior / management",
-"source": "Fowler Welch",
-"go": "a5lg33ex",
-"place": "Sittingbourne"
-},
-{
-"id": "emp:churchill group:https://www.churchillservices.com/job/cleaning-operative-47/",
-"title": "Cleaning Operative",
-"employer": "Churchill Group",
-"town": "Dover",
-"pay": "See advert",
-"hours": "",
-"closing": "2026-12-07",
-"url": "https://www.churchillservices.com/job/cleaning-operative-47/",
-"level": "Needs experience",
-"source": "Churchill Group",
-"go": "3cos2a56",
-"place": "Dover"
-},
-{
-"id": "emp:caterlink:744000163252536",
-"title": "Caterlink - Catering Manager",
-"employer": "Caterlink",
-"town": "Whitfield",
-"pay": "See advert",
-"hours": "Part-time",
-"closing": "2026-12-07",
-"url": "https://jobs.smartrecruiters.com/WSHGroup/744000163252536",
-"level": "Senior / management",
-"source": "Caterlink",
-"go": "9dny782b",
-"place": "Whitfield"
-},
-{
-"id": "emp:caterlink:744000163253069",
-"title": "Caterlink - Catering Manager. Temporary Position",
-"employer": "Caterlink",
-"town": "Herne Bay",
-"pay": "See advert",
-"hours": "Part-time",
-"closing": "2026-12-07",
-"url": "https://jobs.smartrecruiters.com/WSHGroup/744000163253069",
-"level": "Senior / management",
-"source": "Caterlink",
-"go": "8t4rpphh",
-"place": "Herne Bay"
-},
-{
-"id": "emp:caterlink:744000160620889",
-"title": "Caterlink - Catering Manager",
-"employer": "Caterlink",
-"town": "Monkton",
-"pay": "See advert",
-"hours": "Part-time",
-"closing": "2026-12-07",
-"url": "https://jobs.smartrecruiters.com/WSHGroup/744000160620889",
-"level": "Senior / management",
-"source": "Caterlink",
-"go": "tefau9o",
-"place": "Monkton"
-},
-{
-"id": "emp:caterlink:744000160128040",
-"title": "Caterlink - Catering Manager",
-"employer": "Caterlink",
-"town": "Ramsgate",
-"pay": "See advert",
-"hours": "Part-time",
-"closing": "2026-12-07",
-"url": "https://jobs.smartrecruiters.com/WSHGroup/744000160128040",
-"level": "Senior / management",
-"source": "Caterlink",
-"go": "5fah5y6v",
-"place": "Ramsgate"
-},
-{
-"id": "emp:caterlink:744000159642741",
-"title": "Chef",
-"employer": "Caterlink",
-"town": "Ashford",
-"pay": "See advert",
-"hours": "Full-time",
-"closing": "2026-12-07",
-"url": "https://jobs.smartrecruiters.com/WSHGroup/744000159642741",
-"level": "Senior / management",
-"source": "Caterlink",
-"go": "3z71jgca",
-"place": "Ashford"
-},
-{
-"id": "emp:caterlink:744000148848279",
-"title": "Relief Chef",
-"employer": "Caterlink",
-"town": "Deal",
-"pay": "See advert",
-"hours": "Full-time",
-"closing": "2026-12-07",
-"url": "https://jobs.smartrecruiters.com/WSHGroup/744000148848279",
-"level": "Senior / management",
-"source": "Caterlink",
-"go": "8hirm98d",
-"place": "Deal"
+"source": "2gether Support Solutions (East Kent hospitals)"
 },
 {
 "id": "reed:57550050",
+"go": "7c5o715z",
+"place": "Hersden",
 "title": "Pastry Chef",
 "employer": "WSH Group",
 "town": "Hersden",
@@ -2238,12 +1120,12 @@
 "closing": "2026-12-08",
 "url": "https://www.reed.co.uk/jobs/pastry-chef/57550050",
 "level": "Senior / management",
-"source": "Reed",
-"go": "7c5o715z",
-"place": "Hersden"
+"source": "Reed"
 },
 {
 "id": "reed:57549965",
+"go": "bv4422cx",
+"place": "Ramsgate",
 "title": "Caterlink - Catering Manager",
 "employer": "WSH Group",
 "town": "Ramsgate",
@@ -2252,12 +1134,12 @@
 "closing": "2026-12-08",
 "url": "https://www.reed.co.uk/jobs/caterlink-catering-manager/57549965",
 "level": "Senior / management",
-"source": "Reed",
-"go": "bv4422cx",
-"place": "Ramsgate"
+"source": "Reed"
 },
 {
 "id": "reed:57548069",
+"go": "9nq95cjf",
+"place": "Hersden",
 "title": "Optical Consultant - Foundation",
 "employer": "Boots.com",
 "town": "Hersden",
@@ -2266,12 +1148,12 @@
 "closing": "2026-12-08",
 "url": "https://www.reed.co.uk/jobs/optical-consultant-foundation/57548069",
 "level": "Senior / management",
-"source": "Reed",
-"go": "9nq95cjf",
-"place": "Hersden"
+"source": "Reed"
 },
 {
 "id": "reed:57499163",
+"go": "51io6kpt",
+"place": "Canterbury",
 "title": "Finance Manager",
 "employer": "Michael Page Finance",
 "town": "Canterbury",
@@ -2280,12 +1162,12 @@
 "closing": "2026-12-08",
 "url": "https://www.reed.co.uk/jobs/finance-manager/57499163",
 "level": "Senior / management",
-"source": "Reed",
-"go": "51io6kpt",
-"place": "Canterbury"
+"source": "Reed"
 },
 {
 "id": "reed:57496282",
+"go": "8xh1pe1a",
+"place": "Canterbury",
 "title": "Audit Manager (NFP)",
 "employer": "Crowe Watson Recruitment",
 "town": "Canterbury",
@@ -2294,12 +1176,12 @@
 "closing": "2026-12-08",
 "url": "https://www.reed.co.uk/jobs/audit-manager-nfp/57496282",
 "level": "Senior / management",
-"source": "Reed",
-"go": "8xh1pe1a",
-"place": "Canterbury"
+"source": "Reed"
 },
 {
 "id": "reed:57498789",
+"go": "7kr1mvsw",
+"place": "Sittingbourne",
 "title": "Plant Fitter",
 "employer": "Countrystyle Recycling",
 "town": "Sittingbourne",
@@ -2308,12 +1190,12 @@
 "closing": "2026-12-08",
 "url": "https://www.reed.co.uk/jobs/plant-fitter/57498789",
 "level": "Senior / management",
-"source": "Reed",
-"go": "7kr1mvsw",
-"place": "Sittingbourne"
+"source": "Reed"
 },
 {
 "id": "reed:57496616",
+"go": "41b9yg6g",
+"place": "Ashford",
 "title": "Store Manager/Ashford, Kent",
 "employer": "Office Angels",
 "town": "Ashford",
@@ -2322,12 +1204,12 @@
 "closing": "2026-12-08",
 "url": "https://www.reed.co.uk/jobs/store-manager-ashford-kent/57496616",
 "level": "Senior / management",
-"source": "Reed",
-"go": "41b9yg6g",
-"place": "Ashford"
+"source": "Reed"
 },
 {
 "id": "reed:57495966",
+"go": "120sd7xw",
+"place": "Ashford",
 "title": "2nd Line Service Desk Engineer",
 "employer": "Constant Recruitment",
 "town": "Ashford",
@@ -2336,12 +1218,12 @@
 "closing": "2026-12-08",
 "url": "https://www.reed.co.uk/jobs/2nd-line-service-desk-engineer/57495966",
 "level": "Senior / management",
-"source": "Reed",
-"go": "120sd7xw",
-"place": "Ashford"
+"source": "Reed"
 },
 {
 "id": "reed:57549874",
+"go": "at91msaq",
+"place": "Ashford",
 "title": "Chef Manager",
 "employer": "WSH Group",
 "town": "Ashford",
@@ -2350,12 +1232,12 @@
 "closing": "2026-12-08",
 "url": "https://www.reed.co.uk/jobs/chef-manager/57549874",
 "level": "Senior / management",
-"source": "Reed",
-"go": "at91msaq",
-"place": "Ashford"
+"source": "Reed"
 },
 {
 "id": "nhs:5749749",
+"go": "cy9587l4",
+"place": "Herne Bay Kent, CT6 6EB",
 "title": "Registered Nurse",
 "employer": "Kent Community Health NHS Foundation Trust",
 "town": "Herne Bay",
@@ -2364,12 +1246,26 @@
 "closing": "2026-12-08",
 "url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9846-26-00015",
 "level": "Senior / management",
-"source": "NHS Jobs",
-"go": "cy9587l4",
-"place": "Herne Bay"
+"source": "NHS Jobs"
+},
+{
+"id": "nhs:5747145",
+"go": "6y4daygn",
+"place": "Margate, CT9 5DD",
+"title": "Wound Clinic Practitioner",
+"employer": "Kent Community Health NHS Foundation Trust",
+"town": "Margate",
+"pay": "£39,959–£48,117/yr",
+"hours": "",
+"closing": "2026-12-08",
+"url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9846-26-00010",
+"level": "Senior / management",
+"source": "NHS Jobs"
 },
 {
 "id": "nhs:5748312",
+"go": "2c44w301",
+"place": "Canterbury, CT1 3NG",
 "title": "Head of Audiology",
 "employer": "East Kent Hospitals University NHS Foundation Trust",
 "town": "Canterbury",
@@ -2378,12 +1274,12 @@
 "closing": "2026-12-08",
 "url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9344-26-00022",
 "level": "Senior / management",
-"source": "NHS Jobs",
-"go": "2c44w301",
-"place": "Canterbury"
+"source": "NHS Jobs"
 },
 {
 "id": "nhs:5747983",
+"go": "6nwdd1nn",
+"place": "Ashford, TN25 4AZ",
 "title": "Consultant Geriatrician",
 "employer": "Kent Community Health NHS Foundation Trust",
 "town": "Ashford",
@@ -2392,12 +1288,12 @@
 "closing": "2026-12-08",
 "url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9846-26-00012",
 "level": "Senior / management",
-"source": "NHS Jobs",
-"go": "6nwdd1nn",
-"place": "Ashford"
+"source": "NHS Jobs"
 },
 {
 "id": "nhs:5747866",
+"go": "9catmqcm",
+"place": "Kennington Ashford, TN25 4AZ",
 "title": "Senior Medicines Optimisation Pharmacist",
 "employer": "Kent Community Health NHS Foundation Trust",
 "town": "Ashford",
@@ -2406,26 +1302,138 @@
 "closing": "2026-12-08",
 "url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9846-26-00011",
 "level": "Senior / management",
-"source": "NHS Jobs",
-"go": "9catmqcm",
-"place": "Ashford"
+"source": "NHS Jobs"
 },
 {
-"id": "nhs:5749809",
-"title": "Operational Navigator",
-"employer": "Integrated Care 24",
+"id": "emp:sainsbury's:nsburysjobsjobsdescription400097146",
+"go": "a8jul5zi",
+"place": "Full time Retail Manager Permanent St. Clares Store, Hampton, TW12 1AW",
+"title": "Customer and Trading Manager – Online",
+"employer": "Sainsbury's",
+"town": "Hampton",
+"pay": "See advert",
+"hours": "Full-time",
+"closing": "2026-12-08",
+"url": "https://www.sainsburys.jobs/jobs/description/400097146/",
+"level": "Senior / management",
+"source": "Sainsbury's"
+},
+{
+"id": "emp:tk maxx / homesense:REQ176097",
+"go": "brwnqb6a",
+"place": "Ashford Retail Park Unit 1 Barrey Rd Willesborough, Ashford, Kent, TN24 0SG, United Kingdom",
+"title": "Loss Prevention Officer",
+"employer": "TK Maxx",
 "town": "Ashford",
-"pay": "£12.96/hr",
+"pay": "See advert",
+"hours": "Full-time",
+"closing": "2026-12-08",
+"url": "https://jobs.tjx.com/global/en/job/REQ176097",
+"level": "Senior / management",
+"source": "TK Maxx / Homesense"
+},
+{
+"id": "emp:halfords:569529",
+"go": "44ir1bg0",
+"place": "Sittingbourne, Sittingbourne Retail Park Kent",
+"title": "Deputy Manager",
+"employer": "Halfords",
+"town": "Sittingbourne",
+"pay": "£31,000/yr (part-time)",
 "hours": "",
 "closing": "2026-12-08",
-"url": "https://beta.jobs.nhs.uk/candidate/jobadvert/B0214-26-00003",
+"url": "https://careers.halfordscareers.com/en/job/569529/deputy-manager",
 "level": "Senior / management",
-"source": "NHS Jobs",
-"go": "8muwd2cn",
-"place": "Ashford"
+"source": "Halfords"
+},
+{
+"id": "emp:kfc:2861474",
+"go": "8powhq0p",
+"place": "Whitstable, CT5 3JE",
+"title": "Team Leader",
+"employer": "KFC",
+"town": "Whitstable",
+"pay": "See advert",
+"hours": "Full-time",
+"closing": "2026-12-08",
+"url": "https://careers.kfc.co.uk/jobs/team-leader-in-whitstable.4924",
+"level": "Senior / management",
+"source": "KFC"
+},
+{
+"id": "emp:compass group (chartwells, eurest, medirest):75860443",
+"go": "a5bf4z66",
+"place": "Margate, CT9 2JX",
+"title": "Chef",
+"employer": "Compass Group (Chartwells, Eurest, Medirest)",
+"town": "Margate",
+"pay": "£13.90/hr",
+"hours": "Part-time",
+"closing": "2026-12-08",
+"url": "https://jobs.compass-group.co.uk/job/75860443",
+"level": "Senior / management",
+"source": "Compass Group (Chartwells, Eurest, Medirest)"
+},
+{
+"id": "emp:compass group (chartwells, eurest, medirest):75860415",
+"go": "3woo97fa",
+"place": "Canterbury, CT2 7NP",
+"title": "Catering Supervisor",
+"employer": "Compass Group (Chartwells, Eurest, Medirest)",
+"town": "Canterbury",
+"pay": "£13.71/hr",
+"hours": "Full-time",
+"closing": "2026-12-08",
+"url": "https://jobs.compass-group.co.uk/job/75860415",
+"level": "Senior / management",
+"source": "Compass Group (Chartwells, Eurest, Medirest)"
+},
+{
+"id": "emp:greene king:744000162500429",
+"go": "2c5tfzoa",
+"place": "Margate, Kent, Margate, Kent, United Kingdom",
+"title": "General Manager",
+"employer": "Greene King",
+"town": "Margate",
+"pay": "See advert",
+"hours": "Full-time",
+"closing": "2026-12-08",
+"url": "https://jobs.smartrecruiters.com/GreeneKing/744000162500429",
+"level": "Senior / management",
+"source": "Greene King"
+},
+{
+"id": "emp:greene king:744000160634865",
+"go": "387ml6zq",
+"place": "Whitstable, Kent, Whitstable, Kent, United Kingdom",
+"title": "General Manager",
+"employer": "Greene King",
+"town": "Whitstable",
+"pay": "See advert",
+"hours": "Full-time",
+"closing": "2026-12-08",
+"url": "https://jobs.smartrecruiters.com/GreeneKing/744000160634865",
+"level": "Senior / management",
+"source": "Greene King"
+},
+{
+"id": "emp:specsavers:yPartnerDoverENGCT161BD1177774501",
+"go": "2myqlu55",
+"place": "Dover ENG CT16 1BD",
+"title": "Audiology Partner - Dover",
+"employer": "Specsavers",
+"town": "Dover",
+"pay": "See advert",
+"hours": "",
+"closing": "2026-12-08",
+"url": "https://careers.specsavers.com/specsavers/job/Dover-Audiology-Partner-Dover-ENG-CT16-1BD/1177774501/",
+"level": "Senior / management",
+"source": "Specsavers"
 },
 {
 "id": "emp:shepherd neame (pubs & hotels):cfcgnZocgegign3oZ0S60SYO",
+"go": "516hho6s",
+"place": "Support Office, Faversham",
 "title": "Business Development Manager Tenanted",
 "employer": "Shepherd Neame",
 "town": "Faversham",
@@ -2434,26 +1442,264 @@
 "closing": "2026-12-08",
 "url": "https://www.peoplebank.com/pbank/owa/pbk24w12.main?p=cfcgnZocgegign3oZ0S60SYOWSaKSnaodfkijjcn",
 "level": "Senior / management",
-"source": "Shepherd Neame (pubs & hotels)",
-"go": "516hho6s",
-"place": "Faversham"
+"source": "Shepherd Neame (pubs & hotels)"
 },
 {
-"id": "emp:east kent college group:cukvacancies4962projectmanagerhtml",
-"title": "",
-"employer": "East Kent College Group",
-"town": "Broadstairs",
-"pay": "£41,721/yr",
+"id": "emp:zizzi:6hNui3hoH1BZ3vTUrCIdVH",
+"go": "7f20urcq",
+"place": "Whitstable, CT5 1AF",
+"title": "General Manager",
+"employer": "Zizzi",
+"town": "Whitstable",
+"pay": "£38,110–£45,000/yr",
+"hours": "Full-time",
+"closing": "2026-12-08",
+"url": "https://careers.zizzi.co.uk/job/6hNui3hoH1BZ3vTUrCIdVH",
+"level": "Senior / management",
+"source": "Zizzi"
+},
+{
+"id": "emp:fowler welch:744000163197289",
+"go": "a5lg33ex",
+"place": "Sittingbourne, Sittingbourne, , United Kingdom",
+"title": "HGV Class 1 Driver",
+"employer": "Fowler Welch",
+"town": "Sittingbourne",
+"pay": "See advert",
+"hours": "Full-time",
+"closing": "2026-12-08",
+"url": "https://jobs.smartrecruiters.com/CulinaGroup1/744000163197289",
+"level": "Senior / management",
+"source": "Fowler Welch"
+},
+{
+"id": "emp:churchill group:https://www.churchillservices.com/job/cleaning-operative-47/",
+"go": "3cos2a56",
+"place": "Port of Dover",
+"title": "Cleaning Operative",
+"employer": "Churchill Group",
+"town": "Dover",
+"pay": "See advert",
 "hours": "",
 "closing": "2026-12-08",
-"url": "https://jobs.ekcgroup.ac.uk/vacancies/4962/project-manager.html",
+"url": "https://www.churchillservices.com/job/cleaning-operative-47/",
 "level": "Needs experience",
-"source": "East Kent College Group",
-"go": "8zl1l01t",
-"place": "Broadstairs"
+"source": "Churchill Group"
+},
+{
+"id": "emp:caterlink:744000163252536",
+"go": "9dny782b",
+"place": "Whitfield, England, Whitfield, England, United Kingdom",
+"title": "Caterlink - Catering Manager",
+"employer": "Caterlink",
+"town": "Whitfield",
+"pay": "See advert",
+"hours": "Part-time",
+"closing": "2026-12-08",
+"url": "https://jobs.smartrecruiters.com/WSHGroup/744000163252536",
+"level": "Senior / management",
+"source": "Caterlink"
+},
+{
+"id": "emp:caterlink:744000163253069",
+"go": "8t4rpphh",
+"place": "Herne Bay, England, Herne Bay, England, United Kingdom",
+"title": "Caterlink - Catering Manager. Temporary Position",
+"employer": "Caterlink",
+"town": "Herne Bay",
+"pay": "See advert",
+"hours": "Part-time",
+"closing": "2026-12-08",
+"url": "https://jobs.smartrecruiters.com/WSHGroup/744000163253069",
+"level": "Senior / management",
+"source": "Caterlink"
+},
+{
+"id": "emp:caterlink:744000160620889",
+"go": "tefau9o",
+"place": "Monkton, England, Monkton, England, United Kingdom",
+"title": "Caterlink - Catering Manager",
+"employer": "Caterlink",
+"town": "Monkton",
+"pay": "See advert",
+"hours": "Part-time",
+"closing": "2026-12-08",
+"url": "https://jobs.smartrecruiters.com/WSHGroup/744000160620889",
+"level": "Senior / management",
+"source": "Caterlink"
+},
+{
+"id": "emp:caterlink:744000160128040",
+"go": "5fah5y6v",
+"place": "Ramsgate, England, Ramsgate, England, United Kingdom",
+"title": "Caterlink - Catering Manager",
+"employer": "Caterlink",
+"town": "Ramsgate",
+"pay": "See advert",
+"hours": "Part-time",
+"closing": "2026-12-08",
+"url": "https://jobs.smartrecruiters.com/WSHGroup/744000160128040",
+"level": "Senior / management",
+"source": "Caterlink"
+},
+{
+"id": "emp:caterlink:744000159642741",
+"go": "3z71jgca",
+"place": "Ashford, England, Ashford, England, United Kingdom",
+"title": "Chef",
+"employer": "Caterlink",
+"town": "Ashford",
+"pay": "See advert",
+"hours": "Full-time",
+"closing": "2026-12-08",
+"url": "https://jobs.smartrecruiters.com/WSHGroup/744000159642741",
+"level": "Senior / management",
+"source": "Caterlink"
+},
+{
+"id": "emp:caterlink:744000148848279",
+"go": "8hirm98d",
+"place": "Deal, England, Deal, England, United Kingdom",
+"title": "Relief Chef",
+"employer": "Caterlink",
+"town": "Deal",
+"pay": "See advert",
+"hours": "Full-time",
+"closing": "2026-12-08",
+"url": "https://jobs.smartrecruiters.com/WSHGroup/744000148848279",
+"level": "Senior / management",
+"source": "Caterlink"
+},
+{
+"id": "emp:eurofins uk:744000158252754",
+"go": "cltspb0n",
+"place": "Sandwich, England, Sandwich, England, United Kingdom",
+"title": "Clinical Supply Operations Support Specialist",
+"employer": "Eurofins UK",
+"town": "Sandwich",
+"pay": "See advert",
+"hours": "Full-time",
+"closing": "2026-12-08",
+"url": "https://jobs.smartrecruiters.com/Eurofins/744000158252754",
+"level": "Senior / management",
+"source": "Eurofins UK"
+},
+{
+"id": "emp:kreston reeves:607879",
+"go": "6ihnli82",
+"place": "Canterbury , Canterbury , Kent, CT1 2TU",
+"title": "Credit Controller",
+"employer": "Kreston Reeves",
+"town": "Canterbury",
+"pay": "See advert",
+"hours": "Full-time",
+"closing": "2026-12-08",
+"url": "https://krestonreeves.pinpointhq.com/en/postings/27b51454-aa59-4f36-a941-0aeaf6ec82f0",
+"level": "Senior / management",
+"source": "Kreston Reeves"
+},
+{
+"id": "emp:morrisons:4568",
+"go": "drm8v4vn",
+"place": "Sittingbourne, ME10 3ET",
+"title": "Market Street Manager",
+"employer": "Morrisons",
+"town": "Sittingbourne",
+"pay": "See advert",
+"hours": "Full-time",
+"closing": "2026-12-08",
+"url": "https://www.morrisons.jobs/jobs/market-street-manager-in-sittingbourne.7175",
+"level": "Senior / management",
+"source": "Morrisons"
+},
+{
+"id": "emp:morrisons:3322",
+"go": "1fsb5zz3",
+"place": "Canterbury, CT1 3TQ",
+"title": "Pharmacy Manager",
+"employer": "Morrisons",
+"town": "Canterbury",
+"pay": "See advert",
+"hours": "Full-time",
+"closing": "2026-12-08",
+"url": "https://www.morrisons.jobs/jobs/pharmacy-manager-in-canterbury.6882",
+"level": "Senior / management",
+"source": "Morrisons"
+},
+{
+"id": "emp:asda:R-112600",
+"go": "ssnqh74",
+"place": "Sittingbourne, ME10 2PD",
+"title": "Team Leader",
+"employer": "Asda",
+"town": "Sittingbourne",
+"pay": "See advert",
+"hours": "Full-time",
+"closing": "2026-12-08",
+"url": "https://www.asda.jobs/jobs/team-leader-in-sittingbourne.40889",
+"level": "Senior / management",
+"source": "Asda"
+},
+{
+"id": "emp:asda:R-112424",
+"go": "bfyw8sw3",
+"place": "Dover, CT16 2QH",
+"title": "Store Manager",
+"employer": "Asda",
+"town": "Dover",
+"pay": "See advert",
+"hours": "Full-time",
+"closing": "2026-12-08",
+"url": "https://www.asda.jobs/jobs/store-manager-in-dover.40764",
+"level": "Senior / management",
+"source": "Asda"
+},
+{
+"id": "emp:asda:R-111829",
+"go": "1ug6zi4e",
+"place": "Sittingbourne, ME10 2PD",
+"title": "Pharmacy Colleague",
+"employer": "Asda",
+"town": "Sittingbourne",
+"pay": "See advert",
+"hours": "Part-time",
+"closing": "2026-12-08",
+"url": "https://www.asda.jobs/jobs/pharmacy-colleague-in-sittingbourne.40584",
+"level": "Senior / management",
+"source": "Asda"
+},
+{
+"id": "emp:asda:R-111793",
+"go": "hm6t6lq",
+"place": "Ramsgate, CT11 9TT",
+"title": "Practice Manager",
+"employer": "Asda",
+"town": "Ramsgate",
+"pay": "See advert",
+"hours": "Full-time",
+"closing": "2026-12-08",
+"url": "https://www.asda.jobs/jobs/practice-manager-in-ramsgate.40531",
+"level": "Senior / management",
+"source": "Asda"
+},
+{
+"id": "emp:boots:75827914",
+"go": "dd5sl0uc",
+"place": "Canterbury, CT1 3TQ",
+"title": "Relief Pharmacist",
+"employer": "Boots",
+"town": "Canterbury",
+"pay": "See advert",
+"hours": "Part-time",
+"closing": "2026-12-08",
+"url": "https://www.boots.jobs/job/75827914",
+"level": "Senior / management",
+"source": "Boots"
 },
 {
 "id": "reed:57500939",
+"go": "b1saxvhz",
+"place": "Margate",
 "title": "Telehandler",
 "employer": "Randstad Construction & Property",
 "town": "Margate",
@@ -2462,12 +1708,12 @@
 "closing": "2026-12-09",
 "url": "https://www.reed.co.uk/jobs/telehandler/57500939",
 "level": "Needs experience",
-"source": "Reed",
-"go": "b1saxvhz",
-"place": "Margate"
+"source": "Reed"
 },
 {
 "id": "reed:57558447",
+"go": "c0mqzp50",
+"place": "Sandwich",
 "title": "Payroll Advisor",
 "employer": "Portfolio Payroll",
 "town": "Sandwich",
@@ -2476,12 +1722,12 @@
 "closing": "2026-12-09",
 "url": "https://www.reed.co.uk/jobs/payroll-advisor/57558447",
 "level": "Senior / management",
-"source": "Reed",
-"go": "c0mqzp50",
-"place": "Sandwich"
+"source": "Reed"
 },
 {
 "id": "reed:57558881",
+"go": "7fipooev",
+"place": "Canterbury",
 "title": "PT Senior Payroll Officer",
 "employer": "Farrer Barnes",
 "town": "Canterbury",
@@ -2490,12 +1736,12 @@
 "closing": "2026-12-09",
 "url": "https://www.reed.co.uk/jobs/pt-senior-payroll-officer/57558881",
 "level": "Senior / management",
-"source": "Reed",
-"go": "7fipooev",
-"place": "Canterbury"
+"source": "Reed"
 },
 {
 "id": "reed:57502601",
+"go": "7wmayfyv",
+"place": "Ashford",
 "title": "Year 5 Tutor",
 "employer": "Academics",
 "town": "Ashford",
@@ -2504,12 +1750,12 @@
 "closing": "2026-12-09",
 "url": "https://www.reed.co.uk/jobs/year-5-tutor/57502601",
 "level": "Senior / management",
-"source": "Reed",
-"go": "7wmayfyv",
-"place": "Ashford"
+"source": "Reed"
 },
 {
 "id": "reed:57500652",
+"go": "3fq6b4i6",
+"place": "Ashford",
 "title": "Registered Manager",
 "employer": "Right Match Recruitment Group",
 "town": "Ashford",
@@ -2518,12 +1764,12 @@
 "closing": "2026-12-09",
 "url": "https://www.reed.co.uk/jobs/registered-manager/57500652",
 "level": "Senior / management",
-"source": "Reed",
-"go": "3fq6b4i6",
-"place": "Ashford"
+"source": "Reed"
 },
 {
 "id": "reed:57500191",
+"go": "5ugn8s5v",
+"place": "Sittingbourne",
 "title": "Order Processor Full time",
 "employer": "Randstad Delivery (GBS)",
 "town": "Sittingbourne",
@@ -2532,12 +1778,12 @@
 "closing": "2026-12-09",
 "url": "https://www.reed.co.uk/jobs/order-processor-full-time/57500191",
 "level": "Needs experience",
-"source": "Reed",
-"go": "5ugn8s5v",
-"place": "Sittingbourne"
+"source": "Reed"
 },
 {
 "id": "reed:57555960",
+"go": "6qecggrf",
+"place": "Dover",
 "title": "Assistant Manager",
 "employer": "Mitchells & Butlers",
 "town": "Dover",
@@ -2546,12 +1792,12 @@
 "closing": "2026-12-09",
 "url": "https://www.reed.co.uk/jobs/assistant-manager/57555960",
 "level": "Senior / management",
-"source": "Reed",
-"go": "6qecggrf",
-"place": "Dover"
+"source": "Reed"
 },
 {
 "id": "tv:g-assistant-meadhurst-primary-school",
+"go": "1mndpyd8",
+"place": "Ashford, TW15 1LP",
 "title": "Lead Teaching Assistant",
 "employer": "Meadhurst Primary School",
 "town": "Ashford",
@@ -2560,12 +1806,12 @@
 "closing": "2026-12-09",
 "url": "https://teaching-vacancies.service.gov.uk/jobs/lead-teaching-assistant-meadhurst-primary-school",
 "level": "Senior / management",
-"source": "Teaching Vacancies",
-"go": "1mndpyd8",
-"place": "Ashford"
+"source": "Teaching Vacancies"
 },
 {
 "id": "tv:ist-teacher-meadhurst-primary-school",
+"go": "e0atjnuh",
+"place": "Ashford, TW15 1LP",
 "title": "Specialist Teacher",
 "employer": "Meadhurst Primary School",
 "town": "Ashford",
@@ -2574,40 +1820,12 @@
 "closing": "2026-12-09",
 "url": "https://teaching-vacancies.service.gov.uk/jobs/specialist-teacher-meadhurst-primary-school",
 "level": "Senior / management",
-"source": "Teaching Vacancies",
-"go": "e0atjnuh",
-"place": "Ashford"
-},
-{
-"id": "nhs:5717065",
-"title": "Dermatologist",
-"employer": "Omnes Healthcare",
-"town": "Broadstairs",
-"pay": "See advert",
-"hours": "",
-"closing": "2026-12-09",
-"url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A1797-26-0359",
-"level": "Senior / management",
-"source": "NHS Jobs",
-"go": "7b7sjxip",
-"place": "Broadstairs"
-},
-{
-"id": "emp:east kent college group:es4967seniornurserypractitionerhtml",
-"title": "Senior Nursery Practitioner",
-"employer": "East Kent College Group",
-"town": "Canterbury",
-"pay": "£27,414/yr",
-"hours": "",
-"closing": "2026-12-09",
-"url": "https://jobs.ekcgroup.ac.uk/vacancies/4967/senior-nursery-practitioner.html",
-"level": "Senior / management",
-"source": "East Kent College Group",
-"go": "870nplmc",
-"place": "Canterbury"
+"source": "Teaching Vacancies"
 },
 {
 "id": "reed:57616669",
+"go": "96fyyn90",
+"place": "Canterbury",
 "title": "Corporate Tax Senior Manager",
 "employer": "Michael Page Finance",
 "town": "Canterbury",
@@ -2616,12 +1834,12 @@
 "closing": "2026-12-10",
 "url": "https://www.reed.co.uk/jobs/corporate-tax-senior-manager/57616669",
 "level": "Senior / management",
-"source": "Reed",
-"go": "96fyyn90",
-"place": "Canterbury"
+"source": "Reed"
 },
 {
 "id": "reed:57616573",
+"go": "aue9h233",
+"place": "Canterbury",
 "title": "Private Client Tax Manager",
 "employer": "Michael Page Finance",
 "town": "Canterbury",
@@ -2630,12 +1848,12 @@
 "closing": "2026-12-10",
 "url": "https://www.reed.co.uk/jobs/private-client-tax-manager/57616573",
 "level": "Senior / management",
-"source": "Reed",
-"go": "aue9h233",
-"place": "Canterbury"
+"source": "Reed"
 },
 {
 "id": "reed:57560876",
+"go": "5otkygmb",
+"place": "Canterbury",
 "title": "SEN Tutor",
 "employer": "Prospero Teaching",
 "town": "Canterbury",
@@ -2644,12 +1862,12 @@
 "closing": "2026-12-10",
 "url": "https://www.reed.co.uk/jobs/sen-tutor/57560876",
 "level": "Senior / management",
-"source": "Reed",
-"go": "5otkygmb",
-"place": "Canterbury"
+"source": "Reed"
 },
 {
 "id": "reed:57504373",
+"go": "9u2dedxz",
+"place": "Sittingbourne",
 "title": "Caretaker",
 "employer": "Academics",
 "town": "Sittingbourne",
@@ -2658,12 +1876,12 @@
 "closing": "2026-12-10",
 "url": "https://www.reed.co.uk/jobs/caretaker/57504373",
 "level": "Needs experience",
-"source": "Reed",
-"go": "9u2dedxz",
-"place": "Sittingbourne"
+"source": "Reed"
 },
 {
 "id": "reed:57615952",
+"go": "20fzytp3",
+"place": "Sittingbourne",
 "title": "Audit Manager",
 "employer": "Michael Page Finance",
 "town": "Sittingbourne",
@@ -2672,12 +1890,12 @@
 "closing": "2026-12-10",
 "url": "https://www.reed.co.uk/jobs/audit-manager/57615952",
 "level": "Senior / management",
-"source": "Reed",
-"go": "20fzytp3",
-"place": "Sittingbourne"
+"source": "Reed"
 },
 {
 "id": "reed:57615845",
+"go": "31q7xfou",
+"place": "Ashford",
 "title": "Accounts and Audit Senior",
 "employer": "Michael Page Finance",
 "town": "Ashford",
@@ -2686,12 +1904,12 @@
 "closing": "2026-12-10",
 "url": "https://www.reed.co.uk/jobs/accounts-and-audit-senior/57615845",
 "level": "Senior / management",
-"source": "Reed",
-"go": "31q7xfou",
-"place": "Ashford"
+"source": "Reed"
 },
 {
 "id": "reed:57615842",
+"go": "bjpokagd",
+"place": "Sittingbourne",
 "title": "Corporate Tax Manager",
 "employer": "Michael Page Finance",
 "town": "Sittingbourne",
@@ -2700,12 +1918,12 @@
 "closing": "2026-12-10",
 "url": "https://www.reed.co.uk/jobs/corporate-tax-manager/57615842",
 "level": "Senior / management",
-"source": "Reed",
-"go": "bjpokagd",
-"place": "Sittingbourne"
+"source": "Reed"
 },
 {
 "id": "reed:57505130",
+"go": "4k32btbh",
+"place": "Dover",
 "title": "Vehicle Technician",
 "employer": "BCT Resourcing",
 "town": "Dover",
@@ -2714,12 +1932,12 @@
 "closing": "2026-12-10",
 "url": "https://www.reed.co.uk/jobs/vehicle-technician/57505130",
 "level": "Senior / management",
-"source": "Reed",
-"go": "4k32btbh",
-"place": "Dover"
+"source": "Reed"
 },
 {
 "id": "reed:57505138",
+"go": "1ldq9yn6",
+"place": "Dover",
 "title": "Diagnostic Vehicle Technician",
 "employer": "BCT Resourcing",
 "town": "Dover",
@@ -2728,12 +1946,12 @@
 "closing": "2026-12-10",
 "url": "https://www.reed.co.uk/jobs/diagnostic-vehicle-technician/57505138",
 "level": "Senior / management",
-"source": "Reed",
-"go": "1ldq9yn6",
-"place": "Dover"
+"source": "Reed"
 },
 {
 "id": "reed:57504500",
+"go": "d8wojsad",
+"place": "Dover",
 "title": "Vehicle Mechanic",
 "employer": "Streamline Search",
 "town": "Dover",
@@ -2742,26 +1960,12 @@
 "closing": "2026-12-10",
 "url": "https://www.reed.co.uk/jobs/vehicle-mechanic/57504500",
 "level": "Senior / management",
-"source": "Reed",
-"go": "d8wojsad",
-"place": "Dover"
-},
-{
-"id": "nhs:5755678",
-"title": "Senior Occupational Therapist",
-"employer": "Kent Community Health NHS Foundation Trust",
-"town": "Hersden",
-"pay": "£39,959–£48,117/yr",
-"hours": "",
-"closing": "2026-12-10",
-"url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9846-26-00023",
-"level": "Senior / management",
-"source": "NHS Jobs",
-"go": "e52mgz4",
-"place": "Hersden"
+"source": "Reed"
 },
 {
 "id": "nhs:5756614",
+"go": "6t2zvwe4",
+"place": "Canterbury, CT3 4NH",
 "title": "Registered Nurse",
 "employer": "Kent Community Health NHS Foundation Trust",
 "town": "Canterbury",
@@ -2770,12 +1974,26 @@
 "closing": "2026-12-10",
 "url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9846-26-00028",
 "level": "Senior / management",
-"source": "NHS Jobs",
-"go": "6t2zvwe4",
-"place": "Canterbury"
+"source": "NHS Jobs"
+},
+{
+"id": "nhs:5755678",
+"go": "e52mgz4",
+"place": "Hersden, CT3 4NH",
+"title": "Senior Occupational Therapist",
+"employer": "Kent Community Health NHS Foundation Trust",
+"town": "Hersden",
+"pay": "£39,959–£48,117/yr",
+"hours": "",
+"closing": "2026-12-10",
+"url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9846-26-00023",
+"level": "Senior / management",
+"source": "NHS Jobs"
 },
 {
 "id": "nhs:5720377",
+"go": "e06iv211",
+"place": "Sittingbourne, ME10 4DT",
 "title": "Enabler Supervisor",
 "employer": "HCRG Care Group",
 "town": "Sittingbourne",
@@ -2784,12 +2002,26 @@
 "closing": "2026-12-10",
 "url": "https://beta.jobs.nhs.uk/candidate/jobadvert/E0279-26-3099",
 "level": "Senior / management",
-"source": "NHS Jobs",
-"go": "e06iv211",
-"place": "Sittingbourne"
+"source": "NHS Jobs"
+},
+{
+"id": "nhs:5756606",
+"go": "64q5j271",
+"place": "Ashford, TN25 4AZ",
+"title": "Registered Nurse",
+"employer": "Kent Community Health NHS Foundation Trust",
+"town": "Ashford",
+"pay": "£32,073–£39,043/yr",
+"hours": "",
+"closing": "2026-12-10",
+"url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9846-26-00027",
+"level": "Senior / management",
+"source": "NHS Jobs"
 },
 {
 "id": "reed:56275866",
+"go": "6ws24woi",
+"place": "Dover",
 "title": "Audiology Partner",
 "employer": "Specsavers",
 "town": "Dover",
@@ -2798,12 +2030,12 @@
 "closing": "2026-12-11",
 "url": "https://www.reed.co.uk/jobs/audiology-partner/56275866",
 "level": "Senior / management",
-"source": "Reed",
-"go": "6ws24woi",
-"place": "Dover"
+"source": "Reed"
 },
 {
 "id": "reed:57595964",
+"go": "6nb716do",
+"place": "Ashford",
 "title": "Senior Finance Business Partner",
 "employer": "Hays Specialist Recruitment",
 "town": "Ashford",
@@ -2812,12 +2044,12 @@
 "closing": "2026-12-11",
 "url": "https://www.reed.co.uk/jobs/senior-finance-business-partner/57595964",
 "level": "Senior / management",
-"source": "Reed",
-"go": "6nb716do",
-"place": "Ashford"
+"source": "Reed"
 },
 {
 "id": "reed:57507440",
+"go": "7lnap7r6",
+"place": "Faversham",
 "title": "Remote Mortgage Advisor",
 "employer": "Kings Permanent Recruitment for Estate Agents & Financial Services Professionals",
 "town": "Faversham",
@@ -2826,12 +2058,12 @@
 "closing": "2026-12-11",
 "url": "https://www.reed.co.uk/jobs/remote-mortgage-advisor/57507440",
 "level": "Senior / management",
-"source": "Reed",
-"go": "7lnap7r6",
-"place": "Faversham"
+"source": "Reed"
 },
 {
 "id": "reed:57507082",
+"go": "a6pumhfs",
+"place": "Ashford",
 "title": "French speaking Account Manager",
 "employer": "French Selection UK",
 "town": "Ashford",
@@ -2840,26 +2072,12 @@
 "closing": "2026-12-11",
 "url": "https://www.reed.co.uk/jobs/french-speaking-account-manager/57507082",
 "level": "Senior / management",
-"source": "Reed",
-"go": "a6pumhfs",
-"place": "Ashford"
-},
-{
-"id": "nhs:5755718",
-"title": "Clinical Psychologist/Counselling Psychologist/Psychotherapist",
-"employer": "Kent and Medway Mental Health NHS Trust",
-"town": "Broadstairs",
-"pay": "£49,387–£56,515/yr",
-"hours": "",
-"closing": "2026-12-11",
-"url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9380-26-00012",
-"level": "Senior / management",
-"source": "NHS Jobs",
-"go": "6rrazrhp",
-"place": "Broadstairs"
+"source": "Reed"
 },
 {
 "id": "nhs:5742057",
+"go": "bqs9zk9e",
+"place": "Margate, CT9 3NR",
 "title": "Safeguarding Co-ordinator",
 "employer": "Bethesda Medical Centre",
 "town": "Margate",
@@ -2868,12 +2086,26 @@
 "closing": "2026-12-11",
 "url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A0700-26-00001",
 "level": "Senior / management",
-"source": "NHS Jobs",
-"go": "bqs9zk9e",
-"place": "Margate"
+"source": "NHS Jobs"
+},
+{
+"id": "nhs:5755718",
+"go": "6rrazrhp",
+"place": "Broadstairs, CT10 2TT",
+"title": "Clinical Psychologist/Counselling Psychologist/Psychotherapist",
+"employer": "Kent and Medway Mental Health NHS Trust",
+"town": "Broadstairs",
+"pay": "£49,387–£56,515/yr",
+"hours": "",
+"closing": "2026-12-11",
+"url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9380-26-00012",
+"level": "Senior / management",
+"source": "NHS Jobs"
 },
 {
 "id": "nhs:5752535",
+"go": "36uzcbh6",
+"place": "Canterbury, CT1 3NG",
 "title": "Chief Operating Officer",
 "employer": "East Kent Hospitals University NHS Foundation Trust",
 "town": "Canterbury",
@@ -2882,12 +2114,12 @@
 "closing": "2026-12-11",
 "url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9344-26-00001",
 "level": "Senior / management",
-"source": "NHS Jobs",
-"go": "36uzcbh6",
-"place": "Canterbury"
+"source": "NHS Jobs"
 },
 {
 "id": "nhs:5749231",
+"go": "7yoa3s4j",
+"place": "Faversham, ME13 8GD",
 "title": "Mind and Body Practitioner Ref: 0202ZS",
 "employer": "We Are With You",
 "town": "Faversham",
@@ -2896,26 +2128,12 @@
 "closing": "2026-12-11",
 "url": "https://beta.jobs.nhs.uk/candidate/jobadvert/B0236-26-00014",
 "level": "Senior / management",
-"source": "NHS Jobs",
-"go": "7yoa3s4j",
-"place": "Faversham"
-},
-{
-"id": "emp:demelza:592711",
-"title": "Employee Relations & Change Partner",
-"employer": "Demelza",
-"town": "Sittingbourne",
-"pay": "See advert",
-"hours": "Part-time",
-"closing": "2026-12-11",
-"url": "https://demelza.pinpointhq.com/en/postings/e75335e4-b9a7-4042-a158-52551a4b0206",
-"level": "Senior / management",
-"source": "Demelza",
-"go": "1tscheqh",
-"place": "Sittingbourne"
+"source": "NHS Jobs"
 },
 {
 "id": "emp:shepherd neame (pubs & hotels):cfblnZocgegign3oZ0S60SYO",
+"go": "1vblc1wo",
+"place": "Support Office, Faversham",
 "title": "Safety Manager",
 "employer": "Shepherd Neame",
 "town": "Faversham",
@@ -2924,26 +2142,26 @@
 "closing": "2026-12-11",
 "url": "https://www.peoplebank.com/pbank/owa/pbk24w12.main?p=cfblnZocgegign3oZ0S60SYOWSaKSnaodfkiegjn",
 "level": "Senior / management",
-"source": "Shepherd Neame (pubs & hotels)",
-"go": "1vblc1wo",
-"place": "Faversham"
+"source": "Shepherd Neame (pubs & hotels)"
 },
 {
-"id": "emp:east kent college group:vacancies4968operationsassistanthtml",
-"title": "Operations Assistant",
-"employer": "East Kent College Group",
-"town": "Margate",
-"pay": "£26,398/yr",
-"hours": "",
+"id": "emp:demelza:592711",
+"go": "1tscheqh",
+"place": "Sittingbourne, Demelza Kent, Kent, ME9 8DZ",
+"title": "Employee Relations & Change Partner",
+"employer": "Demelza",
+"town": "Sittingbourne",
+"pay": "See advert",
+"hours": "Part-time",
 "closing": "2026-12-11",
-"url": "https://jobs.ekcgroup.ac.uk/vacancies/4968/operations-assistant.html",
-"level": "Needs experience",
-"source": "East Kent College Group",
-"go": "6e14ugx9",
-"place": "Margate"
+"url": "https://demelza.pinpointhq.com/en/postings/e75335e4-b9a7-4042-a158-52551a4b0206",
+"level": "Senior / management",
+"source": "Demelza"
 },
 {
 "id": "nhs:5757807",
+"go": "5e8km6q0",
+"place": "Margate, CT94AN",
 "title": "Consultant in Diabetes and Endocrinology",
 "employer": "East Kent Hospitals University NHS Foundation Trust",
 "town": "Margate",
@@ -2952,12 +2170,12 @@
 "closing": "2026-12-13",
 "url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9344-26-00014",
 "level": "Senior / management",
-"source": "NHS Jobs",
-"go": "5e8km6q0",
-"place": "Margate"
+"source": "NHS Jobs"
 },
 {
 "id": "nhs:5730982",
+"go": "b4jwlp3u",
+"place": "Faversham, ME13 8FH",
 "title": "Practice Nurse",
 "employer": "Faversham Medical Practice",
 "town": "Faversham",
@@ -2966,12 +2184,12 @@
 "closing": "2026-12-13",
 "url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A0646-26-0036",
 "level": "Senior / management",
-"source": "NHS Jobs",
-"go": "b4jwlp3u",
-"place": "Faversham"
+"source": "NHS Jobs"
 },
 {
 "id": "nhs:5731344",
+"go": "fb1umzg",
+"place": "Kent, CT2 7NZ",
 "title": "Systematic Family Psychotherapist",
 "employer": "South West London and St Georges Mental Health NHS Trust",
 "town": "Thanet",
@@ -2980,12 +2198,12 @@
 "closing": "2026-12-13",
 "url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9294-26-0507",
 "level": "Higher pay",
-"source": "NHS Jobs",
-"go": "fb1umzg",
-"place": "Thanet"
+"source": "NHS Jobs"
 },
 {
 "id": "nhs:5745024",
+"go": "2sbv29cz",
+"place": "Canterbury, Whitstable, Herne Bay, Dover and Thanet, TN25 4AZ",
 "title": "Neighbourhood Nurse",
 "employer": "Kent Community Health NHS Foundation Trust",
 "town": "Whitstable",
@@ -2994,12 +2212,12 @@
 "closing": "2026-12-13",
 "url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9846-26-00007",
 "level": "Senior / management",
-"source": "NHS Jobs",
-"go": "2sbv29cz",
-"place": "Whitstable"
+"source": "NHS Jobs"
 },
 {
 "id": "reed:57576103",
+"go": "9xhnhys6",
+"place": "Canterbury",
 "title": "Interim Senior Accountant",
 "employer": "Farrer Barnes",
 "town": "Canterbury",
@@ -3008,12 +2226,12 @@
 "closing": "2026-12-14",
 "url": "https://www.reed.co.uk/jobs/interim-senior-accountant/57576103",
 "level": "Senior / management",
-"source": "Reed",
-"go": "9xhnhys6",
-"place": "Canterbury"
+"source": "Reed"
 },
 {
 "id": "reed:57517515",
+"go": "7yihmxlg",
+"place": "Canterbury",
 "title": "P/T Client Sales Executive",
 "employer": "Office Angels",
 "town": "Canterbury",
@@ -3022,12 +2240,12 @@
 "closing": "2026-12-14",
 "url": "https://www.reed.co.uk/jobs/p-t-client-sales-executive-dog-friendly-office/57517515",
 "level": "Senior / management",
-"source": "Reed",
-"go": "7yihmxlg",
-"place": "Canterbury"
+"source": "Reed"
 },
 {
 "id": "reed:57516367",
+"go": "98c322lb",
+"place": "Whitstable",
 "title": "SEN Teacher",
 "employer": "Polaris",
 "town": "Whitstable",
@@ -3036,12 +2254,12 @@
 "closing": "2026-12-14",
 "url": "https://www.reed.co.uk/jobs/sen-teacher/57516367",
 "level": "Senior / management",
-"source": "Reed",
-"go": "98c322lb",
-"place": "Whitstable"
+"source": "Reed"
 },
 {
 "id": "reed:57512924",
+"go": "dg23lv2v",
+"place": "Ashford",
 "title": "Behaviour Specialist",
 "employer": "Academics",
 "town": "Ashford",
@@ -3050,12 +2268,12 @@
 "closing": "2026-12-14",
 "url": "https://www.reed.co.uk/jobs/behaviour-specialist/57512924",
 "level": "Senior / management",
-"source": "Reed",
-"go": "dg23lv2v",
-"place": "Ashford"
+"source": "Reed"
 },
 {
 "id": "reed:57512909",
+"go": "7moq8zm3",
+"place": "Ashford",
 "title": "Primary Teacher",
 "employer": "Academics",
 "town": "Ashford",
@@ -3064,12 +2282,12 @@
 "closing": "2026-12-14",
 "url": "https://www.reed.co.uk/jobs/primary-teacher/57512909",
 "level": "Senior / management",
-"source": "Reed",
-"go": "7moq8zm3",
-"place": "Ashford"
+"source": "Reed"
 },
 {
 "id": "reed:57578904",
+"go": "32lp316z",
+"place": "Canterbury",
 "title": "General Manager",
 "employer": "Greene King",
 "town": "Canterbury",
@@ -3078,12 +2296,12 @@
 "closing": "2026-12-14",
 "url": "https://www.reed.co.uk/jobs/general-manager/57578904",
 "level": "Senior / management",
-"source": "Reed",
-"go": "32lp316z",
-"place": "Canterbury"
+"source": "Reed"
 },
 {
 "id": "reed:57579997",
+"go": "1ml477z7",
+"place": "Sittingbourne",
 "title": "Sittingbourne Roofer",
 "employer": "Howells Recruitment",
 "town": "Sittingbourne",
@@ -3092,12 +2310,12 @@
 "closing": "2026-12-14",
 "url": "https://www.reed.co.uk/jobs/sittingbourne-roofer/57579997",
 "level": "Needs experience",
-"source": "Reed",
-"go": "1ml477z7",
-"place": "Sittingbourne"
+"source": "Reed"
 },
 {
 "id": "reed:57579911",
+"go": "1z8mxjj4",
+"place": "Sittingbourne",
 "title": "Groundworker/Multi",
 "employer": "Howells Recruitment",
 "town": "Sittingbourne",
@@ -3106,12 +2324,12 @@
 "closing": "2026-12-14",
 "url": "https://www.reed.co.uk/jobs/groundworker-multi/57579911",
 "level": "Needs experience",
-"source": "Reed",
-"go": "1z8mxjj4",
-"place": "Sittingbourne"
+"source": "Reed"
 },
 {
 "id": "reed:57516970",
+"go": "1hlf414f",
+"place": "Ashford",
 "title": "Mechanical Design Engineer",
 "employer": "Rise Technical Recruitment",
 "town": "Ashford",
@@ -3120,12 +2338,12 @@
 "closing": "2026-12-14",
 "url": "https://www.reed.co.uk/jobs/mechanical-design-engineer/57516970",
 "level": "Senior / management",
-"source": "Reed",
-"go": "1hlf414f",
-"place": "Ashford"
+"source": "Reed"
 },
 {
 "id": "reed:57516801",
+"go": "1e3xpeek",
+"place": "Ashford",
 "title": "New Business Development Manager",
 "employer": "Right Match Recruitment Group",
 "town": "Ashford",
@@ -3134,12 +2352,12 @@
 "closing": "2026-12-14",
 "url": "https://www.reed.co.uk/jobs/new-business-development-manager/57516801",
 "level": "Senior / management",
-"source": "Reed",
-"go": "1e3xpeek",
-"place": "Ashford"
+"source": "Reed"
 },
 {
 "id": "reed:57514763",
+"go": "48gcc8nq",
+"place": "Dover",
 "title": "BUSINESS SUPPORT ADMINISTRATOR",
 "employer": "Clark James Recruitment",
 "town": "Dover",
@@ -3148,12 +2366,12 @@
 "closing": "2026-12-14",
 "url": "https://www.reed.co.uk/jobs/business-support-administrator/57514763",
 "level": "Needs experience",
-"source": "Reed",
-"go": "48gcc8nq",
-"place": "Dover"
+"source": "Reed"
 },
 {
 "id": "reed:57514080",
+"go": "2xtzne09",
+"place": "Ashford",
 "title": "Senior Paraplanner",
 "employer": "Templegate Recruitment",
 "town": "Ashford",
@@ -3162,12 +2380,12 @@
 "closing": "2026-12-14",
 "url": "https://www.reed.co.uk/jobs/senior-paraplanner/57514080",
 "level": "Senior / management",
-"source": "Reed",
-"go": "2xtzne09",
-"place": "Ashford"
+"source": "Reed"
 },
 {
 "id": "reed:57513688",
+"go": "6a1ukj9d",
+"place": "Sittingbourne",
 "title": "Workshop Engineer (Plant)",
 "employer": "Shorterm Group",
 "town": "Sittingbourne",
@@ -3176,12 +2394,12 @@
 "closing": "2026-12-14",
 "url": "https://www.reed.co.uk/jobs/workshop-engineer-plant/57513688",
 "level": "Senior / management",
-"source": "Reed",
-"go": "6a1ukj9d",
-"place": "Sittingbourne"
+"source": "Reed"
 },
 {
 "id": "reed:57513449",
+"go": "8ngbwj34",
+"place": "Ashford",
 "title": "Service Advisor",
 "employer": "Prima Hatfield Associates",
 "town": "Ashford",
@@ -3190,12 +2408,12 @@
 "closing": "2026-12-14",
 "url": "https://www.reed.co.uk/jobs/service-advisor/57513449",
 "level": "Senior / management",
-"source": "Reed",
-"go": "8ngbwj34",
-"place": "Ashford"
+"source": "Reed"
 },
 {
 "id": "reed:57073232",
+"go": "8rpxr9ug",
+"place": "Ashford",
 "title": "Car Sales Executive",
 "employer": "Prima Hatfield Associates",
 "town": "Ashford",
@@ -3204,12 +2422,12 @@
 "closing": "2026-12-14",
 "url": "https://www.reed.co.uk/jobs/car-sales-executive/57073232",
 "level": "Senior / management",
-"source": "Reed",
-"go": "8rpxr9ug",
-"place": "Ashford"
+"source": "Reed"
 },
 {
 "id": "nhs:5720627",
+"go": "ha1pipa",
+"place": "Herne Bay, CT6 5RE",
 "title": "Salaried GP",
 "employer": "The Park Surgery",
 "town": "Herne Bay",
@@ -3218,12 +2436,26 @@
 "closing": "2026-12-14",
 "url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A2757-26-0012",
 "level": "Senior / management",
-"source": "NHS Jobs",
-"go": "ha1pipa",
-"place": "Herne Bay"
+"source": "NHS Jobs"
+},
+{
+"id": "emp:2gether support solutions (east kent hospitals):832",
+"go": "dxry4orx",
+"place": "Mechanical and Electrical Technician (Mechanical Bias) William Harvey Hospital, Ashford, United Kingdom £36,000 to £39,000 per annum + on call allowance Permanent Apply by 14 December, 2026 Posted on 22 October, 2",
+"title": "Mechanical and Electrical Technician (Mechanical Bias)",
+"employer": "2gether Support Solutions",
+"town": "Ashford",
+"pay": "£36,000–£39,000/yr",
+"hours": "",
+"closing": "2026-12-14",
+"url": "https://vacancies.2gethersupportsolutions.org/jobs/job/Mechanical-and-Electrical-Technician-Mechanical-Bias/832",
+"level": "Senior / management",
+"source": "2gether Support Solutions (East Kent hospitals)"
 },
 {
 "id": "reed:57518733",
+"go": "3n57iqzu",
+"place": "Canterbury",
 "title": "Snr Corporate Governance Manager/Company Secretary",
 "employer": "Hawke Search",
 "town": "Canterbury",
@@ -3232,12 +2464,12 @@
 "closing": "2026-12-15",
 "url": "https://www.reed.co.uk/jobs/snr-corporate-governance-manager-company-secretary-canterbury-cgi-qualifiedm/57518733",
 "level": "Senior / management",
-"source": "Reed",
-"go": "3n57iqzu",
-"place": "Canterbury"
+"source": "Reed"
 },
 {
 "id": "reed:57518727",
+"go": "7dyoz1k7",
+"place": "Canterbury",
 "title": "Company Secretary - Qualified or PQ",
 "employer": "Hawke Search",
 "town": "Canterbury",
@@ -3246,12 +2478,12 @@
 "closing": "2026-12-15",
 "url": "https://www.reed.co.uk/jobs/company-secretary-qualified-or-pq-canterbury-financial-servicesn/57518727",
 "level": "Senior / management",
-"source": "Reed",
-"go": "7dyoz1k7",
-"place": "Canterbury"
+"source": "Reed"
 },
 {
 "id": "reed:56957895",
+"go": "9mnlwvne",
+"place": "Faversham",
 "title": "Optometrist",
 "employer": "Specsavers",
 "town": "Faversham",
@@ -3260,12 +2492,12 @@
 "closing": "2026-12-15",
 "url": "https://www.reed.co.uk/jobs/optometrist/56957895",
 "level": "Higher pay",
-"source": "Reed",
-"go": "9mnlwvne",
-"place": "Faversham"
+"source": "Reed"
 },
 {
 "id": "reed:57608586",
+"go": "8rl5t0ch",
+"place": "Ashford",
 "title": "Ashford Handyman needed",
 "employer": "Hays Specialist Recruitment",
 "town": "Ashford",
@@ -3274,12 +2506,12 @@
 "closing": "2026-12-15",
 "url": "https://www.reed.co.uk/jobs/ashford-handyman-needed/57608586",
 "level": "Needs experience",
-"source": "Reed",
-"go": "8rl5t0ch",
-"place": "Ashford"
+"source": "Reed"
 },
 {
 "id": "reed:57522196",
+"go": "ayjixqcc",
+"place": "Ashford",
 "title": "Junior Mechanical Design Engineer",
 "employer": "Bennett & Game Recruitment",
 "town": "Ashford",
@@ -3288,12 +2520,12 @@
 "closing": "2026-12-15",
 "url": "https://www.reed.co.uk/jobs/junior-mechanical-design-engineer/57522196",
 "level": "Senior / management",
-"source": "Reed",
-"go": "ayjixqcc",
-"place": "Ashford"
+"source": "Reed"
 },
 {
 "id": "reed:57522194",
+"go": "1qlk7txk",
+"place": "Ashford",
 "title": "Mechanical Design Engineer",
 "employer": "Bennett & Game Recruitment",
 "town": "Ashford",
@@ -3302,12 +2534,12 @@
 "closing": "2026-12-15",
 "url": "https://www.reed.co.uk/jobs/mechanical-design-engineer/57522194",
 "level": "Senior / management",
-"source": "Reed",
-"go": "1qlk7txk",
-"place": "Ashford"
+"source": "Reed"
 },
 {
 "id": "reed:57521803",
+"go": "2juxd2fd",
+"place": "Sittingbourne",
 "title": "H2H Customer Coordinator - Sittingbourne - New",
 "employer": "Randstad Delivery (GBS)",
 "town": "Sittingbourne",
@@ -3316,12 +2548,12 @@
 "closing": "2026-12-15",
 "url": "https://www.reed.co.uk/jobs/h2h-customer-coordinator-sittingbourne-new/57521803",
 "level": "Senior / management",
-"source": "Reed",
-"go": "2juxd2fd",
-"place": "Sittingbourne"
+"source": "Reed"
 },
 {
 "id": "reed:57521625",
+"go": "cee3fkmx",
+"place": "Sittingbourne",
 "title": "HR Advisor",
 "employer": "Hays Specialist Recruitment",
 "town": "Sittingbourne",
@@ -3330,12 +2562,12 @@
 "closing": "2026-12-15",
 "url": "https://www.reed.co.uk/jobs/hr-advisor/57521625",
 "level": "Senior / management",
-"source": "Reed",
-"go": "cee3fkmx",
-"place": "Sittingbourne"
+"source": "Reed"
 },
 {
 "id": "reed:57521170",
+"go": "byt94f0j",
+"place": "Ashford",
 "title": "Assembly Operative/Ashford, Kent",
 "employer": "Office Angels",
 "town": "Ashford",
@@ -3344,12 +2576,12 @@
 "closing": "2026-12-15",
 "url": "https://www.reed.co.uk/jobs/assembly-operative-ashford-kent/57521170",
 "level": "Needs experience",
-"source": "Reed",
-"go": "byt94f0j",
-"place": "Ashford"
+"source": "Reed"
 },
 {
 "id": "reed:57520359",
+"go": "d3lsn5ff",
+"place": "Ashford",
 "title": "Reach Truck Operative – Night Shift – £16.49ph",
 "employer": "Qube recruitment",
 "town": "Ashford",
@@ -3358,12 +2590,12 @@
 "closing": "2026-12-15",
 "url": "https://www.reed.co.uk/jobs/reach-truck-operative--night-shift--1631649ph/57520359",
 "level": "Needs experience",
-"source": "Reed",
-"go": "d3lsn5ff",
-"place": "Ashford"
+"source": "Reed"
 },
 {
 "id": "reed:57520024",
+"go": "687u0m05",
+"place": "Dover",
 "title": "Recovery Worker",
 "employer": "The Forward Trust",
 "town": "Dover",
@@ -3372,12 +2604,12 @@
 "closing": "2026-12-15",
 "url": "https://www.reed.co.uk/jobs/recovery-worker/57520024",
 "level": "Needs experience",
-"source": "Reed",
-"go": "687u0m05",
-"place": "Dover"
+"source": "Reed"
 },
 {
 "id": "reed:57519734",
+"go": "5c2gab7i",
+"place": "Dover",
 "title": "Team Leader/Senior Employment Specialist",
 "employer": "The Forward Trust",
 "town": "Dover",
@@ -3386,12 +2618,12 @@
 "closing": "2026-12-15",
 "url": "https://www.reed.co.uk/jobs/team-leader-senior-employment-specialist/57519734",
 "level": "Senior / management",
-"source": "Reed",
-"go": "5c2gab7i",
-"place": "Dover"
+"source": "Reed"
 },
 {
 "id": "reed:57518331",
+"go": "54w7coy9",
+"place": "Ashford",
 "title": "Master Technician",
 "employer": "Prima Hatfield Associates",
 "town": "Ashford",
@@ -3400,26 +2632,12 @@
 "closing": "2026-12-15",
 "url": "https://www.reed.co.uk/jobs/master-technician/57518331",
 "level": "Senior / management",
-"source": "Reed",
-"go": "54w7coy9",
-"place": "Ashford"
-},
-{
-"id": "nhs:5748561",
-"title": "Registered General Nurse",
-"employer": "Pilgrims Hospices in East Kent",
-"town": "Thanet",
-"pay": "£32,074–£39,043/yr",
-"hours": "",
-"closing": "2026-12-15",
-"url": "https://beta.jobs.nhs.uk/candidate/jobadvert/B0497-26-00000",
-"level": "Senior / management",
-"source": "NHS Jobs",
-"go": "7w0l4ly8",
-"place": "Thanet"
+"source": "Reed"
 },
 {
 "id": "nhs:5749798",
+"go": "8a8s6ll3",
+"place": "Beltinge, CT6 6PX",
 "title": "Senior Care Assistant - Nights",
 "employer": "Avery Healthcare Group",
 "town": "Beltinge",
@@ -3428,12 +2646,12 @@
 "closing": "2026-12-15",
 "url": "https://beta.jobs.nhs.uk/candidate/jobadvert/L0034-26-00117",
 "level": "Senior / management",
-"source": "NHS Jobs",
-"go": "8a8s6ll3",
-"place": "Beltinge"
+"source": "NHS Jobs"
 },
 {
 "id": "reed:57524530",
+"go": "c6nnxq5i",
+"place": "Margate",
 "title": "Teacher",
 "employer": "Academics",
 "town": "Margate",
@@ -3442,12 +2660,12 @@
 "closing": "2026-12-16",
 "url": "https://www.reed.co.uk/jobs/teacher/57524530",
 "level": "Senior / management",
-"source": "Reed",
-"go": "c6nnxq5i",
-"place": "Margate"
+"source": "Reed"
 },
 {
 "id": "reed:57524017",
+"go": "3p90qs8m",
+"place": "Canterbury",
 "title": "Machine Minder/Chartham, Kent",
 "employer": "Office Angels",
 "town": "Canterbury",
@@ -3456,12 +2674,12 @@
 "closing": "2026-12-16",
 "url": "https://www.reed.co.uk/jobs/machine-minder-chartham-kent/57524017",
 "level": "Senior / management",
-"source": "Reed",
-"go": "3p90qs8m",
-"place": "Canterbury"
+"source": "Reed"
 },
 {
 "id": "reed:57524579",
+"go": "dy53fto0",
+"place": "Sittingbourne",
 "title": "Teacher",
 "employer": "Academics",
 "town": "Sittingbourne",
@@ -3470,12 +2688,12 @@
 "closing": "2026-12-16",
 "url": "https://www.reed.co.uk/jobs/teacher/57524579",
 "level": "Senior / management",
-"source": "Reed",
-"go": "dy53fto0",
-"place": "Sittingbourne"
+"source": "Reed"
 },
 {
 "id": "reed:57586735",
+"go": "5xiun80x",
+"place": "Sittingbourne",
 "title": "Data Entry Administrator",
 "employer": "Office Angels",
 "town": "Sittingbourne",
@@ -3484,12 +2702,12 @@
 "closing": "2026-12-16",
 "url": "https://www.reed.co.uk/jobs/data-entry-administrator--sittingbourne--start-asap--temp/57586735",
 "level": "Needs experience",
-"source": "Reed",
-"go": "5xiun80x",
-"place": "Sittingbourne"
+"source": "Reed"
 },
 {
 "id": "reed:57531258",
+"go": "3n863j52",
+"place": "Faversham",
 "title": "Gas Engineer & Plumber",
 "employer": "Recruitment Helpline",
 "town": "Faversham",
@@ -3498,12 +2716,12 @@
 "closing": "2026-12-16",
 "url": "https://www.reed.co.uk/jobs/gas-engineer-amp-plumber/57531258",
 "level": "Senior / management",
-"source": "Reed",
-"go": "3n863j52",
-"place": "Faversham"
+"source": "Reed"
 },
 {
 "id": "reed:57523976",
+"go": "7ck60966",
+"place": "Dover",
 "title": "Sales & Commercial Executive Assistant",
 "employer": "New Appointments Group",
 "town": "Dover",
@@ -3512,12 +2730,12 @@
 "closing": "2026-12-16",
 "url": "https://www.reed.co.uk/jobs/sales-amp-commercial-executive-assistant/57523976",
 "level": "Needs experience",
-"source": "Reed",
-"go": "7ck60966",
-"place": "Dover"
+"source": "Reed"
 },
 {
 "id": "reed:57382792",
+"go": "cc9cyxy2",
+"place": "Dover",
 "title": "European Transport Planner",
 "employer": "Streamline Search",
 "town": "Dover",
@@ -3526,12 +2744,26 @@
 "closing": "2026-12-16",
 "url": "https://www.reed.co.uk/jobs/european-transport-planner/57382792",
 "level": "Senior / management",
-"source": "Reed",
-"go": "cc9cyxy2",
-"place": "Dover"
+"source": "Reed"
+},
+{
+"id": "nhs:5731362",
+"go": "7cxl7hj6",
+"place": "Broadstairs, Dover, Sturry, CT10 2AJ",
+"title": "Dermatologist",
+"employer": "Omnes Healthcare",
+"town": "Broadstairs",
+"pay": "See advert",
+"hours": "",
+"closing": "2026-12-16",
+"url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A1797-26-0387",
+"level": "Senior / management",
+"source": "NHS Jobs"
 },
 {
 "id": "nhs:5752284",
+"go": "5lxrm5hd",
+"place": "Beltinge, CT6 6PX",
 "title": "Head Housekeeper",
 "employer": "Avery Healthcare Group",
 "town": "Beltinge",
@@ -3540,12 +2772,26 @@
 "closing": "2026-12-16",
 "url": "https://beta.jobs.nhs.uk/candidate/jobadvert/L0034-26-00139",
 "level": "Senior / management",
-"source": "NHS Jobs",
-"go": "5lxrm5hd",
-"place": "Beltinge"
+"source": "NHS Jobs"
+},
+{
+"id": "emp:2gether support solutions (east kent hospitals):857",
+"go": "7ukyuutr",
+"place": "Electrician - Hospital Estates QEQM Hospital, Margate, United Kingdom £36,000 to £39,000 per annum + on call allowance Permanent Apply by 16 December, 2026 Posted on 16 November, 2026",
+"title": "Electrician - Hospital Estates",
+"employer": "2gether Support Solutions",
+"town": "Margate",
+"pay": "£36,000–£39,000/yr",
+"hours": "",
+"closing": "2026-12-16",
+"url": "https://vacancies.2gethersupportsolutions.org/jobs/job/Electrician-Hospital-Estates/857",
+"level": "Senior / management",
+"source": "2gether Support Solutions (East Kent hospitals)"
 },
 {
 "id": "reed:57533208",
+"go": "71xwg6is",
+"place": "Canterbury",
 "title": "Ecologist",
 "employer": "Penguin Recruitment",
 "town": "Canterbury",
@@ -3554,12 +2800,12 @@
 "closing": "2026-12-17",
 "url": "https://www.reed.co.uk/jobs/ecologist/57533208",
 "level": "Needs experience",
-"source": "Reed",
-"go": "71xwg6is",
-"place": "Canterbury"
+"source": "Reed"
 },
 {
 "id": "nhs:5754548",
+"go": "5afw441a",
+"place": "Sittingbourne, ME10 5AA",
 "title": "Business Manager",
 "employer": "The Meads Medical Practice",
 "town": "Sittingbourne",
@@ -3568,12 +2814,12 @@
 "closing": "2026-12-17",
 "url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A3323-26-00000",
 "level": "Senior / management",
-"source": "NHS Jobs",
-"go": "5afw441a",
-"place": "Sittingbourne"
+"source": "NHS Jobs"
 },
 {
 "id": "reed:57598099",
+"go": "8h7icq49",
+"place": "Margate",
 "title": "Field Sales",
 "employer": "Flatpay Aps",
 "town": "Margate",
@@ -3582,12 +2828,12 @@
 "closing": "2026-12-18",
 "url": "https://www.reed.co.uk/jobs/field-sales/57598099",
 "level": "Senior / management",
-"source": "Reed",
-"go": "8h7icq49",
-"place": "Margate"
+"source": "Reed"
 },
 {
 "id": "reed:57596106",
+"go": "3vwj9lg3",
+"place": "Ashford",
 "title": "Electrical Installations Lecturer",
 "employer": "Brooklands Technical College",
 "town": "Ashford",
@@ -3596,12 +2842,12 @@
 "closing": "2026-12-18",
 "url": "https://www.reed.co.uk/jobs/electrical-installations-lecturer/57596106",
 "level": "Senior / management",
-"source": "Reed",
-"go": "3vwj9lg3",
-"place": "Ashford"
+"source": "Reed"
 },
 {
 "id": "reed:57538776",
+"go": "uly2qss",
+"place": "Sittingbourne",
 "title": "Teaching Assistant",
 "employer": "Academics",
 "town": "Sittingbourne",
@@ -3610,12 +2856,12 @@
 "closing": "2026-12-18",
 "url": "https://www.reed.co.uk/jobs/teaching-assistant/57538776",
 "level": "Needs experience",
-"source": "Reed",
-"go": "uly2qss",
-"place": "Sittingbourne"
+"source": "Reed"
 },
 {
 "id": "reed:57538480",
+"go": "9fmzutdj",
+"place": "Ashford",
 "title": "Teaching Assistant",
 "employer": "Academics",
 "town": "Ashford",
@@ -3624,12 +2870,12 @@
 "closing": "2026-12-18",
 "url": "https://www.reed.co.uk/jobs/teaching-assistant/57538480",
 "level": "Needs experience",
-"source": "Reed",
-"go": "9fmzutdj",
-"place": "Ashford"
+"source": "Reed"
 },
 {
 "id": "reed:57538419",
+"go": "bvzie70c",
+"place": "Ashford",
 "title": "Teacher",
 "employer": "Academics",
 "town": "Ashford",
@@ -3638,12 +2884,12 @@
 "closing": "2026-12-18",
 "url": "https://www.reed.co.uk/jobs/teacher/57538419",
 "level": "Senior / management",
-"source": "Reed",
-"go": "bvzie70c",
-"place": "Ashford"
+"source": "Reed"
 },
 {
 "id": "reed:57537277",
+"go": "afalgyr2",
+"place": "Ashford",
 "title": "SEMH Behaviour Support Specialist",
 "employer": "Academics",
 "town": "Ashford",
@@ -3652,12 +2898,12 @@
 "closing": "2026-12-18",
 "url": "https://www.reed.co.uk/jobs/semh-behaviour-support-specialist/57537277",
 "level": "Senior / management",
-"source": "Reed",
-"go": "afalgyr2",
-"place": "Ashford"
+"source": "Reed"
 },
 {
 "id": "reed:57537272",
+"go": "841x8vlc",
+"place": "Ashford",
 "title": "SEN Intervention Specialist",
 "employer": "Academics",
 "town": "Ashford",
@@ -3666,12 +2912,12 @@
 "closing": "2026-12-18",
 "url": "https://www.reed.co.uk/jobs/sen-intervention-specialist/57537272",
 "level": "Senior / management",
-"source": "Reed",
-"go": "841x8vlc",
-"place": "Ashford"
+"source": "Reed"
 },
 {
 "id": "reed:57595958",
+"go": "dvqqwdh5",
+"place": "Sittingbourne",
 "title": "Payroll Manager",
 "employer": "Farrer Barnes",
 "town": "Sittingbourne",
@@ -3680,12 +2926,12 @@
 "closing": "2026-12-18",
 "url": "https://www.reed.co.uk/jobs/payroll-manager/57595958",
 "level": "Senior / management",
-"source": "Reed",
-"go": "dvqqwdh5",
-"place": "Sittingbourne"
+"source": "Reed"
 },
 {
 "id": "reed:57540460",
+"go": "56coruqy",
+"place": "Ashford",
 "title": "Compliance & Quality Specialist",
 "employer": "Boon Edam",
 "town": "Ashford",
@@ -3694,12 +2940,12 @@
 "closing": "2026-12-18",
 "url": "https://www.reed.co.uk/jobs/compliance-amp-quality-specialist/57540460",
 "level": "Senior / management",
-"source": "Reed",
-"go": "56coruqy",
-"place": "Ashford"
+"source": "Reed"
 },
 {
 "id": "reed:57537632",
+"go": "d1e35p79",
+"place": "Ashford",
 "title": "SEN Teacher",
 "employer": "Tradewind Recruitment",
 "town": "Ashford",
@@ -3708,12 +2954,12 @@
 "closing": "2026-12-18",
 "url": "https://www.reed.co.uk/jobs/sen-teacher/57537632",
 "level": "Senior / management",
-"source": "Reed",
-"go": "d1e35p79",
-"place": "Ashford"
+"source": "Reed"
 },
 {
 "id": "reed:57537621",
+"go": "5exv9tyb",
+"place": "Ashford",
 "title": "Psychology Graduate - SEN Teaching Assistant",
 "employer": "Tradewind Recruitment",
 "town": "Ashford",
@@ -3722,12 +2968,12 @@
 "closing": "2026-12-18",
 "url": "https://www.reed.co.uk/jobs/psychology-graduate-sen-teaching-assistant/57537621",
 "level": "Senior / management",
-"source": "Reed",
-"go": "5exv9tyb",
-"place": "Ashford"
+"source": "Reed"
 },
 {
 "id": "reed:57394942",
+"go": "4bndeavo",
+"place": "Ashford",
 "title": "French Account Manager",
 "employer": "Office Angels",
 "town": "Ashford",
@@ -3736,12 +2982,12 @@
 "closing": "2026-12-18",
 "url": "https://www.reed.co.uk/jobs/french-account-manager--16330k-16332k/57394942",
 "level": "Senior / management",
-"source": "Reed",
-"go": "4bndeavo",
-"place": "Ashford"
+"source": "Reed"
 },
 {
 "id": "nhs:5734963",
+"go": "aejlsv8v",
+"place": "Deal, CT14 7DN",
 "title": "PCN Clinical Pharmacist",
 "employer": "Deal & Sandwich Primary Care Network",
 "town": "Deal",
@@ -3750,12 +2996,12 @@
 "closing": "2026-12-18",
 "url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A1480-26-00001",
 "level": "Senior / management",
-"source": "NHS Jobs",
-"go": "aejlsv8v",
-"place": "Deal"
+"source": "NHS Jobs"
 },
 {
 "id": "nhs:5735632",
+"go": "scaxan3",
+"place": "Ashford, TN26 3SF",
 "title": "General Practice Nurse",
 "employer": "Woodchurch Surgery",
 "town": "Ashford",
@@ -3764,12 +3010,12 @@
 "closing": "2026-12-18",
 "url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A5868-26-00000",
 "level": "Senior / management",
-"source": "NHS Jobs",
-"go": "scaxan3",
-"place": "Ashford"
+"source": "NHS Jobs"
 },
 {
 "id": "reed:57591296",
+"go": "29htce8m",
+"place": "Canterbury",
 "title": "Commercial Property Solicitor",
 "employer": "G2 Legal",
 "town": "Canterbury",
@@ -3778,12 +3024,12 @@
 "closing": "2026-12-19",
 "url": "https://www.reed.co.uk/jobs/commercial-property-solicitor/57591296",
 "level": "Senior / management",
-"source": "Reed",
-"go": "29htce8m",
-"place": "Canterbury"
+"source": "Reed"
 },
 {
 "id": "reed:57599218",
+"go": "azjuj2mh",
+"place": "Ashford",
 "title": "Part Time Shift Supervisor",
 "employer": "Mitchells & Butlers",
 "town": "Ashford",
@@ -3792,12 +3038,12 @@
 "closing": "2026-12-20",
 "url": "https://www.reed.co.uk/jobs/part-time-shift-supervisor/57599218",
 "level": "Senior / management",
-"source": "Reed",
-"go": "azjuj2mh",
-"place": "Ashford"
+"source": "Reed"
 },
 {
 "id": "nhs:5726222",
+"go": "1y50eo64",
+"place": "Whitstable, CT5 3SE",
 "title": "Echocardiographer (Cardiac Physiologist)",
 "employer": "Whitstable Medical Practice",
 "town": "Whitstable",
@@ -3806,12 +3052,12 @@
 "closing": "2026-12-20",
 "url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A2876-26-0027",
 "level": "Senior / management",
-"source": "NHS Jobs",
-"go": "1y50eo64",
-"place": "Whitstable"
+"source": "NHS Jobs"
 },
 {
 "id": "nhs:5750384",
+"go": "5c8n8t6h",
+"place": "Whitstable, CT5 3SE",
 "title": "Practice Nurse with Chronic Disease Management Experience",
 "employer": "Whitstable Medical Practice",
 "town": "Whitstable",
@@ -3820,12 +3066,12 @@
 "closing": "2026-12-20",
 "url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A2876-26-00001",
 "level": "Senior / management",
-"source": "NHS Jobs",
-"go": "5c8n8t6h",
-"place": "Whitstable"
+"source": "NHS Jobs"
 },
 {
 "id": "nhs:5757435",
+"go": "cd9r6rq4",
+"place": "Faversham, ME13 8QR",
 "title": "HR Advisor",
 "employer": "Faversham Medical Practice",
 "town": "Faversham",
@@ -3834,12 +3080,12 @@
 "closing": "2026-12-20",
 "url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A0646-26-00001",
 "level": "Senior / management",
-"source": "NHS Jobs",
-"go": "cd9r6rq4",
-"place": "Faversham"
+"source": "NHS Jobs"
 },
 {
 "id": "reed:57546323",
+"go": "bqwfu947",
+"place": "Canterbury",
 "title": "Trainee Payroll Admin - Fantastic Canterbury firm - Great Training",
 "employer": "Hawke Search",
 "town": "Canterbury",
@@ -3848,12 +3094,12 @@
 "closing": "2026-12-21",
 "url": "https://www.reed.co.uk/jobs/trainee-payroll-admin-fantastic-canterbury-firm-great-training/57546323",
 "level": "Needs experience",
-"source": "Reed",
-"go": "bqwfu947",
-"place": "Canterbury"
+"source": "Reed"
 },
 {
 "id": "reed:57546311",
+"go": "4o6hx0pl",
+"place": "Canterbury",
 "title": "Partner Level Tax accountant - Grow and develop your own team - PE Backed 300 person firm..d",
 "employer": "Hawke Search",
 "town": "Canterbury",
@@ -3862,12 +3108,12 @@
 "closing": "2026-12-21",
 "url": "https://www.reed.co.uk/jobs/partner-level-tax-accountant-grow-and-develop-your-own-team-pe-backed-300-person-firmd/57546311",
 "level": "Senior / management",
-"source": "Reed",
-"go": "4o6hx0pl",
-"place": "Canterbury"
+"source": "Reed"
 },
 {
 "id": "reed:57546316",
+"go": "74wa6x1a",
+"place": "Canterbury",
 "title": "Jnr Management Accountant",
 "employer": "Hawke Search",
 "town": "Canterbury",
@@ -3876,12 +3122,12 @@
 "closing": "2026-12-21",
 "url": "https://www.reed.co.uk/jobs/jnr-management-accountant-canterbury-cima-training/57546316",
 "level": "Senior / management",
-"source": "Reed",
-"go": "74wa6x1a",
-"place": "Canterbury"
+"source": "Reed"
 },
 {
 "id": "reed:57546315",
+"go": "9nsbgiud",
+"place": "Canterbury",
 "title": "PA - Leading Professional services company",
 "employer": "Hawke Search",
 "town": "Canterbury",
@@ -3890,12 +3136,12 @@
 "closing": "2026-12-21",
 "url": "https://www.reed.co.uk/jobs/pa-leading-professional-services-company-canterbury/57546315",
 "level": "Needs experience",
-"source": "Reed",
-"go": "9nsbgiud",
-"place": "Canterbury"
+"source": "Reed"
 },
 {
 "id": "reed:57545545",
+"go": "gb1alkt",
+"place": "Dover",
 "title": "Teaching Assistant",
 "employer": "Academics",
 "town": "Dover",
@@ -3904,12 +3150,12 @@
 "closing": "2026-12-21",
 "url": "https://www.reed.co.uk/jobs/teaching-assistant/57545545",
 "level": "Needs experience",
-"source": "Reed",
-"go": "gb1alkt",
-"place": "Dover"
+"source": "Reed"
 },
 {
 "id": "reed:57545432",
+"go": "87n71i3k",
+"place": "Dover",
 "title": "Supply Teacher",
 "employer": "Academics",
 "town": "Dover",
@@ -3918,12 +3164,12 @@
 "closing": "2026-12-21",
 "url": "https://www.reed.co.uk/jobs/supply-teacher/57545432",
 "level": "Senior / management",
-"source": "Reed",
-"go": "87n71i3k",
-"place": "Dover"
+"source": "Reed"
 },
 {
 "id": "reed:57545423",
+"go": "33lgptoq",
+"place": "Ashford",
 "title": "Supply Teacher",
 "employer": "Academics",
 "town": "Ashford",
@@ -3932,12 +3178,12 @@
 "closing": "2026-12-21",
 "url": "https://www.reed.co.uk/jobs/supply-teacher/57545423",
 "level": "Senior / management",
-"source": "Reed",
-"go": "33lgptoq",
-"place": "Ashford"
+"source": "Reed"
 },
 {
 "id": "reed:57602734",
+"go": "jcytk3s",
+"place": "Ashford",
 "title": "Outreach Tutor",
 "employer": "Prospero Teaching",
 "town": "Ashford",
@@ -3946,12 +3192,12 @@
 "closing": "2026-12-21",
 "url": "https://www.reed.co.uk/jobs/outreach-tutor/57602734",
 "level": "Senior / management",
-"source": "Reed",
-"go": "jcytk3s",
-"place": "Ashford"
+"source": "Reed"
 },
 {
 "id": "reed:57545568",
+"go": "r8xp9xv",
+"place": "Whitstable",
 "title": "Panel Beater - Whitstable",
 "employer": "Streamline Search",
 "town": "Whitstable",
@@ -3960,12 +3206,12 @@
 "closing": "2026-12-21",
 "url": "https://www.reed.co.uk/jobs/panel-beater-whitstable/57545568",
 "level": "Needs experience",
-"source": "Reed",
-"go": "r8xp9xv",
-"place": "Whitstable"
+"source": "Reed"
 },
 {
 "id": "reed:57554885",
+"go": "2b8cxus4",
+"place": "Canterbury",
 "title": "Maths Teacher",
 "employer": "Tradewind Recruitment",
 "town": "Canterbury",
@@ -3974,12 +3220,12 @@
 "closing": "2026-12-22",
 "url": "https://www.reed.co.uk/jobs/maths-teacher/57554885",
 "level": "Senior / management",
-"source": "Reed",
-"go": "2b8cxus4",
-"place": "Canterbury"
+"source": "Reed"
 },
 {
 "id": "reed:57554918",
+"go": "4mlcj162",
+"place": "Ashford",
 "title": "Maths Teacher",
 "employer": "Tradewind Recruitment",
 "town": "Ashford",
@@ -3988,12 +3234,12 @@
 "closing": "2026-12-22",
 "url": "https://www.reed.co.uk/jobs/maths-teacher/57554918",
 "level": "Senior / management",
-"source": "Reed",
-"go": "4mlcj162",
-"place": "Ashford"
+"source": "Reed"
 },
 {
 "id": "reed:57554531",
+"go": "3dx2qf3v",
+"place": "Sittingbourne",
 "title": "Sen Teaching Assistant",
 "employer": "TeacherActive",
 "town": "Sittingbourne",
@@ -4002,12 +3248,12 @@
 "closing": "2026-12-22",
 "url": "https://www.reed.co.uk/jobs/sen-teaching-assistant/57554531",
 "level": "Needs experience",
-"source": "Reed",
-"go": "3dx2qf3v",
-"place": "Sittingbourne"
+"source": "Reed"
 },
 {
 "id": "reed:57553131",
+"go": "2miuil53",
+"place": "Ashford",
 "title": "P/T Client Sales Executive",
 "employer": "Office Angels",
 "town": "Ashford",
@@ -4016,12 +3262,12 @@
 "closing": "2026-12-22",
 "url": "https://www.reed.co.uk/jobs/p-t-client-sales-executive-dog-friendly-office/57553131",
 "level": "Senior / management",
-"source": "Reed",
-"go": "2miuil53",
-"place": "Ashford"
+"source": "Reed"
 },
 {
 "id": "reed:57553126",
+"go": "839l1pu1",
+"place": "Ashford",
 "title": "AI Sales Consultant",
 "employer": "Office Angels",
 "town": "Ashford",
@@ -4030,12 +3276,12 @@
 "closing": "2026-12-22",
 "url": "https://www.reed.co.uk/jobs/ai-sales-consultant--hybrid-16346k-ote-28-days-a-lbhs/57553126",
 "level": "Senior / management",
-"source": "Reed",
-"go": "839l1pu1",
-"place": "Ashford"
+"source": "Reed"
 },
 {
 "id": "reed:57553099",
+"go": "95m8plus",
+"place": "Faversham",
 "title": "P/T Client Sales Executive",
 "employer": "Office Angels",
 "town": "Faversham",
@@ -4044,12 +3290,12 @@
 "closing": "2026-12-22",
 "url": "https://www.reed.co.uk/jobs/p-t-client-sales-executive-dog-friendly-office/57553099",
 "level": "Senior / management",
-"source": "Reed",
-"go": "95m8plus",
-"place": "Faversham"
+"source": "Reed"
 },
 {
 "id": "reed:57552147",
+"go": "128htl27",
+"place": "Sittingbourne",
 "title": "Joinery CNC Programmer",
 "employer": "HR GO Recruitment",
 "town": "Sittingbourne",
@@ -4058,12 +3304,12 @@
 "closing": "2026-12-22",
 "url": "https://www.reed.co.uk/jobs/joinery-cnc-programmer/57552147",
 "level": "Senior / management",
-"source": "Reed",
-"go": "128htl27",
-"place": "Sittingbourne"
+"source": "Reed"
 },
 {
 "id": "reed:57557993",
+"go": "95q7wuut",
+"place": "Ramsgate",
 "title": "Hydraulic Fitter",
 "employer": "Rise Technical Recruitment",
 "town": "Ramsgate",
@@ -4072,12 +3318,12 @@
 "closing": "2026-12-23",
 "url": "https://www.reed.co.uk/jobs/hydraulic-fitter/57557993",
 "level": "Senior / management",
-"source": "Reed",
-"go": "95q7wuut",
-"place": "Ramsgate"
+"source": "Reed"
 },
 {
 "id": "reed:57559614",
+"go": "d1cp36du",
+"place": "Canterbury",
 "title": "Production Team Leader",
 "employer": "Office Angels",
 "town": "Canterbury",
@@ -4086,12 +3332,12 @@
 "closing": "2026-12-23",
 "url": "https://www.reed.co.uk/jobs/production-team-leader/57559614",
 "level": "Senior / management",
-"source": "Reed",
-"go": "d1cp36du",
-"place": "Canterbury"
+"source": "Reed"
 },
 {
 "id": "reed:57560161",
+"go": "qs9yn6j",
+"place": "Ashford",
 "title": "Project Manager",
 "employer": "Office Angels",
 "town": "Ashford",
@@ -4100,12 +3346,12 @@
 "closing": "2026-12-23",
 "url": "https://www.reed.co.uk/jobs/project-manager--ashford--16340k/57560161",
 "level": "Senior / management",
-"source": "Reed",
-"go": "qs9yn6j",
-"place": "Ashford"
+"source": "Reed"
 },
 {
 "id": "reed:57560058",
+"go": "19s58zde",
+"place": "Deal",
 "title": "Office Coordinator",
 "employer": "Office Angels",
 "town": "Deal",
@@ -4114,12 +3360,12 @@
 "closing": "2026-12-23",
 "url": "https://www.reed.co.uk/jobs/office-coordinator--marketing-company--wfh--16324k/57560058",
 "level": "Senior / management",
-"source": "Reed",
-"go": "19s58zde",
-"place": "Deal"
+"source": "Reed"
 },
 {
 "id": "reed:57559473",
+"go": "mmij48i",
+"place": "Sittingbourne",
 "title": "Refuse Loader",
 "employer": "HR GO Recruitment",
 "town": "Sittingbourne",
@@ -4128,12 +3374,12 @@
 "closing": "2026-12-23",
 "url": "https://www.reed.co.uk/jobs/refuse-loader/57559473",
 "level": "Needs experience",
-"source": "Reed",
-"go": "mmij48i",
-"place": "Sittingbourne"
+"source": "Reed"
 },
 {
 "id": "reed:57557663",
+"go": "1fwh1o5s",
+"place": "Ashford",
 "title": "Client Manager",
 "employer": "Recruitment Solutions",
 "town": "Ashford",
@@ -4142,12 +3388,12 @@
 "closing": "2026-12-23",
 "url": "https://www.reed.co.uk/jobs/client-manager/57557663",
 "level": "Senior / management",
-"source": "Reed",
-"go": "1fwh1o5s",
-"place": "Ashford"
+"source": "Reed"
 },
 {
 "id": "reed:57556553",
+"go": "a5a38eaq",
+"place": "Ashford",
 "title": "Drama Graduate - Teaching Assistant",
 "employer": "Tradewind Recruitment",
 "town": "Ashford",
@@ -4156,12 +3402,12 @@
 "closing": "2026-12-23",
 "url": "https://www.reed.co.uk/jobs/drama-graduate-teaching-assistant/57556553",
 "level": "Senior / management",
-"source": "Reed",
-"go": "a5a38eaq",
-"place": "Ashford"
+"source": "Reed"
 },
 {
 "id": "reed:57562716",
+"go": "9486yw36",
+"place": "Ramsgate",
 "title": "Key Account Manager",
 "employer": "PSM Recruitment",
 "town": "Ramsgate",
@@ -4170,12 +3416,12 @@
 "closing": "2026-12-24",
 "url": "https://www.reed.co.uk/jobs/key-account-manager/57562716",
 "level": "Senior / management",
-"source": "Reed",
-"go": "9486yw36",
-"place": "Ramsgate"
+"source": "Reed"
 },
 {
 "id": "reed:57547792",
+"go": "6qvebbap",
+"place": "Broadstairs",
 "title": "Optical Consultant - Foundation",
 "employer": "Boots.com",
 "town": "Broadstairs",
@@ -4184,12 +3430,12 @@
 "closing": "2026-12-24",
 "url": "https://www.reed.co.uk/jobs/optical-consultant-foundation/57547792",
 "level": "Senior / management",
-"source": "Reed",
-"go": "6qvebbap",
-"place": "Broadstairs"
+"source": "Reed"
 },
 {
 "id": "reed:57410086",
+"go": "bl7wxxum",
+"place": "Canterbury",
 "title": "Rapid Response Nurse",
 "employer": "Superior Healthcare Group",
 "town": "Canterbury",
@@ -4198,12 +3444,12 @@
 "closing": "2026-12-24",
 "url": "https://www.reed.co.uk/jobs/rapid-response-nurse/57410086",
 "level": "Senior / management",
-"source": "Reed",
-"go": "bl7wxxum",
-"place": "Canterbury"
+"source": "Reed"
 },
 {
 "id": "reed:57413746",
+"go": "1nnt6ewh",
+"place": "Dover",
 "title": "Registered Nurse",
 "employer": "Superior Healthcare Group",
 "town": "Dover",
@@ -4212,12 +3458,12 @@
 "closing": "2026-12-24",
 "url": "https://www.reed.co.uk/jobs/registered-nurse/57413746",
 "level": "Senior / management",
-"source": "Reed",
-"go": "1nnt6ewh",
-"place": "Dover"
+"source": "Reed"
 },
 {
 "id": "reed:57459382",
+"go": "abb9zj24",
+"place": "Whitstable",
 "title": "Children’s Healthcare Assistant",
 "employer": "Superior Healthcare Group",
 "town": "Whitstable",
@@ -4226,12 +3472,12 @@
 "closing": "2026-12-24",
 "url": "https://www.reed.co.uk/jobs/childrens-healthcare-assistant/57459382",
 "level": "Needs experience",
-"source": "Reed",
-"go": "abb9zj24",
-"place": "Whitstable"
+"source": "Reed"
 },
 {
 "id": "reed:57563358",
+"go": "7bgjjhv3",
+"place": "Sittingbourne",
 "title": "Nursery Practitioner",
 "employer": "Academics",
 "town": "Sittingbourne",
@@ -4240,12 +3486,12 @@
 "closing": "2026-12-24",
 "url": "https://www.reed.co.uk/jobs/nursery-practitioner/57563358",
 "level": "Senior / management",
-"source": "Reed",
-"go": "7bgjjhv3",
-"place": "Sittingbourne"
+"source": "Reed"
 },
 {
 "id": "reed:57563331",
+"go": "9cr9hln6",
+"place": "Faversham",
 "title": "Nursery Practitioner",
 "employer": "Academics",
 "town": "Faversham",
@@ -4254,12 +3500,12 @@
 "closing": "2026-12-24",
 "url": "https://www.reed.co.uk/jobs/nursery-practitioner/57563331",
 "level": "Senior / management",
-"source": "Reed",
-"go": "9cr9hln6",
-"place": "Faversham"
+"source": "Reed"
 },
 {
 "id": "reed:57487899",
+"go": "6khdw0t3",
+"place": "Ashford",
 "title": "Care Assistant",
 "employer": "Superior Healthcare Group",
 "town": "Ashford",
@@ -4268,12 +3514,12 @@
 "closing": "2026-12-24",
 "url": "https://www.reed.co.uk/jobs/care-assistant/57487899",
 "level": "Needs experience",
-"source": "Reed",
-"go": "6khdw0t3",
-"place": "Ashford"
+"source": "Reed"
 },
 {
 "id": "reed:57410106",
+"go": "1mip05l0",
+"place": "Whitstable",
 "title": "Complex Care Coordinator",
 "employer": "Superior Healthcare Group",
 "town": "Whitstable",
@@ -4282,12 +3528,12 @@
 "closing": "2026-12-24",
 "url": "https://www.reed.co.uk/jobs/complex-care-coordinator/57410106",
 "level": "Senior / management",
-"source": "Reed",
-"go": "1mip05l0",
-"place": "Whitstable"
+"source": "Reed"
 },
 {
 "id": "reed:57410090",
+"go": "c8l5m4lz",
+"place": "Ashford",
 "title": "Support Worker",
 "employer": "Superior Healthcare Group",
 "town": "Ashford",
@@ -4296,12 +3542,12 @@
 "closing": "2026-12-24",
 "url": "https://www.reed.co.uk/jobs/support-worker/57410090",
 "level": "Needs experience",
-"source": "Reed",
-"go": "c8l5m4lz",
-"place": "Ashford"
+"source": "Reed"
 },
 {
 "id": "reed:57410053",
+"go": "bp3d2uha",
+"place": "Faversham",
 "title": "Support Worker",
 "employer": "Superior Healthcare Group",
 "town": "Faversham",
@@ -4310,12 +3556,12 @@
 "closing": "2026-12-24",
 "url": "https://www.reed.co.uk/jobs/support-worker/57410053",
 "level": "Needs experience",
-"source": "Reed",
-"go": "bp3d2uha",
-"place": "Faversham"
+"source": "Reed"
 },
 {
 "id": "reed:57410059",
+"go": "af5rvf56",
+"place": "Sittingbourne",
 "title": "Healthcare Assistant",
 "employer": "Superior Healthcare Group",
 "town": "Sittingbourne",
@@ -4324,12 +3570,12 @@
 "closing": "2026-12-24",
 "url": "https://www.reed.co.uk/jobs/healthcare-assistant/57410059",
 "level": "Needs experience",
-"source": "Reed",
-"go": "af5rvf56",
-"place": "Sittingbourne"
+"source": "Reed"
 },
 {
 "id": "reed:57410061",
+"go": "jw4jj2a",
+"place": "Whitstable",
 "title": "Relationship Manager - Complex Care",
 "employer": "Superior Healthcare Group",
 "town": "Whitstable",
@@ -4338,12 +3584,12 @@
 "closing": "2026-12-24",
 "url": "https://www.reed.co.uk/jobs/relationship-manager-complex-care/57410061",
 "level": "Senior / management",
-"source": "Reed",
-"go": "jw4jj2a",
-"place": "Whitstable"
+"source": "Reed"
 },
 {
 "id": "reed:57547938",
+"go": "7r09vt9u",
+"place": "Canterbury",
 "title": "Relief Pharmacist",
 "employer": "Boots.com",
 "town": "Canterbury",
@@ -4352,12 +3598,12 @@
 "closing": "2026-12-24",
 "url": "https://www.reed.co.uk/jobs/relief-pharmacist/57547938",
 "level": "Senior / management",
-"source": "Reed",
-"go": "7r09vt9u",
-"place": "Canterbury"
+"source": "Reed"
 },
 {
 "id": "reed:57529243",
+"go": "65mlv4oo",
+"place": "Canterbury",
 "title": "Part Time Networker & Community Engagement Officer",
 "employer": "Home Instead",
 "town": "Canterbury",
@@ -4366,12 +3612,12 @@
 "closing": "2026-12-24",
 "url": "https://www.reed.co.uk/jobs/part-time-networker-amp-community-engagement-officer/57529243",
 "level": "Senior / management",
-"source": "Reed",
-"go": "65mlv4oo",
-"place": "Canterbury"
+"source": "Reed"
 },
 {
 "id": "reed:57579318",
+"go": "57hagzhi",
+"place": "Canterbury",
 "title": "Team Leader",
 "employer": "Greene King",
 "town": "Canterbury",
@@ -4380,12 +3626,12 @@
 "closing": "2026-12-24",
 "url": "https://www.reed.co.uk/jobs/team-leader/57579318",
 "level": "Senior / management",
-"source": "Reed",
-"go": "57hagzhi",
-"place": "Canterbury"
+"source": "Reed"
 },
 {
 "id": "reed:57528701",
+"go": "aafuovc3",
+"place": "Canterbury",
 "title": "Full Time Networker & Community Engagement Officer (Medway, Canterbury & Sittingbourne areas)",
 "employer": "Home Instead",
 "town": "Canterbury",
@@ -4394,12 +3640,12 @@
 "closing": "2026-12-24",
 "url": "https://www.reed.co.uk/jobs/full-time-networker-amp-community-engagement-officer-medway-canterbury-amp-sittingbourne-areas/57528701",
 "level": "Senior / management",
-"source": "Reed",
-"go": "aafuovc3",
-"place": "Canterbury"
+"source": "Reed"
 },
 {
 "id": "reed:57609560",
+"go": "dux48518",
+"place": "Ashford",
 "title": "Live-In Care Assistant",
 "employer": "Home Instead",
 "town": "Ashford",
@@ -4408,12 +3654,12 @@
 "closing": "2026-12-24",
 "url": "https://www.reed.co.uk/jobs/live-in-care-assistant/57609560",
 "level": "Needs experience",
-"source": "Reed",
-"go": "dux48518",
-"place": "Ashford"
+"source": "Reed"
 },
 {
 "id": "reed:57550041",
+"go": "80ppuiqk",
+"place": "Ashford",
 "title": "Chef",
 "employer": "WSH Group",
 "town": "Ashford",
@@ -4422,12 +3668,12 @@
 "closing": "2026-12-24",
 "url": "https://www.reed.co.uk/jobs/chef/57550041",
 "level": "Senior / management",
-"source": "Reed",
-"go": "80ppuiqk",
-"place": "Ashford"
+"source": "Reed"
 },
 {
 "id": "reed:57530101",
+"go": "8c9dwnw3",
+"place": "Faversham",
 "title": "Copy of Deputy Manager",
 "employer": "Home Instead",
 "town": "Faversham",
@@ -4436,12 +3682,12 @@
 "closing": "2026-12-24",
 "url": "https://www.reed.co.uk/jobs/copy-of-deputy-manager/57530101",
 "level": "Senior / management",
-"source": "Reed",
-"go": "8c9dwnw3",
-"place": "Faversham"
+"source": "Reed"
 },
 {
 "id": "reed:57529648",
+"go": "b9a2srsv",
+"place": "Sittingbourne",
 "title": "Full Time Networker & Community Engagement Officer (Medway, Sittingbourne, Canterbury & Surrounding areas)",
 "employer": "Home Instead",
 "town": "Sittingbourne",
@@ -4450,12 +3696,12 @@
 "closing": "2026-12-24",
 "url": "https://www.reed.co.uk/jobs/full-time-networker-amp-community-engagement-officer-medway-sittingbourne-canterbury-amp-surrounding/57529648",
 "level": "Senior / management",
-"source": "Reed",
-"go": "b9a2srsv",
-"place": "Sittingbourne"
+"source": "Reed"
 },
 {
 "id": "reed:57529624",
+"go": "4iscf0a9",
+"place": "Faversham",
 "title": "Full Time Networker & Community Engagement Officer (Medway, Canterbury, Sittingbourne & Surrounding areas)",
 "employer": "Home Instead",
 "town": "Faversham",
@@ -4464,12 +3710,12 @@
 "closing": "2026-12-24",
 "url": "https://www.reed.co.uk/jobs/full-time-networker-amp-community-engagement-officer-medway-canterbury-sittingbourne-amp-surrounding/57529624",
 "level": "Senior / management",
-"source": "Reed",
-"go": "4iscf0a9",
-"place": "Faversham"
+"source": "Reed"
 },
 {
 "id": "reed:57528800",
+"go": "414d6t3j",
+"place": "Dover",
 "title": "Live-In Care Assistant",
 "employer": "Home Instead",
 "town": "Dover",
@@ -4478,12 +3724,12 @@
 "closing": "2026-12-24",
 "url": "https://www.reed.co.uk/jobs/live-in-care-assistant/57528800",
 "level": "Needs experience",
-"source": "Reed",
-"go": "414d6t3j",
-"place": "Dover"
+"source": "Reed"
 },
 {
 "id": "reed:57528820",
+"go": "95d1augj",
+"place": "Faversham",
 "title": "Copy of Part Time Networker & Community Engagement Officer",
 "employer": "Home Instead",
 "town": "Faversham",
@@ -4492,12 +3738,12 @@
 "closing": "2026-12-24",
 "url": "https://www.reed.co.uk/jobs/copy-of-part-time-networker-amp-community-engagement-officer/57528820",
 "level": "Senior / management",
-"source": "Reed",
-"go": "95d1augj",
-"place": "Faversham"
+"source": "Reed"
 },
 {
 "id": "reed:57510679",
+"go": "65rp3grm",
+"place": "Dover",
 "title": "Operations – Import Customs Clearance Coordinator",
 "employer": "DHL",
 "town": "Dover",
@@ -4506,26 +3752,12 @@
 "closing": "2026-12-24",
 "url": "https://www.reed.co.uk/jobs/operations--import-customs-clearance-coordinator/57510679",
 "level": "Senior / management",
-"source": "Reed",
-"go": "65rp3grm",
-"place": "Dover"
-},
-{
-"id": "emp:avante care and support:1159",
-"title": "",
-"employer": "Avante Care and Support",
-"town": "Faversham",
-"pay": "£33,000/yr",
-"hours": "Full-time",
-"closing": "2026-12-24",
-"url": "https://careers.avantecare.org.uk/jobs/job/Regional-Recruiter-Fulltime/1159",
-"level": "Needs experience",
-"source": "Avante Care and Support",
-"go": "756a7ctj",
-"place": "Faversham"
+"source": "Reed"
 },
 {
 "id": "reed:57565321",
+"go": "5le3jp6u",
+"place": "Canterbury",
 "title": "Teaching Assistant",
 "employer": "Academics",
 "town": "Canterbury",
@@ -4534,12 +3766,12 @@
 "closing": "2026-12-25",
 "url": "https://www.reed.co.uk/jobs/teaching-assistant/57565321",
 "level": "Needs experience",
-"source": "Reed",
-"go": "5le3jp6u",
-"place": "Canterbury"
+"source": "Reed"
 },
 {
 "id": "reed:57565183",
+"go": "44j6uak2",
+"place": "Canterbury",
 "title": "SEN Teacher",
 "employer": "Academics",
 "town": "Canterbury",
@@ -4548,12 +3780,12 @@
 "closing": "2026-12-25",
 "url": "https://www.reed.co.uk/jobs/sen-teacher/57565183",
 "level": "Senior / management",
-"source": "Reed",
-"go": "44j6uak2",
-"place": "Canterbury"
+"source": "Reed"
 },
 {
 "id": "reed:57565735",
+"go": "758zlx33",
+"place": "Canterbury",
 "title": "Class Teacher",
 "employer": "Academics",
 "town": "Canterbury",
@@ -4562,12 +3794,12 @@
 "closing": "2026-12-25",
 "url": "https://www.reed.co.uk/jobs/class-teacher/57565735",
 "level": "Senior / management",
-"source": "Reed",
-"go": "758zlx33",
-"place": "Canterbury"
+"source": "Reed"
 },
 {
 "id": "reed:57565775",
+"go": "48qn8v06",
+"place": "Sittingbourne",
 "title": "Class Teacher",
 "employer": "Academics",
 "town": "Sittingbourne",
@@ -4576,12 +3808,12 @@
 "closing": "2026-12-25",
 "url": "https://www.reed.co.uk/jobs/class-teacher/57565775",
 "level": "Senior / management",
-"source": "Reed",
-"go": "48qn8v06",
-"place": "Sittingbourne"
+"source": "Reed"
 },
 {
 "id": "reed:57565749",
+"go": "5tsj9no0",
+"place": "Ashford",
 "title": "Class Teacher",
 "employer": "Academics",
 "town": "Ashford",
@@ -4590,12 +3822,12 @@
 "closing": "2026-12-25",
 "url": "https://www.reed.co.uk/jobs/class-teacher/57565749",
 "level": "Senior / management",
-"source": "Reed",
-"go": "5tsj9no0",
-"place": "Ashford"
+"source": "Reed"
 },
 {
 "id": "reed:57565723",
+"go": "6n3oo334",
+"place": "Faversham",
 "title": "Class Teacher",
 "employer": "Academics",
 "town": "Faversham",
@@ -4604,12 +3836,12 @@
 "closing": "2026-12-25",
 "url": "https://www.reed.co.uk/jobs/class-teacher/57565723",
 "level": "Senior / management",
-"source": "Reed",
-"go": "6n3oo334",
-"place": "Faversham"
+"source": "Reed"
 },
 {
 "id": "reed:57565340",
+"go": "bd2p4xxy",
+"place": "Faversham",
 "title": "Teaching Assistant",
 "employer": "Academics",
 "town": "Faversham",
@@ -4618,12 +3850,12 @@
 "closing": "2026-12-25",
 "url": "https://www.reed.co.uk/jobs/teaching-assistant/57565340",
 "level": "Needs experience",
-"source": "Reed",
-"go": "bd2p4xxy",
-"place": "Faversham"
+"source": "Reed"
 },
 {
 "id": "reed:57565256",
+"go": "3vga1se4",
+"place": "Dover",
 "title": "Teacher",
 "employer": "Academics",
 "town": "Dover",
@@ -4632,12 +3864,12 @@
 "closing": "2026-12-25",
 "url": "https://www.reed.co.uk/jobs/teacher/57565256",
 "level": "Senior / management",
-"source": "Reed",
-"go": "3vga1se4",
-"place": "Dover"
+"source": "Reed"
 },
 {
 "id": "reed:57565242",
+"go": "1wy99qtp",
+"place": "Ashford",
 "title": "Cover Supervisor",
 "employer": "Academics",
 "town": "Ashford",
@@ -4646,12 +3878,12 @@
 "closing": "2026-12-25",
 "url": "https://www.reed.co.uk/jobs/cover-supervisor/57565242",
 "level": "Senior / management",
-"source": "Reed",
-"go": "1wy99qtp",
-"place": "Ashford"
+"source": "Reed"
 },
 {
 "id": "reed:57565138",
+"go": "kezixq2",
+"place": "Sittingbourne",
 "title": "Aspiring Social Worker",
 "employer": "Academics",
 "town": "Sittingbourne",
@@ -4660,12 +3892,12 @@
 "closing": "2026-12-25",
 "url": "https://www.reed.co.uk/jobs/aspiring-social-worker/57565138",
 "level": "Senior / management",
-"source": "Reed",
-"go": "kezixq2",
-"place": "Sittingbourne"
+"source": "Reed"
 },
 {
 "id": "reed:57566535",
+"go": "aez2sfgm",
+"place": "Ashford",
 "title": "Credit Controller",
 "employer": "Michael Page Finance",
 "town": "Ashford",
@@ -4674,12 +3906,12 @@
 "closing": "2026-12-25",
 "url": "https://www.reed.co.uk/jobs/credit-controller/57566535",
 "level": "Senior / management",
-"source": "Reed",
-"go": "aez2sfgm",
-"place": "Ashford"
+"source": "Reed"
 },
 {
 "id": "reed:57566415",
+"go": "50k6u9hn",
+"place": "Ashford",
 "title": "Temporary Fire Marshall/Waking Watch",
 "employer": "PMR",
 "town": "Ashford",
@@ -4688,12 +3920,12 @@
 "closing": "2026-12-25",
 "url": "https://www.reed.co.uk/jobs/temporary-fire-marshall-waking-watch/57566415",
 "level": "Needs experience",
-"source": "Reed",
-"go": "50k6u9hn",
-"place": "Ashford"
+"source": "Reed"
 },
 {
 "id": "reed:57574709",
+"go": "4cht1d3v",
+"place": "Canterbury",
 "title": "Health And Safety Advisor",
 "employer": "New Appointments Group",
 "town": "Canterbury",
@@ -4702,12 +3934,12 @@
 "closing": "2026-12-28",
 "url": "https://www.reed.co.uk/jobs/health-and-safety-advisor/57574709",
 "level": "Senior / management",
-"source": "Reed",
-"go": "4cht1d3v",
-"place": "Canterbury"
+"source": "Reed"
 },
 {
 "id": "reed:57572360",
+"go": "9w8rave1",
+"place": "Canterbury",
 "title": "Service Advisor",
 "employer": "Prima Hatfield Associates",
 "town": "Canterbury",
@@ -4716,12 +3948,12 @@
 "closing": "2026-12-28",
 "url": "https://www.reed.co.uk/jobs/service-advisor/57572360",
 "level": "Senior / management",
-"source": "Reed",
-"go": "9w8rave1",
-"place": "Canterbury"
+"source": "Reed"
 },
 {
 "id": "reed:57570972",
+"go": "9kwjdjga",
+"place": "Canterbury",
 "title": "SEN Tutor",
 "employer": "Ackerman Pierce Education",
 "town": "Canterbury",
@@ -4730,12 +3962,12 @@
 "closing": "2026-12-28",
 "url": "https://www.reed.co.uk/jobs/sen-tutor/57570972",
 "level": "Senior / management",
-"source": "Reed",
-"go": "9kwjdjga",
-"place": "Canterbury"
+"source": "Reed"
 },
 {
 "id": "reed:57580312",
+"go": "bncb6nx5",
+"place": "Dover",
 "title": "IPS Employment Specialist",
 "employer": "Sovereign & Bale",
 "town": "Dover",
@@ -4744,12 +3976,12 @@
 "closing": "2026-12-28",
 "url": "https://www.reed.co.uk/jobs/ips-employment-specialist/57580312",
 "level": "Senior / management",
-"source": "Reed",
-"go": "bncb6nx5",
-"place": "Dover"
+"source": "Reed"
 },
 {
 "id": "reed:57579992",
+"go": "ag2to5yk",
+"place": "Sittingbourne",
 "title": "Roofer Multi-Trader",
 "employer": "Gaia Newton Associates",
 "town": "Sittingbourne",
@@ -4758,12 +3990,12 @@
 "closing": "2026-12-28",
 "url": "https://www.reed.co.uk/jobs/roofer-multi-trader/57579992",
 "level": "Higher pay",
-"source": "Reed",
-"go": "ag2to5yk",
-"place": "Sittingbourne"
+"source": "Reed"
 },
 {
 "id": "reed:57579985",
+"go": "bdca6yrb",
+"place": "Sittingbourne",
 "title": "Groundworks Multi-Trader",
 "employer": "Gaia Newton Associates",
 "town": "Sittingbourne",
@@ -4772,12 +4004,12 @@
 "closing": "2026-12-28",
 "url": "https://www.reed.co.uk/jobs/groundworks-multi-trader/57579985",
 "level": "Higher pay",
-"source": "Reed",
-"go": "bdca6yrb",
-"place": "Sittingbourne"
+"source": "Reed"
 },
 {
 "id": "reed:57579972",
+"go": "202u7fal",
+"place": "Sittingbourne",
 "title": "Floor Layer",
 "employer": "Gaia Newton Associates",
 "town": "Sittingbourne",
@@ -4786,12 +4018,12 @@
 "closing": "2026-12-28",
 "url": "https://www.reed.co.uk/jobs/floor-layer/57579972",
 "level": "Needs experience",
-"source": "Reed",
-"go": "202u7fal",
-"place": "Sittingbourne"
+"source": "Reed"
 },
 {
 "id": "reed:57571464",
+"go": "7q1bfeg4",
+"place": "Ashford",
 "title": "Head Housekeeper",
 "employer": "N.E. Recruitment",
 "town": "Ashford",
@@ -4800,12 +4032,12 @@
 "closing": "2026-12-28",
 "url": "https://www.reed.co.uk/jobs/head-housekeeper/57571464",
 "level": "Senior / management",
-"source": "Reed",
-"go": "7q1bfeg4",
-"place": "Ashford"
+"source": "Reed"
 },
 {
 "id": "emp:shepherd neame (pubs & hotels):cfcknZocgegign3oZ0S60SYO",
+"go": "cwletbrf",
+"place": "The Shakespeare, Canterbury",
 "title": "Chef",
 "employer": "Shepherd Neame",
 "town": "Canterbury",
@@ -4814,12 +4046,12 @@
 "closing": "2026-12-28",
 "url": "https://www.peoplebank.com/pbank/owa/pbk24w12.main?p=cfcknZocgegign3oZ0S60SYOWSaKSnaodfkfliin",
 "level": "Senior / management",
-"source": "Shepherd Neame (pubs & hotels)",
-"go": "cwletbrf",
-"place": "Canterbury"
+"source": "Shepherd Neame (pubs & hotels)"
 },
 {
 "id": "reed:57509563",
+"go": "988hsxbw",
+"place": "Canterbury",
 "title": "Audiologist/Hearing Aid Dispenser",
 "employer": "Specsavers",
 "town": "Canterbury",
@@ -4828,12 +4060,12 @@
 "closing": "2026-12-29",
 "url": "https://www.reed.co.uk/jobs/audiologist-hearing-aid-dispenser/57509563",
 "level": "Needs a qualification",
-"source": "Reed",
-"go": "988hsxbw",
-"place": "Canterbury"
+"source": "Reed"
 },
 {
 "id": "reed:57583239",
+"go": "33wa1w98",
+"place": "Canterbury",
 "title": "Computer Science Graduate - Systems Support/Consultancy",
 "employer": "Hawke Search",
 "town": "Canterbury",
@@ -4842,12 +4074,12 @@
 "closing": "2026-12-29",
 "url": "https://www.reed.co.uk/jobs/computer-science-graduate-systems-support-consultancy/57583239",
 "level": "Senior / management",
-"source": "Reed",
-"go": "33wa1w98",
-"place": "Canterbury"
+"source": "Reed"
 },
 {
 "id": "reed:57582634",
+"go": "9kx07oop",
+"place": "Sittingbourne",
 "title": "Payroll Manager",
 "employer": "Kingdom People",
 "town": "Sittingbourne",
@@ -4856,12 +4088,12 @@
 "closing": "2026-12-29",
 "url": "https://www.reed.co.uk/jobs/payroll-manager/57582634",
 "level": "Senior / management",
-"source": "Reed",
-"go": "9kx07oop",
-"place": "Sittingbourne"
+"source": "Reed"
 },
 {
 "id": "reed:57581913",
+"go": "cepx1win",
+"place": "Ashford",
 "title": "Senior Quantity Surveyor",
 "employer": "Randstad Construction & Property",
 "town": "Ashford",
@@ -4870,12 +4102,12 @@
 "closing": "2026-12-29",
 "url": "https://www.reed.co.uk/jobs/senior-quantity-surveyor/57581913",
 "level": "Senior / management",
-"source": "Reed",
-"go": "cepx1win",
-"place": "Ashford"
+"source": "Reed"
 },
 {
 "id": "reed:57429763",
+"go": "bj26g96p",
+"place": "Ashford",
 "title": "Data Protection Manager",
 "employer": "Office Angels",
 "town": "Ashford",
@@ -4884,12 +4116,12 @@
 "closing": "2026-12-29",
 "url": "https://www.reed.co.uk/jobs/data-protection-manager--ashford--16355k/57429763",
 "level": "Senior / management",
-"source": "Reed",
-"go": "bj26g96p",
-"place": "Ashford"
+"source": "Reed"
 },
 {
 "id": "reed:57587019",
+"go": "61hknf5r",
+"place": "Canterbury",
 "title": "IT Systems & Business Solutions Consultant",
 "employer": "Hawke Search",
 "town": "Canterbury",
@@ -4898,12 +4130,12 @@
 "closing": "2026-12-30",
 "url": "https://www.reed.co.uk/jobs/it-systems-amp-business-solutions-consultant-canterbury/57587019",
 "level": "Senior / management",
-"source": "Reed",
-"go": "61hknf5r",
-"place": "Canterbury"
+"source": "Reed"
 },
 {
 "id": "reed:57589618",
+"go": "1v1tblai",
+"place": "Canterbury",
 "title": "Finance Administrator",
 "employer": "Office Angels",
 "town": "Canterbury",
@@ -4912,12 +4144,12 @@
 "closing": "2026-12-30",
 "url": "https://www.reed.co.uk/jobs/finance-administrator--dover--16328k/57589618",
 "level": "Needs experience",
-"source": "Reed",
-"go": "1v1tblai",
-"place": "Canterbury"
+"source": "Reed"
 },
 {
 "id": "reed:57587036",
+"go": "cjbs22pu",
+"place": "Canterbury",
 "title": "IT & Business Technology Consulting Director",
 "employer": "Hawke Search",
 "town": "Canterbury",
@@ -4926,12 +4158,12 @@
 "closing": "2026-12-30",
 "url": "https://www.reed.co.uk/jobs/it-amp-business-technology-consulting-director-canterbury/57587036",
 "level": "Senior / management",
-"source": "Reed",
-"go": "cjbs22pu",
-"place": "Canterbury"
+"source": "Reed"
 },
 {
 "id": "reed:57589572",
+"go": "fihfbdr",
+"place": "Dover",
 "title": "Credit Controller",
 "employer": "Office Angels",
 "town": "Dover",
@@ -4940,12 +4172,12 @@
 "closing": "2026-12-30",
 "url": "https://www.reed.co.uk/jobs/credit-controller--sage-line-50-200--16336k--dover/57589572",
 "level": "Senior / management",
-"source": "Reed",
-"go": "fihfbdr",
-"place": "Dover"
+"source": "Reed"
 },
 {
 "id": "reed:57587066",
+"go": "2tgi7ivq",
+"place": "Ashford",
 "title": "Revenue Manager",
 "employer": "Michael Page Finance",
 "town": "Ashford",
@@ -4954,12 +4186,12 @@
 "closing": "2026-12-30",
 "url": "https://www.reed.co.uk/jobs/revenue-manager/57587066",
 "level": "Senior / management",
-"source": "Reed",
-"go": "2tgi7ivq",
-"place": "Ashford"
+"source": "Reed"
 },
 {
 "id": "nhs:5699655",
+"go": "1l09ixuq",
+"place": "Birchington, CT7 9HQ",
 "title": "Salaried GP -Birchington Medical Centre",
 "employer": "Invicta Health CIC",
 "town": "Birchington",
@@ -4968,12 +4200,26 @@
 "closing": "2026-12-30",
 "url": "https://beta.jobs.nhs.uk/candidate/jobadvert/B0082-26-0087",
 "level": "Senior / management",
-"source": "NHS Jobs",
-"go": "1l09ixuq",
-"place": "Birchington"
+"source": "NHS Jobs"
+},
+{
+"id": "emp:b&m:ukvacancies23259securityofficerhtml",
+"go": "6a3py327",
+"place": "TN24 0SG",
+"title": "Security Officer",
+"employer": "B&M",
+"town": "Ashford",
+"pay": "See advert",
+"hours": "",
+"closing": "2026-12-30",
+"url": "https://jobs.bmstores.co.uk/vacancies/23259/security-officer.html",
+"level": "Senior / management",
+"source": "B&M"
 },
 {
 "id": "reed:57591148",
+"go": "3upl3mb3",
+"place": "Canterbury",
 "title": "Car Sales Executive",
 "employer": "Prima Hatfield Associates",
 "town": "Canterbury",
@@ -4982,12 +4228,12 @@
 "closing": "2026-12-31",
 "url": "https://www.reed.co.uk/jobs/car-sales-executive/57591148",
 "level": "Senior / management",
-"source": "Reed",
-"go": "3upl3mb3",
-"place": "Canterbury"
+"source": "Reed"
 },
 {
 "id": "reed:57591455",
+"go": "40mp5urf",
+"place": "Canterbury",
 "title": "Learning & Development Manager",
 "employer": "MorePeople",
 "town": "Canterbury",
@@ -4996,12 +4242,12 @@
 "closing": "2026-12-31",
 "url": "https://www.reed.co.uk/jobs/learning-amp-development-manager/57591455",
 "level": "Senior / management",
-"source": "Reed",
-"go": "40mp5urf",
-"place": "Canterbury"
+"source": "Reed"
 },
 {
 "id": "reed:57593154",
+"go": "72v6db86",
+"place": "Faversham",
 "title": "Bench Joiner",
 "employer": "Office Angels",
 "town": "Faversham",
@@ -5010,12 +4256,12 @@
 "closing": "2026-12-31",
 "url": "https://www.reed.co.uk/jobs/bench-joiner/57593154",
 "level": "Senior / management",
-"source": "Reed",
-"go": "72v6db86",
-"place": "Faversham"
+"source": "Reed"
 },
 {
 "id": "reed:57592848",
+"go": "5rghwz8u",
+"place": "Sittingbourne",
 "title": "Wedding & Events Coordinator",
 "employer": "KHR Recruitment Specialists",
 "town": "Sittingbourne",
@@ -5024,12 +4270,12 @@
 "closing": "2026-12-31",
 "url": "https://www.reed.co.uk/jobs/wedding-amp-events-coordinator/57592848",
 "level": "Senior / management",
-"source": "Reed",
-"go": "5rghwz8u",
-"place": "Sittingbourne"
+"source": "Reed"
 },
 {
 "id": "reed:57592808",
+"go": "dvfxwkja",
+"place": "Ashford",
 "title": "Book keeper",
 "employer": "Office Angels",
 "town": "Ashford",
@@ -5038,12 +4284,12 @@
 "closing": "2026-12-31",
 "url": "https://www.reed.co.uk/jobs/book-keeper--ashford--16340k/57592808",
 "level": "Needs experience",
-"source": "Reed",
-"go": "dvfxwkja",
-"place": "Ashford"
+"source": "Reed"
 },
 {
 "id": "reed:57592787",
+"go": "ccz50p8f",
+"place": "Ashford",
 "title": "CAD Designer",
 "employer": "Office Angels",
 "town": "Ashford",
@@ -5052,12 +4298,12 @@
 "closing": "2026-12-31",
 "url": "https://www.reed.co.uk/jobs/cad-designer--excellent-benefits--up-to-16340k/57592787",
 "level": "Senior / management",
-"source": "Reed",
-"go": "ccz50p8f",
-"place": "Ashford"
+"source": "Reed"
 },
 {
 "id": "nhs:5579219",
+"go": "7srlwifk",
+"place": "Westgate-on-sea, CT8 8SN",
 "title": "Salaried GP",
 "employer": "Westgate Surgery",
 "town": "Westgate",
@@ -5066,12 +4312,12 @@
 "closing": "2026-12-31",
 "url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A2604-26-0002",
 "level": "Senior / management",
-"source": "NHS Jobs",
-"go": "7srlwifk",
-"place": "Westgate"
+"source": "NHS Jobs"
 },
 {
 "id": "nhs:5399771",
+"go": "8qooada7",
+"place": "ASHFORD, TN24 0LZ",
 "title": "Pharmacy Technician",
 "employer": "NHS Professionals",
 "town": "Ashford",
@@ -5080,12 +4326,12 @@
 "closing": "2026-12-31",
 "url": "https://beta.jobs.nhs.uk/candidate/jobadvert/M0042-89398",
 "level": "Senior / management",
-"source": "NHS Jobs",
-"go": "8qooada7",
-"place": "Ashford"
+"source": "NHS Jobs"
 },
 {
 "id": "reed:57597734",
+"go": "9shuzi1u",
+"place": "Margate",
 "title": "Housing Manager",
 "employer": "jLiving",
 "town": "Margate",
@@ -5094,12 +4340,12 @@
 "closing": "2027-01-01",
 "url": "https://www.reed.co.uk/jobs/housing-manager-maternity-cover/57597734",
 "level": "Senior / management",
-"source": "Reed",
-"go": "9shuzi1u",
-"place": "Margate"
+"source": "Reed"
 },
 {
 "id": "reed:57595606",
+"go": "5x3mwcgm",
+"place": "Canterbury",
 "title": "Audit Partner",
 "employer": "Hawke Search",
 "town": "Canterbury",
@@ -5108,12 +4354,12 @@
 "closing": "2027-01-01",
 "url": "https://www.reed.co.uk/jobs/audit-partner--equity-potential--private-equity-backed-growth/57595606",
 "level": "Senior / management",
-"source": "Reed",
-"go": "5x3mwcgm",
-"place": "Canterbury"
+"source": "Reed"
 },
 {
 "id": "reed:57595619",
+"go": "720joy29",
+"place": "Canterbury",
 "title": "Partner Level Tax accountant - Grow and develop your own team - PE Backed 300 person firm...",
 "employer": "Hawke Search",
 "town": "Canterbury",
@@ -5122,12 +4368,12 @@
 "closing": "2027-01-01",
 "url": "https://www.reed.co.uk/jobs/partner-level-tax-accountant-grow-and-develop-your-own-team-pe-backed-300-person-firm/57595619",
 "level": "Senior / management",
-"source": "Reed",
-"go": "720joy29",
-"place": "Canterbury"
+"source": "Reed"
 },
 {
 "id": "reed:57595580",
+"go": "os90t2k",
+"place": "Canterbury",
 "title": "Trainee Payroll Admin - Fantastic Canterbury firm - Great Training.",
 "employer": "Hawke Search",
 "town": "Canterbury",
@@ -5136,12 +4382,12 @@
 "closing": "2027-01-01",
 "url": "https://www.reed.co.uk/jobs/trainee-payroll-admin-fantastic-canterbury-firm-great-training/57595580",
 "level": "Needs experience",
-"source": "Reed",
-"go": "os90t2k",
-"place": "Canterbury"
+"source": "Reed"
 },
 {
 "id": "reed:57595625",
+"go": "1iizliir",
+"place": "Canterbury",
 "title": "Trust Accountant - High Profile Team - Great Progression.....",
 "employer": "Hawke Search",
 "town": "Canterbury",
@@ -5150,12 +4396,12 @@
 "closing": "2027-01-01",
 "url": "https://www.reed.co.uk/jobs/trust-accountant-high-profile-team-great-progression/57595625",
 "level": "Senior / management",
-"source": "Reed",
-"go": "1iizliir",
-"place": "Canterbury"
+"source": "Reed"
 },
 {
 "id": "reed:57595600",
+"go": "dav7fkpj",
+"place": "Canterbury",
 "title": "Partner Level Tax accountant - Grow and develop your own team - PE Backed 300 person firm",
 "employer": "Hawke Search",
 "town": "Canterbury",
@@ -5164,12 +4410,12 @@
 "closing": "2027-01-01",
 "url": "https://www.reed.co.uk/jobs/partner-level-tax-accountant-grow-and-develop-your-own-team-pe-backed-300-person-firm/57595600",
 "level": "Senior / management",
-"source": "Reed",
-"go": "dav7fkpj",
-"place": "Canterbury"
+"source": "Reed"
 },
 {
 "id": "reed:57439572",
+"go": "77ze5cs0",
+"place": "Canterbury",
 "title": "Business Development Manager - Financial or Professional Services",
 "employer": "Hawke Search",
 "town": "Canterbury",
@@ -5178,12 +4424,12 @@
 "closing": "2027-01-01",
 "url": "https://www.reed.co.uk/jobs/business-development-manager-financial-or-professional-services-canterbury/57439572",
 "level": "Senior / management",
-"source": "Reed",
-"go": "77ze5cs0",
-"place": "Canterbury"
+"source": "Reed"
 },
 {
 "id": "reed:57598027",
+"go": "59tk5zo7",
+"place": "Ashford",
 "title": "Industrial Refrigeration Engineer",
 "employer": "Effective Recruitment Solutions",
 "town": "Ashford",
@@ -5192,12 +4438,12 @@
 "closing": "2027-01-01",
 "url": "https://www.reed.co.uk/jobs/industrial-refrigeration-engineer/57598027",
 "level": "Senior / management",
-"source": "Reed",
-"go": "59tk5zo7",
-"place": "Ashford"
+"source": "Reed"
 },
 {
 "id": "reed:57440487",
+"go": "2jfv81zi",
+"place": "Ashford",
 "title": "Head of Procurement",
 "employer": "Cast UK",
 "town": "Ashford",
@@ -5206,12 +4452,12 @@
 "closing": "2027-01-01",
 "url": "https://www.reed.co.uk/jobs/head-of-procurement/57440487",
 "level": "Senior / management",
-"source": "Reed",
-"go": "2jfv81zi",
-"place": "Ashford"
+"source": "Reed"
 },
 {
 "id": "reed:57599079",
+"go": "9rlho69i",
+"place": "Sittingbourne",
 "title": "SEN Tutor",
 "employer": "Academics",
 "town": "Sittingbourne",
@@ -5220,12 +4466,12 @@
 "closing": "2027-01-02",
 "url": "https://www.reed.co.uk/jobs/sen-tutor/57599079",
 "level": "Senior / management",
-"source": "Reed",
-"go": "9rlho69i",
-"place": "Sittingbourne"
+"source": "Reed"
 },
 {
 "id": "reed:57600688",
+"go": "891ddnep",
+"place": "Ramsgate",
 "title": "SHE Advisor - Ramsgate",
 "employer": "Adecco",
 "town": "Ramsgate",
@@ -5234,12 +4480,12 @@
 "closing": "2027-01-04",
 "url": "https://www.reed.co.uk/jobs/she-advisor-ramsgate/57600688",
 "level": "Senior / management",
-"source": "Reed",
-"go": "891ddnep",
-"place": "Ramsgate"
+"source": "Reed"
 },
 {
 "id": "reed:57602948",
+"go": "8069c62f",
+"place": "Canterbury",
 "title": "Management Accountant",
 "employer": "Cobb & Jones Recruitment",
 "town": "Canterbury",
@@ -5248,12 +4494,12 @@
 "closing": "2027-01-04",
 "url": "https://www.reed.co.uk/jobs/management-accountant/57602948",
 "level": "Senior / management",
-"source": "Reed",
-"go": "8069c62f",
-"place": "Canterbury"
+"source": "Reed"
 },
 {
 "id": "reed:57603688",
+"go": "dsryncun",
+"place": "Faversham",
 "title": "Office Manager",
 "employer": "FindCore",
 "town": "Faversham",
@@ -5262,12 +4508,12 @@
 "closing": "2027-01-04",
 "url": "https://www.reed.co.uk/jobs/office-manager/57603688",
 "level": "Senior / management",
-"source": "Reed",
-"go": "dsryncun",
-"place": "Faversham"
+"source": "Reed"
 },
 {
 "id": "reed:57600172",
+"go": "cllgodre",
+"place": "Ashford",
 "title": "Store Manager",
 "employer": "Quest Search and Selection",
 "town": "Ashford",
@@ -5276,12 +4522,12 @@
 "closing": "2027-01-04",
 "url": "https://www.reed.co.uk/jobs/store-manager/57600172",
 "level": "Senior / management",
-"source": "Reed",
-"go": "cllgodre",
-"place": "Ashford"
+"source": "Reed"
 },
 {
 "id": "nhs:5682138",
+"go": "cb3ieme",
+"place": "Dover, CT16 1EQ",
 "title": "salaried general practitioner",
 "employer": "High Street Surgery",
 "town": "Dover",
@@ -5290,12 +4536,26 @@
 "closing": "2027-01-04",
 "url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A3443-26-0005",
 "level": "Senior / management",
-"source": "NHS Jobs",
-"go": "cb3ieme",
-"place": "Dover"
+"source": "NHS Jobs"
+},
+{
+"id": "nhs:5682192",
+"go": "dt7h9mgs",
+"place": "Dover, CT16 1EQ",
+"title": "Advanced Nurse Practitioner",
+"employer": "High Street Surgery",
+"town": "Dover",
+"pay": "See advert",
+"hours": "",
+"closing": "2027-01-04",
+"url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A3443-26-0006",
+"level": "Senior / management",
+"source": "NHS Jobs"
 },
 {
 "id": "reed:57604462",
+"go": "56gmbfb8",
+"place": "Margate",
 "title": "Home Visits Optical Assistant",
 "employer": "Specsavers",
 "town": "Margate",
@@ -5304,12 +4564,12 @@
 "closing": "2027-01-05",
 "url": "https://www.reed.co.uk/jobs/home-visits-optical-assistant/57604462",
 "level": "Needs experience",
-"source": "Reed",
-"go": "56gmbfb8",
-"place": "Margate"
+"source": "Reed"
 },
 {
 "id": "reed:57604475",
+"go": "cxqdle8o",
+"place": "Canterbury",
 "title": "Home Visits Optical Assistant",
 "employer": "Specsavers",
 "town": "Canterbury",
@@ -5318,12 +4578,12 @@
 "closing": "2027-01-05",
 "url": "https://www.reed.co.uk/jobs/home-visits-optical-assistant/57604475",
 "level": "Needs experience",
-"source": "Reed",
-"go": "cxqdle8o",
-"place": "Canterbury"
+"source": "Reed"
 },
 {
 "id": "reed:57607001",
+"go": "3koh9j86",
+"place": "Canterbury",
 "title": "Manufacturing Engineer",
 "employer": "Electus Recruitment Solutions",
 "town": "Canterbury",
@@ -5332,12 +4592,12 @@
 "closing": "2027-01-05",
 "url": "https://www.reed.co.uk/jobs/manufacturing-engineer/57607001",
 "level": "Senior / management",
-"source": "Reed",
-"go": "3koh9j86",
-"place": "Canterbury"
+"source": "Reed"
 },
 {
 "id": "reed:57604474",
+"go": "2wshu2ph",
+"place": "Ashford",
 "title": "Home Visits Optical Assistant",
 "employer": "Specsavers",
 "town": "Ashford",
@@ -5346,12 +4606,12 @@
 "closing": "2027-01-05",
 "url": "https://www.reed.co.uk/jobs/home-visits-optical-assistant/57604474",
 "level": "Needs experience",
-"source": "Reed",
-"go": "2wshu2ph",
-"place": "Ashford"
+"source": "Reed"
 },
 {
 "id": "reed:57604463",
+"go": "3luajfnr",
+"place": "Deal",
 "title": "Home Visits Optical Assistant",
 "employer": "Specsavers",
 "town": "Deal",
@@ -5360,12 +4620,12 @@
 "closing": "2027-01-05",
 "url": "https://www.reed.co.uk/jobs/home-visits-optical-assistant/57604463",
 "level": "Needs experience",
-"source": "Reed",
-"go": "3luajfnr",
-"place": "Deal"
+"source": "Reed"
 },
 {
 "id": "reed:57606994",
+"go": "bc77v4hr",
+"place": "Ashford",
 "title": "Welder",
 "employer": "HR GO Recruitment",
 "town": "Ashford",
@@ -5374,12 +4634,12 @@
 "closing": "2027-01-05",
 "url": "https://www.reed.co.uk/jobs/welder/57606994",
 "level": "Senior / management",
-"source": "Reed",
-"go": "bc77v4hr",
-"place": "Ashford"
+"source": "Reed"
 },
 {
 "id": "reed:57611884",
+"go": "b983ymf",
+"place": "Faversham",
 "title": "Temporary PA/Secretary",
 "employer": "Office Angels",
 "town": "Faversham",
@@ -5388,12 +4648,12 @@
 "closing": "2027-01-06",
 "url": "https://www.reed.co.uk/jobs/temporary-pa-secretary--immediate-start/57611884",
 "level": "Senior / management",
-"source": "Reed",
-"go": "b983ymf",
-"place": "Faversham"
+"source": "Reed"
 },
 {
 "id": "reed:57614924",
+"go": "42798mfr",
+"place": "Canterbury",
 "title": "Wealth Manager",
 "employer": "VITICULT",
 "town": "Canterbury",
@@ -5402,12 +4662,12 @@
 "closing": "2027-01-07",
 "url": "https://www.reed.co.uk/jobs/wealth-manager/57614924",
 "level": "Senior / management",
-"source": "Reed",
-"go": "42798mfr",
-"place": "Canterbury"
+"source": "Reed"
 },
 {
 "id": "reed:57617060",
+"go": "4759k0qx",
+"place": "Sittingbourne",
 "title": "Production - Assembly Operative - Warehouse Logistics",
 "employer": "HR GO Recruitment",
 "town": "Sittingbourne",
@@ -5416,12 +4676,12 @@
 "closing": "2027-01-07",
 "url": "https://www.reed.co.uk/jobs/production-assembly-operative-warehouse-logistics/57617060",
 "level": "Needs experience",
-"source": "Reed",
-"go": "4759k0qx",
-"place": "Sittingbourne"
+"source": "Reed"
 },
 {
 "id": "reed:57616364",
+"go": "ddk0ww6v",
+"place": "Ashford",
 "title": "Band 5 Substance Misuse Nurse",
 "employer": "The Forward Trust",
 "town": "Ashford",
@@ -5430,12 +4690,12 @@
 "closing": "2027-01-07",
 "url": "https://www.reed.co.uk/jobs/band-5-substance-misuse-nurse/57616364",
 "level": "Senior / management",
-"source": "Reed",
-"go": "ddk0ww6v",
-"place": "Ashford"
+"source": "Reed"
 },
 {
 "id": "reed:57615252",
+"go": "clv9pk3u",
+"place": "Dover",
 "title": "Polish Speaking Credit Controller",
 "employer": "PSM Recruitment",
 "town": "Dover",
@@ -5444,12 +4704,12 @@
 "closing": "2027-01-07",
 "url": "https://www.reed.co.uk/jobs/polish-speaking-credit-controller/57615252",
 "level": "Senior / management",
-"source": "Reed",
-"go": "clv9pk3u",
-"place": "Dover"
+"source": "Reed"
 },
 {
 "id": "reed:57619102",
+"go": "dxpwp07v",
+"place": "Margate",
 "title": "IPS Employment Specialist",
 "employer": "The Forward Trust",
 "town": "Margate",
@@ -5458,12 +4718,12 @@
 "closing": "2027-01-08",
 "url": "https://www.reed.co.uk/jobs/ips-employment-specialist/57619102",
 "level": "Senior / management",
-"source": "Reed",
-"go": "dxpwp07v",
-"place": "Margate"
+"source": "Reed"
 },
 {
 "id": "reed:57618757",
+"go": "cgvo7a4j",
+"place": "Margate",
 "title": "Team Leader",
 "employer": "The Forward Trust",
 "town": "Margate",
@@ -5472,12 +4732,12 @@
 "closing": "2027-01-08",
 "url": "https://www.reed.co.uk/jobs/team-leader/57618757",
 "level": "Senior / management",
-"source": "Reed",
-"go": "cgvo7a4j",
-"place": "Margate"
+"source": "Reed"
 },
 {
 "id": "reed:57619262",
+"go": "i352wv1",
+"place": "Canterbury",
 "title": "Registered Manager",
 "employer": "Alina Homecare",
 "town": "Canterbury",
@@ -5486,12 +4746,12 @@
 "closing": "2027-01-08",
 "url": "https://www.reed.co.uk/jobs/registered-manager/57619262",
 "level": "Senior / management",
-"source": "Reed",
-"go": "i352wv1",
-"place": "Canterbury"
+"source": "Reed"
 },
 {
 "id": "reed:57617764",
+"go": "7zfjhct8",
+"place": "Canterbury",
 "title": "HR Consultant",
 "employer": "Hawke Search",
 "town": "Canterbury",
@@ -5500,12 +4760,12 @@
 "closing": "2027-01-08",
 "url": "https://www.reed.co.uk/jobs/hr-consultant-canterbury-multiple-projects/57617764",
 "level": "Senior / management",
-"source": "Reed",
-"go": "7zfjhct8",
-"place": "Canterbury"
+"source": "Reed"
 },
 {
 "id": "reed:57617752",
+"go": "fnxheg3",
+"place": "Canterbury",
 "title": "ACA Accountant Training Scheme - Top 50 Accountancy Practice",
 "employer": "Hawke Search",
 "town": "Canterbury",
@@ -5514,12 +4774,12 @@
 "closing": "2027-01-08",
 "url": "https://www.reed.co.uk/jobs/aca-accountant-training-scheme-top-50-accountancy-practice/57617752",
 "level": "Senior / management",
-"source": "Reed",
-"go": "fnxheg3",
-"place": "Canterbury"
+"source": "Reed"
 },
 {
 "id": "reed:57617750",
+"go": "8s95d1rn",
+"place": "Canterbury",
 "title": "Fractional IT Director",
 "employer": "Hawke Search",
 "town": "Canterbury",
@@ -5528,12 +4788,12 @@
 "closing": "2027-01-08",
 "url": "https://www.reed.co.uk/jobs/fractional-it-director-canterbury-75-100k-urgent/57617750",
 "level": "Senior / management",
-"source": "Reed",
-"go": "8s95d1rn",
-"place": "Canterbury"
+"source": "Reed"
 },
 {
 "id": "reed:57621155",
+"go": "83msstp0",
+"place": "Canterbury",
 "title": "Exam Support Worker",
 "employer": "Randstad Student Support",
 "town": "Canterbury",
@@ -5542,12 +4802,12 @@
 "closing": "2027-01-08",
 "url": "https://www.reed.co.uk/jobs/exam-support-worker/57621155",
 "level": "Needs a qualification",
-"source": "Reed",
-"go": "83msstp0",
-"place": "Canterbury"
+"source": "Reed"
 },
 {
 "id": "reed:57619720",
+"go": "55apamxq",
+"place": "Canterbury",
 "title": "Partner Level Tax accountant - Grow and develop your own team - PE Backed 300 person firm x",
 "employer": "Hawke Search",
 "town": "Canterbury",
@@ -5556,12 +4816,12 @@
 "closing": "2027-01-08",
 "url": "https://www.reed.co.uk/jobs/partner-level-tax-accountant-grow-and-develop-your-own-team-pe-backed-300-person-firm-x/57619720",
 "level": "Senior / management",
-"source": "Reed",
-"go": "55apamxq",
-"place": "Canterbury"
+"source": "Reed"
 },
 {
 "id": "reed:57617765",
+"go": "6s2gbdtv",
+"place": "Canterbury",
 "title": "Marketing Coordinator - Great B2B Projects",
 "employer": "Hawke Search",
 "town": "Canterbury",
@@ -5570,12 +4830,12 @@
 "closing": "2027-01-08",
 "url": "https://www.reed.co.uk/jobs/marketing-coordinator-great-b2b-projects-canterbury/57617765",
 "level": "Senior / management",
-"source": "Reed",
-"go": "6s2gbdtv",
-"place": "Canterbury"
+"source": "Reed"
 },
 {
 "id": "reed:57617763",
+"go": "3jhfzhao",
+"place": "Canterbury",
 "title": "ACA/ACCA Accountant",
 "employer": "Hawke Search",
 "town": "Canterbury",
@@ -5584,12 +4844,12 @@
 "closing": "2027-01-08",
 "url": "https://www.reed.co.uk/jobs/aca-acca-accountant-canterbury-firm-amazing-growth-and-career-progression/57617763",
 "level": "Senior / management",
-"source": "Reed",
-"go": "3jhfzhao",
-"place": "Canterbury"
+"source": "Reed"
 },
 {
 "id": "reed:57617758",
+"go": "8zm0d8h6",
+"place": "Canterbury",
 "title": "Office Manager/Reception - City/Asset Management Company .",
 "employer": "Hawke Search",
 "town": "Canterbury",
@@ -5598,12 +4858,12 @@
 "closing": "2027-01-08",
 "url": "https://www.reed.co.uk/jobs/office-manager-reception-city-asset-management-company/57617758",
 "level": "Senior / management",
-"source": "Reed",
-"go": "8zm0d8h6",
-"place": "Canterbury"
+"source": "Reed"
 },
 {
 "id": "reed:57617757",
+"go": "tiaqtxd",
+"place": "Canterbury",
 "title": "Computer Science Graduate - Systems Support/Consultancy.",
 "employer": "Hawke Search",
 "town": "Canterbury",
@@ -5612,12 +4872,12 @@
 "closing": "2027-01-08",
 "url": "https://www.reed.co.uk/jobs/computer-science-graduate-systems-support-consultancy/57617757",
 "level": "Senior / management",
-"source": "Reed",
-"go": "tiaqtxd",
-"place": "Canterbury"
+"source": "Reed"
 },
 {
 "id": "reed:57617754",
+"go": "6l8896op",
+"place": "Canterbury",
 "title": "IT Systems Consultant",
 "employer": "Hawke Search",
 "town": "Canterbury",
@@ -5626,12 +4886,12 @@
 "closing": "2027-01-08",
 "url": "https://www.reed.co.uk/jobs/it-systems-consultant-canterbury/57617754",
 "level": "Senior / management",
-"source": "Reed",
-"go": "6l8896op",
-"place": "Canterbury"
+"source": "Reed"
 },
 {
 "id": "reed:57617749",
+"go": "7enlixa",
+"place": "Canterbury",
 "title": "Trainee Payroll Admin - Fantastic Canterbury firm - Great Training...",
 "employer": "Hawke Search",
 "town": "Canterbury",
@@ -5640,12 +4900,12 @@
 "closing": "2027-01-08",
 "url": "https://www.reed.co.uk/jobs/trainee-payroll-admin-fantastic-canterbury-firm-great-training/57617749",
 "level": "Needs experience",
-"source": "Reed",
-"go": "7enlixa",
-"place": "Canterbury"
+"source": "Reed"
 },
 {
 "id": "reed:57617761",
+"go": "abc2hzv7",
+"place": "Canterbury",
 "title": "Marketing & Community Associate",
 "employer": "Hawke Search",
 "town": "Canterbury",
@@ -5654,12 +4914,12 @@
 "closing": "2027-01-08",
 "url": "https://www.reed.co.uk/jobs/marketing-amp-community-associate--london--hybrid-climate-tech-scale-up/57617761",
 "level": "Needs experience",
-"source": "Reed",
-"go": "abc2hzv7",
-"place": "Canterbury"
+"source": "Reed"
 },
 {
 "id": "reed:57617751",
+"go": "3l82tk6s",
+"place": "Canterbury",
 "title": "Law Graduate - Corporate Law/Corporate Governance",
 "employer": "Hawke Search",
 "town": "Canterbury",
@@ -5668,12 +4928,12 @@
 "closing": "2027-01-08",
 "url": "https://www.reed.co.uk/jobs/law-graduate-corporate-law-corporate-governance/57617751",
 "level": "Senior / management",
-"source": "Reed",
-"go": "3l82tk6s",
-"place": "Canterbury"
+"source": "Reed"
 },
 {
 "id": "reed:57620313",
+"go": "3vgf928l",
+"place": "Sittingbourne",
 "title": "School Caretaker",
 "employer": "Academics",
 "town": "Sittingbourne",
@@ -5682,12 +4942,12 @@
 "closing": "2027-01-08",
 "url": "https://www.reed.co.uk/jobs/school-caretaker/57620313",
 "level": "Needs experience",
-"source": "Reed",
-"go": "3vgf928l",
-"place": "Sittingbourne"
+"source": "Reed"
 },
 {
 "id": "reed:57620895",
+"go": "496on58b",
+"place": "Ashford",
 "title": "Personal Tax Accountant",
 "employer": "Recruitment Solutions",
 "town": "Ashford",
@@ -5696,12 +4956,26 @@
 "closing": "2027-01-08",
 "url": "https://www.reed.co.uk/jobs/personal-tax-accountant/57620895",
 "level": "Senior / management",
-"source": "Reed",
-"go": "496on58b",
-"place": "Ashford"
+"source": "Reed"
+},
+{
+"id": "reed:57622429",
+"go": "7ps7cp1d",
+"place": "Canterbury",
+"title": "Vehicle Technician",
+"employer": "BCT Resourcing",
+"town": "Canterbury",
+"pay": "£40,000–£48,000/yr",
+"hours": "Full-time",
+"closing": "2027-01-10",
+"url": "https://www.reed.co.uk/jobs/vehicle-technician/57622429",
+"level": "Senior / management",
+"source": "Reed"
 },
 {
 "id": "reed:57479160",
+"go": "8uulxudb",
+"place": "Canterbury",
 "title": "Service Desk Manager",
 "employer": "MillsHill Recruitment",
 "town": "Canterbury",
@@ -5710,12 +4984,12 @@
 "closing": "2027-01-13",
 "url": "https://www.reed.co.uk/jobs/service-desk-manager/57479160",
 "level": "Senior / management",
-"source": "Reed",
-"go": "8uulxudb",
-"place": "Canterbury"
+"source": "Reed"
 },
 {
 "id": "nhs:5749840",
+"go": "52b96su8",
+"place": "Sittingbourne, ME9 7LG",
 "title": "Registered Nurse (RGN) - Care Home",
 "employer": "Barchester Healthcare",
 "town": "Sittingbourne",
@@ -5724,12 +4998,12 @@
 "closing": "2027-01-24",
 "url": "https://beta.jobs.nhs.uk/candidate/jobadvert/E0177-26-00312",
 "level": "Senior / management",
-"source": "NHS Jobs",
-"go": "52b96su8",
-"place": "Sittingbourne"
+"source": "NHS Jobs"
 },
 {
 "id": "tv:logy-the-abbey-school-faversham-kent",
+"go": "807hw15g",
+"place": "Faversham, ME13 8RZ",
 "title": "Teacher of Food Technology",
 "employer": "The Abbey School",
 "town": "Faversham",
@@ -5738,12 +5012,12 @@
 "closing": "2027-01-31",
 "url": "https://teaching-vacancies.service.gov.uk/jobs/teacher-of-food-technology-the-abbey-school-faversham-kent",
 "level": "Senior / management",
-"source": "Teaching Vacancies",
-"go": "807hw15g",
-"place": "Faversham"
+"source": "Teaching Vacancies"
 },
 {
 "id": "tv:9a5fdbba-17b9-4156-ae5e-1dc6557c2ad0",
+"go": "96qia35m",
+"place": "Faversham, ME13 8RZ",
 "title": "Teacher of English",
 "employer": "The Abbey School",
 "town": "Faversham",
@@ -5752,12 +5026,12 @@
 "closing": "2027-01-31",
 "url": "https://teaching-vacancies.service.gov.uk/jobs/teacher-of-english-9a5fdbba-17b9-4156-ae5e-1dc6557c2ad0",
 "level": "Senior / management",
-"source": "Teaching Vacancies",
-"go": "96qia35m",
-"place": "Faversham"
+"source": "Teaching Vacancies"
 },
 {
 "id": "reed:57614427",
+"go": "2bbxmi0z",
+"place": "Deal",
 "title": "Finance Manager",
 "employer": "Elicay Recruitment",
 "town": "Deal",
@@ -5766,12 +5040,12 @@
 "closing": "2027-02-18",
 "url": "https://www.reed.co.uk/jobs/finance-manager/57614427",
 "level": "Senior / management",
-"source": "Reed",
-"go": "2bbxmi0z",
-"place": "Deal"
+"source": "Reed"
 },
 {
 "id": "nhs:5543563",
+"go": "df1lpkzt",
+"place": "Kent, CT9 4AN",
 "title": "Anatomical Pathology Technician",
 "employer": "NHS Professionals",
 "town": "Thanet",
@@ -5780,12 +5054,12 @@
 "closing": "2027-02-28",
 "url": "https://beta.jobs.nhs.uk/candidate/jobadvert/M0042-90722",
 "level": "Senior / management",
-"source": "NHS Jobs",
-"go": "df1lpkzt",
-"place": "Thanet"
+"source": "NHS Jobs"
 },
 {
 "id": "emp:care uk:SYS-8850",
+"go": "7xxrxvem",
+"place": "Ashford, TW15 2XG ?? ''",
 "title": "Lifestyle Co-ordinator Bank",
 "employer": "Care UK",
 "town": "Ashford",
@@ -5794,12 +5068,26 @@
 "closing": "2027-05-08",
 "url": "https://www.careuk.com/careers/vacancies/sys-8850-lifestyle-co-ordinator-bank-ashford-surrey",
 "level": "Senior / management",
-"source": "Care UK",
-"go": "7xxrxvem",
-"place": "Ashford"
+"source": "Care UK"
+},
+{
+"id": "nhs:5720848",
+"go": "1yqoez3m",
+"place": "Canterbury, CT1 3NG",
+"title": "Pharmacy Technician",
+"employer": "NHS Professionals",
+"town": "Canterbury",
+"pay": "£14.06/hr",
+"hours": "",
+"closing": "2027-06-30",
+"url": "https://beta.jobs.nhs.uk/candidate/jobadvert/M0042-92314",
+"level": "Senior / management",
+"source": "NHS Jobs"
 },
 {
 "id": "nhs:5720651",
+"go": "pgqku24",
+"place": "ASHFORD, TN24 0LZ",
 "title": "Pharmacy Support Worker",
 "employer": "NHS Professionals",
 "town": "Ashford",
@@ -5808,12 +5096,12 @@
 "closing": "2027-06-30",
 "url": "https://beta.jobs.nhs.uk/candidate/jobadvert/M0042-92315",
 "level": "Senior / management",
-"source": "NHS Jobs",
-"go": "pgqku24",
-"place": "Ashford"
+"source": "NHS Jobs"
 },
 {
 "id": "nhs:5571159",
+"go": "2brqb0uy",
+"place": "DEAL, CT14 7NB",
 "title": "Senior Health Care Assistant",
 "employer": "Ami Group - The Knoll Unit and Ami Court Unit",
 "town": "Deal",
@@ -5822,12 +5110,12 @@
 "closing": "2027-09-01",
 "url": "https://beta.jobs.nhs.uk/candidate/jobadvert/L0138-26-0000",
 "level": "Senior / management",
-"source": "NHS Jobs",
-"go": "2brqb0uy",
-"place": "Deal"
+"source": "NHS Jobs"
 },
 {
 "id": "nhs:5577088",
+"go": "5kzbj5te",
+"place": "DEAL, CT14 7NB",
 "title": "Activities Coordinator",
 "employer": "Ami Group - The Knoll Unit and Ami Court Unit",
 "town": "Deal",
@@ -5836,12 +5124,12 @@
 "closing": "2027-09-03",
 "url": "https://beta.jobs.nhs.uk/candidate/jobadvert/L0138-26-0001",
 "level": "Senior / management",
-"source": "NHS Jobs",
-"go": "5kzbj5te",
-"place": "Deal"
+"source": "NHS Jobs"
 },
 {
 "id": "tv:ksc-teaching-assistant",
+"go": "c4k0xjld",
+"place": "Ramsgate, CT12 6FH",
 "title": "KSC Teaching Assistant",
 "employer": "Laleham Gap School",
 "town": "Ramsgate",
@@ -5850,12 +5138,12 @@
 "closing": "2027-10-04",
 "url": "https://teaching-vacancies.service.gov.uk/jobs/ksc-teaching-assistant",
 "level": "Needs experience",
-"source": "Teaching Vacancies",
-"go": "c4k0xjld",
-"place": "Ramsgate"
+"source": "Teaching Vacancies"
 },
 {
 "id": "emp:care uk:SYS-9898",
+"go": "d953vna0",
+"place": "Whitstable, CT5 3FS ?? ''",
 "title": "Nurse Manager Bank",
 "employer": "Care UK",
 "town": "Whitstable",
@@ -5864,12 +5152,12 @@
 "closing": "2027-10-22",
 "url": "https://www.careuk.com/careers/vacancies/sys-9898-nurse-manager-bank-whitstable-kent",
 "level": "Senior / management",
-"source": "Care UK",
-"go": "d953vna0",
-"place": "Whitstable"
+"source": "Care UK"
 },
 {
 "id": "emp:care uk:SYS-9253",
+"go": "7e8al157",
+"place": "Whitstable, CT5 3FS ?? ''",
 "title": "Activities Co-Ordinator",
 "employer": "Care UK",
 "town": "Whitstable",
@@ -5878,12 +5166,12 @@
 "closing": "2027-11-20",
 "url": "https://www.careuk.com/careers/vacancies/sys-9253-activities-co-ordinator-mat-cover-whitstable-kent",
 "level": "Senior / management",
-"source": "Care UK",
-"go": "7e8al157",
-"place": "Whitstable"
+"source": "Care UK"
 },
 {
 "id": "emp:wickes / toolstation / travis perkins:75408",
+"go": "70rj3yqh",
+"place": "Ashford",
 "title": "Kitchen Surveyor",
 "employer": "Wickes / Toolstation / Travis Perkins",
 "town": "Ashford",
@@ -5892,12 +5180,12 @@
 "closing": "2036-11-10",
 "url": "https://www.tpplccareers.co.uk/job/kitchen-surveyor-in-ashford-jid-44756",
 "level": "Senior / management",
-"source": "Wickes / Toolstation / Travis Perkins",
-"go": "70rj3yqh",
-"place": "Ashford"
+"source": "Wickes / Toolstation / Travis Perkins"
 },
 {
 "id": "emp:wickes / toolstation / travis perkins:75500",
+"go": "dstc8cet",
+"place": "Canterbury",
 "title": "Hire Fitter/Driver",
 "employer": "Wickes / Toolstation / Travis Perkins",
 "town": "Canterbury",
@@ -5906,12 +5194,12 @@
 "closing": "2036-11-16",
 "url": "https://www.tpplccareers.co.uk/job/hire-fitter-driver-in-canterbury-jid-44812",
 "level": "Senior / management",
-"source": "Wickes / Toolstation / Travis Perkins",
-"go": "dstc8cet",
-"place": "Canterbury"
+"source": "Wickes / Toolstation / Travis Perkins"
 },
 {
 "id": "emp:wickes / toolstation / travis perkins:53159",
+"go": "9cya4nq9",
+"place": "Ashford; Basingstoke; Braintree; Canning Town",
 "title": "Utilities Technical Sales Specialist - South",
 "employer": "Wickes / Toolstation / Travis Perkins",
 "town": "Ashford",
@@ -5920,12 +5208,12 @@
 "closing": "2036-11-18",
 "url": "https://www.tpplccareers.co.uk/job/utilities-technical-sales-specialist-south-in-ashford-basingstoke-braintree-canning-town-jid-44055",
 "level": "Senior / management",
-"source": "Wickes / Toolstation / Travis Perkins",
-"go": "9cya4nq9",
-"place": "Ashford"
+"source": "Wickes / Toolstation / Travis Perkins"
 },
 {
 "id": "emp:wickes / toolstation / travis perkins:32025",
+"go": "1oxpm0r0",
+"place": "Canterbury",
 "title": "Senior Store Assistant - Keyholder",
 "employer": "Wickes / Toolstation / Travis Perkins",
 "town": "Canterbury",
@@ -5934,12 +5222,12 @@
 "closing": "2036-11-19",
 "url": "https://www.tpplccareers.co.uk/job/senior-store-assistant-keyholder-in-canterbury-jid-5849",
 "level": "Senior / management",
-"source": "Wickes / Toolstation / Travis Perkins",
-"go": "1oxpm0r0",
-"place": "Canterbury"
+"source": "Wickes / Toolstation / Travis Perkins"
 },
 {
 "id": "emp:wickes / toolstation / travis perkins:75505",
+"go": "31nz01a6",
+"place": "Ashford",
 "title": "Area Sales Representative",
 "employer": "Wickes / Toolstation / Travis Perkins",
 "town": "Ashford",
@@ -5948,12 +5236,12 @@
 "closing": "2036-11-20",
 "url": "https://www.tpplccareers.co.uk/job/area-sales-representative-in-ashford-jid-44849",
 "level": "Needs experience",
-"source": "Wickes / Toolstation / Travis Perkins",
-"go": "31nz01a6",
-"place": "Ashford"
+"source": "Wickes / Toolstation / Travis Perkins"
 },
 {
 "id": "emp:harvester / toby carvery / miller & carter (m&b):2851341",
+"go": "57sheqvl",
+"place": "Punch Tavern, Canterbury, CT3 4NB",
 "title": "Head Chef - Live in",
 "employer": "Harvester / Toby Carvery / Miller & Carter (M&B)",
 "town": "Canterbury",
@@ -5962,9 +5250,7 @@
 "closing": "9999-01-01",
 "url": "https://www.mbcareersandjobs.com/job/head-chef-live-in-in-punch-tavern-canterbury-ct3-4nb-jid-1299838",
 "level": "Senior / management",
-"source": "Harvester / Toby Carvery / Miller & Carter (M&B)",
-"go": "57sheqvl",
-"place": "Canterbury"
+"source": "Harvester / Toby Carvery / Miller & Carter (M&B)"
 }
 ]
 }
