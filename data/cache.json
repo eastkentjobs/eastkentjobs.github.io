@@ -224,11 +224,6 @@
 "reason": "pay range suggests commission/senior role (\u00a357528.00 to \u00a364750.00)",
 "checked": "2026-11-26"
 },
-"nhs:5743165": {
-"title": "Mental Health Together Navigator",
-"reason": "not entry level (title: 'Navigator')",
-"checked": "2026-11-26"
-},
 "nhs:5737054": {
 "title": "Bowel Cancer Screening Administrative Supervisor",
 "reason": "not entry level (title: 'Supervisor')",
@@ -3134,11 +3129,6 @@
 "reason": "not entry level (title: 'Advisor')",
 "checked": "2026-11-28"
 },
-"nhs:5695721": {
-"title": "Practice Nurse",
-"reason": "not entry level (title: 'Nurse')",
-"checked": "2026-11-28"
-},
 "nhs:5745024": {
 "title": "Neighbourhood Nurse",
 "reason": "not entry level (title: 'Nurse')",
@@ -3584,11 +3574,6 @@
 "reason": "ok",
 "checked": "2026-11-30"
 },
-"emp:sainsbury's:nsburysjobsjobsdescription400101887": {
-"title": "Customer Delivery Driver",
-"reason": "ok",
-"checked": "2026-11-30"
-},
 "emp:greggs:65457": {
 "title": "Shift Manager",
 "reason": "not entry level (title: 'Manager')",
@@ -3641,6 +3626,341 @@
 },
 "emp:compass group (chartwells, eurest, medirest):75856866": {
 "title": "School Catering Assistant",
+"reason": "ok",
+"checked": "2026-11-30"
+},
+"reed:57622788": {
+"title": "Support Worker",
+"reason": "ok",
+"checked": "2026-11-30"
+},
+"reed:57622755": {
+"title": "Food and Beverage Assistant",
+"reason": "ok",
+"checked": "2026-11-30"
+},
+"reed:57623010": {
+"title": "Service Advisor",
+"reason": "not entry level (title: 'Advisor')",
+"checked": "2026-11-30"
+},
+"tv:student-engagement-support-officer": {
+"title": "Student Engagement & Support Officer",
+"reason": "not entry level (title: 'Officer')",
+"checked": "2026-11-30"
+},
+"nhs:5743167": {
+"title": "Mental Health Together Navigator",
+"reason": "not entry level (title: 'Navigator')",
+"checked": "2026-11-30"
+},
+"nhs:5748561": {
+"title": "Registered General Nurse",
+"reason": "not entry level (title: 'Nurse')",
+"checked": "2026-11-30"
+},
+"nhs:5721303": {
+"title": "Onsite Clinical Pharmacist IP - Dover",
+"reason": "not entry level (title: 'Pharmacist')",
+"checked": "2026-11-30"
+},
+"nhs:5756680": {
+"title": "Medical Receptionist (Care Navigator)",
+"reason": "not entry level (title: 'Navigator')",
+"checked": "2026-11-30"
+},
+"nhs:5734293": {
+"title": "Payroll Administrator",
+"reason": "NHS Band 3+ pay - usually needs experience (\u00a327315.00)",
+"checked": "2026-11-30"
+},
+"nhs:5741109": {
+"title": "Liaison Psychiatry Practitioner",
+"reason": "not entry level (title: 'Practitioner')",
+"checked": "2026-11-30"
+},
+"nhs:5739372": {
+"title": "Clinical Nurse Specialist - Children's Diabetes",
+"reason": "not entry level (title: 'Nurse')",
+"checked": "2026-11-30"
+},
+"nhs:5739227": {
+"title": "Decontamination Technician",
+"reason": "not entry level (title: 'Technician')",
+"checked": "2026-11-30"
+},
+"emp:kent county council:15647": {
+"title": "Arranging Support Placements Team Administrator",
+"reason": "ok",
+"checked": "2026-11-30"
+},
+"emp:kent county council:15644": {
+"title": "Community Registered Practitioner / Social Worker",
+"reason": "not entry level (title: 'Practitioner')",
+"checked": "2026-11-30"
+},
+"emp:kent county council:15635": {
+"title": "EHC Casework Team Manager",
+"reason": "not entry level (title: 'Manager')",
+"checked": "2026-11-30"
+},
+"emp:kent county council:15633": {
+"title": "Social Worker",
+"reason": "not entry level (title: 'Social Worker')",
+"checked": "2026-11-30"
+},
+"emp:kent county council:15618": {
+"title": "Trading Standards Officer",
+"reason": "not entry level (title: 'Officer')",
+"checked": "2026-11-30"
+},
+"emp:kent county council:15617": {
+"title": "Turnaround Education, Training & Employment (ETE) Officer",
+"reason": "not entry level (title: 'Officer')",
+"checked": "2026-11-30"
+},
+"emp:kent county council:15608": {
+"title": "Social Worker - Disabled Children\u2019s Team South",
+"reason": "not entry level (title: 'Social Worker')",
+"checked": "2026-11-30"
+},
+"emp:kent county council:15605": {
+"title": "Senior Transport & Development Planner - Tunbridge Wells & Maidstone",
+"reason": "not entry level (title: 'Senior')",
+"checked": "2026-11-30"
+},
+"emp:kent county council:15602": {
+"title": "Multi-Agency Child Protection Team Manager",
+"reason": "not entry level (title: 'Manager')",
+"checked": "2026-11-30"
+},
+"emp:kent county council:15591": {
+"title": "Future Pathways Tutor",
+"reason": "not entry level (title: 'Tutor')",
+"checked": "2026-11-30"
+},
+"emp:kent county council:15587": {
+"title": "Enablement Support Worker",
+"reason": "ok",
+"checked": "2026-11-30"
+},
+"emp:kent county council:15556": {
+"title": "Positive Behaviour Support Practitioner",
+"reason": "not entry level (title: 'Practitioner')",
+"checked": "2026-11-30"
+},
+"emp:east kent college group:4953learningsupportpractitionerhtml": {
+"title": "Learning Support Practitioner",
+"reason": "not entry level (title: 'Practitioner')",
+"checked": "2026-11-30"
+},
+"emp:east kent college group:vacancies4954earlyyearslecturerhtml": {
+"title": "Early Years Lecturer",
+"reason": "not entry level (title: 'Lecturer')",
+"checked": "2026-11-30"
+},
+"emp:east kent college group:ptrainerelectricalinstallationshtml": {
+"title": "Apprenticeship Trainer",
+"reason": "salary too high for entry level (\u00a337,374 up to \u00a339,754 (FTE) per annum)",
+"checked": "2026-11-30"
+},
+"emp:east kent college group:cukvacancies4962projectmanagerhtml": {
+"title": "",
+"reason": "asks for experience ('Proven experience in')",
+"checked": "2026-11-30"
+},
+"emp:east kent college group:technologyservicedesksupervisorhtml": {
+"title": "Technology Service Desk Supervisor",
+"reason": "not entry level (title: 'Supervisor')",
+"checked": "2026-11-30"
+},
+"emp:east kent college group:acukvacancies4966mathslecturerhtml": {
+"title": "Maths Lecturer",
+"reason": "not entry level (title: 'Lecturer')",
+"checked": "2026-11-30"
+},
+"emp:east kent college group:es4967seniornurserypractitionerhtml": {
+"title": "Senior Nursery Practitioner",
+"reason": "not entry level (title: 'Senior')",
+"checked": "2026-11-30"
+},
+"emp:east kent college group:vacancies4968operationsassistanthtml": {
+"title": "Operations Assistant",
+"reason": "asks for experience ('will have experience')",
+"checked": "2026-11-30"
+},
+"emp:hrgo recruitment:rehouseoperativeoscnswj4ZHfkuGqRYYyGQE": {
+"title": "Warehouse Operative",
+"reason": "asks for experience ('Previous experience in')",
+"checked": "2026-11-30"
+},
+"emp:hrgo recruitment:rehouselogisticsuwRD2WtHePRFcnsoYZ62kd": {
+"title": "Production - Assembly Operative - Warehouse Logistics",
+"reason": "asks for experience ('experience required')",
+"checked": "2026-11-30"
+},
+"emp:hrgo recruitment:rceadministratorqxQjBvNjmxFLDZiXojtMhj": {
+"title": "Border Force Administrator",
+"reason": "ok",
+"checked": "2026-11-30"
+},
+"emp:hrgo recruitment:turingoperatives4kUtCe68LR12PjPmUN1rYq": {
+"title": "Manufacturing Operatives",
+"reason": "ok",
+"checked": "2026-11-30"
+},
+"emp:hrgo recruitment:stanthsemanagercGHb33svgRSNyKvU3UUL7f": {
+"title": "Assistant HS&E Manager",
+"reason": "not entry level (title: 'Manager')",
+"checked": "2026-11-30"
+},
+"emp:hrgo recruitment:737": {
+"title": "Purchase Ledger Assistant",
+"reason": "asks for experience ('Previous experience within')",
+"checked": "2026-11-30"
+},
+"emp:hrgo recruitment:rehouseoperativeoA1GUUJHHwarWTFyKCJa2a": {
+"title": "Van driver / Warehouse operative",
+"reason": "asks for experience ('will have experience')",
+"checked": "2026-11-30"
+},
+"emp:hrgo recruitment:aentryassistanteaedKFKL8DAmEEDntGs8zD": {
+"title": "Data Entry Assistant",
+"reason": "ok",
+"checked": "2026-11-30"
+},
+"emp:hrgo recruitment:ntenanceengineers43mJ9jKcnNmhwLpHxSwdP": {
+"title": "Process & Maintenance Engineer",
+"reason": "not entry level (title: 'Engineer')",
+"checked": "2026-11-30"
+},
+"emp:hrgo recruitment:coukjobwelder6EUkc8iY7zptsKJS1WVeaQ": {
+"title": "Welder",
+"reason": "not entry level (title: 'Welder')",
+"checked": "2026-11-30"
+},
+"emp:hrgo recruitment:rehouseoperativemyywwzqQ4yrReEXLtt9er2": {
+"title": "Van driver / Warehouse operative",
+"reason": "asks for experience ('will have experience')",
+"checked": "2026-11-30"
+},
+"emp:hrgo recruitment:machineoperativedQvY39XeKkJ6n7prHPzxYs": {
+"title": "Machine Operative",
+"reason": "ok",
+"checked": "2026-11-30"
+},
+"emp:hrgo recruitment:machineoperativeu5r32oAL1xLX6tmn3suiUm": {
+"title": "Zund Machine Operative",
+"reason": "asks for experience ('will have previous experience')",
+"checked": "2026-11-30"
+},
+"emp:hrgo recruitment:servicesoperatore83VTfbY72vqZwakVDQpsp": {
+"title": "Customer Services Operator",
+"reason": "ok",
+"checked": "2026-11-30"
+},
+"emp:hrgo recruitment:ccountsassistanthJpQm7WL8ER1XWS26KdBvv": {
+"title": "Accounts Assistant",
+"reason": "asks for experience ('1 year experience')",
+"checked": "2026-11-30"
+},
+"emp:hrgo recruitment:coukjobcleanerfWyJh9WzDBc7a7ZDaLdj76": {
+"title": "Cleaner",
+"reason": "ok",
+"checked": "2026-11-30"
+},
+"emp:hrgo recruitment:elpdeskoperativemYudSoUQF3P4WbF9Gz38Ta": {
+"title": "Helpdesk Operative",
+"reason": "ok",
+"checked": "2026-11-30"
+},
+"emp:hrgo recruitment:coukjobcleanerqx7reqsSprpVmGoRah5n7E": {
+"title": "Cleaner",
+"reason": "ok",
+"checked": "2026-11-30"
+},
+"emp:hrgo recruitment:itioningengineertk5NQ3styYCJjUZn5Pnzuy": {
+"title": "F-Gas Refrigeration & Air Conditioning Engineer",
+"reason": "not entry level (title: 'Engineer')",
+"checked": "2026-11-30"
+},
+"emp:hrgo recruitment:mmoniaexperienceuZeSR8j9MG2WPNZzeqHtpz": {
+"title": "Industrial Refrigeration Engineer - Ammonia Experience",
+"reason": "not entry level (title: 'Engineer')",
+"checked": "2026-11-30"
+},
+"emp:hrgo recruitment:bclearanceclerk5u7vuZDZwBWeHhQc7R6X2i": {
+"title": "Clearance Clerk",
+"reason": "asks for experience ('experience is required')",
+"checked": "2026-11-30"
+},
+"emp:hrgo recruitment:ehouseoperativese8VeipVhEyvWvyVBHn5UMr": {
+"title": "Warehouse Operatives",
+"reason": "ok",
+"checked": "2026-11-30"
+},
+"emp:hrgo recruitment:jobrefuseloader64sRfDFZxwywj8TcS6NxyT": {
+"title": "Refuse Loader",
+"reason": "asks for experience ('Proven experience in')",
+"checked": "2026-11-30"
+},
+"emp:hrgo recruitment:ductionoperative4GGwNe6AngYWUEBt4Cn1fj": {
+"title": "Food Production Operative",
+"reason": "ok",
+"checked": "2026-11-30"
+},
+"emp:hrgo recruitment:sclearanceclerk4wTmyvZyzhJxQAnfRPtt5F": {
+"title": "Customs Clearance Clerk",
+"reason": "asks for experience ('3 years' experience')",
+"checked": "2026-11-30"
+},
+"emp:hrgo recruitment:coukjobcleanerbZy7K73XM5B3rTWmfK3znU": {
+"title": "Cleaner",
+"reason": "ok",
+"checked": "2026-11-30"
+},
+"emp:hrgo recruitment:jobadministratormMSvJAS4E2HkAVapHuoKAB": {
+"title": "Administrator",
+"reason": "asks for experience ('experience required')",
+"checked": "2026-11-30"
+},
+"emp:hrgo recruitment:ductionoperativexvxNAqKTbvDJv81pCDBau9": {
+"title": "Food Production Operative",
+"reason": "ok",
+"checked": "2026-11-30"
+},
+"emp:hrgo recruitment:tforkliftdriver8FkguLxfAz2WU6fs6CziVV": {
+"title": "Night - Forklift Driver",
+"reason": "ok",
+"checked": "2026-11-30"
+},
+"emp:hrgo recruitment:yforkliftdriverd9d9EKTPPA5GwLKjX5FUwX": {
+"title": "Day - Forklift driver",
+"reason": "asks for experience ('looking for an experienced')",
+"checked": "2026-11-30"
+},
+"emp:hrgo recruitment:ghtadministratorhN3fjdGMekXYhUC2rpAgMT": {
+"title": "Sea Freight Administrator",
+"reason": "ok",
+"checked": "2026-11-30"
+},
+"emp:avante care and support:1159": {
+"title": "",
+"reason": "asks for experience ('looking for an experienced')",
+"checked": "2026-11-30"
+},
+"emp:compass group (chartwells, eurest, medirest):75855014": {
+"title": "Cook",
+"reason": "asks for experience ('Have experience in a similar role')",
+"checked": "2026-11-30"
+},
+"emp:compass group (chartwells, eurest, medirest):75854343": {
+"title": "Marketing Executive - Canterbury",
+"reason": "salary too high for entry level (\u00a335000 a year)",
+"checked": "2026-11-30"
+},
+"emp:ocs:obsocscomvacancies70020cleanerhtml": {
+"title": "Cleaner",
 "reason": "ok",
 "checked": "2026-11-30"
 }
