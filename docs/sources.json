@@ -1,31 +1,34 @@
 {
- "checked": "2026-11-29",
+ "checked": "2026-11-30",
  "manual_sources": 46,
- "auto_sources": 33,
+ "auto_sources": 43,
  "parked": 11,
- "candidates": 329,
+ "candidates": 347,
  "still_to_check": 0,
- "waiting_for_room": 14,
- "unreadable": 229,
- "errors": 39,
- "time_used_pct": 53,
- "probed_tonight": 0,
- "added_tonight": 0,
+ "waiting_for_room": 6,
+ "unreadable": 238,
+ "errors": 46,
+ "time_used_pct": 75,
+ "probed_tonight": 32,
+ "added_tonight": 10,
  "by_sector": {
+  "animal-care": 1,
   "childcare": 1,
-  "construction": 4,
-  "education": 1,
+  "construction": 5,
+  "education": 2,
   "energy": 1,
   "facilities": 2,
   "green": 1,
-  "health-care": 5,
-  "hospitality": 1,
+  "health-care": 6,
+  "hospitality": 2,
   "leisure": 1,
   "life-sciences": 4,
   "logistics": 2,
   "public-sector": 1,
-  "retail": 4,
-  "security": 2,
+  "recruitment": 1,
+  "retail": 5,
+  "security": 3,
+  "sport": 2,
   "warehouse": 3
  },
  "unread_systems": [
@@ -42,6 +45,10 @@
    3
   ],
   [
+   "ce0551li.webitrent.com",
+   3
+  ],
+  [
    "linkedin.com",
    3
   ],
@@ -55,10 +62,6 @@
   ],
   [
    "uk.linkedin.com",
-   2
-  ],
-  [
-   "ce0551li.webitrent.com",
    2
   ],
   [
