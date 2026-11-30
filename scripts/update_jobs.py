@@ -685,6 +685,9 @@ def classify(job, cfg, today):
     bad = not_a_job(job.get("title"))
     if bad:
         return False, bad, {}
+    from platforms import foreign
+    if foreign(job.get("location")):        # Westwood CA, Margate FL, Dover DE... share our town names
+        return False, f"outside the UK ({job.get('location')})", {}
     text = f"{job['title']} . {job['description']}"
     if job["id"] in cfg.get("extra_block_ids", []):
         return False, "blocked id", {}
