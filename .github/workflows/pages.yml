@@ -25,12 +25,10 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  publish:
+  # Step 1: put the website together (pages + today's videos) and hand it to GitHub.
+  build:
     runs-on: ubuntu-latest
     timeout-minutes: 20
-    environment:
-      name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -64,13 +62,30 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: docs
+
+  # Step 2 (GitHub's recommended layout): publish it in a separate job, so GitHub has finished storing
+  # the package first. If GitHub still can't find it, wait a minute and try again in the same run.
+  publish:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url || steps.deploy2.outputs.page_url }}
+    steps:
       - id: deploy
         uses: actions/deploy-pages@v4
+        continue-on-error: true
+      - name: Wait a minute before trying again
+        if: steps.deploy.outcome == 'failure'
+        run: sleep 60
+      - id: deploy2
+        if: steps.deploy.outcome == 'failure'
+        uses: actions/deploy-pages@v4
 
-  # GitHub's own publishing step sometimes fails on their side ("Fetching artifact metadata failed").
-  # Re-running the same run can't fix that, so start ONE fresh publish a couple of minutes later.
+  # If both tries failed, start ONE fresh publish a couple of minutes later.
   retry:
-    needs: publish
+    needs: [build, publish]
     if: failure() && inputs.retry != '1'
     runs-on: ubuntu-latest
     timeout-minutes: 5
