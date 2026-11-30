@@ -8,11 +8,16 @@
   "seen": []
  },
  "Bupa care homes": {
-  "status": "can't read: workday",
-  "checked": "2026-11-27",
+  "status": "ok: workday (0 local now) - added",
+  "checked": "2026-11-30",
   "sector": "health-care",
   "careers": "https://careers.bupa.co.uk/",
-  "next_check": "2026-11-30"
+  "next_check": "2026-12-30",
+  "seen": [
+   "bupa.wd3.myworkdayjobs.com",
+   "facebook.com",
+   "instagram.com"
+  ]
  },
  "Hallmark Care Homes": {
   "status": "no readable job feed",
@@ -315,16 +320,15 @@
   "seen": []
  },
  "Wagamama": {
-  "status": "can't read: workday",
-  "checked": "2026-11-28",
+  "status": "ok: sitemap - added",
+  "checked": "2026-11-30",
   "sector": "hospitality",
   "careers": "https://www.inploi.com/company/wagamama",
-  "next_check": "2026-11-30",
+  "next_check": "2026-12-30",
   "seen": [
    "facebook.com",
    "jobs.wagamama.uk",
    "m.facebook.com",
-   "static.xx.fbcdn.net",
    "twitter.com",
    "www.facebook.com",
    "x.com"
@@ -341,18 +345,32 @@
   ]
  },
  "Five Guys": {
-  "status": "can't read: workday",
-  "checked": "2026-11-27",
+  "status": "ok: sitemap - added",
+  "checked": "2026-11-30",
   "sector": "hospitality",
   "careers": "https://fiveguys.co.uk/careers/",
-  "next_check": "2026-11-30"
+  "next_check": "2026-12-30",
+  "seen": [
+   "assets.phenompeople.com",
+   "careers.fiveguys.com",
+   "cdn.phenompeople.com",
+   "facebook.com",
+   "instagram.com",
+   "m.facebook.com",
+   "www.facebook.com",
+   "www.instagram.com"
+  ]
  },
  "Pret A Manger": {
-  "status": "can't read: workday",
-  "checked": "2026-11-27",
+  "status": "ok: workday (0 local now) - added",
+  "checked": "2026-11-30",
   "sector": "hospitality",
   "careers": "https://www.pret.co.uk/en-GB/careers",
-  "next_check": "2026-11-30"
+  "next_check": "2026-12-30",
+  "seen": [
+   "pret.com",
+   "pret.wd3.myworkdayjobs.com"
+  ]
  },
  "Caffè Nero": {
   "status": "no readable job feed",
@@ -698,11 +716,11 @@
   ]
  },
  "Claire's": {
-  "status": "can't read: workday",
-  "checked": "2026-11-27",
+  "status": "ok: workday (0 local now) - added",
+  "checked": "2026-11-30",
   "sector": "retail",
   "careers": "https://careers.claires.com/",
-  "next_check": "2026-11-30",
+  "next_check": "2026-12-30",
   "seen": []
  },
  "Wilko (The Range)": {
@@ -770,11 +788,11 @@
   "seen": []
  },
  "Kuehne+Nagel": {
-  "status": "ok: sitemap - added",
+  "status": "parked: slow (~151s a morning) and no local jobs since 2026-11-28",
   "checked": "2026-11-27",
   "sector": "warehouse",
   "careers": "https://jobs.kuehne-nagel.com/",
-  "next_check": "2026-12-27",
+  "next_check": "2026-12-30",
   "seen": [
    "cdn.phenompeople.com",
    "instagram.com",
@@ -989,11 +1007,11 @@
   "seen": []
  },
  "Kier": {
-  "status": "ok: sitemap - added",
+  "status": "parked: slow (~156s a morning) and no local jobs since 2026-11-28",
   "checked": "2026-11-27",
   "sector": "construction",
   "careers": "https://www.kier.co.uk/careers/",
-  "next_check": "2026-12-27",
+  "next_check": "2026-12-30",
   "seen": [
    "d8yy0r0qfxgnb.cloudfront.net",
    "jobs.kier.co.uk",
@@ -1017,11 +1035,11 @@
   "seen": []
  },
  "Barratt Developments": {
-  "status": "can't read: workday",
-  "checked": "2026-11-27",
+  "status": "ok: vacancy list - added",
+  "checked": "2026-11-30",
   "sector": "construction",
   "careers": "https://www.barrattcareers.co.uk/",
-  "next_check": "2026-11-30",
+  "next_check": "2026-12-30",
   "seen": [
    "barrattcareers.co.uk",
    "facebook.com",
@@ -1079,11 +1097,11 @@
   "seen": []
  },
  "Mears Group": {
-  "status": "can't read: workday",
-  "checked": "2026-11-27",
+  "status": "ok: workday (1 local now) - added",
+  "checked": "2026-11-30",
   "sector": "construction",
   "careers": "https://www.mearsgroup.co.uk/careers/",
-  "next_check": "2026-11-30",
+  "next_check": "2026-12-30",
   "seen": [
    "mearsgroup.wd3.myworkdayjobs.com"
   ]
@@ -1131,11 +1149,11 @@
   ]
  },
  "Clarion Housing": {
-  "status": "can't read: workday",
-  "checked": "2026-11-27",
+  "status": "ok: workday (0 local now) - added",
+  "checked": "2026-11-30",
   "sector": "construction",
   "careers": "https://www.clarionhg.com/careers",
-  "next_check": "2026-11-30",
+  "next_check": "2026-12-30",
   "seen": [
    "clarionhg.wd3.myworkdayjobs.com"
   ]
@@ -1193,11 +1211,11 @@
   ]
  },
  "Selco": {
-  "status": "ok: sitemap - added",
+  "status": "parked: slow (~127s a morning) and no local jobs since 2026-11-28",
   "checked": "2026-11-27",
   "sector": "construction",
   "careers": "https://www.selcobw.com/careers",
-  "next_check": "2026-12-27",
+  "next_check": "2026-12-30",
   "seen": [
    "consent.cookiefirst.com",
    "jobs.selcobw.com",
@@ -1264,11 +1282,11 @@
   ]
  },
  "Carlisle Support Services": {
-  "status": "ok: sitemap - added",
+  "status": "parked: slow (~118s a morning) and no local jobs since 2026-11-28",
   "checked": "2026-11-27",
   "sector": "security",
   "careers": "https://www.carlislesupportservices.com/careers/",
-  "next_check": "2026-12-27",
+  "next_check": "2026-12-30",
   "seen": [
    "careers.carlislesupportservices.com"
   ]
@@ -1414,11 +1432,11 @@
   "seen": []
  },
  "Kids Planet": {
-  "status": "ok: sitemap - added",
+  "status": "parked: slow (~159s a morning) and no local jobs since 2026-11-28",
   "checked": "2026-11-27",
   "sector": "childcare",
   "careers": "https://www.kidsplanetdaynurseries.co.uk/careers/",
-  "next_check": "2026-12-27",
+  "next_check": "2026-12-30",
   "seen": []
  },
  "Kido": {
@@ -1682,23 +1700,16 @@
   ]
  },
  "Veolia UK": {
-  "status": "can't read: workday",
-  "checked": "2026-11-27",
+  "status": "ok: workday (0 local now) - added",
+  "checked": "2026-11-30",
   "sector": "green",
   "careers": "https://www.veolia.co.uk/careers",
-  "next_check": "2026-11-30",
+  "next_check": "2026-12-30",
   "seen": [
-   "careers.veolia.co.uk",
    "facebook.com",
    "instagram.com",
    "jobs.veolia.com",
-   "m.facebook.com",
-   "static.xx.fbcdn.net",
-   "tbcdn.talentbrew.com",
-   "veolia.com",
-   "veoliauki.wd3.myworkdayjobs.com",
-   "www.facebook.com",
-   "www.instagram.com"
+   "veoliauki.wd3.myworkdayjobs.com"
   ]
  },
  "Biffa": {
@@ -1750,11 +1761,11 @@
   ]
  },
  "DS Smith Kemsley": {
-  "status": "can't read: workday",
-  "checked": "2026-11-27",
+  "status": "ok: workday (0 local now) - added",
+  "checked": "2026-11-30",
   "sector": "manufacturing",
   "careers": "https://www.dssmith.com/careers",
-  "next_check": "2026-11-30",
+  "next_check": "2026-12-30",
   "seen": [
    "dssmith.wd3.myworkdayjobs.com"
   ]
@@ -1886,21 +1897,21 @@
   ]
  },
  "Viatris": {
-  "status": "can't read: workday",
-  "checked": "2026-11-27",
+  "status": "ok: workday (0 local now) - added",
+  "checked": "2026-11-30",
   "sector": "life-sciences",
   "careers": "https://www.viatris.com/en/careers",
-  "next_check": "2026-11-30",
+  "next_check": "2026-12-30",
   "seen": [
    "viatris.wd5.myworkdayjobs.com"
   ]
  },
  "Pfizer UK": {
-  "status": "can't read: workday",
-  "checked": "2026-11-27",
+  "status": "ok: workday (0 local now) - added",
+  "checked": "2026-11-30",
   "sector": "life-sciences",
   "careers": "https://www.pfizer.co.uk/careers",
-  "next_check": "2026-11-30",
+  "next_check": "2026-12-30",
   "seen": [
    "cogentskills.com",
    "pfecpfizercomus.pfizersite.io",
@@ -1973,14 +1984,12 @@
   "seen": []
  },
  "Concentrix UK": {
-  "status": "can't read: workday",
-  "checked": "2026-11-27",
+  "status": "ok: workday (0 local now) - added",
+  "checked": "2026-11-30",
   "sector": "customer-services",
   "careers": "https://jobs.concentrix.com/",
-  "next_check": "2026-11-30",
+  "next_check": "2026-12-30",
   "seen": [
-   "apply.concentrix.com",
-   "forms.daliajobs.com",
    "tawk.to"
   ]
  },
@@ -2073,11 +2082,11 @@
   ]
  },
  "David Lloyd": {
-  "status": "can't read: workday",
-  "checked": "2026-11-27",
+  "status": "ok: workday (0 local now) - added",
+  "checked": "2026-11-30",
   "sector": "sport",
   "careers": "https://www.davidlloyd.co.uk/careers",
-  "next_check": "2026-11-30",
+  "next_check": "2026-12-30",
   "seen": [
    "davidlloyd.be",
    "davidlloyd.ch",
@@ -2086,11 +2095,7 @@
    "davidlloyd.fr",
    "davidlloyd.it",
    "davidlloyd.nl",
-   "davidlloyd.wd3.myworkdayjobs.com",
-   "www.davidlloyd.be",
-   "www.davidlloyd.ch",
-   "www.davidlloyd.de",
-   "www.davidlloyd.es"
+   "davidlloyd.wd3.myworkdayjobs.com"
   ]
  },
  "Kent Cricket": {
@@ -2257,17 +2262,14 @@
   ]
  },
  "Medivet": {
-  "status": "can't read: workday",
-  "checked": "2026-11-27",
+  "status": "ok: workday (0 local now) - added",
+  "checked": "2026-11-30",
   "sector": "animal-care",
   "careers": "https://careers.medivet.co.uk/",
-  "next_check": "2026-11-30",
+  "next_check": "2026-12-30",
   "seen": [
    "facebook.com",
-   "m.facebook.com",
-   "medivet.wd3.myworkdayjobs.com",
-   "static.xx.fbcdn.net",
-   "www.facebook.com"
+   "medivet.wd3.myworkdayjobs.com"
   ]
  },
  "IVC Evidensia": {
@@ -2660,11 +2662,11 @@
   "seen": []
  },
  "Pfizer Sandwich": {
-  "status": "can't read: workday",
-  "checked": "2026-11-27",
+  "status": "ok: workday (0 local now) - added",
+  "checked": "2026-11-30",
   "sector": "life-sciences",
   "careers": "https://www.pfizer.co.uk/careers",
-  "next_check": "2026-11-30",
+  "next_check": "2026-12-30",
   "seen": [
    "cogentskills.com",
    "pfecpfizercomus.pfizersite.io",
@@ -2673,24 +2675,18 @@
   ]
  },
  "Nike": {
-  "status": "can't read: workday",
-  "checked": "2026-11-28",
+  "status": "ok: workday (0 local now) - added",
+  "checked": "2026-11-30",
   "sector": "retail",
   "careers": "https://jobs.nike.com/",
-  "next_check": "2026-11-30",
+  "next_check": "2026-12-30",
   "seen": [
-   "assets.livehire.com",
    "careers.converse.com",
    "careers.nike.com",
    "cdn.sites.paradox.ai",
-   "he",
-   "humanforce.com",
-   "jobs.converse.com",
    "livehire.com",
-   "m.youtube.com",
    "nikeats.avature.net",
-   "www.livehire.com",
-   "www.youtube.com"
+   "youtube.com"
   ]
  },
  "adidas": {
@@ -2715,32 +2711,32 @@
   ]
  },
  "PUMA": {
-  "status": "can't read: workday",
-  "checked": "2026-11-28",
+  "status": "ok: workday (0 local now) - added",
+  "checked": "2026-11-30",
   "sector": "retail",
   "careers": "https://about.puma.com/en/careers",
-  "next_check": "2026-11-30",
+  "next_check": "2026-12-30",
   "seen": [
    "puma.wd502.myworkdayjobs.com"
   ]
  },
  "Skechers": {
-  "status": "can't read: workday",
-  "checked": "2026-11-28",
+  "status": "ok: workday (0 local now) - added",
+  "checked": "2026-11-30",
   "sector": "retail",
   "careers": "https://careers.skechers.com/",
-  "next_check": "2026-11-30",
+  "next_check": "2026-12-30",
   "seen": [
    "assets.phenompeople.com",
    "cdn.phenompeople.com"
   ]
  },
  "Gap": {
-  "status": "can't read: workday",
-  "checked": "2026-11-28",
+  "status": "ok: workday (0 local now) - added",
+  "checked": "2026-11-30",
   "sector": "retail",
   "careers": "https://www.gapinc.com/en-us/careers/gap-careers",
-  "next_check": "2026-11-30",
+  "next_check": "2026-12-30",
   "seen": [
    "businessoffashion.com",
    "gapinc-prod-a6bndyfubmc5d9ey.z03.azurefd.net",
@@ -2776,13 +2772,12 @@
   ]
  },
  "Calvin Klein / Tommy Hilfiger (PVH)": {
-  "status": "can't read: workday",
-  "checked": "2026-11-28",
+  "status": "ok: workday (0 local now) - added",
+  "checked": "2026-11-30",
   "sector": "retail",
   "careers": "https://careers.pvh.com/",
-  "next_check": "2026-11-30",
+  "next_check": "2026-12-30",
   "seen": [
-   "cdn-prod-static.phenompeople.com",
    "cdn.phenompeople.com"
   ]
  },
@@ -2803,24 +2798,24 @@
   "seen": []
  },
  "Lindt": {
-  "status": "can't read: workday",
-  "checked": "2026-11-28",
+  "status": "ok: workday (0 local now) - added",
+  "checked": "2026-11-30",
   "sector": "retail",
   "careers": "https://www.lindt.co.uk/careers",
-  "next_check": "2026-11-30",
+  "next_check": "2026-12-30",
   "seen": [
    "careers.lindtcanada.ca",
    "jobs.lindt.co.nl",
-   "jobs.lindt.co.uk",
-   "jobs.lindtusa.com",
    "lindt.ca",
    "lindt.cn",
    "lindt.co.za",
    "lindt.com.nl",
    "lindt.mcidirecthire.com",
    "lindtspruengli.wd103.myworkdayjobs.com",
-   "tbcdn.talentbrew.com",
-   "twitter.com"
+   "www.lindt.ca",
+   "www.lindt.cn",
+   "www.lindt.co.za",
+   "www.lindt.com.nl"
   ]
  },
  "Le Creuset": {
@@ -2894,15 +2889,14 @@
   ]
  },
  "Abercrombie & Fitch": {
-  "status": "can't read: workday",
-  "checked": "2026-11-28",
+  "status": "ok: workday (0 local now) - added",
+  "checked": "2026-11-30",
   "sector": "retail",
   "careers": "https://corporate.abercrombie.com/careers/",
-  "next_check": "2026-11-30",
+  "next_check": "2026-12-30",
   "seen": [
    "abercrombie.wd108.myworkdayjobs.com",
-   "stats.wp.com",
-   "talent500.com"
+   "stats.wp.com"
   ]
  },
  "Whittard": {
@@ -3021,16 +3015,15 @@
   "seen": []
  },
  "ONLY / Jack & Jones (Bestseller)": {
-  "status": "can't read: workday",
-  "checked": "2026-11-28",
+  "status": "no readable job feed",
+  "checked": "2026-11-30",
   "sector": "retail",
   "careers": "https://about.bestseller.com/jobs",
-  "next_check": "2026-11-30",
+  "next_check": "2026-12-14",
   "seen": [
    "bestseller.com",
    "facebook.com",
    "m.facebook.com",
-   "static.xx.fbcdn.net",
    "www.facebook.com"
   ]
  },
@@ -3247,11 +3240,11 @@
   "seen": []
  },
  "Southeastern Railway": {
-  "status": "can't read: workday",
-  "checked": "2026-11-29",
+  "status": "ok: vacancy list - added",
+  "checked": "2026-11-30",
   "sector": "passenger-transport",
   "careers": "https://jobs.southeasternrailway.co.uk/",
-  "next_check": "2026-11-30",
+  "next_check": "2026-12-30",
   "seen": [
    "careers.southeasternrailway.co.uk",
    "facebook.com",
@@ -3309,11 +3302,11 @@
   "seen": []
  },
  "Aldi": {
-  "status": "can't read: workday",
+  "status": "no readable job feed",
   "checked": "2026-11-30",
   "sector": "retail",
   "careers": "https://www.aldirecruitment.co.uk/",
-  "next_check": "2026-11-30",
+  "next_check": "2026-12-14",
   "seen": [
    "careers.aldirecruitment.co.uk",
    "facebook.com",

@@ -1,44 +1,46 @@
 {
  "checked": "2026-11-30",
- "manual_sources": 46,
- "auto_sources": 43,
- "parked": 11,
+ "manual_sources": 47,
+ "auto_sources": 62,
+ "parked": 16,
  "candidates": 347,
  "still_to_check": 0,
  "waiting_for_room": 6,
- "unreadable": 238,
+ "unreadable": 214,
  "errors": 46,
- "time_used_pct": 75,
- "probed_tonight": 32,
- "added_tonight": 10,
+ "time_used_pct": 19,
+ "probed_tonight": 26,
+ "added_tonight": 24,
  "by_sector": {
-  "animal-care": 1,
-  "childcare": 1,
-  "construction": 5,
+  "animal-care": 2,
+  "construction": 6,
+  "customer-services": 1,
   "education": 2,
   "energy": 1,
   "facilities": 2,
-  "green": 1,
-  "health-care": 6,
-  "hospitality": 2,
+  "green": 2,
+  "health-care": 7,
+  "hospitality": 5,
   "leisure": 1,
-  "life-sciences": 4,
+  "life-sciences": 7,
   "logistics": 2,
+  "manufacturing": 1,
+  "passenger-transport": 1,
   "public-sector": 1,
   "recruitment": 1,
-  "retail": 5,
-  "security": 3,
-  "sport": 2,
-  "warehouse": 3
+  "retail": 13,
+  "security": 2,
+  "sport": 3,
+  "warehouse": 2
  },
  "unread_systems": [
   [
    "facebook.com",
-   8
+   10
   ],
   [
    "instagram.com",
-   6
+   7
   ],
   [
    "uk.indeed.com",
@@ -46,6 +48,10 @@
   ],
   [
    "ce0551li.webitrent.com",
+   3
+  ],
+  [
+   "twitter.com",
    3
   ],
   [
@@ -73,11 +79,19 @@
    2
   ],
   [
-   "twitter.com",
+   "careers.fccenvironment.co.uk",
    2
   ],
   [
-   "careers.fccenvironment.co.uk",
+   "tiktok.com",
+   2
+  ],
+  [
+   "m.facebook.com",
+   2
+  ],
+  [
+   "www.facebook.com",
    2
   ],
   [
@@ -98,18 +112,6 @@
   ],
   [
    "helpinghandshomecare.co.uk",
-   1
-  ],
-  [
-   "jobs.helpinghandshomecare.co.uk",
-   1
-  ],
-  [
-   "www.helpinghandshomecare.co.uk",
-   1
-  ],
-  [
-   "careers.voyagecare.com",
    1
   ]
  ]

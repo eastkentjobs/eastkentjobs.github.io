@@ -21,7 +21,7 @@
   "max_new_pages_per_run": 60,
   "crawl_delay": 2,
   "name": "Kuehne+Nagel",
-  "enabled": true,
+  "enabled": false,
   "auto": true,
   "sector": "warehouse",
   "added": "2026-11-27"
@@ -84,7 +84,7 @@
   "max_new_pages_per_run": 60,
   "crawl_delay": 2,
   "name": "Kier",
-  "enabled": true,
+  "enabled": false,
   "auto": true,
   "sector": "construction",
   "added": "2026-11-27"
@@ -129,7 +129,7 @@
   "max_new_pages_per_run": 60,
   "crawl_delay": 2,
   "name": "Selco",
-  "enabled": true,
+  "enabled": false,
   "auto": true,
   "sector": "construction",
   "added": "2026-11-27"
@@ -144,7 +144,7 @@
   "max_new_pages_per_run": 60,
   "crawl_delay": 2,
   "name": "Carlisle Support Services",
-  "enabled": true,
+  "enabled": false,
   "auto": true,
   "sector": "security",
   "added": "2026-11-27"
@@ -198,7 +198,7 @@
   "max_new_pages_per_run": 60,
   "crawl_delay": 2,
   "name": "Kids Planet",
-  "enabled": true,
+  "enabled": false,
   "auto": true,
   "sector": "childcare",
   "added": "2026-11-27"
@@ -769,6 +769,250 @@
   "max_new_pages_per_run": 60,
   "crawl_delay": 2,
   "name": "HUGO BOSS",
+  "enabled": true,
+  "auto": true,
+  "sector": "retail",
+  "added": "2026-11-30"
+ },
+ {
+  "name": "DS Smith Kemsley",
+  "mode": "workday",
+  "slug": "dssmith.wd3.myworkdayjobs.com/de-DE/careers",
+  "enabled": true,
+  "auto": true,
+  "sector": "manufacturing",
+  "added": "2026-11-30"
+ },
+ {
+  "name": "Concentrix UK",
+  "mode": "workday",
+  "slug": "cnx.wd1.myworkdayjobs.com/external_global",
+  "enabled": true,
+  "auto": true,
+  "sector": "customer-services",
+  "added": "2026-11-30"
+ },
+ {
+  "name": "Southeastern Railway",
+  "mode": "listing",
+  "base": "https://jobs.southeasternrailway.co.uk",
+  "listing": "/",
+  "job_link": "/jobs/job/",
+  "max_pages": 1,
+  "check_detail": true,
+  "crawl_delay": 10,
+  "row_chars": 600,
+  "max_new_pages_per_run": 40,
+  "found_local_at_test": 1,
+  "enabled": true,
+  "auto": true,
+  "sector": "passenger-transport",
+  "added": "2026-11-30"
+ },
+ {
+  "name": "Bupa care homes",
+  "mode": "workday",
+  "slug": "bupa.wd3.myworkdayjobs.com/BGUK_Event_Landing",
+  "enabled": true,
+  "auto": true,
+  "sector": "health-care",
+  "added": "2026-11-30"
+ },
+ {
+  "mode": "all",
+  "base": "https://careers.fiveguys.com",
+  "sitemaps": [
+   "/us/en/sitemap_index.xml"
+  ],
+  "job_path": "/us/",
+  "max_new_pages_per_run": 60,
+  "crawl_delay": 2,
+  "name": "Five Guys",
+  "enabled": true,
+  "auto": true,
+  "sector": "hospitality",
+  "added": "2026-11-30"
+ },
+ {
+  "name": "Pret A Manger",
+  "mode": "workday",
+  "slug": "pret.wd3.myworkdayjobs.com/PretCareers",
+  "enabled": true,
+  "auto": true,
+  "sector": "hospitality",
+  "added": "2026-11-30"
+ },
+ {
+  "name": "Claire's",
+  "mode": "workday",
+  "slug": "claires.wd12.myworkdayjobs.com/Claires",
+  "enabled": true,
+  "auto": true,
+  "sector": "retail",
+  "added": "2026-11-30"
+ },
+ {
+  "name": "Barratt Developments",
+  "mode": "listing",
+  "base": "https://jobs.barrattcareers.co.uk",
+  "listing": "/vacancies/vacancy-search-results.aspx",
+  "job_link": "/vacancies/",
+  "max_pages": 1,
+  "check_detail": true,
+  "crawl_delay": 2,
+  "row_chars": 600,
+  "max_new_pages_per_run": 40,
+  "found_local_at_test": 0,
+  "enabled": true,
+  "auto": true,
+  "sector": "construction",
+  "added": "2026-11-30"
+ },
+ {
+  "name": "Mears Group",
+  "mode": "workday",
+  "slug": "mearsgroup.wd3.myworkdayjobs.com/en-US/External_Career_Site",
+  "enabled": true,
+  "auto": true,
+  "sector": "construction",
+  "added": "2026-11-30"
+ },
+ {
+  "name": "Clarion Housing",
+  "mode": "workday",
+  "slug": "clarionhg.wd3.myworkdayjobs.com/en-US/Clarion_External_Careers",
+  "enabled": true,
+  "auto": true,
+  "sector": "construction",
+  "added": "2026-11-30"
+ },
+ {
+  "name": "Veolia UK",
+  "mode": "workday",
+  "slug": "veoliauki.wd3.myworkdayjobs.com/en-US/VESCareers",
+  "enabled": true,
+  "auto": true,
+  "sector": "green",
+  "added": "2026-11-30"
+ },
+ {
+  "name": "Viatris",
+  "mode": "workday",
+  "slug": "viatris.wd5.myworkdayjobs.com/External",
+  "enabled": true,
+  "auto": true,
+  "sector": "life-sciences",
+  "added": "2026-11-30"
+ },
+ {
+  "name": "Pfizer UK",
+  "mode": "workday",
+  "slug": "pfizer.wd1.myworkdayjobs.com/PfizerCareers",
+  "enabled": true,
+  "auto": true,
+  "sector": "life-sciences",
+  "added": "2026-11-30"
+ },
+ {
+  "name": "David Lloyd",
+  "mode": "workday",
+  "slug": "davidlloyd.wd3.myworkdayjobs.com/101",
+  "enabled": true,
+  "auto": true,
+  "sector": "sport",
+  "added": "2026-11-30"
+ },
+ {
+  "name": "Medivet",
+  "mode": "workday",
+  "slug": "medivet.wd3.myworkdayjobs.com/en-US/MedivetCareers",
+  "enabled": true,
+  "auto": true,
+  "sector": "animal-care",
+  "added": "2026-11-30"
+ },
+ {
+  "name": "Pfizer Sandwich",
+  "mode": "workday",
+  "slug": "pfizer.wd1.myworkdayjobs.com/PfizerCareers",
+  "enabled": true,
+  "auto": true,
+  "sector": "life-sciences",
+  "added": "2026-11-30"
+ },
+ {
+  "mode": "all",
+  "base": "https://jobs.wagamama.uk",
+  "sitemaps": [
+   "/sitemap.xml"
+  ],
+  "job_path": "/job/",
+  "max_new_pages_per_run": 60,
+  "crawl_delay": 2,
+  "name": "Wagamama",
+  "enabled": true,
+  "auto": true,
+  "sector": "hospitality",
+  "added": "2026-11-30"
+ },
+ {
+  "name": "Nike",
+  "mode": "workday",
+  "slug": "nike.wd1.myworkdayjobs.com/nke",
+  "enabled": true,
+  "auto": true,
+  "sector": "retail",
+  "added": "2026-11-30"
+ },
+ {
+  "name": "PUMA",
+  "mode": "workday",
+  "slug": "puma.wd502.myworkdayjobs.com/Jobs_at_Puma",
+  "enabled": true,
+  "auto": true,
+  "sector": "retail",
+  "added": "2026-11-30"
+ },
+ {
+  "name": "Skechers",
+  "mode": "workday",
+  "slug": "skechers.wd5.myworkdayjobs.com/One-career-site",
+  "enabled": true,
+  "auto": true,
+  "sector": "retail",
+  "added": "2026-11-30"
+ },
+ {
+  "name": "Gap",
+  "mode": "workday",
+  "slug": "gapinc.wd1.myworkdayjobs.com/GAPINC",
+  "enabled": true,
+  "auto": true,
+  "sector": "retail",
+  "added": "2026-11-30"
+ },
+ {
+  "name": "Calvin Klein / Tommy Hilfiger (PVH)",
+  "mode": "workday",
+  "slug": "pvh.wd1.myworkdayjobs.com/PVH_Careers",
+  "enabled": true,
+  "auto": true,
+  "sector": "retail",
+  "added": "2026-11-30"
+ },
+ {
+  "name": "Lindt",
+  "mode": "workday",
+  "slug": "lindtspruengli.wd103.myworkdayjobs.com/LindtSpruengliGroupCareers",
+  "enabled": true,
+  "auto": true,
+  "sector": "retail",
+  "added": "2026-11-30"
+ },
+ {
+  "name": "Abercrombie & Fitch",
+  "mode": "workday",
+  "slug": "abercrombie.wd108.myworkdayjobs.com/en-US/anf",
   "enabled": true,
   "auto": true,
   "sector": "retail",
