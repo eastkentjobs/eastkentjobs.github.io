@@ -27,8 +27,9 @@ def _ms(v):
 # state/province code; ours never do.
 US_STATES = ("AL|AK|AZ|AR|CA|CO|CT|DE|DC|FL|GA|HI|ID|IL|IN|IA|KS|KY|LA|ME|MD|MA|MI|MN|MS|MO|MT|NE|NV|NH|NJ|NM|NY|NC|ND|OH|OK|OR|"
              "PA|RI|SC|SD|TN|TX|UT|VT|VA|WA|WV|WI|WY|PR|ON|QC|BC|AB|MB|NS|NB|NSW|VIC|QLD")
-FOREIGN = re.compile(r"\b(?:USA|U\.S\.A?|United States|America|Canada|Australia|New Zealand|Ireland|Jamaica|Tasmania)\b|"
-                     r"(?:^|[\s,/(-])(?:" + US_STATES + r")(?:$|[\s,/)-])|\bUS[-\s]|\b\d{5}(?:-\d{4})?\b")
+FOREIGN = re.compile(r"\b(?:USA|U\.S\.A\.?|United States|Canada|Australia|New Zealand|Ireland|Jamaica|Tasmania)\b|"
+                     r",\s*(?:" + US_STATES + r")(?:\s+\d{5}(?:-\d{4})?)?\s*(?:$|[,;/)])|"      # "Dover, DE" / "Margate, FL 33063"
+                     r"\bUS-(?:" + US_STATES + r")\b|(?:^|\s)(?:" + US_STATES + r")-[A-Z][a-z]|[a-z]-(?:" + US_STATES + r")$")   # "US-CO-...", "VA-Hampton", "Hampton-VA"
 
 
 def foreign(loc):
