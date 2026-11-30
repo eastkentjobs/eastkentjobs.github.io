@@ -1,0 +1,35 @@
+name: Diagnose (temporary)
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  d:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: |
+          cd scripts && python - <<'PY'
+          import sources, re, json
+          s = sources._session()
+          for u in ["https://pret.wd3.myworkdayjobs.com/PretCareers/siteMap.xml",
+                    "https://mearsgroup.wd3.myworkdayjobs.com/External_Career_Site/siteMap.xml",
+                    "https://bupa.wd3.myworkdayjobs.com/BGUK_Event_Landing/siteMap.xml",
+                    "https://bupa.wd3.myworkdayjobs.com/robots.txt",
+                    "https://pret.wd3.myworkdayjobs.com/robots.txt"]:
+              try:
+                  r = s.get(u, timeout=40)
+                  print(u, r.status_code, len(r.text), r.headers.get("content-type"), "locs", len(re.findall(r"<loc>", r.text)))
+                  print("   ", r.text[:300].replace("\n", " "))
+              except Exception as e:
+                  print(u, "ERR", e)
+          for host, ten, site in [("pret.wd3.myworkdayjobs.com","pret","PretCareers"),("bupa.wd3.myworkdayjobs.com","bupa","BGUK_Event_Landing")]:
+              try:
+                  r = s.post(f"https://{host}/wday/cxs/{ten}/{site}/jobs", json={"appliedFacets": {}, "limit": 20, "offset": 0, "searchText": "Canterbury"}, headers={"Accept": "application/json"}, timeout=40)
+                  d = r.json(); print(host, "search", r.status_code, d.get("total"), [ (j.get("title"), j.get("locationsText"), j.get("externalPath")) for j in d.get("jobPostings", [])[:4]])
+              except Exception as e:
+                  print(host, "search ERR", e)
+          PY
