@@ -163,6 +163,10 @@ def workday(emp, places, today, cache, log=print):
         rp.parse([])
     ua = s.headers.get("User-Agent", "*")
     r = s.get(f"{base}/{site}/siteMap.xml", timeout=TIMEOUT)
+    if r.status_code != 200:
+        # 429 = "too many requests, try later": Workday often says this to GitHub's machines. Count it as a failed
+        # read (earlier jobs are kept) and try again next hour - never as "no jobs".
+        raise RuntimeError(f"Workday said {r.status_code} - will try again next round")
     links = re.findall(r"<loc>\s*([^<\s]+)\s*</loc>", r.text)
     local = []
     for u in links:
@@ -173,17 +177,21 @@ def workday(emp, places, today, cache, log=print):
     for k in list(ecache):            # forget adverts no longer listed
         if k not in {u for u, _, _ in local}:
             del ecache[k]
-    out, opened = [], 0
+    out, opened, busy = [], 0, False
     for u, place, slug in local:
         rest = u.split("/job/", 1)[1]
         api = f"{base}/wday/cxs/{tenant}/{site}/job/{rest}"
         c = ecache.get(u)
         info = c.get("info") if c and sources._fresh(c, today) else None
-        if info is None and rp.can_fetch(ua, api) and time.time() < sources.DEADLINE and opened < int(emp.get("max_new_pages_per_run", 60)):
+        if info is None and not busy and rp.can_fetch(ua, api) and time.time() < sources.DEADLINE and opened < int(emp.get("max_new_pages_per_run", 60)):
             time.sleep(delay)
             opened += 1
             try:
-                d = s.get(api, headers={"Accept": "application/json"}, timeout=TIMEOUT).json()
+                rr = s.get(api, headers={"Accept": "application/json"}, timeout=TIMEOUT)
+                if rr.status_code == 429:
+                    busy = True           # asked to slow down: open no more adverts this round
+                    raise RuntimeError("429")
+                d = rr.json()
                 j = d.get("jobPostingInfo") or {}
                 info = {k: j.get(k) for k in ("title", "location", "additionalLocations", "timeType", "startDate", "postedOn", "endDate", "jobReqId", "jobDescription")}
                 info["jobDescription"] = _text(info.get("jobDescription"))[:6000]

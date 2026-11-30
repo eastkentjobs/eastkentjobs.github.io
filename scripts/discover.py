@@ -156,6 +156,8 @@ def probe(c, places, today, log):
         try:
             jobs = sources.employer_site(emp, places, today, {}, log=log)
         except Exception as e:
+            if mode == "workday":     # Workday often says "try later" to GitHub's machines: switch it on, the hourly rounds retry
+                return f"ok: workday (busy at test: {str(e)[:40]})", emp
             return f"{mode} found but failed: {type(e).__name__}", None
         return f"ok: {mode} ({len(jobs)} local now)", emp
     # Networx "current-vacancies.com" sites: the page carries the IDs its own search uses
