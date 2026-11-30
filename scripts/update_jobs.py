@@ -661,8 +661,29 @@ def write_apprenticeships(apps, failed, used, cfg, today):
     print(f"Apprenticeship board: {len(unique)} apprenticeships")
 
 
+# Website pages that a careers-site reader can mistake for adverts ("Contact Us", "Using AI in your application")
+NOT_A_JOB = re.compile(r"^(?:contact(?: us)?|about(?: us)?|faqs?|help|cookies?(?: policy)?|privacy(?: policy| notice)?|terms(?: (?:of use|and conditions))?|"
+                       r"accessibility(?: statement)?|log ?in|sign ?in|register|registration|search|home|news|blog|benefits|"
+                       r"(?:using|use of) ai\b.*|guidance(?: for applicants)?|application process|how to apply|applying|"
+                       r"current vacancies|vacancies|all jobs|job alerts?|jobs by (?:email|rss)|working (?:at|for|with) us|why work.*|"
+                       r"our (?:people|values|culture|benefits)|meet the team|life at .*|equality.*|diversity.*|modern slavery.*)$", re.I)
+
+
+def not_a_job(title):
+    """Why this can't be a real advert (blank or a website page), or ''."""
+    t = (title or "").strip(" -|:")
+    if len(re.sub(r"\W", "", t)) < 3:
+        return "no job title"
+    if NOT_A_JOB.match(t):
+        return f"not a job advert ('{t}')"
+    return ""
+
+
 def classify(job, cfg, today):
     """Return (keep, reason, flags)."""
+    bad = not_a_job(job.get("title"))
+    if bad:
+        return False, bad, {}
     text = f"{job['title']} . {job['description']}"
     if job["id"] in cfg.get("extra_block_ids", []):
         return False, "blocked id", {}
@@ -1092,7 +1113,7 @@ def main():
             except (OSError, ValueError):
                 continue
             carried = [j for j in prev.get("jobs", []) if j.get("source") in gap and j["id"] not in have
-                       and (j.get("closing") or "9999") > str(today)]
+                       and (j.get("closing") or "9999") > str(today) and not not_a_job(j.get("title"))]
             target += carried
             have |= {j["id"] for j in carried}
             print(f"Kept {len(carried)} {label} jobs from yesterday for feeds that failed or ran out of time today")

@@ -483,6 +483,17 @@
       "job_path": "/vacancies/\\d+",
       "fields": true,
       "crawl_delay": 2
+    },
+    {
+      "name": "University of Kent",
+      "mode": "rss_feed",
+      "feeds": [
+        [
+          "https://jobs.kent.ac.uk/RSS/rss.aspx?cat=205&type=9",
+          "Canterbury"
+        ]
+      ],
+      "note": "The University's own jobs feed for its Canterbury campus (the website's front page has no jobs, only help pages)"
     }
   ],
   "commute": {

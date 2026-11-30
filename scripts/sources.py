@@ -23,7 +23,19 @@ DEADLINE = time.time() + 60 * float(__import__("os").environ.get("EMPLOYER_MINUT
 
 
 def _text(h):
-    return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", str(h or "")))).strip()
+    h = re.sub(r"<[^>]*$", " ", re.sub(r"<[^>]+>", " ", str(h or "")))      # also a tag cut off at the end
+    return re.sub(r"\s+", " ", html.unescape(h)).strip()
+
+
+def _title_from_url(url):
+    """'/vacancies/4962/project-manager.html' -> 'Project Manager' (when a listing gives no title)."""
+    generic = {"job", "jobs", "vacancy", "vacancies", "careers", "career", "view", "details", "detail", "apply", "en", "gb"}
+    for seg in reversed(url.split("?")[0].split("://")[-1].split("/")[1:]):
+        slug = re.sub(r"\.\w{2,5}$", "", seg)
+        words = [w for w in re.split(r"[-_+]+|%20", slug) if w and not re.fullmatch(r"[A-Za-z]?\d[\w]*", w)]
+        if words and slug.lower() not in generic:
+            return " ".join(w if w.isupper() and len(w) <= 4 else w.capitalize() for w in words)
+    return ""
 
 
 def _date(s):
@@ -446,7 +458,8 @@ def _pay_in_text(text):
 
 
 def _job(emp, ident, title, location, url, today, pay="", hours="", closing=None, posted="", description=""):
-    j = {"id": f"emp:{emp['name'].lower()}:{ident}", "title": _text(title), "employer": emp.get("employer", emp["name"]),
+    title = _text(title) or _title_from_url(url)
+    j = {"id": f"emp:{emp['name'].lower()}:{ident}", "title": title, "employer": emp.get("employer", emp["name"]),
          "pay": pay or "", "hours": hours or "", "location": location, "job_type": "",
          "posted": str(posted or ""), "description": (description or "")[:12000], "closed_notice": False,
          "url": url, "source": emp["name"]}
@@ -566,8 +579,10 @@ def listing_pages(emp, places, today, cache, log=print):
         text = _text(row)
         if re.search(r"internal only", text, re.I) or (not check and not _thanet(text, places)):
             continue
-        title = _text((re.search(emp.get("title_re", r"<a\b[^>]*>([\s\S]*?)</a>"), row) or [None, ""])[1])
+        title = next((t for t in (_text(m.group(1)) for m in re.finditer(emp.get("title_re", r"<a\b[^>]*>([\s\S]*?)</a>"), row)) if t), "")
         loc = _text((re.search(emp["location_re"], row) or [None, text])[1]) if emp.get("location_re") else text
+        if not emp.get("location_re") and title and text.startswith(title):
+            loc = text[len(title):].strip(" •-,|") or loc
         if emp.get("loc_until") and title and text.startswith(title):     # "Title  Town, United Kingdom  £..." rows
             loc = text[len(title):].split(emp["loc_until"])[0].strip(" •-") or loc
         closing = _closing_in_text(text)
@@ -681,6 +696,29 @@ def xml_feed(emp, places, today, cache, log=print):
     return jobs
 
 
+def rss_feed(emp, places, today, cache, log=print):
+    """An employer's own RSS job feed (University of Kent). Feeds are per town, so "town" says where the jobs are."""
+    s = _session()
+    jobs = []
+    for feed, town in emp["feeds"]:
+        r = s.get(feed, timeout=60)
+        root = ET.fromstring(r.content)
+        for x in root.iter("item"):
+            g = lambda k: (x.findtext(k) or "").strip()
+            desc = _text(g("description"))
+            loc = town
+            if not _thanet(loc, places):
+                continue
+            title = re.sub(r"\s*\([A-Z]{1,5}-[\w-]+\)\s*$", "", _text(g("title")))     # "(SNS-101-26)" reference
+            ref = (re.findall(r"ref=([\w-]+)", g("link")) or [re.sub(r"\W+", "", g("link")[-30:])])[0]
+            closing = _closing_in_text(desc) or _anydate((re.search(r"Closing Date:?\s*(\d{1,2} \w{3,9} \d{4})", desc) or [None, ""])[1])
+            pay = (re.search(r"Salary:?\s*(£[^;\n]{3,60}?)(?:\s+(?:per annum|pa)\b|;|$)", desc) or [None, ""])[1] or _pay_in_text(desc)
+            jobs.append(_job(emp, ref, title, loc, g("link"), today, pay=pay, hours=_hours(desc[:600]),
+                             closing=closing, posted=str(_anydate(g("pubDate")) or ""), description=desc))
+    log(f"{emp['name']}: {len(jobs)} local jobs")
+    return jobs
+
+
 def greenhouse(emp, places, today, cache, log=print):
     """Greenhouse public job board API (JD Sports)."""
     s = _session()
@@ -772,7 +810,7 @@ def networx(emp, places, today, cache, log=print):
     return jobs
 
 
-SPECIAL_MODES = {"networx": networx, "listing": listing_pages, "costa": costa, "phenom": phenom, "xml_feed": xml_feed,
+SPECIAL_MODES = {"networx": networx, "listing": listing_pages, "costa": costa, "phenom": phenom, "xml_feed": xml_feed, "rss_feed": rss_feed,
                  "greenhouse": greenhouse, "aspnet_grid": aspnet_grid}
 
 
