@@ -11,6 +11,7 @@ on:
 
 permissions:
   contents: read
+  actions: write      # to start the next round itself (GitHub's timer often doesn't fire)
 
 concurrency:
   group: night-read
@@ -70,3 +71,26 @@ jobs:
         with:
           path: night
           key: pool-${{ github.run_id }}-${{ github.run_attempt }}
+
+  # GitHub's timer often fires late or not at all, so each round starts the next one itself:
+  # about an hour after this one started, while it's between 5pm and 5am (UTC).
+  next:
+    needs: store
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - name: Wait, then start the next round (and the discovery robot every other round)
+        run: |
+          h=$(date -u +%-H)
+          if [ $h -ge 17 ] || [ $h -lt 4 ]; then
+            sleep 900
+            if [ -z "$(gh run list -w night-read.yml -s queued --json databaseId -q '.[].databaseId')" ]; then gh workflow run night-read.yml; fi
+            if [ $((h % 2)) -eq 1 ] && [ -z "$(gh run list -w discover.yml -s in_progress --json databaseId -q '.[].databaseId')" ]; then gh workflow run discover.yml; fi
+          else
+            echo "Overnight window over - not starting another round"
+          fi
+

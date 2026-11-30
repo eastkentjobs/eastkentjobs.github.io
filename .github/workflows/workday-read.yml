@@ -11,6 +11,7 @@ on:
 
 permissions:
   contents: read
+  actions: write      # to start the next run itself (GitHub's timer often doesn't fire)
 
 concurrency:
   group: workday-read
@@ -19,7 +20,7 @@ concurrency:
 jobs:
   read:
     runs-on: ubuntu-latest
-    timeout-minutes: 18
+    timeout-minutes: 30
     env:
       PYTHONUNBUFFERED: "1"
       EMPLOYER_MINUTES: "12"
@@ -44,3 +45,16 @@ jobs:
         with:
           path: night-wd
           key: wd-${{ github.run_id }}-${{ github.run_attempt }}
+      # GitHub's timer often doesn't fire, so each run starts the next one ~15 minutes later while it's 5pm-5am (UTC)
+      - name: Start the next Workday run
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          h=$(date -u +%-H)
+          if [ $h -ge 17 ] || [ $h -lt 5 ]; then
+            sleep 600
+            if [ -z "$(gh run list -w workday-read.yml -s queued --json databaseId -q '.[].databaseId')" ]; then gh workflow run workday-read.yml; fi
+          fi
+
