@@ -26,10 +26,19 @@ jobs:
                   print("   ", r.text[:300].replace("\n", " "))
               except Exception as e:
                   print(u, "ERR", e)
-          for host, ten, site in [("pret.wd3.myworkdayjobs.com","pret","PretCareers"),("bupa.wd3.myworkdayjobs.com","bupa","BGUK_Event_Landing")]:
+          import time
+          for host, ten, site, q in [("pret.wd3.myworkdayjobs.com","pret","PretCareers","London"),("pret.wd3.myworkdayjobs.com","pret","PretCareers","Canterbury"),
+                                     ("mearsgroup.wd3.myworkdayjobs.com","mearsgroup","External_Career_Site","Kent"),("bupa.wd3.myworkdayjobs.com","bupa","EXT_CAREER","Margate"),
+                                     ("bupa.wd3.myworkdayjobs.com","bupa","EXT_CAREER","Canterbury")]:
+              time.sleep(3)
               try:
-                  r = s.post(f"https://{host}/wday/cxs/{ten}/{site}/jobs", json={"appliedFacets": {}, "limit": 20, "offset": 0, "searchText": "Canterbury"}, headers={"Accept": "application/json"}, timeout=40)
-                  d = r.json(); print(host, "search", r.status_code, d.get("total"), [ (j.get("title"), j.get("locationsText"), j.get("externalPath")) for j in d.get("jobPostings", [])[:4]])
+                  r = s.post(f"https://{host}/wday/cxs/{ten}/{site}/jobs", json={"appliedFacets": {}, "limit": 20, "offset": 0, "searchText": q}, headers={"Accept": "application/json"}, timeout=40)
+                  d = r.json(); print(host, q, "search", r.status_code, d.get("total"), [(j.get("title"), j.get("locationsText"), j.get("externalPath"), j.get("postedOn")) for j in d.get("jobPostings", [])[:3]])
+                  if d.get("jobPostings"):
+                      time.sleep(3)
+                      r2 = s.get(f"https://{host}/wday/cxs/{ten}/{site}" + d["jobPostings"][0]["externalPath"], headers={"Accept": "application/json"}, timeout=40)
+                      jp = (r2.json().get("jobPostingInfo") or {})
+                      print("   detail", r2.status_code, {k: (str(v)[:60]) for k, v in jp.items() if k in ("title","location","timeType","startDate","endDate","jobReqId","postedOn")})
               except Exception as e:
-                  print(host, "search ERR", e)
+                  print(host, q, "search ERR", type(e).__name__, str(e)[:100])
           PY
