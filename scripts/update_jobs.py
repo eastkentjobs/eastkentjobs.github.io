@@ -891,6 +891,7 @@ def main():
     ap.add_argument("--today", help="override today's date (YYYY-MM-DD) for testing")
     ap.add_argument("--shard", help="I/N: only read company site share I of N (a parallel reader machine) and save it")
     ap.add_argument("--pool", help="overnight store (night/pool.json): reader machines use its site memory and read the sites read longest ago first")
+    ap.add_argument("--workday", type=int, help="the separate slow Workday search: read only this many Workday companies (read longest ago first)")
     ap.add_argument("--night-pool", help="build the board from the overnight store: each company site's latest read tonight")
     ap.add_argument("--employer-results", help="folder of saved shares from the reader machines: use them instead of reading the sites here")
     args = ap.parse_args()
@@ -991,9 +992,15 @@ def main():
         if args.shard:
             # A reader machine: read only its share of the company sites, save the results for the main machine.
             me, n = (int(x) for x in args.shard.split("/"))
-            mine = assign_shards(order, n, hl)[me]
+            if args.workday:     # the separate slow Workday search: a couple of companies per run, gently
+                mine = [dict(e, crawl_delay=max(5, float(e.get("crawl_delay", 2)))) for e in order if e.get("mode") == "workday"][:args.workday]
+            else:                # everything else; Workday has its own search (above), so it isn't asked twice
+                mine = assign_shards([e for e in order if not (args.pool and e.get("mode") == "workday")], n, hl)[me]
             print(f"Reader {me + 1} of {n}: {len(mine)} company sites - {', '.join(e['name'] for e in mine)}")
             read_sites(mine)
+            if args.workday:     # tried = back of the queue, even if Workday said "try later", so every company gets turns
+                for e in mine:
+                    done[e["name"]] = dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")
             os.makedirs(os.path.join(ROOT, "shard-out"), exist_ok=True)
             out = {"shard": me, "of": n, "names": [e["name"] for e in mine], "jobs": collected, "found_by": found_by,
                    "secs_by": secs_by, "failed": failed, "short": short,

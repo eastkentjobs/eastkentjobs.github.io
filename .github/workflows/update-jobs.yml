@@ -119,6 +119,14 @@ jobs:
           merge-multiple: true
       - name: Add the last round to the overnight store
         run: python3 scripts/night_pool.py merge shard-out night/pool.json
+      - uses: actions/cache/restore@v4
+        continue-on-error: true
+        with:
+          path: night-wd
+          key: wd-${{ github.run_id }}
+          restore-keys: wd-
+      - name: Add tonight's separate Workday search
+        run: python3 scripts/night_pool.py combine night/pool.json night-wd/pool.json
       - uses: actions/cache/save@v4
         continue-on-error: true
         with:

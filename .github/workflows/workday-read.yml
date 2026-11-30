@@ -1,0 +1,46 @@
+name: Workday search
+
+# Workday careers sites (Aldi, Pret, Bupa, Southeastern, Mears...) often tell GitHub's machines "too many
+# requests, try later". So they get their own slow search: every 20 minutes from 5pm to 5am, read just 2 of
+# them (the ones tried longest ago), 5 seconds between requests. A "try later" just waits for its next turn.
+# Results go into their own store; the morning update combines it with everything else.
+on:
+  schedule:
+    - cron: "*/20 17-23,0-5 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: workday-read
+  cancel-in-progress: false
+
+jobs:
+  read:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    env:
+      PYTHONUNBUFFERED: "1"
+      EMPLOYER_MINUTES: "12"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - uses: actions/cache/restore@v4
+        with:
+          path: night-wd
+          key: wd-${{ github.run_id }}
+          restore-keys: wd-
+      - name: Read the next 2 Workday companies
+        run: python scripts/update_jobs.py --shard 0/1 --workday 2 --pool night-wd/pool.json
+      - name: Add to the Workday store
+        if: always()
+        run: python3 scripts/night_pool.py merge shard-out night-wd/pool.json
+      - uses: actions/cache/save@v4
+        if: always()
+        with:
+          path: night-wd
+          key: wd-${{ github.run_id }}-${{ github.run_attempt }}

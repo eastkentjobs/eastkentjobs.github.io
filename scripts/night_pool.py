@@ -75,8 +75,35 @@ def merge(shard_dir, pool_path):
           f"{total} jobs, {sum(x.get('reads', 0) for x in sites.values())} complete reads")
 
 
+def combine(pool_path, extra_path):
+    """Morning: copy the separate Workday search's results (and its site memory) into the main overnight store."""
+    try:
+        extra = json.load(open(extra_path, encoding="utf-8"))
+    except (OSError, ValueError):
+        print("No Workday store tonight")
+        return
+    pool = json.load(open(pool_path, encoding="utf-8")) if os.path.exists(pool_path) else {"night": extra.get("night"), "sites": {}, "emp_cache": {}}
+    if extra.get("night") != pool.get("night"):
+        print(f"Workday store is from another night ({extra.get('night')}) - not used")
+        return
+    for name, x in extra.get("sites", {}).items():
+        if x.get("read_at", "") >= pool["sites"].get(name, {}).get("read_at", ""):
+            pool["sites"][name] = x
+            if name in extra.get("emp_cache", {}):
+                pool["emp_cache"][name] = extra["emp_cache"][name]
+            fin = extra.get("emp_cache", {}).get("_finished", {})
+            if name in fin:
+                pool["emp_cache"].setdefault("_finished", {})[name] = fin[name]
+    with open(pool_path, "w", encoding="utf-8") as fh:
+        json.dump(pool, fh, ensure_ascii=False)
+    ws = extra.get("sites", {})
+    print(f"Workday search tonight: {len(ws)} companies read, {sum(len(x['jobs']) for x in ws.values())} local jobs")
+
+
 if __name__ == "__main__":
     if len(sys.argv) == 4 and sys.argv[1] == "merge":
         merge(sys.argv[2], sys.argv[3])
+    elif len(sys.argv) == 4 and sys.argv[1] == "combine":
+        combine(sys.argv[2], sys.argv[3])
     else:
         sys.exit(__doc__)
