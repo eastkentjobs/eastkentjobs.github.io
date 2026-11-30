@@ -1,10 +1,11 @@
 name: Discover more employers
 
-# Every night at given time: test more companies' careers sites and switch on the ones that work,
+# Every 2 hours overnight: find new local employers (from the adverts on the job boards), test their careers
+# sites and switch on the ones that work,
 # while keeping the morning run inside its time limit (see scripts/discover.py).
 on:
   schedule:
-    - cron: "31 0-3 * * *"   # several chances a night; only the first that fires does anything
+    - cron: "31 17,19,21,23,1,3 * * *"   # every 2 hours overnight; each run stops by itself when the reading time is full
   workflow_dispatch:
     inputs:
       probes:
@@ -40,15 +41,13 @@ jobs:
         timeout-minutes: 155
         continue-on-error: true
         run: |
-          done=$(python3 -c "import json;print(json.load(open('docs/sources.json')).get('checked',''))" 2>/dev/null || true)
-          if [ "$done" = "$(date -u +%F)" ] && [ "${{ github.event_name }}" = "schedule" ]; then echo "Already ran today"; exit 0; fi
           python scripts/discover.py
       - name: Save
         if: always()
         run: |
           git config user.name  "jobs-bot"
           git config user.email "jobs-bot@users.noreply.github.com"
-          git add -A data/discovery.json data/auto_employers.json docs/sources.json
+          git add -A data/discovery.json data/auto_employers.json data/candidates.json docs/sources.json
           if git diff --cached --quiet; then echo "No changes"; else
             git commit -m "Discovery $(date -u +'%Y-%m-%d')"
             git pull --rebase -X theirs || true

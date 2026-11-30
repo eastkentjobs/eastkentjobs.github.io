@@ -178,7 +178,7 @@ jobs:
           done=$(python3 -c "import json;print(json.load(open('docs/sources.json')).get('checked',''))" 2>/dev/null || true)
           if [ "$done" = "$(date -u +%F)" ]; then echo "Discovery already ran today"; exit 0; fi
           python scripts/discover.py
-          git add -A data/discovery.json data/auto_employers.json docs/sources.json
+          git add -A data/discovery.json data/auto_employers.json data/candidates.json docs/sources.json
           if ! git diff --cached --quiet; then
             git commit -m "Discovery $(date -u +'%Y-%m-%d')"
             git pull --rebase -X theirs || true

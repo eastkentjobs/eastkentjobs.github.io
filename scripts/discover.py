@@ -248,6 +248,79 @@ def try_networx(c, domain, s, places, today, log):
     return emp
 
 
+# ---------------------------------------------------------------- new companies from the adverts we already see
+# Recruitment agencies advertise lots of local jobs but have no jobs of their own to read.
+AGENCY = re.compile(r"recruit|personnel|staffing|resourcing|appointments|employment|\bsearch\b|\bpage\b|angels|randstad|reed\b|hays\b|"
+                    r"adecco|manpower|academics|tradewind|teaching personnel|\bpeople\b|selection|talent|consult|agency|\bhr\b|"
+                    r"solutions recruitment|\bjobs?\b|careers?\b|\btemps?\b|locum|supply|engage|executive|associates|teach|payroll|appcast|"
+                    r"huntress|shorterm|more ?people|findcore|prospero|ackerman|farrer barnes|darcy ?brook|superior healthcare|"
+                    r"gap technical|polaris|\bpmr\b|\besm\b|g2 legal|qed legal|sovereign & bale|bairstow eves", re.I)
+SUFFIX = re.compile(r"\b(?:ltd|limited|plc|llp|uk|group|the|and|&|co|company|holdings|services|international)\b\.?", re.I)
+GENERIC = {"care", "home", "homes", "health", "healthcare", "support", "kent", "east", "south", "services", "trust", "solutions",
+           "school", "academy", "council", "hotel", "hotels", "restaurant", "living", "community", "cleaning", "facilities"}
+
+
+def norm(name):
+    name = re.sub(r"\.(?:com|co\.uk|uk|org)\b", "", name.lower())          # "Boots.com" -> "boots"
+    return " ".join(re.sub(r"[^a-z0-9 ]+", " ", SUFFIX.sub(" ", name)).split())
+
+
+def harvest(cands, cfg, auto, today, limit=40):
+    """Direct employers seen advertising local jobs on the job boards (Reed etc.) become companies to test."""
+    known = {norm(n) for n in [c["name"] for c in cands] + [e["name"] for e in cfg.get("employers", [])] + [e["name"] for e in auto]}
+    new = []
+    for f in ("jobs.json", "careers.json"):
+        try:
+            jobs = json.load(open(os.path.join(ROOT, "docs", f), encoding="utf-8"))["jobs"]
+        except (OSError, ValueError, KeyError):
+            continue
+        for j in jobs:
+            name = (j.get("employer") or "").strip()
+            n = norm(name)
+            if (j.get("source") not in ("Reed", "Adzuna") or not name or AGENCY.search(name) or n in known or len(n) < 3
+                    or any(re.search(r"\b" + re.escape(n) + r"\b", k) or re.search(r"\b" + re.escape(k) + r"\b", n) for k in known if len(k) >= 4)):
+                continue
+            known.add(norm(name))
+            new.append({"name": name, "sector": "", "careers": "", "from": f"advertising on {j['source']}", "added": str(today)})
+            if len(new) >= limit:
+                break
+    if new:
+        cands.extend(new)
+        save("candidates.json", cands)
+        print(f"New companies to test (seen advertising locally): {', '.join(c['name'] for c in new)}")
+    return new
+
+
+def find_site(c, s):
+    """A company we only know by name: find its own website and its careers page (only if the page is clearly theirs)."""
+    words = norm(c["name"]).split()
+    key = [w for w in words if len(w) >= 4 and w not in GENERIC] or [w for w in words if len(w) >= 3]
+    if not key:
+        return None
+    slugs = list(dict.fromkeys(["".join(words), "-".join(words)] + (["".join(words[:2])] if len(words) > 2 else [])))
+    for slug in slugs:
+        for tld in (".co.uk", ".com", ".org.uk", ".uk", ".org"):
+            home = f"https://www.{slug}{tld}/"
+            time.sleep(1)
+            try:
+                rp = robots_for(home, s)
+                if not rp.can_fetch(UA["User-Agent"], home):
+                    continue
+                r = s.get(home, timeout=15)
+            except requests.RequestException:
+                continue
+            if r.status_code != 200:
+                continue
+            head = sources._text((re.search(r"<title[^>]*>([\s\S]*?)</title>", r.text, re.I) or [None, ""])[1] + " " + r.text[:6000]).lower()
+            if not all(w in head for w in key[:2]):
+                continue                       # someone else's site with a similar name
+            for href in re.findall(r'href="([^"]+)"', r.text):
+                if re.search(r"careers?|jobs|vacanc|work-(?:for|with)-us|join-(?:us|our-team)|recruit", href, re.I):
+                    return urllib.parse.urljoin(r.url, href)
+            return r.url
+    return None
+
+
 def main():
     today = dt.date.today()
     cfg = json.load(open(os.path.join(ROOT, "config.json"), encoding="utf-8"))
@@ -259,6 +332,7 @@ def main():
     manual = {e["name"] for e in cfg.get("employers", [])}
     by_name = {e["name"]: e for e in auto}
     log = lambda m: print("   " + m)
+    harvest(cands, cfg, auto, today)
 
     # 1. park auto sources that aren't earning their place
     for e in auto:
@@ -305,6 +379,19 @@ def main():
         if time.time() > stop:
             break
         print(f"- {c['name']} ({c.get('sector', '')}) {c['careers']}")
+        if not c.get("careers"):            # known only by name: find its website first
+            try:
+                c["careers"] = find_site(c, sources._session()) or ""
+            except Exception:
+                c["careers"] = ""
+            save("candidates.json", cands)
+            if not c["careers"]:
+                state[c["name"]] = {"status": "no website found", "checked": str(today), "sector": "", "careers": "",
+                                    "next_check": str(today + dt.timedelta(days=60))}
+                probed += 1
+                print("   -> no website found")
+                continue
+            print(f"   website: {c['careers']}")
         try:
             status, emp = probe(c, places, today, log)
         except Exception as e:      # one bad site never stops the night
@@ -315,6 +402,18 @@ def main():
         days = 7 if status.startswith("error") else 14 if status.startswith("no readable") else 90 if status.startswith(("can't", "blocked")) else 30
         st = {"status": status, "checked": str(today), "sector": c.get("sector", ""), "careers": c["careers"],
               "next_check": str(today + dt.timedelta(days=days)), "seen": sorted(SEEN.get(c["name"], []))[:12]}
+        if emp and c.get("from"):        # a company we found by name: only switch it on if its site really has local jobs
+            m = re.search(r"\((\d+) local", status)
+            if m:
+                n = int(m.group(1))
+            else:
+                try:
+                    n = len(sources.employer_site(dict(emp, max_new_pages_per_run=15), places, today, {}, log=log))
+                except Exception:
+                    n = 0
+            if not n:
+                emp = None
+                st["status"] = status + " - not added: no local jobs on its own site yet"
         if emp:
             cost = COST["cheap"] if emp["mode"] in CHEAP else COST["sitemap"]
             if used + cost > limit or sum(1 for e in auto if e.get("enabled", True)) >= MAX_AUTO:
