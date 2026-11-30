@@ -139,11 +139,6 @@
 "reason": "ok",
 "checked": "2026-11-30"
 },
-"tv:kennington-church-of-england-academy": {
-"title": "SENCO Assistant",
-"reason": "not entry level (title: 'SENCO')",
-"checked": "2026-11-26"
-},
 "tv:urch-of-england-academy-ashford-kent": {
 "title": "1:1 Teaching Assistant - linked to funding",
 "reason": "ok",
@@ -168,11 +163,6 @@
 "title": "Estates Caretaker",
 "reason": "ok",
 "checked": "2026-11-30"
-},
-"tv:1a85bcdf-e84f-4060-8f3f-e4ebd6982f38": {
-"title": "Estates Site Manager",
-"reason": "not entry level (title: 'Manager')",
-"checked": "2026-11-26"
 },
 "nhs:5577088": {
 "title": "Activities Coordinator",
@@ -212,11 +202,6 @@
 "nhs:5576406": {
 "title": "Locum GP",
 "reason": "not entry level (title: 'GP')",
-"checked": "2026-11-26"
-},
-"nhs:5721257": {
-"title": "Higher Clerical Officer (Breast Screening)",
-"reason": "not entry level (title: 'Officer')",
 "checked": "2026-11-26"
 },
 "nhs:5736466": {
@@ -279,11 +264,6 @@
 "reason": "not entry level (title: 'Manager')",
 "checked": "2026-11-26"
 },
-"nhs:5749160": {
-"title": "Weekend Receptionist",
-"reason": "ok",
-"checked": "2026-11-30"
-},
 "nhs:5747866": {
 "title": "Senior Medicines Optimisation Pharmacist",
 "reason": "not entry level (title: 'Senior')",
@@ -293,11 +273,6 @@
 "title": "Consultant Geriatrician",
 "reason": "not entry level (title: 'Consultant')",
 "checked": "2026-11-26"
-},
-"nhs:5749169": {
-"title": "Night Care Assistant",
-"reason": "ok",
-"checked": "2026-11-30"
 },
 "emp:morrisons:4568": {
 "title": "Market Street Manager",
@@ -337,11 +312,6 @@
 "emp:sainsbury's:nsburysjobsjobsdescription400097146": {
 "title": "Customer and Trading Manager \u2013 Online",
 "reason": "not entry level (title: 'Manager')",
-"checked": "2026-11-26"
-},
-"tv:ist-teacher-meadhurst-primary-school": {
-"title": "Specialist Teacher",
-"reason": "not entry level (title: 'Teacher')",
 "checked": "2026-11-26"
 },
 "nhs:5726222": {
@@ -502,11 +472,6 @@
 "reed:57557993": {
 "title": "Hydraulic Fitter",
 "reason": "not entry level (title: 'Fitter')",
-"checked": "2026-11-26"
-},
-"reed:57601284": {
-"title": "Financial Controller",
-"reason": "self-employed ('umbrella company')",
 "checked": "2026-11-26"
 },
 "reed:57600688": {
@@ -687,11 +652,6 @@
 "reed:57482900": {
 "title": "Supply Teacher",
 "reason": "not entry level (title: 'Teacher')",
-"checked": "2026-11-26"
-},
-"reed:57614924": {
-"title": "Wealth Manager",
-"reason": "not entry level (title: 'Manager')",
 "checked": "2026-11-26"
 },
 "reed:57565321": {
@@ -1558,11 +1518,6 @@
 "title": "Sea Freight Administrator",
 "reason": "ok",
 "checked": "2026-11-30"
-},
-"reed:57566535": {
-"title": "Credit Controller",
-"reason": "not entry level (title: 'Controller')",
-"checked": "2026-11-26"
 },
 "reed:57611884": {
 "title": "Temporary PA/Secretary | Immediate start!",
@@ -2584,11 +2539,6 @@
 "reason": "ok",
 "checked": "2026-11-29"
 },
-"emp:boots:75829382": {
-"title": "Relief Dispenser",
-"reason": "ok",
-"checked": "2026-11-30"
-},
 "emp:boots:75827914": {
 "title": "Relief Pharmacist",
 "reason": "not entry level (title: 'Pharmacist')",
@@ -2614,11 +2564,6 @@
 "reason": "ok",
 "checked": "2026-11-29"
 },
-"nhs:5738961": {
-"title": "Medical Education Support Administrator",
-"reason": "NHS Band 3+ pay - usually needs experience (\u00a325760.00 to \u00a327476.00)",
-"checked": "2026-11-26"
-},
 "faa:VAC2000061718": {
 "title": "Apprentice Pharmacy Assistant",
 "reason": "ok",
@@ -2631,11 +2576,6 @@
 },
 "faa:VAC2000064108": {
 "title": "Apprentice Dental Nurse - Canterbury",
-"reason": "ok",
-"checked": "2026-11-30"
-},
-"faa:VAC2000063556": {
-"title": "Digital Business Administrator Apprentice",
 "reason": "ok",
 "checked": "2026-11-30"
 },
@@ -2834,11 +2774,6 @@
 "reason": "ok",
 "checked": "2026-11-30"
 },
-"tv:0601dea5-1dcc-4d26-a9aa-42198d11f199": {
-"title": "Exam Invigilator",
-"reason": "ok",
-"checked": "2026-11-29"
-},
 "nhs:5699686": {
 "title": "GP Consultant",
 "reason": "not entry level (title: 'Consultant')",
@@ -2974,11 +2909,6 @@
 "reason": "not entry level (title: 'Team Leader')",
 "checked": "2026-11-27"
 },
-"reed:57619262": {
-"title": "Registered Manager",
-"reason": "not entry level (title: 'Manager')",
-"checked": "2026-11-27"
-},
 "reed:57619720": {
 "title": "Partner Level Tax accountant - Grow and develop your own team - PE Backed 300 person firm x",
 "reason": "not entry level (title: 'accountant')",
@@ -3099,19 +3029,9 @@
 "reason": "ok",
 "checked": "2026-11-30"
 },
-"tv:teacher-0-6-fte-aspire-school": {
-"title": "Teacher (0.6 FTE)",
-"reason": "not entry level (title: 'Teacher')",
-"checked": "2026-11-28"
-},
 "tv:srp-inclusion-specialist": {
 "title": "SRP Inclusion Specialist",
 "reason": "not entry level (title: 'Specialist')",
-"checked": "2026-11-28"
-},
-"tv:echnology-the-charles-dickens-school": {
-"title": "Teacher of DT and Food Technology",
-"reason": "not entry level (title: 'Teacher')",
 "checked": "2026-11-28"
 },
 "nhs:5758138": {
@@ -3193,11 +3113,6 @@
 "title": "Team Leader Care",
 "reason": "outside the commute area (Willesborough, Kent ?? '')",
 "checked": "2026-11-28"
-},
-"emp:ocs:obsocscomvacancies67278cleanerhtml": {
-"title": "Cleaner",
-"reason": "ok",
-"checked": "2026-11-30"
 },
 "emp:specsavers:iaryOptometristENGCT12SJ1459229133": {
 "title": "Domiciliary Optometrist",
@@ -3423,11 +3338,6 @@
 "title": "Cleaner",
 "reason": "ok",
 "checked": "2026-11-30"
-},
-"emp:zizzi:6hNui3hoH1BZ3vTUrCIdVH": {
-"title": "General Manager",
-"reason": "not entry level (title: 'Manager')",
-"checked": "2026-11-29"
 },
 "emp:zizzi:AVyOntDjKczp1d0DR6Jex": {
 "title": "General Manager",
@@ -3669,19 +3579,9 @@
 "reason": "not entry level (title: 'Navigator')",
 "checked": "2026-11-30"
 },
-"nhs:5734293": {
-"title": "Payroll Administrator",
-"reason": "NHS Band 3+ pay - usually needs experience (\u00a327315.00)",
-"checked": "2026-11-30"
-},
 "nhs:5741109": {
 "title": "Liaison Psychiatry Practitioner",
 "reason": "not entry level (title: 'Practitioner')",
-"checked": "2026-11-30"
-},
-"nhs:5739372": {
-"title": "Clinical Nurse Specialist - Children's Diabetes",
-"reason": "not entry level (title: 'Nurse')",
 "checked": "2026-11-30"
 },
 "nhs:5739227": {
@@ -3764,29 +3664,14 @@
 "reason": "salary too high for entry level (\u00a337,374 up to \u00a339,754 (FTE) per annum)",
 "checked": "2026-11-30"
 },
-"emp:east kent college group:cukvacancies4962projectmanagerhtml": {
-"title": "",
-"reason": "asks for experience ('Proven experience in')",
-"checked": "2026-11-30"
-},
 "emp:east kent college group:technologyservicedesksupervisorhtml": {
 "title": "Technology Service Desk Supervisor",
 "reason": "not entry level (title: 'Supervisor')",
 "checked": "2026-11-30"
 },
-"emp:east kent college group:acukvacancies4966mathslecturerhtml": {
-"title": "Maths Lecturer",
-"reason": "not entry level (title: 'Lecturer')",
-"checked": "2026-11-30"
-},
 "emp:east kent college group:es4967seniornurserypractitionerhtml": {
 "title": "Senior Nursery Practitioner",
 "reason": "not entry level (title: 'Senior')",
-"checked": "2026-11-30"
-},
-"emp:east kent college group:vacancies4968operationsassistanthtml": {
-"title": "Operations Assistant",
-"reason": "asks for experience ('will have experience')",
 "checked": "2026-11-30"
 },
 "emp:hrgo recruitment:rehouseoperativeoscnswj4ZHfkuGqRYYyGQE": {
@@ -3961,6 +3846,296 @@
 },
 "emp:ocs:obsocscomvacancies70020cleanerhtml": {
 "title": "Cleaner",
+"reason": "ok",
+"checked": "2026-11-30"
+},
+"reed:57625027": {
+"title": "Performance Marketing Manager",
+"reason": "not entry level (title: 'Manager')",
+"checked": "2026-11-30"
+},
+"reed:57625404": {
+"title": "Registered Manager",
+"reason": "not entry level (title: 'Manager')",
+"checked": "2026-11-30"
+},
+"reed:57624103": {
+"title": "Maintenance Operative - Plumber",
+"reason": "not entry level (title: 'Plumber')",
+"checked": "2026-11-30"
+},
+"reed:57625747": {
+"title": "Line Leader",
+"reason": "asks for experience ('Experience Required')",
+"checked": "2026-11-30"
+},
+"reed:57625734": {
+"title": "MIG Welder",
+"reason": "not entry level (title: 'Welder')",
+"checked": "2026-11-30"
+},
+"reed:57625721": {
+"title": "Assembly Operative",
+"reason": "asks for experience ('Must have previous experience')",
+"checked": "2026-11-30"
+},
+"reed:57624812": {
+"title": "Customs Clearance Operator | Dover",
+"reason": "asks for experience ('Previous experience in')",
+"checked": "2026-11-30"
+},
+"reed:57624633": {
+"title": "Accounts Assistant | Hybrid | German Speaking",
+"reason": "ok",
+"checked": "2026-11-30"
+},
+"reed:57624470": {
+"title": "Accountancy Administrator | Xero Essential | \u00a332k",
+"reason": "asks for experience ('experience is essential')",
+"checked": "2026-11-30"
+},
+"tv:rst-primary-school-ashford-middlesex": {
+"title": "Sports Coach",
+"reason": "ok",
+"checked": "2026-11-30"
+},
+"tv:bf953559-a8f5-4f43-be00-db9ca0390d4b": {
+"title": "Class Teacher",
+"reason": "not entry level (title: 'Teacher')",
+"checked": "2026-11-30"
+},
+"nhs:5758928": {
+"title": "Senior Assistant Practitioner",
+"reason": "not entry level (title: 'Senior')",
+"checked": "2026-11-30"
+},
+"nhs:5759078": {
+"title": "HR Manager",
+"reason": "not entry level (title: 'Manager')",
+"checked": "2026-11-30"
+},
+"nhs:5743165": {
+"title": "Mental Health Together Navigator",
+"reason": "not entry level (title: 'Navigator')",
+"checked": "2026-11-30"
+},
+"nhs:5738794": {
+"title": "Matron- Emergency Department",
+"reason": "asks for experience ('looking for an experienced')",
+"checked": "2026-11-30"
+},
+"nhs:5743166": {
+"title": "Mental Health Together Navigator",
+"reason": "not entry level (title: 'Navigator')",
+"checked": "2026-11-30"
+},
+"nhs:5749809": {
+"title": "Operational Navigator",
+"reason": "not entry level (title: 'Navigator')",
+"checked": "2026-11-30"
+},
+"nhs:5759076": {
+"title": "Specialist Podiatrist",
+"reason": "not entry level (title: 'Specialist')",
+"checked": "2026-11-30"
+},
+"nhs:5759135": {
+"title": "Advanced Pharmacy (Sexual health and HIV services)",
+"reason": "not entry level (title: 'Pharmac')",
+"checked": "2026-11-30"
+},
+"faa:VAC2000062218": {
+"title": "Apprentice Healthcare Support Worker",
+"reason": "ok",
+"checked": "2026-11-30"
+},
+"faa:VAC2000062220": {
+"title": "Apprentice Healthcare Support Worker",
+"reason": "ok",
+"checked": "2026-11-30"
+},
+"faa:VAC2000062224": {
+"title": "Apprentice Healthcare Support Worker",
+"reason": "ok",
+"checked": "2026-11-30"
+},
+"faa:VAC2000062221": {
+"title": "Apprentice Healthcare Support Worker",
+"reason": "ok",
+"checked": "2026-11-30"
+},
+"emp:east kent college group:netvacancies4962projectmanagerhtml": {
+"title": "",
+"reason": "asks for experience ('Proven experience in')",
+"checked": "2026-11-30"
+},
+"emp:east kent college group:ynetvacancies4966mathslecturerhtml": {
+"title": "Maths Lecturer",
+"reason": "not entry level (title: 'Lecturer')",
+"checked": "2026-11-30"
+},
+"emp:hrgo recruitment:btraineemaskersqYAshLs3cQku1fWShWJD8o": {
+"title": "Trainee Maskers",
+"reason": "ok",
+"checked": "2026-11-30"
+},
+"emp:anchor:45734": {
+"title": "Care Team Leader - Nights",
+"reason": "not entry level (title: 'Team Leader')",
+"checked": "2026-11-30"
+},
+"emp:anchor:45733": {
+"title": "Care Assistant - Nights",
+"reason": "ok",
+"checked": "2026-11-30"
+},
+"emp:anchor:45668": {
+"title": "Care Assistant - Nights",
+"reason": "ok",
+"checked": "2026-11-30"
+},
+"emp:anchor:45608": {
+"title": "Housekeeper (Bank)",
+"reason": "ok",
+"checked": "2026-11-30"
+},
+"emp:anchor:45607": {
+"title": "Care Assistant (Bank)",
+"reason": "ok",
+"checked": "2026-11-30"
+},
+"emp:anchor:45556": {
+"title": "Care Assistant",
+"reason": "ok",
+"checked": "2026-11-30"
+},
+"emp:anchor:45622": {
+"title": "Care Assistant",
+"reason": "ok",
+"checked": "2026-11-30"
+},
+"emp:asda:22286": {
+"title": "Hygienist",
+"reason": "ok",
+"checked": "2026-11-30"
+},
+"emp:asda:22320": {
+"title": "Warehouse Key Operative",
+"reason": "asks for experience ('Previous experience of')",
+"checked": "2026-11-30"
+},
+"emp:ocs:obsocscomvacancies70230cleanerhtml": {
+"title": "Cleaner",
+"reason": "ok",
+"checked": "2026-11-30"
+},
+"emp:ocs:obsocscomvacancies70239cleanerhtml": {
+"title": "Cleaner",
+"reason": "ok",
+"checked": "2026-11-30"
+},
+"emp:marston's:rscoukvacancies46929supervisorhtml": {
+"title": "Supervisor, Ashford",
+"reason": "not entry level (title: 'Supervisor')",
+"checked": "2026-11-30"
+},
+"emp:the range:69029": {
+"title": "Duty Manager",
+"reason": "not entry level (title: 'Manager')",
+"checked": "2026-11-30"
+},
+"emp:caterlink:744000164352969": {
+"title": "BM Caterers - General Assistant",
+"reason": "ok",
+"checked": "2026-11-30"
+},
+"emp:avante care and support:1164": {
+"title": "",
+"reason": "ok",
+"checked": "2026-11-30"
+},
+"emp:compass group (chartwells, eurest, medirest):75863826": {
+"title": "Catering Assistant",
+"reason": "ok",
+"checked": "2026-11-30"
+},
+"emp:compass group (chartwells, eurest, medirest):75863816": {
+"title": "Catering Assistant",
+"reason": "ok",
+"checked": "2026-11-30"
+},
+"emp:compass group (chartwells, eurest, medirest):75863815": {
+"title": "Catering Assistant",
+"reason": "ok",
+"checked": "2026-11-30"
+},
+"emp:compass group (chartwells, eurest, medirest):75863814": {
+"title": "Bar Assistant",
+"reason": "ok",
+"checked": "2026-11-30"
+},
+"emp:compass group (chartwells, eurest, medirest):75863813": {
+"title": "Barista",
+"reason": "asks for experience ('previous experience in')",
+"checked": "2026-11-30"
+},
+"emp:compass group (chartwells, eurest, medirest):75863811": {
+"title": "Catering Supervisor",
+"reason": "not entry level (title: 'Supervisor')",
+"checked": "2026-11-30"
+},
+"emp:compass group (chartwells, eurest, medirest):75853633": {
+"title": "Catering Assistant",
+"reason": "ok",
+"checked": "2026-11-30"
+},
+"emp:barchester care homes:115103": {
+"title": "Senior Care Assistant - Care Home - Bank",
+"reason": "not entry level (title: 'Senior')",
+"checked": "2026-11-30"
+},
+"emp:barchester care homes:115104": {
+"title": "Care Assistant - Bank - Care Home",
+"reason": "ok",
+"checked": "2026-11-30"
+},
+"emp:barchester care homes:116476": {
+"title": "Weekend Receptionist",
+"reason": "ok",
+"checked": "2026-11-30"
+},
+"emp:barchester care homes:116480": {
+"title": "Night Care Assistant",
+"reason": "ok",
+"checked": "2026-11-30"
+},
+"emp:barchester care homes:116530": {
+"title": "Registered Nurse (RGN) - Care Home",
+"reason": "not entry level (title: 'Nurse')",
+"checked": "2026-11-30"
+},
+"emp:barchester care homes:115410": {
+"title": "Housekeeping Assistant - Bank - Care Home",
+"reason": "ok",
+"checked": "2026-11-30"
+},
+"emp:barchester care homes:115411": {
+"title": "Kitchen Assistant - Bank - Care Home",
+"reason": "ok",
+"checked": "2026-11-30"
+},
+"emp:barchester care homes:116214": {
+"title": "Care Assistant - Bank - Care Home",
+"reason": "ok",
+"checked": "2026-11-30"
+},
+"emp:barchester care homes:116487": {
+"title": "Housekeeping Assistant - Care Home",
+"reason": "ok",
+"checked": "2026-11-30"
+},
+"emp:barchester care homes:116488": {
+"title": "Care Assistant - Care Home",
 "reason": "ok",
 "checked": "2026-11-30"
 }
