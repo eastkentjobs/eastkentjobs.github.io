@@ -824,7 +824,7 @@ def main():
 
     # Sources: official job feeds (Reed, Teaching Vacancies, NHS Jobs, Adzuna). Fully automatic.
     reed_jobs = None          # = jobs from the feeds (name kept for the code below)
-    used, failed = [], []
+    used, failed, short = [], [], []
     if dump is None:
         import sources
         import platforms  # noqa: F401  (adds the Lever/SmartRecruiters/... readers)
@@ -885,11 +885,24 @@ def main():
             auto = []
         manual = {e["name"] for e in cfg.get("employers", [])}
         allemp = cfg.get("employers", []) + [e for e in auto if e["name"] not in manual]
-        order = sorted((e for e in allemp if e.get("enabled", True)), key=lambda e: done.get(e["name"], ""))
+        # Sites that found local jobs in the last week go first, so new or slow national sites can never
+        # use up the morning's time before them. Within each group, the one finished longest ago goes first.
+        try:
+            hl = json.load(open(os.path.join(ROOT, "data", "source_health.json"), encoding="utf-8"))
+        except (OSError, ValueError):
+            hl = {}
+        week_ago = str(today - dt.timedelta(days=7))
+        productive = lambda e: (hl.get(e["name"], {}).get("last_found") or "") >= week_ago
+        order = sorted((e for e in allemp if e.get("enabled", True)), key=lambda e: (not productive(e), done.get(e["name"], "")))
         for emp in order:
+            if time.time() > sources.DEADLINE:
+                short.append(emp["name"])        # no time left today: keep yesterday's jobs from it (below)
+                continue
             run(emp["name"], lambda emp=emp: sources.employer_site(emp, places, today, emp_cache))
             if time.time() <= sources.DEADLINE and emp["name"] not in failed:
                 done[emp["name"]] = dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")
+            elif emp["name"] not in failed:
+                short.append(emp["name"])        # time ran out part-way through this site
         os.makedirs(os.path.join(ROOT, "data"), exist_ok=True)
         with open(emp_cache_path, "w", encoding="utf-8") as fh:
             json.dump(emp_cache, fh, indent=0)
@@ -976,14 +989,25 @@ def main():
             if ok:
                 apprentices.append(board_entry(jid, job, cfg, aflags))
 
-    if failed:
-        try:
-            prev = json.load(open(os.path.join(ROOT, "docs", "jobs.json"), encoding="utf-8"))
-            carried = [j for j in prev.get("jobs", []) if j.get("source") in failed and j.get("closing", "") > str(today)]
-            kept += carried
-            print(f"Kept {len(carried)} jobs from yesterday for feeds that failed today: {', '.join(failed)}")
-        except (OSError, ValueError):
-            pass
+    # Feeds that failed, or that the morning ran out of time for, keep yesterday's jobs (still open, not already found
+    # today) - on the board and on Pathway - so a slow morning never makes jobs vanish.
+    gap = set(failed) | set(short)
+    if gap:
+        have = {j["id"] for j in kept} | {j["id"] for j in careers}
+        for fname, target, label in (("jobs.json", kept, "board"), ("careers.json", careers, "Pathway")):
+            try:
+                prev = json.load(open(os.path.join(ROOT, "docs", fname), encoding="utf-8"))
+            except (OSError, ValueError):
+                continue
+            carried = [j for j in prev.get("jobs", []) if j.get("source") in gap and j["id"] not in have
+                       and (j.get("closing") or "9999") > str(today)]
+            target += carried
+            have |= {j["id"] for j in carried}
+            print(f"Kept {len(carried)} {label} jobs from yesterday for feeds that failed or ran out of time today")
+        if failed:
+            print("  failed:", ", ".join(failed))
+        if short:
+            print("  out of time:", ", ".join(short))
     kept.sort(key=lambda j: (j.get("closing_estimated", False), j["closing"], j["title"]))
     seen_keys, unique = set(), []
     for j in kept:
