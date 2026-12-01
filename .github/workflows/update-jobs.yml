@@ -155,6 +155,16 @@ jobs:
           files=$(ls docs/usb/*.mp4 docs/usb/*.zip docs/usb/*.pdf 2>/dev/null || true)
           if [ -n "$files" ]; then gh release upload media $files --clobber; fi
 
+      # Every week (first update of the week): email front of house the hot jobs sheet and the new noticeboard cards.
+      # Needs secrets BREVO_API_KEY, EMAIL_FROM, EMAIL_TO - without them it just says it's not set up.
+      - name: Weekly email to front of house
+        continue-on-error: true
+        env:
+          BREVO_API_KEY: ${{ secrets.BREVO_API_KEY }}
+          EMAIL_FROM: ${{ secrets.EMAIL_FROM }}
+          EMAIL_TO: ${{ secrets.EMAIL_TO }}
+        run: python scripts/weekly_email.py
+
       - name: Save changes
         run: |
           git config user.name  "jobs-bot"
