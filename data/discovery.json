@@ -2760,11 +2760,11 @@
   "seen": []
  },
  "HUGO BOSS": {
-  "status": "ok: sitemap - added",
+  "status": "parked: slow (~157s a morning) and no local jobs since 2026-11-30",
   "checked": "2026-11-30",
   "sector": "retail",
   "careers": "https://careers.hugoboss.com/",
-  "next_check": "2026-12-30",
+  "next_check": "2026-12-31",
   "seen": [
    "assets.phenompeople.com",
    "cdn-prod-static.phenompeople.com",
@@ -2790,11 +2790,11 @@
   "seen": []
  },
  "FatFace": {
-  "status": "ok: sitemap - waiting: time limit reached",
-  "checked": "2026-11-30",
+  "status": "ok: sitemap - added",
+  "checked": "2026-12-01",
   "sector": "retail",
   "careers": "https://careers.fatface.com/",
-  "next_check": "2026-12-01",
+  "next_check": "2026-12-31",
   "seen": []
  },
  "Lindt": {
@@ -2918,11 +2918,11 @@
   "seen": []
  },
  "White Stuff": {
-  "status": "ok: teamtailor (1 local now) - waiting: time limit reached",
-  "checked": "2026-11-30",
+  "status": "ok: teamtailor (1 local now) - added",
+  "checked": "2026-12-01",
   "sector": "retail",
   "careers": "https://careers.whitestuff.com/",
-  "next_check": "2026-12-01",
+  "next_check": "2026-12-31",
   "seen": [
    "assets-aws.teamtailor-cdn.com"
   ]
@@ -2960,11 +2960,11 @@
   ]
  },
  "Phase Eight / Hobbs / Whistles (TFG London)": {
-  "status": "ok: vacancy list - waiting: time limit reached",
-  "checked": "2026-11-30",
+  "status": "ok: vacancy list - added",
+  "checked": "2026-12-01",
   "sector": "retail",
   "careers": "https://careers.tfglondon.com/",
-  "next_check": "2026-12-01",
+  "next_check": "2026-12-31",
   "seen": []
  },
  "Crew Clothing": {
@@ -2978,11 +2978,11 @@
   ]
  },
  "Moss": {
-  "status": "ok: vacancy list - waiting: time limit reached",
-  "checked": "2026-11-30",
+  "status": "ok: vacancy list - added",
+  "checked": "2026-12-01",
   "sector": "retail",
   "careers": "https://www.moss.co.uk/careers",
-  "next_check": "2026-12-01",
+  "next_check": "2026-12-31",
   "seen": [
    "careers.moss.co.uk",
    "mossbroshire.co.uk"
@@ -3108,11 +3108,11 @@
   ]
  },
  "McArthurGlen (Ashford Designer Outlet)": {
-  "status": "ok: smartrecruiters (0 local now) - waiting: time limit reached",
-  "checked": "2026-11-30",
+  "status": "ok: smartrecruiters (0 local now) - added",
+  "checked": "2026-12-01",
   "sector": "retail",
   "careers": "https://www.mcarthurglen.com/en/careers/",
-  "next_check": "2026-12-01",
+  "next_check": "2026-12-31",
   "seen": [
    "careers.smartrecruiters.com"
   ]
@@ -3264,19 +3264,19 @@
   "seen": []
  },
  "PureGym": {
-  "status": "ok: sitemap - added",
+  "status": "parked: slow (~149s a morning) and no local jobs since 2026-11-30",
   "checked": "2026-11-30",
   "sector": "sport",
   "careers": "https://careers.puregym.com/",
-  "next_check": "2026-12-30",
+  "next_check": "2026-12-31",
   "seen": []
  },
  "East Kent Colleges Group": {
-  "status": "ok: sitemap - waiting: time limit reached",
-  "checked": "2026-11-30",
+  "status": "ok: sitemap - added",
+  "checked": "2026-12-01",
   "sector": "education",
   "careers": "https://jobs.ekcgroup.ac.uk/",
-  "next_check": "2026-12-01",
+  "next_check": "2026-12-31",
   "seen": [
    "https:",
    "jobsaware.co.uk",

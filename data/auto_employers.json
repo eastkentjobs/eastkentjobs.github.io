@@ -670,7 +670,7 @@
   "max_new_pages_per_run": 60,
   "crawl_delay": 2,
   "name": "PureGym",
-  "enabled": true,
+  "enabled": false,
   "auto": true,
   "sector": "sport",
   "added": "2026-11-30"
@@ -769,7 +769,7 @@
   "max_new_pages_per_run": 60,
   "crawl_delay": 2,
   "name": "HUGO BOSS",
-  "enabled": true,
+  "enabled": false,
   "auto": true,
   "sector": "retail",
   "added": "2026-11-30"
@@ -1051,5 +1051,87 @@
   "auto": true,
   "sector": "",
   "added": "2026-11-30"
+ },
+ {
+  "mode": "all",
+  "base": "https://careers.fatface.com",
+  "sitemaps": [
+   "/sitemap.xml"
+  ],
+  "job_path": "/job/",
+  "max_new_pages_per_run": 60,
+  "crawl_delay": 2,
+  "name": "FatFace",
+  "enabled": true,
+  "auto": true,
+  "sector": "retail",
+  "added": "2026-12-01"
+ },
+ {
+  "name": "White Stuff",
+  "mode": "teamtailor",
+  "slug": "whitestuff",
+  "enabled": true,
+  "auto": true,
+  "sector": "retail",
+  "added": "2026-12-01"
+ },
+ {
+  "name": "Phase Eight / Hobbs / Whistles (TFG London)",
+  "mode": "listing",
+  "base": "https://careers.tfglondon.com",
+  "listing": "/",
+  "job_link": "/vacancies/",
+  "max_pages": 1,
+  "check_detail": true,
+  "crawl_delay": 2,
+  "row_chars": 600,
+  "max_new_pages_per_run": 40,
+  "found_local_at_test": 0,
+  "enabled": true,
+  "auto": true,
+  "sector": "retail",
+  "added": "2026-12-01"
+ },
+ {
+  "name": "Moss",
+  "mode": "listing",
+  "base": "https://careers.moss.co.uk",
+  "listing": "/",
+  "job_link": "/job/",
+  "max_pages": 1,
+  "check_detail": true,
+  "crawl_delay": 2,
+  "row_chars": 600,
+  "max_new_pages_per_run": 40,
+  "found_local_at_test": 0,
+  "enabled": true,
+  "auto": true,
+  "sector": "retail",
+  "added": "2026-12-01"
+ },
+ {
+  "name": "McArthurGlen (Ashford Designer Outlet)",
+  "mode": "smartrecruiters",
+  "slug": "McArthurGlenUKLtd1",
+  "enabled": true,
+  "auto": true,
+  "sector": "retail",
+  "added": "2026-12-01"
+ },
+ {
+  "mode": "all",
+  "base": "https://jobs.ekcgroup.ac.uk",
+  "sitemaps": [
+   "/sitemap.xml"
+  ],
+  "job_path": "/vacancies/",
+  "max_new_pages_per_run": 60,
+  "crawl_delay": 2,
+  "name": "East Kent Colleges Group",
+  "enabled": true,
+  "auto": true,
+  "sector": "education",
+  "added": "2026-12-01"
  }
 ]
