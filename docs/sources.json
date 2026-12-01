@@ -8,9 +8,9 @@
  "waiting_for_room": 0,
  "unreadable": 221,
  "errors": 46,
- "time_used_pct": 18,
- "probed_tonight": 6,
- "added_tonight": 6,
+ "time_used_pct": 17,
+ "probed_tonight": 0,
+ "added_tonight": 0,
  "by_sector": {
   "": 2,
   "animal-care": 2,
