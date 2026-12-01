@@ -34,6 +34,8 @@ jobs:
       - name: Send
         env:
           BREVO_API_KEY: ${{ secrets.BREVO_API_KEY }}
+          MAILJET_API_KEY: ${{ secrets.MAILJET_API_KEY }}
+          MAILJET_SECRET_KEY: ${{ secrets.MAILJET_SECRET_KEY }}
           EMAIL_FROM: ${{ secrets.EMAIL_FROM }}
           EMAIL_TO: ${{ inputs.to != '' && inputs.to || secrets.EMAIL_TO }}
         run: python scripts/weekly_email.py --force --no-record

@@ -6,8 +6,10 @@ Sent once a week by the Monday morning update (or the next update if Monday's di
   * only the NEW noticeboard cards (A3 and A4, for green card) - cards still open stay up
   * which numbered cards to take down and put up
 
-GitHub secrets it needs (Settings -> Secrets and variables -> Actions):
+GitHub secrets it needs (Settings -> Secrets and variables -> Actions), for ONE of the two free services:
   BREVO_API_KEY   from brevo.com -> SMTP & API -> API keys
+     or
+  MAILJET_API_KEY and MAILJET_SECRET_KEY   from mailjet.com -> Account settings -> API keys
   EMAIL_FROM      an address verified in Brevo (Senders), e.g. the project's shared email
   EMAIL_TO        who gets it, e.g. front of house; several separated by commas
 Without them it does nothing (and says so). data/email_sent.json remembers the week already sent.
@@ -105,15 +107,24 @@ def main():
         print(f"Next week's sheets are ready; the email goes on Monday ({nice(week)})")
         return
     key, frm, to = (os.environ.get(k, "").strip() for k in ("BREVO_API_KEY", "EMAIL_FROM", "EMAIL_TO"))
-    if not (key and frm and to):
-        print("Weekly email not set up yet (needs BREVO_API_KEY, EMAIL_FROM and EMAIL_TO secrets) - skipped")
+    mj_key, mj_secret = (os.environ.get(k, "").strip() for k in ("MAILJET_API_KEY", "MAILJET_SECRET_KEY"))
+    if not ((key or (mj_key and mj_secret)) and frm and to):
+        print("Weekly email not set up yet (needs BREVO_API_KEY - or MAILJET_API_KEY + MAILJET_SECRET_KEY - "
+              "plus EMAIL_FROM and EMAIL_TO secrets) - skipped")
         if a.no_record:
             sys.exit(1)       # a test run should show red when it can't send
         return
-    r = requests.post("https://api.brevo.com/v3/smtp/email", timeout=60, headers={"api-key": key, "accept": "application/json"},
-                      json={"sender": {"name": "East Kent Jobs", "email": frm},
-                            "to": [{"email": x.strip()} for x in to.split(",") if x.strip()],
-                            "subject": subject, "htmlContent": body, "attachment": att})
+    rcpt = [x.strip() for x in to.split(",") if x.strip()]
+    if key:          # Brevo
+        r = requests.post("https://api.brevo.com/v3/smtp/email", timeout=60, headers={"api-key": key, "accept": "application/json"},
+                          json={"sender": {"name": "East Kent Jobs", "email": frm}, "to": [{"email": x} for x in rcpt],
+                                "subject": subject, "htmlContent": body, "attachment": att})
+    else:            # Mailjet
+        r = requests.post("https://api.mailjet.com/v3.1/send", timeout=60, auth=(mj_key, mj_secret),
+                          json={"Messages": [{"From": {"Email": frm, "Name": "East Kent Jobs"}, "To": [{"Email": x} for x in rcpt],
+                                              "Subject": subject, "HTMLPart": body,
+                                              "Attachments": [{"ContentType": "application/pdf", "Filename": x["name"],
+                                                               "Base64Content": x["content"]} for x in att]}]})
     if r.status_code >= 300:
         sys.exit(f"Email not sent: {r.status_code} {r.text[:300]}")
     print(f"Sent: {subject} ({len(att)} attachments) to {to}")
