@@ -636,6 +636,57 @@ def write_hot_week(today, force=False):
                   fh, ensure_ascii=False, separators=(",", ":"))
     print(f"hot-week.json: {len(picked)} hot jobs for w/c {start} (from {len(ok)} open all week)")
 
+def write_cards_week(today, force=False):
+    """docs/cards-week.json - the week's job cards for the "Jobs on offer in your area" noticeboard.
+    Picked once a week, straight after the hot jobs (never the same jobs), open until the week's end."""
+    from job_cards import pick
+    path = os.path.join(ROOT, "docs", "cards-week.json")
+    try:
+        hot = json.load(open(os.path.join(ROOT, "docs", "hot-week.json"), encoding="utf-8"))
+    except (OSError, ValueError):
+        hot = {}
+    start = hot.get("week_start") or str(today - dt.timedelta(days=today.weekday()))
+    try:
+        old = json.load(open(path, encoding="utf-8"))
+    except (OSError, ValueError):
+        old = {}
+    if not force and old.get("week_start") == start and old.get("jobs"):
+        for j in old["jobs"]:
+            j["qr"] = qr_for(j["id"], j.get("url", ""))[0]
+        picked = old["jobs"]
+        print(f"cards-week.json: keeping this week's {len(picked)} cards (w/c {start})")
+    else:
+        jobs = json.load(open(os.path.join(ROOT, "docs", "jobs.json"), encoding="utf-8"))["jobs"]
+        end = dt.date.fromisoformat(hot.get("week_end") or str(dt.date.fromisoformat(start) + dt.timedelta(days=6)))
+        picked = pick(jobs, today, int(json.load(open(os.path.join(ROOT, "config.json"), encoding="utf-8")).get("cards_per_week", 12)),
+                      until=end, exclude={j["id"] for j in hot.get("jobs", [])})
+        print(f"cards-week.json: {len(picked)} noticeboard cards for w/c {start}")
+    with open(path, "w", encoding="utf-8") as fh:
+        json.dump({"week_start": start, "made": old.get("made") if picked is old.get("jobs") else str(today), "jobs": picked},
+                  fh, ensure_ascii=False, separators=(",", ":"))
+
+
+def mark_paper_jobs():
+    """Jobs on this week's hot sheet or noticeboard cards get "paper" in jobs.json, so the TV leaves them out
+    (TV, cards and hot sheet never show the same job). Pathway still lists every job."""
+    paper = {}
+    for f, kind in (("hot-week.json", "hot"), ("cards-week.json", "card")):
+        try:
+            for j in json.load(open(os.path.join(ROOT, "docs", f), encoding="utf-8")).get("jobs", []):
+                paper[j["id"]] = kind
+        except (OSError, ValueError):
+            pass
+    p = os.path.join(ROOT, "docs", "jobs.json")
+    d = json.load(open(p, encoding="utf-8"))
+    for j in d["jobs"]:
+        j.pop("paper", None)
+        if j["id"] in paper:
+            j["paper"] = paper[j["id"]]
+    with open(p, "w", encoding="utf-8") as fh:
+        json.dump(d, fh, ensure_ascii=False, indent=1)
+    print(f"Left off the TV (on paper this week): {sum(1 for j in d['jobs'] if j.get('paper'))} jobs")
+
+
 def write_apprenticeships(apps, failed, used, cfg, today):
     """docs/apprenticeships.json - the separate apprenticeship board and video."""
     path = os.path.join(ROOT, "docs", "apprenticeships.json")
@@ -1189,6 +1240,8 @@ def main():
     write_go_index(today)
     write_new_today(today)
     write_hot_week(today)
+    write_cards_week(today)
+    mark_paper_jobs()
     os.makedirs(os.path.join(ROOT, "data"), exist_ok=True)
     cache = {k: v for k, v in cache.items() if k in ids}          # forget adverts that have gone
     if dump is None:

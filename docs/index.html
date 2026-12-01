@@ -233,7 +233,8 @@
   const byLocal = (a, b) => (a.travel_minutes || 99) - (b.travel_minutes || 99) || (a.closing || "").localeCompare(b.closing || "") || (a.title || "").localeCompare(b.title || "");
   function liveJobs() {
     if (!data || !Array.isArray(data.jobs)) return [];
-    const open = data.jobs.filter(j => j.closing && daysLeft(j.closing) >= MIN_DAYS);
+    // jobs on this week's hot sheet or noticeboard cards are left off the TV, so the three never repeat each other
+    const open = data.jobs.filter(j => j.closing && daysLeft(j.closing) >= MIN_DAYS && !j.paper);
     if (!CAP || open.length <= CAP) return open.sort(byLocal);
     const keep = new Set([...open].sort((a, b) => priority(b) - priority(a) || a.closing.localeCompare(b.closing)).slice(0, CAP));
     return open.filter(j => keep.has(j)).sort(byLocal);

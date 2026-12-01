@@ -16,22 +16,26 @@ import json
 import os
 import re
 
-from reportlab.lib.colors import HexColor, black, white
-from reportlab.lib.units import mm
-from reportlab.pdfbase.pdfmetrics import stringWidth
-from reportlab.pdfgen import canvas
+try:      # only needed to draw the PDF (picking the cards works without it)
+    from reportlab.lib.colors import HexColor, black, white
+    from reportlab.lib.units import mm
+    from reportlab.pdfbase.pdfmetrics import stringWidth
+    from reportlab.pdfgen import canvas
+except ImportError:
+    mm = 72 / 25.4
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-GREEN = HexColor("#7CC24A")
+GREEN = HexColor("#7CC24A") if "HexColor" in globals() else None
 SHEETS = {"A4": (210 * mm, 297 * mm), "A3": (297 * mm, 420 * mm), "A3L": (420 * mm, 297 * mm), "SRA3": (320 * mm, 450 * mm)}
 
 
-def pick(jobs, today, count, min_days=7):
+def pick(jobs, today, count, min_days=7, until=None, exclude=()):
     import sys
     sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
     from discover import AGENCY          # recruitment agencies: direct employers suit a Jobcentre board better
-    soon = str(today + dt.timedelta(days=min_days))
-    ok = [j for j in jobs if (j.get("closing") or "9999") >= soon and j.get("title") and j.get("employer")
+    soon = str(until or today + dt.timedelta(days=min_days))
+    ok = [j for j in jobs if (j.get("closing") or "9999") >= soon and j.get("title") and j.get("employer") and j.get("qr")
+          and j.get("id") not in exclude
           and not AGENCY.search(j["employer"]) and not re.search(r"randstad|darcy ?brook|superior healthcare", j["employer"], re.I)
           and "/" not in (j.get("place") or "") and not under_minimum(j.get("pay") or "")]
     # nearest first; a real pay figure and a real closing date help people decide, so those go first at each distance
@@ -132,12 +136,16 @@ def main():
     ap.add_argument("--height-cm", type=float, default=9)
     ap.add_argument("--width-cm", type=float, default=18)
     ap.add_argument("--today")
+    ap.add_argument("--week", action="store_true", help="use this week's cards (docs/cards-week.json) instead of picking")
     ap.add_argument("--sheet", default="A4", choices=list(SHEETS), help="paper or card size (A3L = A3 sideways)")
     ap.add_argument("--plain", action="store_true", help="for coloured card: no green background printed")
     ap.add_argument("--out", default=os.path.join(ROOT, "job-cards.pdf"))
     a = ap.parse_args()
     today = dt.date.fromisoformat(a.today) if a.today else dt.date.today()
-    jobs = pick(json.load(open(os.path.join(ROOT, "docs", "jobs.json"), encoding="utf-8"))["jobs"], today, a.count)
+    if a.week:
+        jobs = json.load(open(os.path.join(ROOT, "docs", "cards-week.json"), encoding="utf-8"))["jobs"]
+    else:
+        jobs = pick(json.load(open(os.path.join(ROOT, "docs", "jobs.json"), encoding="utf-8"))["jobs"], today, a.count)
     w, h = a.width_cm * 10 * mm, a.height_cm * 10 * mm
     W, H = SHEETS[a.sheet]
     cols, rows = int((W - 12 * mm) // w), int((H - 12 * mm) // h)
