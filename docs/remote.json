@@ -1,5 +1,5 @@
 {
-"updated": "2026-11-30T18:03:06+00:00",
+"updated": "2026-12-01T05:31:15+00:00",
 "count": 119,
 "jobs": [
 {
@@ -15,6 +15,7 @@
 "url": "https://www.reed.co.uk/jobs/outbound-sales--fully-remote/57416939",
 "level": "Entry level",
 "source": "Reed",
+"travel_minutes": 10,
 "entry": true,
 "remote": true
 },
@@ -31,6 +32,7 @@
 "url": "https://www.reed.co.uk/jobs/accounts-payable-assistant-remote-working/57564008",
 "level": "Entry level",
 "source": "Reed",
+"travel_minutes": 10,
 "entry": true,
 "remote": true
 },
@@ -47,6 +49,7 @@
 "url": "https://www.reed.co.uk/jobs/remote-payroll-administrator/57572430",
 "level": "Entry level",
 "source": "Reed",
+"travel_minutes": 10,
 "entry": true,
 "remote": true
 },
@@ -63,6 +66,7 @@
 "url": "https://www.reed.co.uk/jobs/customer-service-administrator-norwegian-speaking-remote/57536039",
 "level": "Entry level",
 "source": "Reed",
+"travel_minutes": 10,
 "entry": true,
 "remote": true
 },
@@ -79,6 +83,7 @@
 "url": "https://www.reed.co.uk/jobs/part-time-fully-remote-practice-bookkeeper/57533928",
 "level": "Entry level",
 "source": "Reed",
+"travel_minutes": 10,
 "entry": true,
 "remote": true
 },
@@ -95,6 +100,7 @@
 "url": "https://www.reed.co.uk/jobs/ssas-associate--pension-administrator-remote/56862621",
 "level": "Entry level",
 "source": "Reed",
+"travel_minutes": 10,
 "entry": true,
 "remote": true
 },
@@ -111,12 +117,13 @@
 "url": "https://www.reed.co.uk/jobs/hr-assistant-remote/57585081",
 "level": "Entry level",
 "source": "Reed",
+"travel_minutes": 10,
 "entry": true,
 "remote": true
 },
 {
-"id": "reed:57597287",
-"go": "7ybw6zd9",
+"id": "reed:57597258",
+"go": "1dg9azpz",
 "place": "Margate",
 "title": "Outbound Sales - Fully Remote",
 "employer": "Pertemps SSDC - DDT",
@@ -124,9 +131,10 @@
 "pay": "£25,500/yr",
 "hours": "",
 "closing": "2027-01-01",
-"url": "https://www.reed.co.uk/jobs/outbound-sales-fully-remote/57597287",
+"url": "https://www.reed.co.uk/jobs/outbound-sales-fully-remote/57597258",
 "level": "Entry level",
 "source": "Reed",
+"travel_minutes": 10,
 "entry": true,
 "remote": true
 },
@@ -143,6 +151,7 @@
 "url": "https://www.reed.co.uk/jobs/test-administrator-timss-wales-fully-remote/57611030",
 "level": "Entry level",
 "source": "Reed",
+"travel_minutes": 10,
 "entry": true,
 "remote": true
 },
@@ -159,6 +168,7 @@
 "url": "https://www.reed.co.uk/jobs/test-administrator-timss-northern-ireland-fully-remote/57611036",
 "level": "Entry level",
 "source": "Reed",
+"travel_minutes": 10,
 "entry": true,
 "remote": true
 },
@@ -175,39 +185,8 @@
 "url": "https://www.reed.co.uk/jobs/sales-development-representative/57621665",
 "level": "Entry level",
 "source": "Reed",
+"travel_minutes": 10,
 "entry": true,
-"remote": true
-},
-{
-"id": "reed:57474890",
-"go": "6rzstldj",
-"place": "Margate",
-"title": "Remote Director of Corporate Tax",
-"employer": "Michael Page Finance",
-"town": "Remote (UK)",
-"pay": "£100,000–£120,000/yr",
-"hours": "",
-"closing": "2026-12-01",
-"url": "https://www.reed.co.uk/jobs/remote-director-of-corporate-tax/57474890",
-"level": "Senior / management",
-"source": "Reed",
-"entry": false,
-"remote": true
-},
-{
-"id": "reed:57478426",
-"go": "211wz7pm",
-"place": "Margate",
-"title": "US Tax Innovation Lead (Fully Remote)",
-"employer": "Ambition Europe",
-"town": "Remote (UK)",
-"pay": "£80,000–£95,000/yr",
-"hours": "",
-"closing": "2026-12-01",
-"url": "https://www.reed.co.uk/jobs/us-tax-innovation-lead-fully-remote/57478426",
-"level": "Senior / management",
-"source": "Reed",
-"entry": false,
 "remote": true
 },
 {
@@ -223,6 +202,7 @@
 "url": "https://www.reed.co.uk/jobs/remote-real-estate-solicitor/57516977",
 "level": "Senior / management",
 "source": "Reed",
+"travel_minutes": 10,
 "entry": false,
 "remote": true
 },
@@ -239,6 +219,7 @@
 "url": "https://www.reed.co.uk/jobs/client-accounting-manager-remote/57479401",
 "level": "Senior / management",
 "source": "Reed",
+"travel_minutes": 10,
 "entry": false,
 "remote": true
 },
@@ -255,6 +236,7 @@
 "url": "https://www.reed.co.uk/jobs/personal-injury-solicitor-fully-remote/57478961",
 "level": "Senior / management",
 "source": "Reed",
+"travel_minutes": 10,
 "entry": false,
 "remote": true
 },
@@ -271,6 +253,7 @@
 "url": "https://www.reed.co.uk/jobs/head-of-finance-fully-remote/57517523",
 "level": "Senior / management",
 "source": "Reed",
+"travel_minutes": 10,
 "entry": false,
 "remote": true
 },
@@ -287,6 +270,24 @@
 "url": "https://www.reed.co.uk/jobs/fully-remote-reviews-officer-part-6/57480067",
 "level": "Senior / management",
 "source": "Reed",
+"travel_minutes": 10,
+"entry": false,
+"remote": true
+},
+{
+"id": "reed:57479306",
+"go": "dz8mqkfc",
+"place": "Margate",
+"title": "Contact Centre Advisor - Working from Home",
+"employer": "Adecco",
+"town": "Remote (UK)",
+"pay": "£12.71/hr",
+"hours": "",
+"closing": "2026-12-02",
+"url": "https://www.reed.co.uk/jobs/contact-centre-advisor-working-from-home/57479306",
+"level": "Senior / management",
+"source": "Reed",
+"travel_minutes": 10,
 "entry": false,
 "remote": true
 },
@@ -303,22 +304,7 @@
 "url": "https://www.reed.co.uk/jobs/project-coordinator-saas-platform-remote/57485791",
 "level": "Senior / management",
 "source": "Reed",
-"entry": false,
-"remote": true
-},
-{
-"id": "reed:57483670",
-"go": "22ky1yh8",
-"place": "Margate",
-"title": "Dutch Document Review Lawyer: Fully Remote",
-"employer": "Michael Page Legal",
-"town": "Remote (UK)",
-"pay": "£30.00–£40.00/hr",
-"hours": "",
-"closing": "2026-12-03",
-"url": "https://www.reed.co.uk/jobs/dutch-document-review-lawyer-fully-remote/57483670",
-"level": "Asks for experience",
-"source": "Reed",
+"travel_minutes": 10,
 "entry": false,
 "remote": true
 },
@@ -335,6 +321,24 @@
 "url": "https://www.reed.co.uk/jobs/business-development-executive-remote-b2b-sales/57482841",
 "level": "Senior / management",
 "source": "Reed",
+"travel_minutes": 10,
+"entry": false,
+"remote": true
+},
+{
+"id": "reed:57483670",
+"go": "22ky1yh8",
+"place": "Margate",
+"title": "Dutch Document Review Lawyer: Fully Remote",
+"employer": "Michael Page Legal",
+"town": "Remote (UK)",
+"pay": "£30.00–£40.00/hr",
+"hours": "",
+"closing": "2026-12-03",
+"url": "https://www.reed.co.uk/jobs/dutch-document-review-lawyer-fully-remote/57483670",
+"level": "Asks for experience",
+"source": "Reed",
+"travel_minutes": 10,
 "entry": false,
 "remote": true
 },
@@ -351,6 +355,7 @@
 "url": "https://www.reed.co.uk/jobs/proclaim-developer-fully-remote/57489382",
 "level": "Senior / management",
 "source": "Reed",
+"travel_minutes": 10,
 "entry": false,
 "remote": true
 },
@@ -367,6 +372,7 @@
 "url": "https://www.reed.co.uk/jobs/payroll-transformation-specialist-remote-uk/57489091",
 "level": "Senior / management",
 "source": "Reed",
+"travel_minutes": 10,
 "entry": false,
 "remote": true
 },
@@ -383,6 +389,7 @@
 "url": "https://www.reed.co.uk/jobs/interim-accounts-receivable-officer-fully-remote/57531530",
 "level": "Senior / management",
 "source": "Reed",
+"travel_minutes": 10,
 "entry": false,
 "remote": true
 },
@@ -399,6 +406,7 @@
 "url": "https://www.reed.co.uk/jobs/compliance-officer-ifa-firm-remote/57494527",
 "level": "Senior / management",
 "source": "Reed",
+"travel_minutes": 10,
 "entry": false,
 "remote": true
 },
@@ -415,6 +423,7 @@
 "url": "https://www.reed.co.uk/jobs/senior-product-designer-remote/57497245",
 "level": "Senior / management",
 "source": "Reed",
+"travel_minutes": 10,
 "entry": false,
 "remote": true
 },
@@ -431,22 +440,7 @@
 "url": "https://www.reed.co.uk/jobs/fully-remote-existing-business-p-c-underwriter-broker-facing/57497524",
 "level": "Higher pay",
 "source": "Reed",
-"entry": false,
-"remote": true
-},
-{
-"id": "reed:57505269",
-"go": "3x93o89t",
-"place": "Margate",
-"title": "Junior Accountant - Remote",
-"employer": "BCT Resourcing",
-"town": "Remote (UK)",
-"pay": "£30,000/yr",
-"hours": "",
-"closing": "2026-12-10",
-"url": "https://www.reed.co.uk/jobs/junior-accountant-remote/57505269",
-"level": "Senior / management",
-"source": "Reed",
+"travel_minutes": 10,
 "entry": false,
 "remote": true
 },
@@ -463,12 +457,30 @@
 "url": "https://www.reed.co.uk/jobs/executive-assistant-remote/57505265",
 "level": "Higher pay",
 "source": "Reed",
+"travel_minutes": 10,
 "entry": false,
 "remote": true
 },
 {
-"id": "reed:57507449",
-"go": "3wa98em7",
+"id": "reed:57505269",
+"go": "3x93o89t",
+"place": "Margate",
+"title": "Junior Accountant - Remote",
+"employer": "BCT Resourcing",
+"town": "Remote (UK)",
+"pay": "£30,000/yr",
+"hours": "",
+"closing": "2026-12-10",
+"url": "https://www.reed.co.uk/jobs/junior-accountant-remote/57505269",
+"level": "Senior / management",
+"source": "Reed",
+"travel_minutes": 10,
+"entry": false,
+"remote": true
+},
+{
+"id": "reed:57507456",
+"go": "amyt6p6l",
 "place": "Margate",
 "title": "Remote Mortgage Advisor",
 "employer": "Kings Permanent Recruitment for Estate Agents & Financial Services Professionals",
@@ -476,9 +488,10 @@
 "pay": "£29,000–£55,000/yr",
 "hours": "",
 "closing": "2026-12-11",
-"url": "https://www.reed.co.uk/jobs/remote-mortgage-advisor/57507449",
+"url": "https://www.reed.co.uk/jobs/remote-mortgage-advisor/57507456",
 "level": "Senior / management",
 "source": "Reed",
+"travel_minutes": 10,
 "entry": false,
 "remote": true
 },
@@ -495,6 +508,7 @@
 "url": "https://www.reed.co.uk/jobs/remote-night-counsellor/57509108",
 "level": "Senior / management",
 "source": "Reed",
+"travel_minutes": 10,
 "entry": false,
 "remote": true
 },
@@ -511,6 +525,7 @@
 "url": "https://www.reed.co.uk/jobs/remote-compliance-consultant-file-review/57415105",
 "level": "Senior / management",
 "source": "Reed",
+"travel_minutes": 10,
 "entry": false,
 "remote": true
 },
@@ -527,6 +542,7 @@
 "url": "https://www.reed.co.uk/jobs/regional-sales-manager-south-remote/57508850",
 "level": "Senior / management",
 "source": "Reed",
+"travel_minutes": 10,
 "entry": false,
 "remote": true
 },
@@ -543,6 +559,7 @@
 "url": "https://www.reed.co.uk/jobs/marketing-campaign-manager-remote-80000/57620075",
 "level": "Senior / management",
 "source": "Reed",
+"travel_minutes": 10,
 "entry": false,
 "remote": true
 },
@@ -559,6 +576,7 @@
 "url": "https://www.reed.co.uk/jobs/senior-sage-intacct-consultant-fully-remote-uk/57508821",
 "level": "Senior / management",
 "source": "Reed",
+"travel_minutes": 10,
 "entry": false,
 "remote": true
 },
@@ -575,6 +593,7 @@
 "url": "https://www.reed.co.uk/jobs/customer-growth-engagement-officer/57620377",
 "level": "Senior / management",
 "source": "Reed",
+"travel_minutes": 10,
 "entry": false,
 "remote": true
 },
@@ -591,6 +610,7 @@
 "url": "https://www.reed.co.uk/jobs/remote-paraplanner/57513211",
 "level": "Asks for experience",
 "source": "Reed",
+"travel_minutes": 10,
 "entry": false,
 "remote": true
 },
@@ -607,6 +627,7 @@
 "url": "https://www.reed.co.uk/jobs/private-client-solicitor-associate-fully-remote/50190981",
 "level": "Senior / management",
 "source": "Reed",
+"travel_minutes": 10,
 "entry": false,
 "remote": true
 },
@@ -623,6 +644,7 @@
 "url": "https://www.reed.co.uk/jobs/supplier-sales-executive/57513594",
 "level": "Senior / management",
 "source": "Reed",
+"travel_minutes": 10,
 "entry": false,
 "remote": true
 },
@@ -639,6 +661,7 @@
 "url": "https://www.reed.co.uk/jobs/delegate-sales-executive/57515140",
 "level": "Senior / management",
 "source": "Reed",
+"travel_minutes": 10,
 "entry": false,
 "remote": true
 },
@@ -655,12 +678,13 @@
 "url": "https://www.reed.co.uk/jobs/private-client-solicitor-remote/45580216",
 "level": "Senior / management",
 "source": "Reed",
+"travel_minutes": 10,
 "entry": false,
 "remote": true
 },
 {
-"id": "reed:57581992",
-"go": "2wfyv98b",
+"id": "reed:57582004",
+"go": "dg2t5vhj",
 "place": "Margate",
 "title": "Customer Service Advisor - Working from Home",
 "employer": "Adecco",
@@ -668,25 +692,10 @@
 "pay": "£12.71/hr",
 "hours": "",
 "closing": "2026-12-15",
-"url": "https://www.reed.co.uk/jobs/customer-service-advisor-working-from-home/57581992",
+"url": "https://www.reed.co.uk/jobs/customer-service-advisor-working-from-home/57582004",
 "level": "Senior / management",
 "source": "Reed",
-"entry": false,
-"remote": true
-},
-{
-"id": "reed:57518436",
-"go": "7019xp5s",
-"place": "Margate",
-"title": "Contact Centre Advisor - Working from Home",
-"employer": "Adecco",
-"town": "Remote (UK)",
-"pay": "£12.71/hr",
-"hours": "",
-"closing": "2026-12-15",
-"url": "https://www.reed.co.uk/jobs/contact-centre-advisor-working-from-home/57518436",
-"level": "Senior / management",
-"source": "Reed",
+"travel_minutes": 10,
 "entry": false,
 "remote": true
 },
@@ -703,6 +712,7 @@
 "url": "https://www.reed.co.uk/jobs/consultant-solicitor-fully-remote-top-100-firm/46999900",
 "level": "Senior / management",
 "source": "Reed",
+"travel_minutes": 10,
 "entry": false,
 "remote": true
 },
@@ -719,6 +729,7 @@
 "url": "https://www.reed.co.uk/jobs/financial-adviser--investment-wealth-management-fully-remote--salary-circa-65000/57519894",
 "level": "Senior / management",
 "source": "Reed",
+"travel_minutes": 10,
 "entry": false,
 "remote": true
 },
@@ -735,6 +746,7 @@
 "url": "https://www.reed.co.uk/jobs/acoustic-consultant-remote/57524412",
 "level": "Senior / management",
 "source": "Reed",
+"travel_minutes": 10,
 "entry": false,
 "remote": true
 },
@@ -751,6 +763,7 @@
 "url": "https://www.reed.co.uk/jobs/consultant-solicitor-fully-remote/51735249",
 "level": "Senior / management",
 "source": "Reed",
+"travel_minutes": 10,
 "entry": false,
 "remote": true
 },
@@ -767,6 +780,7 @@
 "url": "https://www.reed.co.uk/jobs/life-health-underwriter-remote/57524273",
 "level": "Asks for experience",
 "source": "Reed",
+"travel_minutes": 10,
 "entry": false,
 "remote": true
 },
@@ -783,6 +797,7 @@
 "url": "https://www.reed.co.uk/jobs/remote-adult-social-care-lawyer/57530995",
 "level": "Asks for experience",
 "source": "Reed",
+"travel_minutes": 10,
 "entry": false,
 "remote": true
 },
@@ -799,6 +814,7 @@
 "url": "https://www.reed.co.uk/jobs/building-services-design-engineer-electrical-remote/57531373",
 "level": "Senior / management",
 "source": "Reed",
+"travel_minutes": 10,
 "entry": false,
 "remote": true
 },
@@ -815,6 +831,7 @@
 "url": "https://www.reed.co.uk/jobs/senior-aws-devops-engineer-fully-remote/57531599",
 "level": "Senior / management",
 "source": "Reed",
+"travel_minutes": 10,
 "entry": false,
 "remote": true
 },
@@ -831,22 +848,7 @@
 "url": "https://www.reed.co.uk/jobs/employment-solicitor-fully-remote-flexible-working-hours-up-to-10000/57586036",
 "level": "Senior / management",
 "source": "Reed",
-"entry": false,
-"remote": true
-},
-{
-"id": "reed:57533360",
-"go": "4gzu3wkb",
-"place": "Margate",
-"title": "Tax Consultant - Fully Remote",
-"employer": "Robert Walters",
-"town": "Remote (UK)",
-"pay": "£40,000–£60,000/yr",
-"hours": "",
-"closing": "2026-12-17",
-"url": "https://www.reed.co.uk/jobs/tax-consultant-fully-remote/57533360",
-"level": "Senior / management",
-"source": "Reed",
+"travel_minutes": 10,
 "entry": false,
 "remote": true
 },
@@ -863,6 +865,24 @@
 "url": "https://www.reed.co.uk/jobs/temporary-document-controller-remote/57534910",
 "level": "Senior / management",
 "source": "Reed",
+"travel_minutes": 10,
+"entry": false,
+"remote": true
+},
+{
+"id": "reed:57533360",
+"go": "4gzu3wkb",
+"place": "Margate",
+"title": "Tax Consultant - Fully Remote",
+"employer": "Robert Walters",
+"town": "Remote (UK)",
+"pay": "£40,000–£60,000/yr",
+"hours": "",
+"closing": "2026-12-17",
+"url": "https://www.reed.co.uk/jobs/tax-consultant-fully-remote/57533360",
+"level": "Senior / management",
+"source": "Reed",
+"travel_minutes": 10,
 "entry": false,
 "remote": true
 },
@@ -879,6 +899,7 @@
 "url": "https://www.reed.co.uk/jobs/tribunal-ehcco-remote-working/57533418",
 "level": "Needs experience",
 "source": "Reed",
+"travel_minutes": 10,
 "entry": false,
 "remote": true
 },
@@ -895,6 +916,7 @@
 "url": "https://www.reed.co.uk/jobs/remote-working-catastrophic-injury-solicitor/57582293",
 "level": "Senior / management",
 "source": "Reed",
+"travel_minutes": 10,
 "entry": false,
 "remote": true
 },
@@ -911,6 +933,7 @@
 "url": "https://www.reed.co.uk/jobs/ar-billing-temp-100-remote/57532797",
 "level": "Needs experience",
 "source": "Reed",
+"travel_minutes": 10,
 "entry": false,
 "remote": true
 },
@@ -927,6 +950,7 @@
 "url": "https://www.reed.co.uk/jobs/part-time-credit-controller-fully-remote/57584556",
 "level": "Senior / management",
 "source": "Reed",
+"travel_minutes": 10,
 "entry": false,
 "remote": true
 },
@@ -943,6 +967,7 @@
 "url": "https://www.reed.co.uk/jobs/m-a-advisory-director--fully-remote--uk-wide/57541836",
 "level": "Senior / management",
 "source": "Reed",
+"travel_minutes": 10,
 "entry": false,
 "remote": true
 },
@@ -959,6 +984,7 @@
 "url": "https://www.reed.co.uk/jobs/m-a-advisory-senior-manager--fully-remote--uk-wide/57541838",
 "level": "Senior / management",
 "source": "Reed",
+"travel_minutes": 10,
 "entry": false,
 "remote": true
 },
@@ -975,6 +1001,24 @@
 "url": "https://www.reed.co.uk/jobs/fully-remote-residential-conveyancing-solicitor-chartered-legal-executive-leading-regional-firm/57599507",
 "level": "Senior / management",
 "source": "Reed",
+"travel_minutes": 10,
+"entry": false,
+"remote": true
+},
+{
+"id": "reed:57602916",
+"go": "4v3qz48k",
+"place": "Margate",
+"title": "In House Employment Solicitor - Remote Working",
+"employer": "qed legal",
+"town": "Remote (UK)",
+"pay": "£40,000–£70,000/yr",
+"hours": "",
+"closing": "2026-12-21",
+"url": "https://www.reed.co.uk/jobs/in-house-employment-solicitor-remote-working/57602916",
+"level": "Senior / management",
+"source": "Reed",
+"travel_minutes": 10,
 "entry": false,
 "remote": true
 },
@@ -991,6 +1035,7 @@
 "url": "https://www.reed.co.uk/jobs/paraplanner-remote/57552539",
 "level": "Needs experience",
 "source": "Reed",
+"travel_minutes": 10,
 "entry": false,
 "remote": true
 },
@@ -1007,6 +1052,7 @@
 "url": "https://www.reed.co.uk/jobs/remote-planning-support-officer/57551784",
 "level": "Senior / management",
 "source": "Reed",
+"travel_minutes": 10,
 "entry": false,
 "remote": true
 },
@@ -1023,6 +1069,7 @@
 "url": "https://www.reed.co.uk/jobs/remote-audit-accounts-manager/57555044",
 "level": "Senior / management",
 "source": "Reed",
+"travel_minutes": 10,
 "entry": false,
 "remote": true
 },
@@ -1039,6 +1086,7 @@
 "url": "https://www.reed.co.uk/jobs/audit-accounts-manager-fully-remote/57555255",
 "level": "Senior / management",
 "source": "Reed",
+"travel_minutes": 10,
 "entry": false,
 "remote": true
 },
@@ -1055,6 +1103,7 @@
 "url": "https://www.reed.co.uk/jobs/administrator-remote/57557985",
 "level": "Needs experience",
 "source": "Reed",
+"travel_minutes": 10,
 "entry": false,
 "remote": true
 },
@@ -1071,6 +1120,7 @@
 "url": "https://www.reed.co.uk/jobs/salesforce-engineer-remoteuk/57558448",
 "level": "Senior / management",
 "source": "Reed",
+"travel_minutes": 10,
 "entry": false,
 "remote": true
 },
@@ -1087,6 +1137,7 @@
 "url": "https://www.reed.co.uk/jobs/education-coordinator-fully-remote/57602489",
 "level": "Senior / management",
 "source": "Reed",
+"travel_minutes": 10,
 "entry": false,
 "remote": true
 },
@@ -1103,6 +1154,7 @@
 "url": "https://www.reed.co.uk/jobs/sc-technical-architect-fully-remote/57558616",
 "level": "Senior / management",
 "source": "Reed",
+"travel_minutes": 10,
 "entry": false,
 "remote": true
 },
@@ -1119,6 +1171,7 @@
 "url": "https://www.reed.co.uk/jobs/apprenticeship-funding-audit-officer-remote/57559470",
 "level": "Needs experience",
 "source": "Reed",
+"travel_minutes": 10,
 "entry": false,
 "remote": true
 },
@@ -1135,6 +1188,7 @@
 "url": "https://www.reed.co.uk/jobs/interim-head-of-finance-part-time-fully-remote/57603135",
 "level": "Senior / management",
 "source": "Reed",
+"travel_minutes": 10,
 "entry": false,
 "remote": true
 },
@@ -1151,6 +1205,7 @@
 "url": "https://www.reed.co.uk/jobs/inbound-lead-management-client-conversion/57557547",
 "level": "Senior / management",
 "source": "Reed",
+"travel_minutes": 10,
 "entry": false,
 "remote": true
 },
@@ -1167,12 +1222,13 @@
 "url": "https://www.reed.co.uk/jobs/remote-paraplanner/57561099",
 "level": "Higher pay",
 "source": "Reed",
+"travel_minutes": 10,
 "entry": false,
 "remote": true
 },
 {
-"id": "reed:57582066",
-"go": "cbe5qfsv",
+"id": "reed:57582040",
+"go": "25ggphlp",
 "place": "Margate",
 "title": "HR Consultant - Fully Remote",
 "employer": "Reed",
@@ -1180,9 +1236,10 @@
 "pay": "£50,000/yr",
 "hours": "",
 "closing": "2026-12-24",
-"url": "https://www.reed.co.uk/jobs/hr-consultant-fully-remote/57582066",
+"url": "https://www.reed.co.uk/jobs/hr-consultant-fully-remote/57582040",
 "level": "Senior / management",
 "source": "Reed",
+"travel_minutes": 10,
 "entry": false,
 "remote": true
 },
@@ -1199,6 +1256,7 @@
 "url": "https://www.reed.co.uk/jobs/building-services-engineer-remote/57279702",
 "level": "Senior / management",
 "source": "Reed",
+"travel_minutes": 10,
 "entry": false,
 "remote": true
 },
@@ -1215,6 +1273,7 @@
 "url": "https://www.reed.co.uk/jobs/senior-devops-engineer-aws-remote/57564123",
 "level": "Senior / management",
 "source": "Reed",
+"travel_minutes": 10,
 "entry": false,
 "remote": true
 },
@@ -1231,6 +1290,7 @@
 "url": "https://www.reed.co.uk/jobs/infrastructure-penetration-tester--remote/57565962",
 "level": "Higher pay",
 "source": "Reed",
+"travel_minutes": 10,
 "entry": false,
 "remote": true
 },
@@ -1247,6 +1307,7 @@
 "url": "https://www.reed.co.uk/jobs/111-health-advisor-remote/57620918",
 "level": "Senior / management",
 "source": "Reed",
+"travel_minutes": 10,
 "entry": false,
 "remote": true
 },
@@ -1263,6 +1324,7 @@
 "url": "https://www.reed.co.uk/jobs/cfoo-charity--non-profit-fully-remote/57566650",
 "level": "Higher pay",
 "source": "Reed",
+"travel_minutes": 10,
 "entry": false,
 "remote": true
 },
@@ -1279,6 +1341,7 @@
 "url": "https://www.reed.co.uk/jobs/product-data-specialist-remote/57572456",
 "level": "Senior / management",
 "source": "Reed",
+"travel_minutes": 10,
 "entry": false,
 "remote": true
 },
@@ -1295,6 +1358,7 @@
 "url": "https://www.reed.co.uk/jobs/personal-injury-paralegal-remote/57571029",
 "level": "Senior / management",
 "source": "Reed",
+"travel_minutes": 10,
 "entry": false,
 "remote": true
 },
@@ -1311,6 +1375,7 @@
 "url": "https://www.reed.co.uk/jobs/serious-injury-fee-earner-remote/57571485",
 "level": "Higher pay",
 "source": "Reed",
+"travel_minutes": 10,
 "entry": false,
 "remote": true
 },
@@ -1327,6 +1392,7 @@
 "url": "https://www.reed.co.uk/jobs/pega-lead-decisioning-architect-lda-remote/57580404",
 "level": "Senior / management",
 "source": "Reed",
+"travel_minutes": 10,
 "entry": false,
 "remote": true
 },
@@ -1343,6 +1409,7 @@
 "url": "https://www.reed.co.uk/jobs/content-manager-remote/57585090",
 "level": "Senior / management",
 "source": "Reed",
+"travel_minutes": 10,
 "entry": false,
 "remote": true
 },
@@ -1359,6 +1426,7 @@
 "url": "https://www.reed.co.uk/jobs/private-client-lawyer-remote/56972058",
 "level": "Higher pay",
 "source": "Reed",
+"travel_minutes": 10,
 "entry": false,
 "remote": true
 },
@@ -1375,6 +1443,7 @@
 "url": "https://www.reed.co.uk/jobs/remote-working-employment-solicitor/57581609",
 "level": "Senior / management",
 "source": "Reed",
+"travel_minutes": 10,
 "entry": false,
 "remote": true
 },
@@ -1391,6 +1460,7 @@
 "url": "https://www.reed.co.uk/jobs/eu-lifecyle-demand-planner-remote/57584751",
 "level": "Senior / management",
 "source": "Reed",
+"travel_minutes": 10,
 "entry": false,
 "remote": true
 },
@@ -1407,6 +1477,7 @@
 "url": "https://www.reed.co.uk/jobs/saas-ux-ui-designer-remote-uk/57582465",
 "level": "Senior / management",
 "source": "Reed",
+"travel_minutes": 10,
 "entry": false,
 "remote": true
 },
@@ -1423,6 +1494,7 @@
 "url": "https://www.reed.co.uk/jobs/nec-applications-change-specialist-remote/57589741",
 "level": "Senior / management",
 "source": "Reed",
+"travel_minutes": 10,
 "entry": false,
 "remote": true
 },
@@ -1439,6 +1511,7 @@
 "url": "https://www.reed.co.uk/jobs/remote-paraplanner/57431945",
 "level": "Needs a qualification",
 "source": "Reed",
+"travel_minutes": 10,
 "entry": false,
 "remote": true
 },
@@ -1455,6 +1528,7 @@
 "url": "https://www.reed.co.uk/jobs/tax-manager-fully-remote/57624418",
 "level": "Senior / management",
 "source": "Reed",
+"travel_minutes": 10,
 "entry": false,
 "remote": true
 },
@@ -1471,6 +1545,7 @@
 "url": "https://www.reed.co.uk/jobs/nec-housing-management-system-specialist-remote/57591098",
 "level": "Senior / management",
 "source": "Reed",
+"travel_minutes": 10,
 "entry": false,
 "remote": true
 },
@@ -1487,6 +1562,7 @@
 "url": "https://www.reed.co.uk/jobs/remote-lead-generation-executive/57597599",
 "level": "Senior / management",
 "source": "Reed",
+"travel_minutes": 10,
 "entry": false,
 "remote": true
 },
@@ -1503,6 +1579,7 @@
 "url": "https://www.reed.co.uk/jobs/trainee-financial-adviser-remote-desk-based/57596715",
 "level": "Higher pay",
 "source": "Reed",
+"travel_minutes": 10,
 "entry": false,
 "remote": true
 },
@@ -1519,6 +1596,7 @@
 "url": "https://www.reed.co.uk/jobs/conveyancing-solicitor-fully-remote/52419449",
 "level": "Senior / management",
 "source": "Reed",
+"travel_minutes": 10,
 "entry": false,
 "remote": true
 },
@@ -1535,6 +1613,7 @@
 "url": "https://www.reed.co.uk/jobs/remote-physiotherapist/57463713",
 "level": "Senior / management",
 "source": "Reed",
+"travel_minutes": 10,
 "entry": false,
 "remote": true
 },
@@ -1551,6 +1630,7 @@
 "url": "https://www.reed.co.uk/jobs/remote-senior-financial-accountant/57451227",
 "level": "Senior / management",
 "source": "Reed",
+"travel_minutes": 10,
 "entry": false,
 "remote": true
 },
@@ -1567,6 +1647,7 @@
 "url": "https://www.reed.co.uk/jobs/subsidence-desk-technician-remote/57603317",
 "level": "Senior / management",
 "source": "Reed",
+"travel_minutes": 10,
 "entry": false,
 "remote": true
 },
@@ -1583,6 +1664,7 @@
 "url": "https://www.reed.co.uk/jobs/employment-lawyer-fully-remote/57603283",
 "level": "Asks for experience",
 "source": "Reed",
+"travel_minutes": 10,
 "entry": false,
 "remote": true
 },
@@ -1599,22 +1681,7 @@
 "url": "https://www.reed.co.uk/jobs/tax-technology-lead-software-fully-remote/57602396",
 "level": "Senior / management",
 "source": "Reed",
-"entry": false,
-"remote": true
-},
-{
-"id": "reed:57602117",
-"go": "bf8jszm7",
-"place": "Margate",
-"title": "HR Business Partner, EMEA, Perm, Remote",
-"employer": "Fetch Recruitment",
-"town": "Remote (UK)",
-"pay": "£65,000–£70,000/yr",
-"hours": "",
-"closing": "2027-01-04",
-"url": "https://www.reed.co.uk/jobs/hr-business-partner-emea-perm-remote/57602117",
-"level": "Senior / management",
-"source": "Reed",
+"travel_minutes": 10,
 "entry": false,
 "remote": true
 },
@@ -1631,6 +1698,24 @@
 "url": "https://www.reed.co.uk/jobs/business-analyst-itom-servicenow-uk-remote/57601828",
 "level": "Senior / management",
 "source": "Reed",
+"travel_minutes": 10,
+"entry": false,
+"remote": true
+},
+{
+"id": "reed:57602117",
+"go": "bf8jszm7",
+"place": "Margate",
+"title": "HR Business Partner, EMEA, Perm, Remote",
+"employer": "Fetch Recruitment",
+"town": "Remote (UK)",
+"pay": "£65,000–£70,000/yr",
+"hours": "",
+"closing": "2027-01-04",
+"url": "https://www.reed.co.uk/jobs/hr-business-partner-emea-perm-remote/57602117",
+"level": "Senior / management",
+"source": "Reed",
+"travel_minutes": 10,
 "entry": false,
 "remote": true
 },
@@ -1647,6 +1732,7 @@
 "url": "https://www.reed.co.uk/jobs/corporate-business-sales-executive-remote/57453797",
 "level": "Senior / management",
 "source": "Reed",
+"travel_minutes": 10,
 "entry": false,
 "remote": true
 },
@@ -1663,6 +1749,7 @@
 "url": "https://www.reed.co.uk/jobs/remote-paraplanner/57605165",
 "level": "Higher pay",
 "source": "Reed",
+"travel_minutes": 10,
 "entry": false,
 "remote": true
 },
@@ -1679,6 +1766,7 @@
 "url": "https://www.reed.co.uk/jobs/technical-sales-representative-german-speaking-remote/57607408",
 "level": "Higher pay",
 "source": "Reed",
+"travel_minutes": 10,
 "entry": false,
 "remote": true
 },
@@ -1695,6 +1783,7 @@
 "url": "https://www.reed.co.uk/jobs/private-client-paralegal-will-writer/57607402",
 "level": "Senior / management",
 "source": "Reed",
+"travel_minutes": 10,
 "entry": false,
 "remote": true
 },
@@ -1711,6 +1800,7 @@
 "url": "https://www.reed.co.uk/jobs/paraplanner-remote/57190298",
 "level": "Needs experience",
 "source": "Reed",
+"travel_minutes": 10,
 "entry": false,
 "remote": true
 },
@@ -1727,6 +1817,7 @@
 "url": "https://www.reed.co.uk/jobs/remote-financial-planner/57612463",
 "level": "Senior / management",
 "source": "Reed",
+"travel_minutes": 10,
 "entry": false,
 "remote": true
 },
@@ -1743,6 +1834,7 @@
 "url": "https://www.reed.co.uk/jobs/senior-software-engineer-london-remote/57613421",
 "level": "Senior / management",
 "source": "Reed",
+"travel_minutes": 10,
 "entry": false,
 "remote": true
 },
@@ -1759,6 +1851,7 @@
 "url": "https://www.reed.co.uk/jobs/remote-sales-executive/57616587",
 "level": "Senior / management",
 "source": "Reed",
+"travel_minutes": 10,
 "entry": false,
 "remote": true
 },
@@ -1775,6 +1868,7 @@
 "url": "https://www.reed.co.uk/jobs/internal-recruiter-technology-life-sciences-remote/57617568",
 "level": "Asks for experience",
 "source": "Reed",
+"travel_minutes": 10,
 "entry": false,
 "remote": true
 },
@@ -1791,6 +1885,7 @@
 "url": "https://www.reed.co.uk/jobs/azure-databricks-platform-engineer-remote/57620000",
 "level": "Senior / management",
 "source": "Reed",
+"travel_minutes": 10,
 "entry": false,
 "remote": true
 },
@@ -1807,6 +1902,24 @@
 "url": "https://www.reed.co.uk/jobs/remote-aat-accountancy-tutor-assessor/57620703",
 "level": "Senior / management",
 "source": "Reed",
+"travel_minutes": 10,
+"entry": false,
+"remote": true
+},
+{
+"id": "reed:57619549",
+"go": "42zoxnyl",
+"place": "Margate",
+"title": "Talent Partner/Talent Acquisition Partner (Remote)",
+"employer": "Additional Resources",
+"town": "Remote (UK)",
+"pay": "£300–£350/day",
+"hours": "",
+"closing": "2027-01-08",
+"url": "https://www.reed.co.uk/jobs/talent-partner-talent-acquisition-partner-remote/57619549",
+"level": "Senior / management",
+"source": "Reed",
+"travel_minutes": 10,
 "entry": false,
 "remote": true
 },
@@ -1823,6 +1936,7 @@
 "url": "https://www.reed.co.uk/jobs/seo-director/57563347",
 "level": "Senior / management",
 "source": "Reed",
+"travel_minutes": 10,
 "entry": false,
 "remote": true
 },
@@ -1839,6 +1953,7 @@
 "url": "https://www.reed.co.uk/jobs/corporate-solicitor-fully-remote/57626179",
 "level": "Senior / management",
 "source": "Reed",
+"travel_minutes": 10,
 "entry": false,
 "remote": true
 },
@@ -1855,6 +1970,7 @@
 "url": "https://www.reed.co.uk/jobs/fully-remote-commercial-property-solicitor/57624983",
 "level": "Senior / management",
 "source": "Reed",
+"travel_minutes": 10,
 "entry": false,
 "remote": true
 },
@@ -1871,6 +1987,7 @@
 "url": "https://www.reed.co.uk/jobs/hr-assistant-part-time-remote/57623480",
 "level": "Needs experience",
 "source": "Reed",
+"travel_minutes": 10,
 "entry": false,
 "remote": true
 },
@@ -1887,6 +2004,7 @@
 "url": "https://www.reed.co.uk/jobs/employment-solicitor-fully-remote-non-contentious/57625542",
 "level": "Senior / management",
 "source": "Reed",
+"travel_minutes": 10,
 "entry": false,
 "remote": true
 },
@@ -1903,6 +2021,7 @@
 "url": "https://www.reed.co.uk/jobs/infrastructure-engineer-remote/57558147",
 "level": "Senior / management",
 "source": "Reed",
+"travel_minutes": 10,
 "entry": false,
 "remote": true
 }

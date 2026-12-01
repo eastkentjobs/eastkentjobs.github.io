@@ -3,9 +3,17 @@
   "fail_streak": 0,
   "failed_today": false,
   "first_seen": "2026-11-28",
-  "last_count": 8,
-  "last_found": "2026-11-30",
-  "secs": 11.4
+  "last_count": 7,
+  "last_found": "2026-12-01",
+  "secs": 11.3
+ },
+ "Abercrombie & Fitch": {
+  "fail_streak": 0,
+  "failed_today": false,
+  "first_seen": "2026-12-01",
+  "last_count": 12,
+  "last_found": "2026-12-01",
+  "secs": 12.0
  },
  "Achieve Together": {
   "fail_streak": 0,
@@ -20,40 +28,48 @@
   "failed_today": false,
   "first_seen": "2026-11-28",
   "last_count": 8,
-  "last_found": "2026-11-30",
-  "secs": 160.7
+  "last_found": "2026-12-01",
+  "secs": 1.5
  },
  "Asda": {
   "fail_streak": 0,
   "failed_today": false,
   "first_seen": "2026-11-28",
-  "last_count": 6,
-  "last_found": "2026-11-30",
-  "secs": 32.6
+  "last_count": 5,
+  "last_found": "2026-12-01",
+  "secs": 0.5
  },
  "Avante Care and Support": {
   "fail_streak": 0,
   "failed_today": false,
   "first_seen": "2026-11-28",
   "last_count": 2,
-  "last_found": "2026-11-30",
-  "secs": 14.3
+  "last_found": "2026-12-01",
+  "secs": 1.7
  },
  "B&M": {
   "fail_streak": 0,
   "failed_today": false,
   "first_seen": "2026-11-28",
   "last_count": 1,
-  "last_found": "2026-11-30",
-  "secs": 0.7
+  "last_found": "2026-12-01",
+  "secs": 403.7
  },
  "Barchester care homes": {
   "fail_streak": 0,
   "failed_today": false,
   "first_seen": "2026-11-28",
-  "last_count": 12,
-  "last_found": "2026-11-30",
-  "secs": 547.6
+  "last_count": 10,
+  "last_found": "2026-12-01",
+  "secs": 1.3
+ },
+ "Barratt Developments": {
+  "fail_streak": 0,
+  "failed_today": false,
+  "first_seen": "2026-12-01",
+  "last_count": 0,
+  "last_found": "",
+  "secs": 0.8
  },
  "Bellway": {
   "fail_streak": 0,
@@ -61,7 +77,7 @@
   "first_seen": "2026-11-30",
   "last_count": 0,
   "last_found": "",
-  "secs": 0.6
+  "secs": 0.5
  },
  "Better (GLL)": {
   "fail_streak": 0,
@@ -77,7 +93,7 @@
   "first_seen": "2026-11-28",
   "last_count": 0,
   "last_found": "",
-  "secs": 13.4
+  "secs": 0.8
  },
  "Bidvest Noonan": {
   "fail_streak": 0,
@@ -85,7 +101,7 @@
   "first_seen": "2026-11-30",
   "last_count": 0,
   "last_found": "",
-  "secs": 2.1
+  "secs": 2.4
  },
  "Biffa": {
   "fail_streak": 0,
@@ -93,23 +109,23 @@
   "first_seen": "2026-11-28",
   "last_count": 0,
   "last_found": "",
-  "secs": 0.1
+  "secs": 0.2
  },
  "Boots": {
   "fail_streak": 0,
   "failed_today": false,
   "first_seen": "2026-11-28",
   "last_count": 3,
-  "last_found": "2026-11-30",
-  "secs": 67.3
+  "last_found": "2026-12-01",
+  "secs": 0.8
  },
  "Boots Opticians": {
   "fail_streak": 0,
   "failed_today": false,
   "first_seen": "2026-11-28",
-  "last_count": 0,
-  "last_found": "2026-11-29",
-  "secs": 150.6
+  "last_count": 3,
+  "last_found": "2026-12-01",
+  "secs": 171.7
  },
  "Brewdog": {
   "fail_streak": 0,
@@ -127,21 +143,36 @@
   "last_found": "",
   "secs": 187.9
  },
+ "Bupa care homes": {
+  "fail_streak": 1,
+  "failed_today": true,
+  "first_seen": "2026-12-01",
+  "last_count": 0,
+  "last_found": ""
+ },
+ "Calvin Klein / Tommy Hilfiger (PVH)": {
+  "fail_streak": 0,
+  "failed_today": false,
+  "first_seen": "2026-12-01",
+  "last_count": 0,
+  "last_found": "",
+  "secs": 1.8
+ },
  "Card Factory": {
   "fail_streak": 0,
   "failed_today": false,
   "first_seen": "2026-11-28",
   "last_count": 0,
   "last_found": "",
-  "secs": 8.6
+  "secs": 0.9
  },
  "Care UK": {
   "fail_streak": 0,
   "failed_today": false,
   "first_seen": "2026-11-28",
   "last_count": 10,
-  "last_found": "2026-11-30",
-  "secs": 3.5
+  "last_found": "2026-12-01",
+  "secs": 2.3
  },
  "Caring Homes": {
   "fail_streak": 0,
@@ -149,7 +180,7 @@
   "first_seen": "2026-11-30",
   "last_count": 0,
   "last_found": "",
-  "secs": 6.3
+  "secs": 1.7
  },
  "Carlisle Support Services": {
   "fail_streak": 0,
@@ -164,35 +195,58 @@
   "failed_today": false,
   "first_seen": "2026-11-28",
   "last_count": 18,
-  "last_found": "2026-11-30",
-  "secs": 2.2
+  "last_found": "2026-12-01",
+  "secs": 2.8
  },
  "Churchill Group": {
   "fail_streak": 0,
   "failed_today": false,
   "first_seen": "2026-11-28",
-  "last_count": 3,
-  "last_found": "2026-11-30",
-  "secs": 135.0
+  "last_count": 8,
+  "last_found": "2026-12-01",
+  "secs": 5.4
+ },
+ "Claire's": {
+  "fail_streak": 0,
+  "failed_today": false,
+  "first_seen": "2026-12-01",
+  "last_count": 0,
+  "last_found": "",
+  "secs": 0.8
+ },
+ "Clarion Housing": {
+  "fail_streak": 0,
+  "failed_today": false,
+  "first_seen": "2026-12-01",
+  "last_count": 0,
+  "last_found": "",
+  "secs": 1.0
  },
  "Co-op": {
   "fail_streak": 0,
   "failed_today": false,
   "first_seen": "2026-11-28",
   "last_count": 2,
-  "last_found": "2026-11-30",
-  "secs": 6.8
+  "last_found": "2026-12-01",
+  "secs": 6.2
  },
  "Compass Group (Chartwells, Eurest, Medirest)": {
   "fail_streak": 0,
   "failed_today": false,
   "first_seen": "2026-11-28",
   "last_count": 16,
-  "last_found": "2026-11-30",
-  "secs": 473.3
+  "last_found": "2026-12-01",
+  "secs": 1.3
+ },
+ "Concentrix UK": {
+  "fail_streak": 1,
+  "failed_today": true,
+  "first_seen": "2026-12-01",
+  "last_count": 0,
+  "last_found": ""
  },
  "Costa Coffee": {
-  "fail_streak": 5,
+  "fail_streak": 6,
   "failed_today": true,
   "first_seen": "2026-11-28",
   "last_count": 0,
@@ -205,7 +259,7 @@
   "first_seen": "2026-11-28",
   "last_count": 0,
   "last_found": "",
-  "secs": 0.7
+  "secs": 0.6
  },
  "C\u00f4te": {
   "fail_streak": 0,
@@ -215,13 +269,28 @@
   "last_found": "",
   "secs": 152.5
  },
+ "DS Smith Kemsley": {
+  "fail_streak": 1,
+  "failed_today": true,
+  "first_seen": "2026-12-01",
+  "last_count": 0,
+  "last_found": ""
+ },
+ "David Lloyd": {
+  "fail_streak": 0,
+  "failed_today": false,
+  "first_seen": "2026-12-01",
+  "last_count": 3,
+  "last_found": "2026-12-01",
+  "secs": 18.0
+ },
  "Demelza": {
   "fail_streak": 0,
   "failed_today": false,
   "first_seen": "2026-11-28",
   "last_count": 2,
-  "last_found": "2026-11-30",
-  "secs": 0.5
+  "last_found": "2026-12-01",
+  "secs": 0.6
  },
  "Domino's UK": {
   "fail_streak": 0,
@@ -229,31 +298,47 @@
   "first_seen": "2026-11-30",
   "last_count": 0,
   "last_found": "",
-  "secs": 10.2
+  "secs": 0.7
  },
  "East Kent College Group": {
   "fail_streak": 0,
   "failed_today": false,
   "first_seen": "2026-11-28",
   "last_count": 7,
-  "last_found": "2026-11-30",
-  "secs": 27.9
+  "last_found": "2026-12-01",
+  "secs": 0.6
+ },
+ "East Kent Colleges Group": {
+  "fail_streak": 0,
+  "failed_today": false,
+  "first_seen": "2026-12-01",
+  "last_count": 7,
+  "last_found": "2026-12-01",
+  "secs": 1.1
  },
  "English Heritage": {
   "fail_streak": 0,
   "failed_today": false,
   "first_seen": "2026-11-28",
-  "last_count": 1,
+  "last_count": 0,
   "last_found": "2026-11-30",
-  "secs": 0.8
+  "secs": 1.2
  },
  "Eurofins UK": {
   "fail_streak": 0,
   "failed_today": false,
   "first_seen": "2026-11-28",
   "last_count": 2,
-  "last_found": "2026-11-30",
-  "secs": 0.2
+  "last_found": "2026-12-01",
+  "secs": 0.3
+ },
+ "FatFace": {
+  "fail_streak": 0,
+  "failed_today": false,
+  "first_seen": "2026-12-01",
+  "last_count": 0,
+  "last_found": "",
+  "secs": 95.5
  },
  "FedEx": {
   "fail_streak": 0,
@@ -261,15 +346,15 @@
   "first_seen": "2026-11-28",
   "last_count": 0,
   "last_found": "",
-  "secs": 4.9
+  "secs": 1.6
  },
  "Find an apprenticeship": {
   "fail_streak": 0,
   "failed_today": false,
   "first_seen": "2026-11-28",
   "last_count": 17,
-  "last_found": "2026-11-30",
-  "secs": 13.1
+  "last_found": "2026-12-01",
+  "secs": 10.4
  },
  "First Bus": {
   "fail_streak": 0,
@@ -279,13 +364,21 @@
   "last_found": "",
   "secs": 102.6
  },
+ "Five Guys": {
+  "fail_streak": 0,
+  "failed_today": false,
+  "first_seen": "2026-12-01",
+  "last_count": 2,
+  "last_found": "2026-12-01",
+  "secs": 131.8
+ },
  "Fowler Welch": {
   "fail_streak": 0,
   "failed_today": false,
   "first_seen": "2026-11-28",
   "last_count": 3,
-  "last_found": "2026-11-30",
-  "secs": 0.6
+  "last_found": "2026-12-01",
+  "secs": 0.8
  },
  "Freedom Leisure": {
   "fail_streak": 0,
@@ -293,7 +386,7 @@
   "first_seen": "2026-11-30",
   "last_count": 0,
   "last_found": "",
-  "secs": 0.3
+  "secs": 0.5
  },
  "Gail's Bakery": {
   "fail_streak": 0,
@@ -303,29 +396,36 @@
   "last_found": "",
   "secs": 152.8
  },
+ "Gap": {
+  "fail_streak": 1,
+  "failed_today": true,
+  "first_seen": "2026-12-01",
+  "last_count": 0,
+  "last_found": ""
+ },
  "Greene King": {
   "fail_streak": 0,
   "failed_today": false,
   "first_seen": "2026-11-29",
   "last_count": 4,
-  "last_found": "2026-11-30",
-  "secs": 2.5
+  "last_found": "2026-12-01",
+  "secs": 3.8
  },
  "Greggs": {
   "fail_streak": 0,
   "failed_today": false,
   "first_seen": "2026-11-28",
   "last_count": 1,
-  "last_found": "2026-11-30",
-  "secs": 371.1
+  "last_found": "2026-12-01",
+  "secs": 349.5
  },
  "HRGO Recruitment": {
   "fail_streak": 0,
   "failed_today": false,
   "first_seen": "2026-11-29",
   "last_count": 32,
-  "last_found": "2026-11-30",
-  "secs": 117.4
+  "last_found": "2026-12-01",
+  "secs": 85.3
  },
  "HUGO BOSS": {
   "fail_streak": 0,
@@ -340,16 +440,16 @@
   "failed_today": false,
   "first_seen": "2026-11-28",
   "last_count": 1,
-  "last_found": "2026-11-30",
+  "last_found": "2026-12-01",
   "secs": 8.2
  },
  "Harvester / Toby Carvery / Miller & Carter (M&B)": {
   "fail_streak": 0,
   "failed_today": false,
   "first_seen": "2026-11-28",
-  "last_count": 3,
-  "last_found": "2026-11-30",
-  "secs": 1.0
+  "last_count": 4,
+  "last_found": "2026-12-01",
+  "secs": 1.4
  },
  "Hobbycraft": {
   "fail_streak": 0,
@@ -357,7 +457,7 @@
   "first_seen": "2026-11-28",
   "last_count": 0,
   "last_found": "",
-  "secs": 0.8
+  "secs": 0.6
  },
  "Hollywood Bowl": {
   "fail_streak": 0,
@@ -365,7 +465,7 @@
   "first_seen": "2026-11-28",
   "last_count": 0,
   "last_found": "",
-  "secs": 0.5
+  "secs": 0.6
  },
  "Hotel Chocolat": {
   "fail_streak": 0,
@@ -373,7 +473,7 @@
   "first_seen": "2026-11-28",
   "last_count": 0,
   "last_found": "",
-  "secs": 23.4
+  "secs": 21.6
  },
  "ICTS UK": {
   "fail_streak": 0,
@@ -381,7 +481,7 @@
   "first_seen": "2026-11-28",
   "last_count": 0,
   "last_found": "",
-  "secs": 3.7
+  "secs": 1.6
  },
  "Iceland / The Food Warehouse": {
   "fail_streak": 0,
@@ -389,7 +489,7 @@
   "first_seen": "2026-11-28",
   "last_count": 0,
   "last_found": "",
-  "secs": 1.0
+  "secs": 0.8
  },
  "JD Sports": {
   "fail_streak": 0,
@@ -405,23 +505,23 @@
   "first_seen": "2026-11-28",
   "last_count": 0,
   "last_found": "",
-  "secs": 49.0
+  "secs": 0.3
  },
  "KFC": {
   "fail_streak": 0,
   "failed_today": false,
   "first_seen": "2026-11-28",
   "last_count": 2,
-  "last_found": "2026-11-30",
-  "secs": 0.4
+  "last_found": "2026-12-01",
+  "secs": 0.6
  },
  "Kent County Council": {
   "fail_streak": 0,
   "failed_today": false,
   "first_seen": "2026-11-29",
-  "last_count": 13,
-  "last_found": "2026-11-30",
-  "secs": 39.0
+  "last_count": 12,
+  "last_found": "2026-12-01",
+  "secs": 41.1
  },
  "Kent Fire and Rescue": {
   "fail_streak": 0,
@@ -429,7 +529,7 @@
   "first_seen": "2026-11-28",
   "last_count": 0,
   "last_found": "",
-  "secs": 3.3
+  "secs": 2.7
  },
  "Kids Planet": {
   "fail_streak": 0,
@@ -452,8 +552,8 @@
   "failed_today": false,
   "first_seen": "2026-11-28",
   "last_count": 1,
-  "last_found": "2026-11-30",
-  "secs": 0.8
+  "last_found": "2026-12-01",
+  "secs": 1.2
  },
  "Kuehne+Nagel": {
   "fail_streak": 0,
@@ -477,7 +577,15 @@
   "first_seen": "2026-11-28",
   "last_count": 0,
   "last_found": "",
-  "secs": 0.9
+  "secs": 0.7
+ },
+ "Lindt": {
+  "fail_streak": 0,
+  "failed_today": false,
+  "first_seen": "2026-12-01",
+  "last_count": 0,
+  "last_found": "",
+  "secs": 1.1
  },
  "M&S": {
   "fail_streak": 0,
@@ -487,21 +595,53 @@
   "last_found": "2026-11-28",
   "secs": 0.5
  },
+ "MCR Property Group": {
+  "fail_streak": 0,
+  "failed_today": false,
+  "first_seen": "2026-12-01",
+  "last_count": 7,
+  "last_found": "2026-12-01",
+  "secs": 1.0
+ },
  "Marston's": {
   "fail_streak": 0,
   "failed_today": false,
   "first_seen": "2026-11-28",
-  "last_count": 8,
-  "last_found": "2026-11-30",
-  "secs": 200.5
+  "last_count": 5,
+  "last_found": "2026-12-01",
+  "secs": 0.8
+ },
+ "McArthurGlen (Ashford Designer Outlet)": {
+  "fail_streak": 0,
+  "failed_today": false,
+  "first_seen": "2026-12-01",
+  "last_count": 0,
+  "last_found": "",
+  "secs": 0.3
  },
  "McDonald's": {
   "fail_streak": 0,
   "failed_today": false,
   "first_seen": "2026-11-28",
   "last_count": 2,
-  "last_found": "2026-11-30",
-  "secs": 0.7
+  "last_found": "2026-12-01",
+  "secs": 0.8
+ },
+ "Mears Group": {
+  "fail_streak": 0,
+  "failed_today": false,
+  "first_seen": "2026-12-01",
+  "last_count": 2,
+  "last_found": "2026-12-01",
+  "secs": 6.8
+ },
+ "Medivet": {
+  "fail_streak": 0,
+  "failed_today": false,
+  "first_seen": "2026-12-01",
+  "last_count": 2,
+  "last_found": "2026-12-01",
+  "secs": 6.5
  },
  "Mencap": {
   "fail_streak": 0,
@@ -509,23 +649,31 @@
   "first_seen": "2026-11-28",
   "last_count": 0,
   "last_found": "",
-  "secs": 27.5
+  "secs": 0.9
  },
  "Morrisons": {
   "fail_streak": 0,
   "failed_today": false,
   "first_seen": "2026-11-28",
-  "last_count": 4,
+  "last_count": 0,
   "last_found": "2026-11-30",
+  "secs": 0.5
+ },
+ "Moss": {
+  "fail_streak": 0,
+  "failed_today": false,
+  "first_seen": "2026-12-01",
+  "last_count": 0,
+  "last_found": "",
   "secs": 0.6
  },
  "NHS Jobs": {
   "fail_streak": 0,
   "failed_today": false,
   "first_seen": "2026-11-28",
-  "last_count": 169,
-  "last_found": "2026-11-30",
-  "secs": 26.8
+  "last_count": 150,
+  "last_found": "2026-12-01",
+  "secs": 22.7
  },
  "Next": {
   "fail_streak": 0,
@@ -533,15 +681,23 @@
   "first_seen": "2026-11-28",
   "last_count": 0,
   "last_found": "",
-  "secs": 10.4
+  "secs": 9.3
+ },
+ "Nike": {
+  "fail_streak": 0,
+  "failed_today": false,
+  "first_seen": "2026-12-01",
+  "last_count": 0,
+  "last_found": "",
+  "secs": 1.2
  },
  "OCS": {
   "fail_streak": 0,
   "failed_today": false,
   "first_seen": "2026-11-28",
-  "last_count": 4,
-  "last_found": "2026-11-30",
-  "secs": 787.7
+  "last_count": 5,
+  "last_found": "2026-12-01",
+  "secs": 5.5
  },
  "Ocado": {
   "fail_streak": 0,
@@ -549,7 +705,7 @@
   "first_seen": "2026-11-28",
   "last_count": 0,
   "last_found": "",
-  "secs": 0.2
+  "secs": 0.1
  },
  "Octopus Energy": {
   "fail_streak": 0,
@@ -557,7 +713,7 @@
   "first_seen": "2026-11-28",
   "last_count": 0,
   "last_found": "",
-  "secs": 0.6
+  "secs": 0.8
  },
  "One Stop": {
   "fail_streak": 0,
@@ -565,15 +721,47 @@
   "first_seen": "2026-11-28",
   "last_count": 0,
   "last_found": "",
-  "secs": 1.2
+  "secs": 0.9
+ },
+ "PUMA": {
+  "fail_streak": 0,
+  "failed_today": false,
+  "first_seen": "2026-12-01",
+  "last_count": 0,
+  "last_found": "",
+  "secs": 1.1
+ },
+ "Pfizer Sandwich": {
+  "fail_streak": 0,
+  "failed_today": false,
+  "first_seen": "2026-12-01",
+  "last_count": 1,
+  "last_found": "2026-12-01",
+  "secs": 6.9
+ },
+ "Pfizer UK": {
+  "fail_streak": 0,
+  "failed_today": false,
+  "first_seen": "2026-12-01",
+  "last_count": 1,
+  "last_found": "2026-12-01",
+  "secs": 7.2
+ },
+ "Phase Eight / Hobbs / Whistles (TFG London)": {
+  "fail_streak": 0,
+  "failed_today": false,
+  "first_seen": "2026-12-01",
+  "last_count": 0,
+  "last_found": "",
+  "secs": 1.6
  },
  "PizzaExpress": {
   "fail_streak": 0,
   "failed_today": false,
   "first_seen": "2026-11-28",
   "last_count": 2,
-  "last_found": "2026-11-30",
-  "secs": 27.9
+  "last_found": "2026-12-01",
+  "secs": 0.6
  },
  "Poundstretcher": {
   "fail_streak": 0,
@@ -581,7 +769,7 @@
   "first_seen": "2026-11-28",
   "last_count": 0,
   "last_found": "",
-  "secs": 11.6
+  "secs": 10.6
  },
  "Premier Inn / Beefeater / Brewers Fayre (Whitbread)": {
   "fail_streak": 0,
@@ -591,13 +779,21 @@
   "last_found": "",
   "secs": 40.2
  },
+ "Pret A Manger": {
+  "fail_streak": 0,
+  "failed_today": false,
+  "first_seen": "2026-12-01",
+  "last_count": 1,
+  "last_found": "2026-12-01",
+  "secs": 7.2
+ },
  "Primark": {
   "fail_streak": 0,
   "failed_today": false,
   "first_seen": "2026-11-28",
   "last_count": 0,
   "last_found": "",
-  "secs": 0.1
+  "secs": 0.7
  },
  "PureGym": {
   "fail_streak": 0,
@@ -611,25 +807,25 @@
   "fail_streak": 0,
   "failed_today": false,
   "first_seen": "2026-11-28",
-  "last_count": 471,
-  "last_found": "2026-11-30",
-  "secs": 607.8
+  "last_count": 482,
+  "last_found": "2026-12-01",
+  "secs": 568.2
  },
  "Royal Mail": {
   "fail_streak": 0,
   "failed_today": false,
   "first_seen": "2026-11-28",
   "last_count": 9,
-  "last_found": "2026-11-30",
-  "secs": 35.8
+  "last_found": "2026-12-01",
+  "secs": 36.7
  },
  "Sainsbury's": {
   "fail_streak": 0,
   "failed_today": false,
   "first_seen": "2026-11-28",
   "last_count": 1,
-  "last_found": "2026-11-30",
-  "secs": 558.3
+  "last_found": "2026-12-01",
+  "secs": 235.4
  },
  "Securitas UK": {
   "fail_streak": 0,
@@ -637,7 +833,7 @@
   "first_seen": "2026-11-30",
   "last_count": 0,
   "last_found": "",
-  "secs": 0.4
+  "secs": 0.5
  },
  "Selco": {
   "fail_streak": 0,
@@ -651,9 +847,16 @@
   "fail_streak": 0,
   "failed_today": false,
   "first_seen": "2026-11-28",
-  "last_count": 14,
-  "last_found": "2026-11-30",
-  "secs": 0.9
+  "last_count": 13,
+  "last_found": "2026-12-01",
+  "secs": 10.3
+ },
+ "Skechers": {
+  "fail_streak": 1,
+  "failed_today": true,
+  "first_seen": "2026-12-01",
+  "last_count": 0,
+  "last_found": ""
  },
  "Smyths Toys": {
   "fail_streak": 0,
@@ -661,15 +864,23 @@
   "first_seen": "2026-11-28",
   "last_count": 0,
   "last_found": "2026-11-29",
-  "secs": 0.7
+  "secs": 0.8
+ },
+ "Southeastern Railway": {
+  "fail_streak": 0,
+  "failed_today": false,
+  "first_seen": "2026-12-01",
+  "last_count": 1,
+  "last_found": "2026-12-01",
+  "secs": 1.1
  },
  "Specsavers": {
   "fail_streak": 0,
   "failed_today": false,
   "first_seen": "2026-11-28",
-  "last_count": 7,
-  "last_found": "2026-11-30",
-  "secs": 1.0
+  "last_count": 6,
+  "last_found": "2026-12-01",
+  "secs": 1.2
  },
  "Staffline": {
   "fail_streak": 0,
@@ -677,23 +888,23 @@
   "first_seen": "2026-11-30",
   "last_count": 0,
   "last_found": "",
-  "secs": 10.1
+  "secs": 9.5
  },
  "TK Maxx / Homesense": {
   "fail_streak": 0,
   "failed_today": false,
   "first_seen": "2026-11-28",
   "last_count": 1,
-  "last_found": "2026-11-30",
-  "secs": 49.4
+  "last_found": "2026-12-01",
+  "secs": 37.8
  },
  "Teaching Vacancies": {
   "fail_streak": 0,
   "failed_today": false,
   "first_seen": "2026-11-28",
   "last_count": 26,
-  "last_found": "2026-11-30",
-  "secs": 58.1
+  "last_found": "2026-12-01",
+  "secs": 55.2
  },
  "Tesco": {
   "fail_streak": 0,
@@ -701,15 +912,23 @@
   "first_seen": "2026-11-28",
   "last_count": 0,
   "last_found": "2026-11-28",
-  "secs": 1.3
+  "secs": 1.1
+ },
+ "The Forward Trust": {
+  "fail_streak": 0,
+  "failed_today": false,
+  "first_seen": "2026-12-01",
+  "last_count": 6,
+  "last_found": "2026-12-01",
+  "secs": 0.9
  },
  "The Range": {
   "fail_streak": 0,
   "failed_today": false,
   "first_seen": "2026-11-28",
   "last_count": 2,
-  "last_found": "2026-11-30",
-  "secs": 0.7
+  "last_found": "2026-12-01",
+  "secs": 0.6
  },
  "The Restaurant Group (Frankie & Benny's)": {
   "fail_streak": 0,
@@ -725,7 +944,7 @@
   "first_seen": "2026-11-28",
   "last_count": 0,
   "last_found": "2026-11-29",
-  "secs": 0.7
+  "secs": 67.8
  },
  "Travelodge": {
   "fail_streak": 0,
@@ -733,7 +952,7 @@
   "first_seen": "2026-11-28",
   "last_count": 0,
   "last_found": "",
-  "secs": 11.6
+  "secs": 324.0
  },
  "Turtle Bay": {
   "fail_streak": 0,
@@ -748,7 +967,7 @@
   "failed_today": false,
   "first_seen": "2026-11-30",
   "last_count": 4,
-  "last_found": "2026-11-30",
+  "last_found": "2026-12-01",
   "secs": 1.0
  },
  "Vattenfall UK": {
@@ -759,6 +978,22 @@
   "last_found": "",
   "secs": 145.2
  },
+ "Veolia UK": {
+  "fail_streak": 0,
+  "failed_today": false,
+  "first_seen": "2026-12-01",
+  "last_count": 1,
+  "last_found": "2026-12-01",
+  "secs": 6.5
+ },
+ "Viatris": {
+  "fail_streak": 0,
+  "failed_today": false,
+  "first_seen": "2026-12-01",
+  "last_count": 1,
+  "last_found": "2026-12-01",
+  "secs": 6.3
+ },
  "WHSmith": {
   "fail_streak": 0,
   "failed_today": false,
@@ -767,13 +1002,21 @@
   "last_found": "",
   "secs": 0.4
  },
+ "Wagamama": {
+  "fail_streak": 0,
+  "failed_today": false,
+  "first_seen": "2026-12-01",
+  "last_count": 2,
+  "last_found": "2026-12-01",
+  "secs": 2.4
+ },
  "Waitrose / John Lewis": {
   "fail_streak": 0,
   "failed_today": false,
   "first_seen": "2026-11-28",
   "last_count": 0,
   "last_found": "",
-  "secs": 31.3
+  "secs": 0.9
  },
  "Warburtons": {
   "fail_streak": 0,
@@ -789,23 +1032,31 @@
   "first_seen": "2026-11-28",
   "last_count": 0,
   "last_found": "",
-  "secs": 5.5
+  "secs": 0.3
  },
  "Wetherspoon": {
   "fail_streak": 0,
   "failed_today": false,
   "first_seen": "2026-11-28",
-  "last_count": 9,
-  "last_found": "2026-11-30",
-  "secs": 0.5
+  "last_count": 4,
+  "last_found": "2026-12-01",
+  "secs": 0.6
+ },
+ "White Stuff": {
+  "fail_streak": 0,
+  "failed_today": false,
+  "first_seen": "2026-12-01",
+  "last_count": 1,
+  "last_found": "2026-12-01",
+  "secs": 0.7
  },
  "Wickes / Toolstation / Travis Perkins": {
   "fail_streak": 0,
   "failed_today": false,
   "first_seen": "2026-11-28",
-  "last_count": 7,
-  "last_found": "2026-11-30",
-  "secs": 0.7
+  "last_count": 5,
+  "last_found": "2026-12-01",
+  "secs": 1.0
  },
  "Wildwood Trust": {
   "fail_streak": 0,
@@ -813,15 +1064,15 @@
   "first_seen": "2026-11-30",
   "last_count": 0,
   "last_found": "",
-  "secs": 1.2
+  "secs": 0.3
  },
  "Zizzi": {
   "fail_streak": 0,
   "failed_today": false,
   "first_seen": "2026-11-28",
   "last_count": 3,
-  "last_found": "2026-11-30",
-  "secs": 24.5
+  "last_found": "2026-12-01",
+  "secs": 2.6
  },
  "iLoF": {
   "fail_streak": 0,
@@ -829,6 +1080,6 @@
   "first_seen": "2026-11-28",
   "last_count": 0,
   "last_found": "",
-  "secs": 0.2
+  "secs": 0.3
  }
 }
