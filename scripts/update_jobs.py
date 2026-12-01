@@ -742,7 +742,13 @@ NOT_A_JOB = re.compile(r"^(?:contact(?: us)?|about(?: us)?|faqs?|help|cookies?(?
                        r"accessibility(?: statement)?|log ?in|sign ?in|register|registration|search|home|news|blog|benefits|"
                        r"(?:using|use of) ai\b.*|guidance(?: for applicants)?|application process|how to apply|applying|"
                        r"current vacancies|vacancies|all jobs|job alerts?|jobs by (?:email|rss)|working (?:at|for|with) us|why work.*|"
-                       r"our (?:people|values|culture|benefits)|meet the team|life at .*|equality.*|diversity.*|modern slavery.*)$", re.I)
+                       r"our (?:people|values|culture|benefits)|meet the team|life at .*|equality.*|diversity.*|modern slavery.*|"
+                       r"saved (?:jobs|vacancies|searches)|shortlist(?:ed)?(?: jobs)?|my (?:jobs|applications|account|profile|shortlist)|"
+                       r"favourites?|job basket|view (?:all|more) (?:jobs|vacancies)|see all (?:jobs|vacancies)|search (?:jobs|vacancies)|"
+                       r"back to (?:search|results|jobs|vacancies)|create (?:an )?account|forgot(?:ten)? password|apply now)$", re.I)
+# links that are site pages, whatever their words say
+NOT_A_JOB_URL = re.compile(r"[?&](?:SavedVacancies|saved|shortlist|favourites?)=|/(?:login|signin|sign-in|register|account|my-?account|"
+                           r"saved-?jobs|shortlist|basket|candidate/(?:login|register))(?:[/?#.]|$)", re.I)
 
 
 def not_a_job(title):
@@ -757,7 +763,7 @@ def not_a_job(title):
 
 def classify(job, cfg, today):
     """Return (keep, reason, flags)."""
-    bad = not_a_job(job.get("title"))
+    bad = not_a_job(job.get("title")) or ("a website page, not an advert" if NOT_A_JOB_URL.search(job.get("url") or "") else "")
     if bad:
         return False, bad, {}
     from platforms import foreign
@@ -1228,7 +1234,8 @@ def main():
             except (OSError, ValueError):
                 continue
             carried = [j for j in prev.get("jobs", []) if j.get("source") in gap and j["id"] not in have
-                       and (j.get("closing") or "9999") > str(today) and not not_a_job(j.get("title"))]
+                       and (j.get("closing") or "9999") > str(today) and not not_a_job(j.get("title"))
+                       and not NOT_A_JOB_URL.search(j.get("url") or "")]
             target += carried
             have |= {j["id"] for j in carried}
             print(f"Kept {len(carried)} {label} jobs from yesterday for feeds that failed or ran out of time today")
