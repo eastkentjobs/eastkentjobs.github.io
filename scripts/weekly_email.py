@@ -1,7 +1,7 @@
 """
 Weekly email to front of house: everything to print for the Jobcentre this week, so nobody has to fetch it.
 
-Sent once a week (the first morning update of each week, normally Monday) through Brevo's email service:
+Sent once a week by the Monday morning update (or the next update if Monday's didn't run) through Brevo's email service:
   * the hot jobs sheet (PDF)
   * only the NEW noticeboard cards (A3 and A4, for green card) - cards still open stay up
   * which numbered cards to take down and put up
@@ -100,6 +100,9 @@ def main():
         sent = {}
     if sent.get("week") == week and not a.force:
         print(f"This week's email (w/c {week}) has already been sent")
+        return
+    if dt.date.today() < dt.date.fromisoformat(week) and not a.force:
+        print(f"Next week's sheets are ready; the email goes on Monday ({nice(week)})")
         return
     key, frm, to = (os.environ.get(k, "").strip() for k in ("BREVO_API_KEY", "EMAIL_FROM", "EMAIL_TO"))
     if not (key and frm and to):
