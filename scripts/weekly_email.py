@@ -84,6 +84,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--preview", action="store_true")
     ap.add_argument("--force", action="store_true")
+    ap.add_argument("--no-record", action="store_true", help="a test: don't mark this week as sent")
     a = ap.parse_args()
     week, subject, body, att = build()
     if not week:
@@ -103,6 +104,8 @@ def main():
     key, frm, to = (os.environ.get(k, "").strip() for k in ("BREVO_API_KEY", "EMAIL_FROM", "EMAIL_TO"))
     if not (key and frm and to):
         print("Weekly email not set up yet (needs BREVO_API_KEY, EMAIL_FROM and EMAIL_TO secrets) - skipped")
+        if a.no_record:
+            sys.exit(1)       # a test run should show red when it can't send
         return
     r = requests.post("https://api.brevo.com/v3/smtp/email", timeout=60, headers={"api-key": key, "accept": "application/json"},
                       json={"sender": {"name": "East Kent Jobs", "email": frm},
@@ -110,10 +113,12 @@ def main():
                             "subject": subject, "htmlContent": body, "attachment": att})
     if r.status_code >= 300:
         sys.exit(f"Email not sent: {r.status_code} {r.text[:300]}")
+    print(f"Sent: {subject} ({len(att)} attachments) to {to}")
+    if a.no_record:
+        return
     os.makedirs(os.path.dirname(SENT), exist_ok=True)
     json.dump({"week": week, "sent": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"), "subject": subject},
               open(SENT, "w", encoding="utf-8"))
-    print(f"Sent: {subject} ({len(att)} attachments)")
 
 
 if __name__ == "__main__":
