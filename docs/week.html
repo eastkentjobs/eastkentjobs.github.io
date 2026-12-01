@@ -63,10 +63,12 @@
   <p class="small" id="whostarted"></p>
   <p class="small" id="health" style="display:none;background:#fff4d6;border:1px solid #f1d78a;border-radius:8px;padding:10px 12px;color:#5c4400"></p>
   <p style="margin-top:18px"><a class="btn blue" id="hotdl" href="usb/hot-jobs-this-week.pdf" download="Hot jobs this week.pdf"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg> Download hot jobs this week (PDF)</a></p>
-  <p style="margin-top:10px">Noticeboard cards this week (different jobs from the TV and the hot sheet), 18 &times; 9 cm, cut along the dotted lines. Print at &ldquo;Actual size&rdquo;.<br>
-  <a class="btn green" href="usb/job-cards-A3-green-card.pdf" download="Job cards A3 for green card.pdf">A3 green card (6 a sheet)</a>
-  <a class="btn green" href="usb/job-cards-A4-green-card.pdf" download="Job cards A4 for green card.pdf">A4 green card (3 a sheet)</a>
-  <a class="btn" href="usb/job-cards-A4-plain-paper.pdf" download="Job cards A4 plain paper.pdf">A4 plain paper (prints the green)</a></p>
+  <div style="margin-top:14px" id="cards"><b>Noticeboard cards</b> (numbered; different jobs from the TV and the hot sheet)
+  <p id="cardswap" style="margin:6px 0">Loading this week's cards&hellip;</p>
+  <a class="btn green" href="usb/job-cards-A3-green-card.pdf" download="New job cards A3 for green card.pdf">New cards: A3 green card (6 a sheet)</a>
+  <a class="btn green" href="usb/job-cards-A4-green-card.pdf" download="New job cards A4 for green card.pdf">New cards: A4 green card (3 a sheet)</a>
+  <a class="btn" href="usb/job-cards-A4-plain-paper.pdf" download="New job cards A4 plain paper.pdf">New cards: A4 plain paper</a>
+  <br><small>Print at &ldquo;Actual size&rdquo;, cut along the dotted lines. Lost a card? <a href="usb/job-cards-all-A4-green-card.pdf" download="All job cards A4.pdf">Every card this week (A4)</a></small></div>
   <p class="small">This week's 6 best local jobs on one A4 page, with QR codes, ready to print for the desk. A new sheet every Monday morning. <a href="hot.html" target="_blank" rel="noopener">See it first</a></p>
   <p class="small" style="margin-top:22px">Want to check a job? See the <a href="./?rotate=0">live board</a>.<br>
      Helping someone change sector? Use <a href="pathway/"><b>Pathway</b></a> – upload a CV or tick past jobs to see their best routes.</p>
@@ -137,6 +139,17 @@
   setInterval(checkStatus, 60000);
   // when an update finishes while the page is open, refresh the video info lines
   setInterval(() => location.reload(), 15 * 60000);
+</script>
+<script>
+  // which numbered noticeboard cards to swap this week
+  fetch("cards-week.json", { cache: "no-store" }).then(r => r.json()).then(c => {
+    const el = document.getElementById("cardswap"), esc = t => String(t).replace(/[&<>]/g, m => ({"&":"&amp;","<":"&lt;",">":"&gt;"}[m]));
+    const fresh = (c.jobs || []).filter(j => j.new), down = c.take_down || [];
+    if (!fresh.length) { el.textContent = "No changes this week: every card stays up."; return; }
+    el.innerHTML = (down.length ? "<b>Take down:</b> " + down.map(j => `No. ${j.n} ${esc(j.title)} (${esc(j.employer)})`).join(", ") + "<br>" : "")
+      + "<b>Put up:</b> " + fresh.map(j => `No. ${j.n} ${esc(j.title)} (${esc(j.employer)})`).join(", ")
+      + (fresh.length < (c.jobs || []).length ? `<br>The other ${(c.jobs || []).length - fresh.length} cards stay up.` : "");
+  }).catch(() => { document.getElementById("cardswap").textContent = ""; });
 </script>
 <script>
   // name the hot jobs download after its week, e.g. "Hot jobs w-c 30 Nov.pdf"

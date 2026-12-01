@@ -95,6 +95,7 @@ SENIOR_TITLES = [
     r"\bdeputy\b", r"\bdirector\b", r"\bconsultant\b", r"\bteacher\b", r"\blecturer\b", r"\bnurse\b",
     r"\bmidwife\b", r"\bengineer\b", r"\bsurgeon\b", r"\bparamedic\b", r"\b(?:anp|acp)\b", r"\bphysio",
     r"\b(?:gp|doctor|psychiatrist|dermatologist|physician|pharmacist|gastroenterologist)\b",
+    r"\b(?:optometrist|audiologist|dentist|radiographer|paramedic|midwife|veterinary surgeon|vet surgeon|dispensing optician)\b",
     r"\bsolicitor\b", r"\btherapist\b", r"\banalyst\b", r"\baccountant\b", r"\bcontroller\b",
     r"\bspecialist\b", r"\bpractitioner\b", r"\bco-?ordinator\b", r"\bofficer\b",
     r"\bplanner\b", r"\bbuyer\b", r"\bdesigner\b", r"\bdeveloper\b", r"\bfellow\b", r"\blocum\b",
@@ -619,8 +620,9 @@ def write_hot_week(today, force=False):
                 + (6 if "£" in (j.get("pay") or "") else 0) + (3 if hourly(j.get("pay")) >= 12.71 else 0)
                 - (10 if j.get("licence") or j.get("card") else 0))
 
+    staying = {j["id"] for j in staying_cards(jobs, end)}      # cards still up on the noticeboard: not on the hot sheet too
     ok = [j for j in jobs if j.get("go") and j.get("qr") and not j.get("closing_estimated") and not j.get("listed_only")
-          and (j.get("closing") or "") >= str(end)]
+          and (j.get("closing") or "") >= str(end) and j["id"] not in staying]
     picked, emps, titles = [], set(), set()
     for j in sorted(ok, key=lambda j: (-score(j), j.get("closing", ""), j.get("title", ""))):
         e = re.sub(r"\b(ltd|limited|plc|group|uk)\b|[^a-z]", "", (j.get("employer") or "").lower())
@@ -636,9 +638,22 @@ def write_hot_week(today, force=False):
                   fh, ensure_ascii=False, separators=(",", ":"))
     print(f"hot-week.json: {len(picked)} hot jobs for w/c {start} (from {len(ok)} open all week)")
 
+def staying_cards(jobs, end):
+    """Last week's noticeboard cards whose job is still advertised and open until the end of this week:
+    they stay up (same number), so no paper is wasted."""
+    try:
+        old = json.load(open(os.path.join(ROOT, "docs", "cards-week.json"), encoding="utf-8")).get("jobs", [])
+    except (OSError, ValueError):
+        return []
+    now = {j["id"]: j for j in jobs}
+    return [dict(now[c["id"]], n=c["n"], new=False) for c in old
+            if c.get("n") and c["id"] in now and (now[c["id"]].get("closing") or "9999") >= str(end)]
+
+
 def write_cards_week(today, force=False):
-    """docs/cards-week.json - the week's job cards for the "Jobs on offer in your area" noticeboard.
-    Picked once a week, straight after the hot jobs (never the same jobs), open until the week's end."""
+    """docs/cards-week.json - the numbered job cards on the "Jobs on offer in your area" noticeboard.
+    Each Monday: a card whose job is still open all week stays up with its number; a closed one is replaced by
+    a new job with the same number, so only the new cards need printing. Never the same jobs as the hot sheet."""
     from job_cards import pick
     path = os.path.join(ROOT, "docs", "cards-week.json")
     try:
@@ -646,6 +661,7 @@ def write_cards_week(today, force=False):
     except (OSError, ValueError):
         hot = {}
     start = hot.get("week_start") or str(today - dt.timedelta(days=today.weekday()))
+    end = dt.date.fromisoformat(hot.get("week_end") or str(dt.date.fromisoformat(start) + dt.timedelta(days=6)))
     try:
         old = json.load(open(path, encoding="utf-8"))
     except (OSError, ValueError):
@@ -653,17 +669,25 @@ def write_cards_week(today, force=False):
     if not force and old.get("week_start") == start and old.get("jobs"):
         for j in old["jobs"]:
             j["qr"] = qr_for(j["id"], j.get("url", ""))[0]
-        picked = old["jobs"]
-        print(f"cards-week.json: keeping this week's {len(picked)} cards (w/c {start})")
-    else:
-        jobs = json.load(open(os.path.join(ROOT, "docs", "jobs.json"), encoding="utf-8"))["jobs"]
-        end = dt.date.fromisoformat(hot.get("week_end") or str(dt.date.fromisoformat(start) + dt.timedelta(days=6)))
-        picked = pick(jobs, today, int(json.load(open(os.path.join(ROOT, "config.json"), encoding="utf-8")).get("cards_per_week", 12)),
-                      until=end, exclude={j["id"] for j in hot.get("jobs", [])})
-        print(f"cards-week.json: {len(picked)} noticeboard cards for w/c {start}")
+        with open(path, "w", encoding="utf-8") as fh:
+            json.dump(old, fh, ensure_ascii=False, separators=(",", ":"))
+        print(f"cards-week.json: keeping this week's {len(old['jobs'])} cards (w/c {start})")
+        return
+    jobs = json.load(open(os.path.join(ROOT, "docs", "jobs.json"), encoding="utf-8"))["jobs"]
+    count = int(json.load(open(os.path.join(ROOT, "config.json"), encoding="utf-8")).get("cards_per_week", 12))
+    staying = [] if force else staying_cards(jobs, end)
+    free = [n for n in range(1, count + 1) if n not in {c["n"] for c in staying}]
+    fresh = pick(jobs, today, len(free), until=end + dt.timedelta(days=7),      # new cards: open at least two weeks, so they last
+                 exclude={j["id"] for j in hot.get("jobs", [])} | {c["id"] for c in staying})
+    cards = staying + [dict(j, n=n, new=True) for n, j in zip(free, fresh)]
+    cards.sort(key=lambda c: c["n"])
+    gone = [{"n": c["n"], "title": c["title"], "employer": c["employer"]} for c in old.get("jobs", [])
+            if c.get("n") and c["n"] in free]
     with open(path, "w", encoding="utf-8") as fh:
-        json.dump({"week_start": start, "made": old.get("made") if picked is old.get("jobs") else str(today), "jobs": picked},
+        json.dump({"week_start": start, "made": str(today), "jobs": cards, "take_down": gone},
                   fh, ensure_ascii=False, separators=(",", ":"))
+    print(f"cards-week.json w/c {start}: {len(staying)} cards stay up, {len(fresh)} new "
+          f"(numbers {', '.join(str(c['n']) for c in cards if c['new']) or 'none'})")
 
 
 def mark_paper_jobs():

@@ -116,9 +116,10 @@ def main():
             print("Could not make the hot jobs PDF:", e)
         # this week's noticeboard cards (scripts/job_cards.py), ready to print onto green card or plain paper
         import subprocess, sys as _sys
-        for args, name in ((["--sheet", "A3L", "--plain"], "job-cards-A3-green-card.pdf"),
+        for args, name in ((["--sheet", "A3L", "--plain"], "job-cards-A3-green-card.pdf"),     # this week's new cards only
                            (["--sheet", "A4", "--plain"], "job-cards-A4-green-card.pdf"),
-                           (["--sheet", "A4"], "job-cards-A4-plain-paper.pdf")):
+                           (["--sheet", "A4"], "job-cards-A4-plain-paper.pdf"),
+                           (["--sheet", "A4", "--plain", "--all"], "job-cards-all-A4-green-card.pdf")):   # every card (one went missing)
             r = subprocess.run([_sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), "job_cards.py"), "--week",
                                 *args, "--out", os.path.join(DOCS, "usb", name)], capture_output=True, text=True)
             print(r.stdout.splitlines()[0] if r.returncode == 0 and r.stdout else f"Could not make {name}: {r.stderr[-300:]}")

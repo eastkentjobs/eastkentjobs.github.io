@@ -37,13 +37,14 @@ def pick(jobs, today, count, min_days=7, until=None, exclude=()):
     ok = [j for j in jobs if (j.get("closing") or "9999") >= soon and j.get("title") and j.get("employer") and j.get("qr")
           and j.get("id") not in exclude
           and not AGENCY.search(j["employer"]) and not re.search(r"randstad|darcy ?brook|superior healthcare", j["employer"], re.I)
-          and "/" not in (j.get("place") or "") and not under_minimum(j.get("pay") or "")]
+          and "/" not in (j.get("place") or "") and not under_minimum(j.get("pay") or "")
+          and not re.search(r"optometrist|optician|dentist|pharmacist|nurse\b", j["title"], re.I)]
     # nearest first; a real pay figure and a real closing date help people decide, so those go first at each distance
     ok.sort(key=lambda j: (int(j.get("travel_minutes") or 99) // 15, (j.get("pay") or "See advert") == "See advert",
                            bool(j.get("closing_estimated")), j.get("closing") or ""))
     out, seen = [], set()
     for j in ok:
-        key = re.sub(r"\W+", "", j["employer"].lower())[:14]
+        key = (re.sub(r"^the\s+", "", j["employer"].lower()).split() or [""])[0]      # "Barchester Healthcare" = "Barchester care homes"
         if key in seen:
             continue
         seen.add(key)
@@ -105,6 +106,10 @@ def card(c, j, x, y, w, h, plain=False):
         lines.append(hours)
     pay = j.get("pay") or ""
     lines.append(pay if pay and pay != "See advert" else "Pay: see advert")
+    if j.get("n"):       # card number, so staff know which card to swap each week
+        c.setFillColor(black)
+        c.setFont("Helvetica-Bold", 12)
+        c.drawRightString(x + w - pad, y + h - pad - 8, f"No. {j['n']}")
     # title
     title, ts = fit(c, j["title"], "Helvetica-Bold", 21 if h >= 80 * mm else 16, text_w)
     c.setFillColor(black)
@@ -121,7 +126,7 @@ def card(c, j, x, y, w, h, plain=False):
         c.drawString(x + pad, yy, t)
         yy -= step
     # QR on a white square so it scans well on green
-    qx, qy = x + w - pad - qr_box, y + (h - qr_box) / 2 + 2 * mm
+    qx, qy = x + w - pad - qr_box, y + (h - qr_box) / 2 - 1 * mm
     c.setFillColor(white)
     c.rect(qx - 1.5 * mm, qy - 1.5 * mm, qr_box + 3 * mm, qr_box + 3 * mm, stroke=0, fill=1)
     draw_qr(c, j["qr"]["path"], j["qr"]["size"], qx, qy, qr_box)
@@ -137,6 +142,7 @@ def main():
     ap.add_argument("--width-cm", type=float, default=18)
     ap.add_argument("--today")
     ap.add_argument("--week", action="store_true", help="use this week's cards (docs/cards-week.json) instead of picking")
+    ap.add_argument("--all", action="store_true", help="with --week: every card, not just this week's new ones")
     ap.add_argument("--sheet", default="A4", choices=list(SHEETS), help="paper or card size (A3L = A3 sideways)")
     ap.add_argument("--plain", action="store_true", help="for coloured card: no green background printed")
     ap.add_argument("--out", default=os.path.join(ROOT, "job-cards.pdf"))
@@ -144,6 +150,8 @@ def main():
     today = dt.date.fromisoformat(a.today) if a.today else dt.date.today()
     if a.week:
         jobs = json.load(open(os.path.join(ROOT, "docs", "cards-week.json"), encoding="utf-8"))["jobs"]
+        if not a.all:
+            jobs = [j for j in jobs if j.get("new", True)]       # only the cards that need printing this week
     else:
         jobs = pick(json.load(open(os.path.join(ROOT, "docs", "jobs.json"), encoding="utf-8"))["jobs"], today, a.count)
     w, h = a.width_cm * 10 * mm, a.height_cm * 10 * mm
@@ -153,6 +161,9 @@ def main():
     x_left, y_top = (W - cols * w) / 2, (H + rows * h) / 2
     c = canvas.Canvas(a.out, pagesize=(W, H))
     c.setTitle("Job cards for the noticeboard")
+    if not jobs:          # every card stays up this week
+        c.setFont("Helvetica-Bold", 20)
+        c.drawCentredString(W / 2, H / 2, "No new cards this week - every card stays up.")
     for i, j in enumerate(jobs):
         k = i % per
         if i and k == 0:
