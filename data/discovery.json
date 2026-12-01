@@ -3593,5 +3593,13 @@
    "totaljobs.com",
    "uk.indeed.com"
   ]
+ },
+ "Turning Point": {
+  "status": "no readable job feed",
+  "checked": "2026-12-01",
+  "sector": "",
+  "careers": "https://turningpoint.com/",
+  "next_check": "2026-12-15",
+  "seen": []
  }
 }
