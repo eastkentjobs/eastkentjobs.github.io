@@ -3489,11 +3489,11 @@
   "seen": []
  },
  "The Forward Trust": {
-  "status": "ok: vacancy list - added",
+  "status": "switched off by hand: picked up list-view links, not adverts (its jobs come via Reed)",
   "checked": "2026-11-30",
   "sector": "",
   "careers": "https://forwardtrust.org.uk/recruitment",
-  "next_check": "2026-12-30",
+  "next_check": "2027-06-01",
   "seen": [
    "careers.forwardtrust.org.uk"
   ]

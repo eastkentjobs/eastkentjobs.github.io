@@ -745,7 +745,8 @@ NOT_A_JOB = re.compile(r"^(?:contact(?: us)?|about(?: us)?|faqs?|help|cookies?(?
                        r"our (?:people|values|culture|benefits)|meet the team|life at .*|equality.*|diversity.*|modern slavery.*|"
                        r"saved (?:jobs|vacancies|searches)|shortlist(?:ed)?(?: jobs)?|my (?:jobs|applications|account|profile|shortlist)|"
                        r"favourites?|job basket|view (?:all|more) (?:jobs|vacancies)|see all (?:jobs|vacancies)|search (?:jobs|vacancies)|"
-                       r"back to (?:search|results|jobs|vacancies)|create (?:an )?account|forgot(?:ten)? password|apply now)$", re.I)
+                       r"back to (?:search|results|jobs|vacancies)|create (?:an )?account|forgot(?:ten)? password|apply now|"
+                       r"(?:vacancy |job )?search results?|(?:all |current |latest )?(?:jobs|vacancies|opportunities)(?: list)?|job search)$", re.I)
 # links that are site pages, whatever their words say
 NOT_A_JOB_URL = re.compile(r"[?&](?:SavedVacancies|saved|shortlist|favourites?)=|/(?:login|signin|sign-in|register|account|my-?account|"
                            r"saved-?jobs|shortlist|basket|candidate/(?:login|register))(?:[/?#.]|$)", re.I)
@@ -761,6 +762,27 @@ def not_a_job(title):
     return ""
 
 
+# Our village names that are also common elsewhere (Hampton in Middlesex and Virginia, Broomfield in Essex and
+# Colorado, Westwood in LA...). From an employer's own national site they only count with a Kent clue.
+SHARED_NAMES = {"hampton", "broomfield", "westwood", "minster", "greenhill", "monkton", "acol", "blean", "sturry", "hersden", "manston"}
+KENT_CLUE = re.compile(r"\bkent\b|thanet|herne bay|westwood cross|whitstable|canterbury|margate|ramsgate|broadstairs|birchington|"
+                       r"\bCT\s?\d{1,2}\b|\bME\s?\d{1,2}\b", re.I)
+BOARDS = {"Reed", "NHS Jobs", "Teaching Vacancies", "Find an apprenticeship", "Adzuna"}
+
+
+def elsewhere(job, cfg):
+    """True when an employer's own site gives only a place name shared with somewhere outside Kent."""
+    if job.get("source") in BOARDS:
+        return False                       # those searches are already limited to our area
+    loc = job.get("location") or ""
+    hits = {p.lower() for p in cfg["allowed_places"] if re.search(r"\b" + re.escape(p) + r"\b", loc, re.I)}
+    if not hits or not hits <= SHARED_NAMES:
+        return False                       # a clearly local town (Margate, Dover...) is named
+    if re.search(r",\s*\d{5}(?:-\d{4})?\s*$", loc):
+        return True                        # "Hampton, 23666": an American zip code
+    return not KENT_CLUE.search(loc + " " + (job.get("description") or "")[:3000] + " " + (job.get("url") or ""))
+
+
 def classify(job, cfg, today):
     """Return (keep, reason, flags)."""
     bad = not_a_job(job.get("title")) or ("a website page, not an advert" if NOT_A_JOB_URL.search(job.get("url") or "") else "")
@@ -769,6 +791,8 @@ def classify(job, cfg, today):
     from platforms import foreign
     if foreign(job.get("location")):        # Westwood CA, Margate FL, Dover DE... share our town names
         return False, f"outside the UK ({job.get('location')})", {}
+    if elsewhere(job, cfg):
+        return False, f"probably another {job.get('location')} (not in Kent)", {}
     text = f"{job['title']} . {job['description']}"
     if job["id"] in cfg.get("extra_block_ids", []):
         return False, "blocked id", {}

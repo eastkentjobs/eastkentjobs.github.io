@@ -27,7 +27,13 @@ def _ms(v):
 # state/province code; ours never do.
 US_STATES = ("AL|AK|AZ|AR|CA|CO|CT|DE|DC|FL|GA|HI|ID|IL|IN|IA|KS|KY|LA|ME|MD|MA|MI|MN|MS|MO|MT|NE|NV|NH|NJ|NM|NY|NC|ND|OH|OK|OR|"
              "PA|RI|SC|SD|TN|TX|UT|VT|VA|WA|WV|WI|WY|PR|ON|QC|BC|AB|MB|NS|NB|NSW|VIC|QLD")
+STATE_NAMES = ("Alabama|Alaska|Arizona|Arkansas|California|Colorado|Connecticut|Delaware|Florida|Georgia|Hawaii|Idaho|Illinois|Indiana|"
+               "Iowa|Kansas|Kentucky|Louisiana|Maine|Maryland|Massachusetts|Michigan|Minnesota|Mississippi|Missouri|Montana|Nebraska|"
+               "Nevada|New Hampshire|New Jersey|New Mexico|New York|North Carolina|North Dakota|Ohio|Oklahoma|Oregon|Pennsylvania|"
+               "Rhode Island|South Carolina|South Dakota|Tennessee|Texas|Utah|Vermont|Virginia|Washington DC|West Virginia|Wisconsin|"
+               "Wyoming|Ontario|Quebec|British Columbia|Alberta|Queensland|Victoria, Australia")
 FOREIGN = re.compile(r"\b(?:USA|U\.S\.A\.?|United States|Canada|Australia|New Zealand|Ireland|Jamaica|Tasmania)\b|"
+                     r"(?:^|[\s,])(?:" + STATE_NAMES + r")\s*(?:$|[,;/)]|\d)|"       # "Broomfield, Colorado" - not "Georgia House"
                      r",\s*(?:" + US_STATES + r")(?:\s+\d{5}(?:-\d{4})?)?\s*(?:$|[,;/)])|"      # "Dover, DE" / "Margate, FL 33063"
                      r"\bUS-(?:" + US_STATES + r")\b|(?:^|\s)(?:" + US_STATES + r")-[A-Z][a-z]|[a-z]-(?:" + US_STATES + r")$")   # "US-CO-...", "VA-Hampton", "Hampton-VA"
 

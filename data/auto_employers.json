@@ -1030,10 +1030,11 @@
   "row_chars": 600,
   "max_new_pages_per_run": 40,
   "found_local_at_test": 6,
-  "enabled": true,
+  "enabled": false,
   "auto": true,
   "sector": "",
-  "added": "2026-11-30"
+  "added": "2026-11-30",
+  "note": "Switched off 1 Dec 2026: the reader picked up list-view links, not adverts. Its jobs arrive through Reed."
  },
  {
   "name": "MCR Property Group",

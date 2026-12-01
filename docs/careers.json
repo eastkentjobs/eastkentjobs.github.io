@@ -1,6 +1,6 @@
 {
 "updated": "2026-12-01T05:31:11+00:00",
-"count": 469,
+"count": 457,
 "jobs": [
 {
 "id": "reed:57585608",
@@ -273,21 +273,6 @@
 "travel_minutes": 45
 },
 {
-"id": "emp:david lloyd:JR016896",
-"go": "772tklbc",
-"place": "Hampton",
-"title": "Sales Consultant",
-"employer": "David Lloyd",
-"town": "Hampton",
-"pay": "See advert",
-"hours": "Full-time",
-"closing": "2026-12-02",
-"url": "https://davidlloyd.wd3.myworkdayjobs.com/101/job/Hampton/Sales-Consultant_JR016896",
-"level": "Senior / management",
-"source": "David Lloyd",
-"travel_minutes": 30
-},
-{
 "id": "reed:57532802",
 "go": "6lt86rvb",
 "place": "Canterbury",
@@ -540,21 +525,6 @@
 "url": "https://vacancies.2gethersupportsolutions.org/jobs/job/Business-Support-PA-to-the-Director-of-Facilities-Part-Time/860",
 "level": "Senior / management",
 "source": "2gether Support Solutions (East Kent hospitals)",
-"travel_minutes": 30
-},
-{
-"id": "emp:david lloyd:JR04025",
-"go": "b4sf3bon",
-"place": "Hampton",
-"title": "Racquets Manager",
-"employer": "David Lloyd",
-"town": "Hampton",
-"pay": "See advert",
-"hours": "Part-time",
-"closing": "2026-12-03",
-"url": "https://davidlloyd.wd3.myworkdayjobs.com/101/job/Hampton/Racquets-Manager_JR04025",
-"level": "Senior / management",
-"source": "David Lloyd",
 "travel_minutes": 30
 },
 {
@@ -1443,21 +1413,6 @@
 "travel_minutes": 35
 },
 {
-"id": "emp:veolia uk:JR34193",
-"go": "d5f78ew8",
-"place": "Hampton In Arden",
-"title": "HGV Class 1 Driver",
-"employer": "Veolia UK",
-"town": "Hampton",
-"pay": "See advert",
-"hours": "",
-"closing": "2026-12-08",
-"url": "https://veoliauki.wd3.myworkdayjobs.com/VESCareers/job/Hampton-In-Arden/HGV-Class-1-Driver_JR34193",
-"level": "Senior / management",
-"source": "Veolia UK",
-"travel_minutes": 30
-},
-{
 "id": "emp:mears group:REQ0039482",
 "go": "6apsyewy",
 "place": "Broadstairs   Millennium Way",
@@ -1743,21 +1698,6 @@
 "travel_minutes": 45
 },
 {
-"id": "emp:the range:69029",
-"go": "5kmnbigc",
-"place": "The Range Home & Leisure, Greenhill Way, Newton Abbot, TQ12 3SB",
-"title": "Duty Manager",
-"employer": "The Range",
-"town": "Greenhill",
-"pay": "See advert",
-"hours": "",
-"closing": "2026-12-09",
-"url": "https://www.therange.co.uk/careers/?id=69029",
-"level": "Senior / management",
-"source": "The Range",
-"travel_minutes": 25
-},
-{
 "id": "emp:eurofins uk:744000158252754",
 "go": "cltspb0n",
 "place": "Sandwich, England, Sandwich, England, United Kingdom",
@@ -1891,21 +1831,6 @@
 "level": "Senior / management",
 "source": "Caterlink",
 "travel_minutes": 20
-},
-{
-"id": "emp:caterlink:744000160620889",
-"go": "tefau9o",
-"place": "Monkton, England, Monkton, England, United Kingdom",
-"title": "Caterlink - Catering Manager",
-"employer": "Caterlink",
-"town": "Monkton",
-"pay": "See advert",
-"hours": "Part-time",
-"closing": "2026-12-09",
-"url": "https://jobs.smartrecruiters.com/WSHGroup/744000160620889",
-"level": "Senior / management",
-"source": "Caterlink",
-"travel_minutes": 25
 },
 {
 "id": "emp:caterlink:744000160128040",
@@ -2313,21 +2238,6 @@
 "travel_minutes": 45
 },
 {
-"id": "emp:sainsbury's:nsburysjobsjobsdescription400097146",
-"go": "a8jul5zi",
-"place": "Full time Retail Manager Permanent St. Clares Store, Hampton, TW12 1AW",
-"title": "Customer and Trading Manager – Online",
-"employer": "Sainsbury's",
-"town": "Hampton",
-"pay": "See advert",
-"hours": "Full-time",
-"closing": "2026-12-09",
-"url": "https://www.sainsburys.jobs/jobs/description/400097146/",
-"level": "Senior / management",
-"source": "Sainsbury's",
-"travel_minutes": 30
-},
-{
 "id": "emp:greene king:744000162500429",
 "go": "2c5tfzoa",
 "place": "Margate, Kent, Margate, Kent, United Kingdom",
@@ -2448,36 +2358,6 @@
 "travel_minutes": 45
 },
 {
-"id": "emp:abercrombie & fitch:JR102407",
-"go": "daexlbkl",
-"place": "Broomfield, Colorado",
-"title": "Assistant Manager - FlatIron Crossing, Hollister",
-"employer": "Abercrombie & Fitch",
-"town": "Broomfield",
-"pay": "See advert",
-"hours": "Full-time",
-"closing": "2026-12-09",
-"url": "https://abercrombie.wd108.myworkdayjobs.com/anf/job/Broomfield-Colorado/Assistant-Manager---FlatIron-Crossing--Hollister_JR102407",
-"level": "Senior / management",
-"source": "Abercrombie & Fitch",
-"travel_minutes": 30
-},
-{
-"id": "emp:abercrombie & fitch:JR102332",
-"go": "mw6q2ge",
-"place": "Broomfield, Colorado",
-"title": "Assistant Manager - FlatIron Crossing, Abercrombie & Fitch",
-"employer": "Abercrombie & Fitch",
-"town": "Broomfield",
-"pay": "See advert",
-"hours": "Full-time",
-"closing": "2026-12-09",
-"url": "https://abercrombie.wd108.myworkdayjobs.com/anf/job/Broomfield-Colorado/Assistant-Manager---FlatIron-Crossing--Abercrombie---Fitch_JR102332",
-"level": "Senior / management",
-"source": "Abercrombie & Fitch",
-"travel_minutes": 30
-},
-{
 "id": "emp:abercrombie & fitch:JR102314",
 "go": "3gelcivk",
 "place": "Ashford United Kingdom",
@@ -2521,21 +2401,6 @@
 "level": "Senior / management",
 "source": "Abercrombie & Fitch",
 "travel_minutes": 45
-},
-{
-"id": "emp:abercrombie & fitch:JR101871",
-"go": "2h75hwap",
-"place": "Broomfield Colorado",
-"title": "Key Lead - FlatIron Crossing Hollister",
-"employer": "Abercrombie & Fitch",
-"town": "Broomfield",
-"pay": "See advert",
-"hours": "",
-"closing": "2026-12-09",
-"url": "https://abercrombie.wd108.myworkdayjobs.com/anf/job/Broomfield-Colorado/Key-Lead---FlatIron-Crossing--Hollister_JR101871",
-"level": "Senior / management",
-"source": "Abercrombie & Fitch",
-"travel_minutes": 30
 },
 {
 "id": "emp:east kent colleges group:es4967seniornurserypractitionerhtml",
@@ -2626,51 +2491,6 @@
 "level": "Senior / management",
 "source": "White Stuff",
 "travel_minutes": 25
-},
-{
-"id": "emp:five guys:FGFFGKUSP100256en_USRestaurantManager",
-"go": "da4hsrq8",
-"place": "Broomfield, 80021",
-"title": "Restaurant Manager",
-"employer": "Five Guys",
-"town": "Broomfield",
-"pay": "See advert",
-"hours": "Full-time",
-"closing": "2026-12-09",
-"url": "https://careers.fiveguys.com/us/en/job/FGFFGKUSP-100256en_US/Restaurant-Manager",
-"level": "Senior / management",
-"source": "Five Guys",
-"travel_minutes": 30
-},
-{
-"id": "emp:five guys:SHIFT012478",
-"go": "9upyyisi",
-"place": "Hampton, 23666",
-"title": "Shift Manager - 0511",
-"employer": "Five Guys",
-"town": "Hampton",
-"pay": "See advert",
-"hours": "Full-time",
-"closing": "2026-12-09",
-"url": "https://careers.fiveguys.com/us/en/job/FGFFGKUSSHIFT012478EXTERNALENUS/Shift-Manager-0511",
-"level": "Senior / management",
-"source": "Five Guys",
-"travel_minutes": 30
-},
-{
-"id": "emp:the forward trust:cancysearchresultsaspxviewsmalllist",
-"go": "d818de2t",
-"place": "Margate",
-"title": "Vacancy Search Results",
-"employer": "The Forward Trust",
-"town": "Margate",
-"pay": "See advert",
-"hours": "",
-"closing": "2026-12-09",
-"url": "https://careers.forwardtrust.org.uk/vacancies/vacancy-search-results.aspx?view=smalllist",
-"level": "Needs experience",
-"source": "The Forward Trust",
-"travel_minutes": 10
 },
 {
 "id": "reed:57616669",

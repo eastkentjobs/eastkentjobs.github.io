@@ -11,6 +11,7 @@ id, title, employer, pay, hours, location, job_type, posted, closing, descriptio
 import datetime as dt
 import html
 import re
+import urllib.parse
 import time
 import xml.etree.ElementTree as ET
 
@@ -562,6 +563,9 @@ def listing_pages(emp, places, today, cache, log=print):
                 continue
             href = m.group(1) if m.group(1).startswith("http") else base + m.group(1)
             if href in seen:
+                continue
+            # the listing page itself ("?view=list", "?page=2", "?SavedVacancies=true") is not an advert
+            if urllib.parse.urlsplit(href).path.rstrip("/") == urllib.parse.urlsplit(url).path.rstrip("/"):
                 continue
             seen.add(href)
             new += 1
