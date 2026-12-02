@@ -188,13 +188,32 @@ def main():
         return
     key, frm, to = (os.environ.get(k, "").strip() for k in ("BREVO_API_KEY", "EMAIL_FROM", "EMAIL_TO"))
     mj_key, mj_secret = (os.environ.get(k, "").strip() for k in ("MAILJET_API_KEY", "MAILJET_SECRET_KEY"))
-    if not ((key or (mj_key and mj_secret)) and frm and to):
+    smtp_pw = os.environ.get("SMTP_PASSWORD", "").strip()           # an ordinary mailbox, e.g. a free GMX account
+    if not ((key or (mj_key and mj_secret) or smtp_pw) and frm and to):
         print("Weekly email not set up yet (needs BREVO_API_KEY - or MAILJET_API_KEY + MAILJET_SECRET_KEY - "
               "plus EMAIL_FROM and EMAIL_TO secrets) - skipped")
         if a.no_record:
             sys.exit(1)       # a test run should show red when it can't send
         return
     rcpt = [x.strip() for x in to.split(",") if x.strip()]
+    if smtp_pw:      # a mailbox's own outgoing server (GMX: mail.gmx.com, port 587), with real attachments
+        import smtplib
+        from email.message import EmailMessage
+        m = EmailMessage()
+        m["From"], m["To"], m["Subject"] = f"East Kent Jobs <{frm}>", ", ".join(rcpt), subject
+        m.set_content("This week's job sheets to print are attached. (Open in an email app that shows HTML for the full list.)")
+        m.add_alternative(body, subtype="html")
+        for x in att:
+            m.add_attachment(base64.b64decode(x["content"]), maintype="application", subtype="pdf", filename=x["name"])
+        host = os.environ.get("SMTP_HOST", "mail.gmx.com")
+        with smtplib.SMTP(host, int(os.environ.get("SMTP_PORT", "587")), timeout=60) as sv:
+            sv.starttls()
+            sv.login(os.environ.get("SMTP_USER", "").strip() or frm, smtp_pw)
+            sv.send_message(m)
+        print(f"Sent: {subject} ({len(att)} attachments) to {to} via {host}")
+        if not a.no_record:
+            mark_sent(week, host)
+        return
     if key:          # Brevo
         r = requests.post("https://api.brevo.com/v3/smtp/email", timeout=60, headers={"api-key": key, "accept": "application/json"},
                           json={"sender": {"name": "East Kent Jobs", "email": frm}, "to": [{"email": x} for x in rcpt],

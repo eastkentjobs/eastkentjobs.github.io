@@ -1,13 +1,17 @@
-name: Send this week's print sheets
+name: Send weekly email
 
-# Publishes this week's "Jobs to print" release now (hot jobs sheet + new noticeboard cards + which cards to swap).
-# GitHub emails everyone following the project's releases. Normally the Monday morning update does this by itself;
-# use this to send it by hand or re-send it (re-publishing sends the email again).
+# Sends this week's email (hot jobs sheet + new noticeboard cards as attachments) now - for a test, or to resend.
+# Normally the Monday morning update sends it by itself. Secrets: EMAIL_FROM, EMAIL_TO, SMTP_PASSWORD (+ SMTP_HOST).
 on:
   workflow_dispatch:
+    inputs:
+      to:
+        description: "Send to (leave empty for the usual EMAIL_TO)"
+        required: false
+        default: ""
 
 permissions:
-  contents: write
+  contents: read
 
 jobs:
   send:
@@ -26,12 +30,13 @@ jobs:
           gh release download media -R "$GITHUB_REPOSITORY" -D docs/usb --clobber -p "*.pdf" || true
           python scripts/job_cards.py --week --sheet A3L --plain --out docs/usb/job-cards-A3-green-card.pdf
           python scripts/job_cards.py --week --sheet A4 --plain --out docs/usb/job-cards-A4-green-card.pdf
-      - name: Publish the release (GitHub emails followers)
+      - name: Send
         env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          python scripts/weekly_email.py --release rel --force
-          tag=$(cat rel/tag.txt)
-          gh release delete "$tag" -y --cleanup-tag 2>/dev/null || true
-          gh release create "$tag" rel/*.pdf --title "$(cat rel/title.txt)" --notes-file rel/notes.md --latest=false
-          echo "Published $tag: $(cat rel/title.txt)"
+          EMAIL_FROM: ${{ secrets.EMAIL_FROM }}
+          EMAIL_TO: ${{ inputs.to != '' && inputs.to || secrets.EMAIL_TO }}
+          SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
+          SMTP_HOST: ${{ secrets.SMTP_HOST }}
+          BREVO_API_KEY: ${{ secrets.BREVO_API_KEY }}
+          MAILJET_API_KEY: ${{ secrets.MAILJET_API_KEY }}
+          MAILJET_SECRET_KEY: ${{ secrets.MAILJET_SECRET_KEY }}
+        run: python scripts/weekly_email.py --force --no-record
