@@ -1063,7 +1063,7 @@
   "max_new_pages_per_run": 60,
   "crawl_delay": 2,
   "name": "FatFace",
-  "enabled": true,
+  "enabled": false,
   "auto": true,
   "sector": "retail",
   "added": "2026-12-01"

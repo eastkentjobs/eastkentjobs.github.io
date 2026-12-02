@@ -2790,11 +2790,11 @@
   "seen": []
  },
  "FatFace": {
-  "status": "ok: sitemap - added",
+  "status": "parked: slow (~96s a morning) and no local jobs since 2026-12-01",
   "checked": "2026-12-01",
   "sector": "retail",
   "careers": "https://careers.fatface.com/",
-  "next_check": "2026-12-31",
+  "next_check": "2027-01-01",
   "seen": []
  },
  "Lindt": {
