@@ -394,6 +394,25 @@ def refine_level(level, title):
     return "Needs experience"
 
 
+# "Ready for a step up?" - supervisor jobs that are a realistic next rung for Jobcentre customers: everyday
+# work (shops, pubs, cafés, care, cleaning, catering, security, warehouses), modest pay. Shown at the end of the
+# TV video in their own section, badged "Some experience helpful". They stay on Pathway once (as Supervisor).
+STEP_UP_NOT = re.compile(r"engineer|analys|scien|laborator|technolog|\bit\b|software|developer|teacher|teaching|lecturer|nurse|"
+                         r"clinical|registered|pharma|payroll|finance|account|electrical|mechanical|cover supervisor|midday|copy of", re.I)
+
+
+def is_step_up(entry):
+    """entry = a careers entry (career_entry). True for a realistic supervisor / team leader job."""
+    if entry.get("level") != "Supervisor / team leader" or STEP_UP_NOT.search(entry.get("title", "")):
+        return False
+    nums = [float(x.replace(",", "")) for x in re.findall(r"£([\d,]+(?:\.\d+)?)", entry.get("pay") or "")]
+    if not nums:
+        return True                         # pay not stated: usually hourly shop/pub work
+    top = max(nums)
+    pay = entry.get("pay") or ""
+    return top <= 16 if "/hr" in pay else top <= 31000 if "/yr" in pay else False
+
+
 def career_level(reason):
     for start, label in LEVEL_REASONS:
         if reason.startswith(start):
@@ -656,7 +675,7 @@ def write_hot_week(today, force=False):
 
     staying = {j["id"] for j in staying_cards(jobs, end)}      # cards still up on the noticeboard: not on the hot sheet too
     ok = [j for j in jobs if j.get("go") and j.get("qr") and not j.get("closing_estimated") and not j.get("listed_only")
-          and (j.get("closing") or "") >= str(end) and j["id"] not in staying]
+          and (j.get("closing") or "") >= str(end) and j["id"] not in staying and not j.get("step_up")]
     picked, emps, titles = [], set(), set()
     for j in sorted(ok, key=lambda j: (-score(j), j.get("closing", ""), j.get("title", ""))):
         e = re.sub(r"\b(ltd|limited|plc|group|uk)\b|[^a-z]", "", (j.get("employer") or "").lower())
@@ -1246,6 +1265,8 @@ def main():
             lvl = career_level(c["reason"])
             if lvl and reed_jobs is not None and not is_apprenticeship(reed_by_id[jid]) and still_open(reed_by_id[jid], today, cfg):
                 careers.append(career_entry(jid, reed_by_id[jid], cfg, lvl))
+                if is_step_up(careers[-1]):
+                    kept.append(dict(board_entry(jid, reed_by_id[jid], cfg, {"licence": False, "no_experience": False}), step_up=True, level=careers[-1]["level"]))
             elif c["reason"] == NO_DATE and reed_jobs is not None and not is_apprenticeship(reed_by_id[jid]):
                 e = undated_entry(jid, reed_by_id[jid], cfg, today)
                 if e:
@@ -1272,6 +1293,8 @@ def main():
             kept.append(board_entry(jid, job, cfg, flags))
         elif career_level(reason) and not is_apprenticeship(job):   # experienced roles: careers side only
             careers.append(career_entry(jid, job, cfg, career_level(reason)))
+            if is_step_up(careers[-1]):                              # ...plus the TV's "Ready for a step up?" pages
+                kept.append(dict(board_entry(jid, job, cfg, {"licence": False, "no_experience": False}), step_up=True, level=careers[-1]["level"]))
         elif reason == NO_DATE and not is_apprenticeship(job):        # open today, but no closing date
             e = undated_entry(jid, job, cfg, today)
             if e:

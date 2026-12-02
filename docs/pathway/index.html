@@ -260,7 +260,7 @@
   const loadBoard = () => board || (board = Promise.all(["../jobs.json", "../apprenticeships.json", "../careers.json"].map(u =>
     fetch(u, { cache: "no-store" }).then(r => r.json()).catch(() => ({}))))
     .then(([J, A, C]) => {
-      const jobs = J.jobs || [], apps = A.jobs || [], careers = C.jobs || [];
+      const jobs = (J.jobs || []).filter(j => !j.step_up), apps = A.jobs || [], careers = C.jobs || [];   // step-up jobs are in careers already
       if (!jobs.length && !careers.length) board = null;   // a failed download: try again on the next page instead of showing nothing all visit
       showFresh(J.generated || C.updated);
       if ([...jobs, ...apps, ...careers].some(j => j.source === "Adzuna")) document.getElementById("adzcredit").hidden = false;

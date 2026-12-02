@@ -35,7 +35,7 @@ def pick(jobs, today, count, min_days=7, until=None, exclude=()):
     from discover import AGENCY          # recruitment agencies: direct employers suit a Jobcentre board better
     soon = str(until or today + dt.timedelta(days=min_days))
     ok = [j for j in jobs if (j.get("closing") or "9999") >= soon and j.get("title") and j.get("employer") and j.get("qr")
-          and j.get("id") not in exclude
+          and j.get("id") not in exclude and not j.get("step_up")
           and not AGENCY.search(j["employer"]) and not re.search(r"randstad|darcy ?brook|superior healthcare", j["employer"], re.I)
           and "/" not in (j.get("place") or "") and not under_minimum(j.get("pay") or "")
           and not re.search(r"optometrist|optician|dentist|pharmacist|nurse\b", j["title"], re.I)]

@@ -234,10 +234,21 @@
   function liveJobs() {
     if (!data || !Array.isArray(data.jobs)) return [];
     // jobs on this week's hot sheet or noticeboard cards are left off the TV, so the three never repeat each other
-    const open = data.jobs.filter(j => j.closing && daysLeft(j.closing) >= MIN_DAYS && !j.paper);
-    if (!CAP || open.length <= CAP) return open.sort(byLocal);
+    const all = data.jobs.filter(j => j.closing && daysLeft(j.closing) >= MIN_DAYS && !j.paper);
+    // "Ready for a step up?" jobs (realistic supervisor roles) come last, on their own pages
+    const open = all.filter(j => !j.step_up), seenStep = new Set(), steps = all.filter(j => j.step_up).sort(byLocal)
+      .filter(j => { const k = (j.employer.split(/[ &,(]/)[0] + "|" + j.title.toLowerCase().split(/\W+/).slice(0, 2).join(" ") + "|" + j.town).toLowerCase();
+                     return !seenStep.has(k) && seenStep.add(k); });   // the same store role listed three ways = once
+    if (!CAP || open.length <= CAP) return open.sort(byLocal).concat(steps);
     const keep = new Set([...open].sort((a, b) => priority(b) - priority(a) || a.closing.localeCompare(b.closing)).slice(0, CAP));
-    return open.filter(j => keep.has(j)).sort(byLocal);
+    return open.filter(j => keep.has(j)).sort(byLocal).concat(steps);
+  }
+  // pages: the no-experience jobs first, then the step-up jobs starting on a fresh page
+  function pagesOf(list) {
+    const out = [], main = list.filter(j => !j.step_up), steps = list.filter(j => j.step_up);
+    for (let i = 0; i < main.length; i += PER_PAGE) out.push({ jobs: main.slice(i, i + PER_PAGE), step: false });
+    for (let i = 0; i < steps.length; i += PER_PAGE) out.push({ jobs: steps.slice(i, i + PER_PAGE), step: true });
+    return out;
   }
 
   const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -263,7 +274,7 @@
         </div>
         <div class="foot">
           <div class="closes ${left <= 3 && !j.closing_estimated ? "soon" : ""}">${closes}</div>
-          ${j.card ? `<span class="chip lic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2"/><path d="M6 16c.6-1.6 1.7-2.3 3-2.3s2.4.7 3 2.3M14.5 10h4M14.5 13.5h3"/></svg>${esc(j.card)} needed</span>` : j.licence ? `<span class="chip lic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 16V11l2-5h10l2 5v5M3 16h18v3H3z"/><path d="M5 11h14"/><path d="M7.5 13.5h.01M16.5 13.5h.01" stroke-width="3"/></svg>Licence needed</span>` : (j.no_experience ? `<span class="chip noexp">✓ Training given</span>` : "")}
+          ${j.card ? `<span class="chip lic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2"/><path d="M6 16c.6-1.6 1.7-2.3 3-2.3s2.4.7 3 2.3M14.5 10h4M14.5 13.5h3"/></svg>${esc(j.card)} needed</span>` : j.licence ? `<span class="chip lic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 16V11l2-5h10l2 5v5M3 16h18v3H3z"/><path d="M5 11h14"/><path d="M7.5 13.5h.01M16.5 13.5h.01" stroke-width="3"/></svg>Licence needed</span>` : j.step_up ? `<span class="chip lic">Some experience helpful</span>` : (j.no_experience ? `<span class="chip noexp">✓ Training given</span>` : "")}
         </div>
       </div>
       <div class="qr">
@@ -277,9 +288,14 @@
   }
 
   function render() {
-    const jobs = liveJobs();
-    const pages = Math.max(1, Math.ceil(jobs.length / PER_PAGE));
+    const jobs = liveJobs(), P = pagesOf(jobs);
+    const pages = Math.max(1, P.length);
     if (page >= pages) page = 0;
+    const cur = P[page] || { jobs: [], step: false };
+    if (BOARD !== "apprenticeships") {
+      document.getElementById("heading").textContent = cur.step ? "Ready for a step up?" : "Local jobs";
+      document.body.classList.toggle("steppage", cur.step);
+    }
     if (!jobs.length) {
       slide.innerHTML = BOARD === "apprenticeships"
         ? `<div class="empty">New apprenticeships are on their way.<br>Ask a member of staff about apprenticeships and training.</div>`
@@ -287,9 +303,9 @@
       pageEl.textContent = "";
       document.body.dataset.pages = 0;
     } else {
-      slide.innerHTML = jobs.slice(page * PER_PAGE, page * PER_PAGE + PER_PAGE).map(card).join("");
+      slide.innerHTML = cur.jobs.map(card).join("");
       // keep the same layout even on a short last page
-      for (let i = jobs.length - page * PER_PAGE; i < PER_PAGE && i >= 0; i++) slide.insertAdjacentHTML("beforeend", `<div style="flex:1 1 0"></div>`);
+      for (let i = cur.jobs.length; i < PER_PAGE; i++) slide.insertAdjacentHTML("beforeend", `<div style="flex:1 1 0"></div>`);
       if (PAGEQR && PAGEQR.pages && PAGEQR.pages[page]) {
         const pq = PAGEQR.pages[page], n = pq.size + 4, box = document.getElementById("pageqr");
         box.innerHTML = `<svg viewBox="0 0 ${n} ${n}" shape-rendering="crispEdges" role="img" aria-label="QR code for this page"><rect width="${n}" height="${n}" fill="#fff"/><path transform="translate(2,2)" d="${pq.path}" fill="#000"/></svg><span>This page on<br>your phone</span>`;
@@ -303,9 +319,9 @@
               t.board = BOARD; t[BOARD] = page + 1; localStorage.setItem("tvLast", JSON.stringify(t)); } catch (e) {}
         document.getElementById("pprev").disabled = page === 0;
         document.getElementById("pnext").disabled = page >= pages - 1;
-        const shown = jobs.slice(page * PER_PAGE, page * PER_PAGE + PER_PAGE);
+        const shown = cur.jobs;
         if (BIG) {
-          document.getElementById("big").innerHTML = `<h1>${BOARD === "apprenticeships" ? "Apprenticeships" : "Local jobs"}</h1><p class="pg">Page ${page + 1} of ${pages}</p>` +
+          document.getElementById("big").innerHTML = `<h1>${BOARD === "apprenticeships" ? "Apprenticeships" : cur.step ? "Ready for a step up?" : "Local jobs"}</h1><p class="pg">Page ${page + 1} of ${pages}</p>` +
             shown.map(j => {
               const left = daysLeft(j.closing);
               const closes = j.listed_only ? "No closing date given – apply soon" : j.closing_estimated ? "Apply soon" : (left <= 3 ? "Closes soon: " : "Apply by ") + fmtDate(j.closing);
