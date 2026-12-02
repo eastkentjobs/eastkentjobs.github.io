@@ -294,6 +294,9 @@
     const cur = P[page] || { jobs: [], step: false };
     if (BOARD !== "apprenticeships") {
       document.getElementById("heading").textContent = cur.step ? "Ready for a step up?" : "Local jobs";
+      const sl = document.getElementById("subline");
+      if (sl.dataset.base === undefined) sl.dataset.base = sl.innerHTML;
+      sl.innerHTML = cur.step ? sl.dataset.base.replace("No experience needed", "Supervisor and team leader jobs · some experience helpful") : sl.dataset.base;
       document.body.classList.toggle("steppage", cur.step);
     }
     if (!jobs.length) {
