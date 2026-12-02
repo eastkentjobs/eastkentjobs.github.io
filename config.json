@@ -71,7 +71,7 @@
   "extra_block_ids": [],
   "nhs_max_annual_salary": 25500,
   "usb_rotate": 270,
-  "usb_min_days_open": 7,
+  "usb_min_days_open": 2,
   "video_seconds_per_slide": 20,
   "use_teaching_vacancies": true,
   "use_nhs_jobs": true,

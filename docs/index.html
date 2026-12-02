@@ -378,7 +378,7 @@
         fit();
         if (PAGEQR) { MIN_DAYS = PAGEQR.min_days; CAP = PAGEQR.cap; ASOF = PAGEQR.date; PAGEQR = null; }
         else if (qrStatus === 404) {     // snapshot gone (video older than two weeks): show today's board instead
-          SRC = BOARD === "apprenticeships" ? "apprenticeships.json" : "jobs.json"; MIN_DAYS = 7; CAP = 210;
+          SRC = BOARD === "apprenticeships" ? "apprenticeships.json" : "jobs.json"; MIN_DAYS = 2; CAP = 210;
           const nt = document.getElementById("pnote"); nt.textContent = "This TV video is out of date – showing today's jobs instead."; nt.style.display = "block";
         }
         else { MIN_DAYS = 7; CAP = 210; ASOF = q.get("v") || ""; }   // couldn't fetch the settings: the TV's usual ones
