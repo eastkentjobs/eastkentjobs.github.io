@@ -132,6 +132,8 @@ def main():
                 page.goto(f"http://127.0.0.1:{port}/index.html?usb=1&rotate={rotate}&mindays={min_days}&cap={cap}&page={n}{extra}")   # no "this page on your phone" QR: nothing on the TV links to our own site
                 page.wait_for_function("document.body.dataset.ready === '1' || document.body.dataset.pages === '0'", timeout=20000)
                 total = int(page.evaluate("document.body.dataset.pages") or 0)
+                if n == 1:
+                    shown = int(page.evaluate("document.body.dataset.count || 0") or 0)   # what the video really shows
                 bar = json.loads(page.evaluate("document.body.dataset.bar || 'null'") or "null")
                 if total == 0:
                     total = 1  # still make one "nothing right now" slide
@@ -156,10 +158,7 @@ def main():
                 "-t", str(secs * len(files)), os.path.join(OUT, video_name),
             ], check=True)
             import datetime as _dt
-            cutoff = str(_dt.date.today() + _dt.timedelta(days=min_days))
-            count = sum(1 for j in json.load(open(os.path.join(DOCS, src), encoding="utf-8")).get("jobs", [])
-                        if j.get("closing", "") >= cutoff)          # what is actually in the video
-            count = min(count, cap)
+            count = shown                                   # the same number as "Page 1 of 31 · 186 jobs" on the slides
             with open(os.path.join(OUT, info_name), "w") as fh:
                 json.dump({"made": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()), "slides": len(files),
                            "seconds_per_slide": secs, "min_days_open": min_days, "count": count}, fh)
