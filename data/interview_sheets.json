@@ -1,0 +1,247 @@
+{
+  "basics": {
+    "name": "Interview basics",
+    "intro": "Most first jobs are won by turning up on time, being friendly and showing you are willing to learn. You do not need perfect answers: employers want to see you are reliable and that you will get on with the team.",
+    "sections": [
+      ["Before the day", [
+        "Read the advert again and pick out 3 things they want. Think of one example for each.",
+        "Look up the employer: what they do and where you would work. Check how you will get there and leave early.",
+        "Get your right to work ready. UK and Irish passports can be shown; with settled or pre-settled status, get a share code from GOV.UK.",
+        "Have your National Insurance number and the names of two people who can give you a reference."
+      ]],
+      ["Tell me about yourself", [
+        "Keep it under a minute: who you are, what you have done (work, volunteering, caring, school or college), and why you want this job.",
+        "Example: \"I've spent the last two years caring for my mum, which means I'm patient and organised. I'm now ready to get back to work, and I'd like a job where I'm helping people.\""
+      ]],
+      ["If you have gaps or no experience", [
+        "Be honest and brief, then move forward: what you did in that time and why you are ready now.",
+        "Caring, parenting, volunteering, courses, sport and helping friends or family all count as experience. Say what you learnt.",
+        "If you have a criminal record, many employers will still hire you. Be honest if asked, keep it short and talk about what has changed. Your work coach can help you practise this."
+      ]],
+      ["Answering questions", [
+        "For \"tell me about a time when...\" questions, say what happened, what you did and how it turned out.",
+        "It is fine to pause and think, or to ask them to repeat the question.",
+        "Smile, make eye contact and thank them at the end."
+      ]],
+      ["Questions to ask them", [
+        "\"What would a normal day look like?\"",
+        "\"What training would I get?\"",
+        "\"When will I hear back?\""
+      ]],
+      ["Afterwards", [
+        "If you have not heard back by the date they gave, it is fine to phone or email politely.",
+        "If you did not get it, ask for feedback. It helps with the next one."
+      ]]
+    ]
+  },
+  "sectors": [
+    {
+      "name": "Care work",
+      "for": "Care assistant, support worker, home carer",
+      "looking": ["Kindness and patience", "Reliability: people depend on you turning up", "Respect for people's privacy and dignity", "Willingness to do personal care (washing, dressing, toileting)"],
+      "questions": [
+        ["Why do you want to work in care?", "Talk about wanting to help people. Use real examples: caring for family, volunteering, helping a neighbour."],
+        ["How would you treat someone with dignity?", "Asking before you help, closing doors and curtains, letting them choose their clothes and do what they can for themselves."],
+        ["What would you do if someone refused their care?", "Stay calm, respect their choice, try again later or another way, and tell your senior and write it down."],
+        ["What would you do if you were worried someone was being harmed?", "Report it to your manager straight away and write down what you saw. Never keep it a secret."],
+        ["How would you cope with a difficult day?", "Talking to the team, taking your breaks, and what you do to switch off."],
+        ["Can you work shifts, weekends and nights?", "Be honest about what you can do. Weekend availability is a big plus."]
+      ],
+      "ready": ["Right to work and photo ID", "Two references", "They will do a DBS check (they usually arrange it)", "A driving licence if it is home care with driving"],
+      "day": ["Smart casual, closed shoes, nails short", "Many care homes are happy for you to have a look round: say yes", "Mention any first aid or Care Certificate training"],
+      "ask": ["\"Will I get the Care Certificate training?\"", "\"Will I shadow someone before working on my own?\""]
+    },
+    {
+      "name": "Warehouse & production",
+      "for": "Warehouse operative, picker packer, production or machine operative",
+      "looking": ["Turning up on time, every shift", "Working safely", "Keeping up a good pace and accuracy", "Being happy to do repetitive work and stand for long periods"],
+      "questions": [
+        ["Are you happy doing physical work on your feet all day?", "Be honest. Mention any active job, sport or lifting you do."],
+        ["Why is health and safety important here?", "To stop people getting hurt: lifting properly, wearing hi-vis and safety boots, reporting spills and hazards."],
+        ["How do you make sure you get orders right?", "Checking codes and quantities, not rushing the last step, asking if unsure."],
+        ["Can you work early starts, nights or weekends?", "Say clearly which shifts you can do. Flexibility often gets you hired."],
+        ["Tell me about working in a team.", "Any example: a past job, sport, college project or helping family."],
+        ["How would you get here for a 6am start?", "Have a real answer: bus times, lift, bike. Reliability matters most."]
+      ],
+      "ready": ["Right to work and ID", "Bank details for pay", "Safety boots if you have them (many employers provide them)", "A forklift or counterbalance licence if you have one"],
+      "day": ["Clean, practical clothes", "There may be a short maths or reading test, or a site tour", "Agencies often hire after a short chat: be ready to start soon"],
+      "ask": ["\"Is there a chance of going permanent?\"", "\"Do you train people on forklifts?\""]
+    },
+    {
+      "name": "Shops & retail",
+      "for": "Sales assistant, customer assistant, shelf stacker",
+      "looking": ["Friendly with customers", "Reliable and flexible with shifts", "Honest with money and stock", "Happy to stack shelves and keep the shop tidy"],
+      "questions": [
+        ["What does good customer service mean to you?", "Being friendly, helping people find what they need, going the extra mile. Give an example, even as a customer."],
+        ["How would you deal with an angry customer?", "Stay calm, listen, apologise, try to fix it, and get a manager if needed."],
+        ["Why do you want to work for us?", "Something real: you shop there, you like the products, it is near home."],
+        ["What would you do if you saw someone stealing?", "Not tackle them. Tell a manager or security straight away."],
+        ["Can you work weekends and around Christmas?", "Retail is busiest then. Say what you can offer."],
+        ["Tell me about working under pressure.", "A busy time at work, college or home, and how you kept calm."]
+      ],
+      "ready": ["Right to work and ID", "Your weekly availability written down", "Two references"],
+      "day": ["Smart casual", "Know a bit about the shop: what it sells and who shops there", "Some interviews are in a group: be friendly and include others"],
+      "ask": ["\"What hours are usually available?\"", "\"Is there staff discount?\""]
+    },
+    {
+      "name": "Pubs, bars & restaurants",
+      "for": "Bar staff, waiter or waitress, front of house, team member",
+      "looking": ["Friendly, confident with customers", "Working fast when it is busy", "A good team player", "Evenings and weekends"],
+      "questions": [
+        ["Why do you want to work in hospitality?", "You like being around people and a busy job. Mention any customer-facing experience."],
+        ["How would you handle a customer who has had too much to drink?", "Politely refuse to serve more, offer water or soft drinks, and tell the manager."],
+        ["What would you do if a customer complained about their food?", "Apologise, listen, take it back to the kitchen or tell the manager."],
+        ["How do you stay calm when it is really busy?", "Staying organised, one table at a time, helping the team."],
+        ["Can you work evenings, weekends and bank holidays?", "These are the busiest times. Be clear about what you can do."],
+        ["Do you know about checking ID?", "Challenge 25: if someone looks under 25, ask for ID before serving alcohol."]
+      ],
+      "ready": ["Right to work and ID", "Your availability", "Food hygiene or personal licence certificates if you have them"],
+      "day": ["Smart and tidy", "You may be asked to do a paid or unpaid trial shift: ask which", "Smile: they are judging how you would come across to customers"],
+      "ask": ["\"How are tips shared?\"", "\"What training do you give new starters?\""]
+    },
+    {
+      "name": "Kitchens & catering",
+      "for": "Kitchen porter, kitchen assistant, catering assistant",
+      "looking": ["Keeping things clean and following hygiene rules", "Working fast in a hot, busy kitchen", "Taking instructions well", "Reliability"],
+      "questions": [
+        ["Why is food hygiene important?", "To stop people getting ill: washing hands, keeping raw and cooked food apart, cleaning as you go."],
+        ["How would you cope in a busy, hot kitchen?", "Staying calm, keeping your area tidy, helping where needed."],
+        ["Do you know about allergens?", "Some foods can make people seriously ill. Always check, never guess, and tell the chef."],
+        ["What would you do if you dropped food on the floor?", "Throw it away, clean up straight away, and say so."],
+        ["Are you happy washing up and cleaning?", "Yes: it keeps the kitchen running and it is where many chefs start."],
+        ["Can you work split shifts or weekends?", "Be clear about your availability."]
+      ],
+      "ready": ["Right to work and ID", "A food hygiene certificate if you have one (Level 2 is common; many employers provide it)", "Comfortable non-slip shoes"],
+      "day": ["Clean and tidy, hair tied back", "You may do a trial shift in the kitchen", "Schools and hospitals catering often has daytime-only hours"],
+      "ask": ["\"Will I get food hygiene training?\"", "\"Could I learn to cook here?\""]
+    },
+    {
+      "name": "Cleaning",
+      "for": "Cleaner, cleaning operative, housekeeper",
+      "looking": ["Doing a thorough job, even when nobody is watching", "Reliability, often early or late hours", "Working safely with cleaning chemicals", "Trustworthiness in offices, homes and hospitals"],
+      "questions": [
+        ["What does a good clean look like to you?", "Paying attention to detail: corners, handles, bins, leaving things tidy."],
+        ["How would you use cleaning chemicals safely?", "Reading the label, wearing gloves, never mixing chemicals, using the right product for each job."],
+        ["Can you work early mornings or evenings?", "Many cleaning jobs are before or after office hours. Say what suits you."],
+        ["What would you do if you found something valuable?", "Hand it in to a supervisor straight away."],
+        ["How do you manage your time on a big job?", "Working in a set order, checking a list, finishing on time."],
+        ["Have you cleaned anywhere before?", "Home, family, volunteering all count. Show you take pride in it."]
+      ],
+      "ready": ["Right to work and ID", "Two references (trust matters)", "For hospitals and schools, a DBS check may be needed"],
+      "day": ["Neat, practical clothes", "Be on time: it shows you will be on time for shifts", "Ask about the site and hours"],
+      "ask": ["\"Which site would I be working at?\"", "\"Is the equipment provided?\""]
+    },
+    {
+      "name": "Customer service & call centres",
+      "for": "Customer service adviser, call handler, receptionist",
+      "looking": ["A clear, friendly phone manner", "Patience with upset customers", "Basic computer skills", "Following processes accurately"],
+      "questions": [
+        ["What does good customer service mean to you?", "Listening, solving the problem, being polite even when it is hard."],
+        ["How would you deal with an angry caller?", "Let them talk, stay calm, say you understand, explain what you can do, and pass it on if you cannot fix it."],
+        ["How are your computer skills?", "Be honest. Typing, email and using systems at the same time as talking are useful."],
+        ["How do you cope with targets?", "Staying organised and focused, asking for help when needed."],
+        ["Tell me about a time you solved a problem for someone.", "Any example: work, family, volunteering. What was wrong, what you did, how it ended."],
+        ["Can you work shifts, including evenings and weekends?", "Call centres often open long hours. Be clear about availability."]
+      ],
+      "ready": ["Right to work and ID", "Two references", "GCSE (or Functional Skills) English and maths certificates if you have them"],
+      "day": ["Smart casual", "There may be a role-play phone call or a typing test", "Speak clearly and do not rush"],
+      "ask": ["\"How long is the training?\"", "\"What does a typical shift look like?\""]
+    },
+    {
+      "name": "Admin & reception",
+      "for": "Admin assistant, receptionist, data entry clerk",
+      "looking": ["Being organised and accurate", "Good with computers: email, Word, Excel", "Friendly on the phone and with visitors", "Keeping information private"],
+      "questions": [
+        ["How do you stay organised?", "Lists, calendars, doing the most urgent things first. Give an example."],
+        ["How are your computer skills?", "Name what you can do: email, Word, Excel, typing. Say you learn new systems quickly."],
+        ["Why is confidentiality important?", "People's details are private. Do not share them, lock screens and file things properly."],
+        ["How would you handle lots of tasks at once?", "Prioritising, staying calm, asking what matters most."],
+        ["How would you greet a visitor?", "Smile, welcome them, find out who they are seeing, let that person know."],
+        ["Tell me about a time you spotted a mistake.", "Shows you check your work carefully."]
+      ],
+      "ready": ["Right to work and ID", "English and maths certificates if you have them", "Any computer course certificates"],
+      "day": ["Smart clothes", "There may be a short typing or spreadsheet test", "Bring a pen and a copy of your CV"],
+      "ask": ["\"Which systems would I be using?\"", "\"Is there a chance to train in something like payroll or HR?\""]
+    },
+    {
+      "name": "Security",
+      "for": "Security officer, door supervisor, retail security, site security",
+      "looking": ["An SIA licence, or willingness to get one", "Calm under pressure", "Clear communication and good customer service", "Reliability, often nights and weekends"],
+      "questions": [
+        ["Do you have an SIA licence?", "Most security jobs need one before you start. If not, say you are ready to train and ask if they help pay."],
+        ["How would you deal with an aggressive person?", "Stay calm, keep your distance, talk them down, call for help or the police if needed."],
+        ["What would you do if you saw a shoplifter?", "Follow the store's policy: watch, report, never put yourself or others at risk."],
+        ["How do you stay alert on a long night shift?", "Regular patrols, staying active, following the checklist."],
+        ["Why is writing reports important?", "Clear, accurate notes are evidence if something goes wrong."],
+        ["Can you work nights, weekends and bank holidays?", "These are common in security. Be clear."]
+      ],
+      "ready": ["Right to work and ID", "SIA licence if you have one", "Five years of address and work or education history (security checks need it)"],
+      "day": ["Smart: shirt and dark trousers", "Show you are calm, confident and polite", "Mention first aid training if you have it"],
+      "ask": ["\"Do you help with SIA licence costs?\"", "\"Which site would I be on?\""]
+    },
+    {
+      "name": "Building sites & labouring",
+      "for": "Labourer, site operative, groundworker",
+      "looking": ["A CSCS card, or willingness to get one", "Working safely", "Physical fitness and turning up in all weathers", "Taking instructions from the site manager"],
+      "questions": [
+        ["Do you have a CSCS card?", "Most sites need one. If not, say you are booking the test, or ask if they can help. Your work coach may help with costs."],
+        ["What does working safely on site mean?", "Wearing PPE, listening at the site induction, reporting hazards, never taking shortcuts."],
+        ["Are you happy working outside in all weathers?", "Be honest. Mention any outdoor or physical work."],
+        ["Can you get to site for an early start?", "Sites often start at 7am or earlier. Have a real plan."],
+        ["What tools or machines have you used?", "Even basic DIY counts. Say you are keen to learn."],
+        ["Where do you see yourself in a few years?", "Learning a trade (bricklaying, carpentry, groundworks) shows ambition."]
+      ],
+      "ready": ["Right to work and ID", "CSCS card if you have one", "Safety boots and hi-vis if you have them", "A driving licence helps for moving between sites"],
+      "day": ["Practical clothes and boots", "Agency and site jobs are often a short chat: be ready to start fast", "Be on time: it is the first test"],
+      "ask": ["\"Is there training towards a trade or NVQ?\"", "\"How do I get to site?\""]
+    },
+    {
+      "name": "Delivery & driving",
+      "for": "Delivery driver, van driver, postal delivery, courier",
+      "looking": ["A clean driving licence (or few points)", "Good time management and route planning", "Polite with customers on the doorstep", "Looking after the vehicle and parcels"],
+      "questions": [
+        ["How many points do you have on your licence?", "Be honest. Many employers need 6 or fewer; check the advert."],
+        ["How would you plan a route with lots of drops?", "Using the route app, grouping streets, checking traffic, starting early."],
+        ["What would you do if nobody was home?", "Follow the company's process: safe place, neighbour or a card, and record it."],
+        ["How do you stay safe on the road?", "Taking breaks, checking the van each day, never using your phone while driving."],
+        ["Are you happy lifting and carrying heavy parcels?", "Be honest. Mention lifting safely."],
+        ["Can you work busy periods like Christmas?", "Peak season is busiest and often leads to permanent work."]
+      ],
+      "ready": ["Driving licence (photocard)", "A DVLA check code from GOV.UK, so they can check your licence", "Right to work and ID"],
+      "day": ["Tidy, practical clothes", "You may do a short driving assessment", "Self-employed courier \"jobs\" are different: check you will be an employee if that is what you want"],
+      "ask": ["\"Is it employed or self-employed?\"", "\"What does a typical round look like?\""]
+    },
+    {
+      "name": "Schools & childcare",
+      "for": "Teaching assistant, SEN support, nursery or childcare assistant, midday supervisor",
+      "looking": ["Patience and a genuine interest in children", "Keeping children safe (safeguarding)", "Working as part of a team with teachers", "Reliability in term time"],
+      "questions": [
+        ["Why do you want to work with children?", "A real reason: your own children, volunteering, coaching, family."],
+        ["What would you do if a child told you something worrying?", "Listen, do not promise to keep it secret, tell the safeguarding lead straight away, write down what was said."],
+        ["How would you help a child who is struggling?", "Patience, breaking tasks into small steps, encouragement, telling the teacher."],
+        ["How would you handle poor behaviour?", "Staying calm, following the school's behaviour policy, praising good behaviour."],
+        ["Do you have experience with special needs?", "Any experience counts, including family. Say you are keen to learn."],
+        ["What makes a good team member in a classroom?", "Following the teacher's lead, good communication, being flexible."]
+      ],
+      "ready": ["Right to work and ID", "They will do an enhanced DBS check", "English and maths certificates", "Any childcare or first aid certificates"],
+      "day": ["Smart clothes", "You may be asked to work with a small group of children for a short time", "Read the school's website first"],
+      "ask": ["\"What training would I get, for example in special needs?\"", "\"Which year group would I be with?\""]
+    },
+    {
+      "name": "Leisure, tourism & events",
+      "for": "Leisure assistant, attraction staff, event steward, hotel team member",
+      "looking": ["Friendly and welcoming", "Flexible: seasonal, weekend and holiday work", "Calm in busy crowds", "Safety awareness"],
+      "questions": [
+        ["Why do you want to work here?", "You like being around people. Know something about the place: what it offers and who visits."],
+        ["How would you welcome a visitor?", "Smile, greet them, offer help, know where things are."],
+        ["What would you do in an emergency?", "Stay calm, follow the procedure, help people to safety, tell a supervisor."],
+        ["Can you work weekends, school holidays and summer?", "These are the busiest times. Be clear about availability."],
+        ["How would you deal with a complaint?", "Listen, apologise, try to fix it, pass it on if needed."],
+        ["Tell me about working in a team.", "Any example from work, sport, college or volunteering."]
+      ],
+      "ready": ["Right to work and ID", "Two references", "Pool lifeguard or first aid certificates if relevant"],
+      "day": ["Smart casual", "Group interviews are common: be friendly and include others", "Seasonal jobs can lead to permanent roles"],
+      "ask": ["\"Is this seasonal or all year round?\"", "\"Is there training, like first aid?\""]
+    }
+  ]
+}
