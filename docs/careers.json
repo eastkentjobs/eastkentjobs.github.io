@@ -1,6 +1,6 @@
 {
 "updated": "2026-12-02T04:18:17+00:00",
-"count": 462,
+"count": 457,
 "jobs": [
 {
 "id": "reed:57532802",
@@ -1713,21 +1713,6 @@
 "travel_minutes": 25
 },
 {
-"id": "emp:the range:69029",
-"go": "5kmnbigc",
-"place": "The Range Home & Leisure, Greenhill Way, Newton Abbot, TQ12 3SB",
-"title": "Duty Manager",
-"employer": "The Range",
-"town": "Greenhill",
-"pay": "See advert",
-"hours": "",
-"closing": "2026-12-10",
-"url": "https://www.therange.co.uk/careers/?id=69029",
-"level": "Supervisor / team leader",
-"source": "The Range",
-"travel_minutes": 25
-},
-{
 "id": "emp:churchill group:https://www.churchillservices.com/job/cleaning-operative-47/",
 "go": "3cos2a56",
 "place": "Port of Dover",
@@ -2073,21 +2058,6 @@
 "travel_minutes": 20
 },
 {
-"id": "emp:caterlink:744000160620889",
-"go": "tefau9o",
-"place": "Monkton, England, Monkton, England, United Kingdom",
-"title": "Caterlink - Catering Manager",
-"employer": "Caterlink",
-"town": "Monkton",
-"pay": "See advert",
-"hours": "Part-time",
-"closing": "2026-12-10",
-"url": "https://jobs.smartrecruiters.com/WSHGroup/744000160620889",
-"level": "Management",
-"source": "Caterlink",
-"travel_minutes": 25
-},
-{
 "id": "emp:caterlink:744000160128040",
 "go": "5fah5y6v",
 "place": "Ramsgate, England, Ramsgate, England, United Kingdom",
@@ -2236,36 +2206,6 @@
 "level": "Management",
 "source": "Zizzi",
 "travel_minutes": 25
-},
-{
-"id": "emp:five guys:FGFFGKUSP100256en_USRestaurantManager",
-"go": "da4hsrq8",
-"place": "Broomfield, 80021",
-"title": "Restaurant Manager",
-"employer": "Five Guys",
-"town": "Broomfield",
-"pay": "See advert",
-"hours": "Full-time",
-"closing": "2026-12-10",
-"url": "https://careers.fiveguys.com/us/en/job/FGFFGKUSP-100256en_US/Restaurant-Manager",
-"level": "Management",
-"source": "Five Guys",
-"travel_minutes": 30
-},
-{
-"id": "emp:five guys:SHIFT012478",
-"go": "9upyyisi",
-"place": "Hampton, 23666",
-"title": "Shift Manager - 0511",
-"employer": "Five Guys",
-"town": "Hampton",
-"pay": "See advert",
-"hours": "Full-time",
-"closing": "2026-12-10",
-"url": "https://careers.fiveguys.com/us/en/job/FGFFGKUSSHIFT012478EXTERNALENUS/Shift-Manager-0511",
-"level": "Supervisor / team leader",
-"source": "Five Guys",
-"travel_minutes": 30
 },
 {
 "id": "emp:hrgo recruitment:jobadministratorhvvKkDnsxaa8eBTRFfjGxp",
@@ -2505,21 +2445,6 @@
 "url": "https://www.boots.jobs/job/75827914",
 "level": "Qualified / professional",
 "source": "Boots Opticians",
-"travel_minutes": 30
-},
-{
-"id": "emp:sainsbury's:nsburysjobsjobsdescription400097146",
-"go": "a8jul5zi",
-"place": "Full time Retail Manager Permanent St. Clares Store, Hampton, TW12 1AW",
-"title": "Customer and Trading Manager – Online",
-"employer": "Sainsbury's",
-"town": "Hampton",
-"pay": "See advert",
-"hours": "Full-time",
-"closing": "2026-12-10",
-"url": "https://www.sainsburys.jobs/jobs/description/400097146/",
-"level": "Management",
-"source": "Sainsbury's",
 "travel_minutes": 30
 },
 {

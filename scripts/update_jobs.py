@@ -433,13 +433,24 @@ def still_open(job, today, cfg):
     return bool(d) and not job.get("closed_notice") and (d - today).days >= cfg.get("hide_when_days_left_below", 1)
 
 
+def still_fits(j, cfg):
+    """Yesterday's job brought back for a site that failed today: re-check it against today's rules
+    (website pages, foreign places, shared village names), so a fixed mistake can't come back."""
+    from platforms import foreign
+    loc = j.get("place") or j.get("location") or ""
+    return not (not_a_job(j.get("title")) or NOT_A_JOB_URL.search(j.get("url") or "") or foreign(loc)
+                or elsewhere({"source": j.get("source"), "location": loc, "description": j.get("description", ""),
+                              "url": j.get("url", "")}, cfg))
+
+
 def write_careers(careers, failed, used, cfg, today):
     """docs/careers.json - every local job that needs experience or qualifications. Shown on Pathway only."""
     path = os.path.join(ROOT, "docs", "careers.json")
     if failed:       # keep yesterday's for feeds that failed today
         try:
             prev = json.load(open(path, encoding="utf-8"))
-            careers += [j for j in prev.get("jobs", []) if j.get("source") in failed and not j.get("nodate") and j.get("closing", "") > str(today)]
+            careers += [j for j in prev.get("jobs", []) if j.get("source") in failed and not j.get("nodate") and j.get("closing", "") > str(today)
+                        and still_fits(j, cfg)]
         except (OSError, ValueError):
             pass
     seen, out = set(), []
@@ -1282,7 +1293,7 @@ def main():
                 continue
             carried = [j for j in prev.get("jobs", []) if j.get("source") in gap and j["id"] not in have
                        and (j.get("closing") or "9999") > str(today) and not not_a_job(j.get("title"))
-                       and not NOT_A_JOB_URL.search(j.get("url") or "")]
+                       and not NOT_A_JOB_URL.search(j.get("url") or "") and still_fits(j, cfg)]
             target += carried
             have |= {j["id"] for j in carried}
             print(f"Kept {len(carried)} {label} jobs from yesterday for feeds that failed or ran out of time today")
