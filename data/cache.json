@@ -229,11 +229,6 @@
 "reason": "not entry level (title: 'Manager')",
 "checked": "2026-11-26"
 },
-"emp:co-op:1074141": {
-"title": "Customer Team Member",
-"reason": "outside the commute area (Wimborne, BH21 3LA)",
-"checked": "2026-11-26"
-},
 "emp:co-op:1073535": {
 "title": "Customer Team Member",
 "reason": "ok",
@@ -339,11 +334,6 @@
 "reason": "ok",
 "checked": "2026-12-02"
 },
-"reed:57585608": {
-"title": "Future Pathways tutor",
-"reason": "not entry level (title: 'tutor')",
-"checked": "2026-11-26"
-},
 "reed:57576325": {
 "title": "Bar & Waiting Staff",
 "reason": "ok",
@@ -378,11 +368,6 @@
 "title": "Maths Teacher",
 "reason": "self-employed ('umbrella company')",
 "checked": "2026-11-26"
-},
-"reed:57536036": {
-"title": "Purchase Ledger Clerk",
-"reason": "ok",
-"checked": "2026-12-02"
 },
 "reed:57492425": {
 "title": "Senior Software Developer",
@@ -489,11 +474,6 @@
 "reason": "not entry level (title: 'Head')",
 "checked": "2026-11-26"
 },
-"reed:57408989": {
-"title": "Recovery Worker and Waking Night Recovery Worker - Mental Health",
-"reason": "ok",
-"checked": "2026-12-02"
-},
 "reed:57550050": {
 "title": "Pastry Chef",
 "reason": "not entry level (title: 'Chef')",
@@ -553,11 +533,6 @@
 "title": "Maintenance Operative",
 "reason": "asks for experience ('Experience Essential')",
 "checked": "2026-11-26"
-},
-"reed:57531786": {
-"title": "Sales Negotiator",
-"reason": "ok",
-"checked": "2026-12-02"
 },
 "reed:57509563": {
 "title": "Audiologist/Hearing Aid Dispenser",
@@ -707,11 +682,6 @@
 "reed:57559614": {
 "title": "Production Team Leader",
 "reason": "not entry level (title: 'Team Leader')",
-"checked": "2026-11-26"
-},
-"reed:57602948": {
-"title": "Management Accountant",
-"reason": "not entry level (title: 'Accountant')",
 "checked": "2026-11-26"
 },
 "reed:57601604": {
@@ -1124,16 +1094,6 @@
 "reason": "ok",
 "checked": "2026-12-02"
 },
-"reed:57527098": {
-"title": "Chef",
-"reason": "not entry level (title: 'Chef')",
-"checked": "2026-11-26"
-},
-"reed:57526496": {
-"title": "Sous Chef",
-"reason": "not entry level (title: 'Chef')",
-"checked": "2026-11-26"
-},
 "reed:57547938": {
 "title": "Relief Pharmacist",
 "reason": "not entry level (title: 'Pharmacist')",
@@ -1158,11 +1118,6 @@
 "title": "Care Professional_Canterbury_T065",
 "reason": "ok",
 "checked": "2026-12-02"
-},
-"reed:57527538": {
-"title": "Part Time Kitchen Assistant",
-"reason": "ok",
-"checked": "2026-12-01"
 },
 "reed:57604549": {
 "title": "Postal Delivery Driver (Postie)",
@@ -1642,16 +1597,6 @@
 "reed:57520359": {
 "title": "Reach Truck Operative \u2013 Night Shift \u2013 \u00a316.49ph",
 "reason": "asks for experience ('Previous experience operating')",
-"checked": "2026-11-26"
-},
-"reed:57520024": {
-"title": "Recovery Worker",
-"reason": "asks for experience ('will have experience')",
-"checked": "2026-11-26"
-},
-"reed:57519734": {
-"title": "Team Leader / Senior Employment Specialist",
-"reason": "not entry level (title: 'Team Leader')",
 "checked": "2026-11-26"
 },
 "reed:57518331": {
@@ -2209,16 +2154,6 @@
 "reason": "ok",
 "checked": "2026-12-01"
 },
-"reed:57527298": {
-"title": "Housekeeper",
-"reason": "ok",
-"checked": "2026-12-01"
-},
-"reed:57527179": {
-"title": "Waiting Staff",
-"reason": "ok",
-"checked": "2026-12-01"
-},
 "tv:ed-to-funding-sandwich-infant-school": {
 "title": "SEN Teaching Assistant - linked to funding",
 "reason": "ok",
@@ -2323,16 +2258,6 @@
 "title": "Kitchen staff",
 "reason": "ok",
 "checked": "2026-12-01"
-},
-"emp:harvester / toby carvery / miller & carter (m&b):2851341": {
-"title": "Head Chef - Live in",
-"reason": "not entry level (title: 'Chef')",
-"checked": "2026-11-26"
-},
-"emp:harvester / toby carvery / miller & carter (m&b):2871569": {
-"title": "Part Time Waiting Staff",
-"reason": "ok",
-"checked": "2026-12-02"
 },
 "reed:57617974": {
 "title": "Bar & Waiting Staff",
@@ -2764,11 +2689,6 @@
 "reason": "not entry level (title: 'Manager')",
 "checked": "2026-11-28"
 },
-"emp:caterlink:744000163253069": {
-"title": "Caterlink - Catering Manager. Temporary Position",
-"reason": "not entry level (title: 'Manager')",
-"checked": "2026-11-28"
-},
 "emp:caterlink:744000163175509": {
 "title": "Caterlink - Catering Assistant",
 "reason": "ok",
@@ -2939,11 +2859,6 @@
 "reason": "not entry level (title: 'Coordinator')",
 "checked": "2026-11-29"
 },
-"nhs:5720651": {
-"title": "Pharmacy Support Worker",
-"reason": "not entry level (title: 'Pharmac')",
-"checked": "2026-11-29"
-},
 "emp:anchor:45881": {
 "title": "Care Assistant (Bank)",
 "reason": "ok",
@@ -2989,11 +2904,6 @@
 "reason": "not entry level (title: 'Technician')",
 "checked": "2026-11-30"
 },
-"nhs:5756606": {
-"title": "Registered Nurse",
-"reason": "not entry level (title: 'Nurse')",
-"checked": "2026-11-30"
-},
 "emp:greggs:65457": {
 "title": "Shift Manager",
 "reason": "not entry level (title: 'Manager')",
@@ -3008,11 +2918,6 @@
 "title": "Deputy Manager",
 "reason": "not entry level (title: 'Manager')",
 "checked": "2026-11-30"
-},
-"emp:2gether support solutions (east kent hospitals):866": {
-"title": "Service Desk Operator",
-"reason": "ok",
-"checked": "2026-12-01"
 },
 "emp:2gether support solutions (east kent hospitals):860": {
 "title": "Business Support PA to the Director of Facilities (Part Time)",
@@ -3169,11 +3074,6 @@
 "reason": "ok",
 "checked": "2026-12-02"
 },
-"emp:hrgo recruitment:stanthsemanagercGHb33svgRSNyKvU3UUL7f": {
-"title": "Assistant HS&E Manager",
-"reason": "not entry level (title: 'Manager')",
-"checked": "2026-11-30"
-},
 "emp:hrgo recruitment:737": {
 "title": "Purchase Ledger Assistant",
 "reason": "asks for experience ('Previous experience within')",
@@ -3254,11 +3154,6 @@
 "reason": "ok",
 "checked": "2026-12-02"
 },
-"emp:hrgo recruitment:sclearanceclerk4wTmyvZyzhJxQAnfRPtt5F": {
-"title": "Customs Clearance Clerk",
-"reason": "asks for experience ('3 years' experience')",
-"checked": "2026-11-30"
-},
 "emp:hrgo recruitment:coukjobcleanerbZy7K73XM5B3rTWmfK3znU": {
 "title": "Cleaner",
 "reason": "ok",
@@ -3279,11 +3174,6 @@
 "reason": "ok",
 "checked": "2026-12-02"
 },
-"emp:avante care and support:1159": {
-"title": "",
-"reason": "asks for experience ('looking for an experienced')",
-"checked": "2026-11-30"
-},
 "emp:compass group (chartwells, eurest, medirest):75855014": {
 "title": "Cook",
 "reason": "asks for experience ('Have experience in a similar role')",
@@ -3301,11 +3191,6 @@
 },
 "reed:57625027": {
 "title": "Performance Marketing Manager",
-"reason": "not entry level (title: 'Manager')",
-"checked": "2026-11-30"
-},
-"reed:57625404": {
-"title": "Registered Manager",
 "reason": "not entry level (title: 'Manager')",
 "checked": "2026-11-30"
 },
@@ -3589,41 +3474,6 @@
 "reason": "not entry level (title: 'Manager')",
 "checked": "2026-12-01"
 },
-"reed:57626887": {
-"title": "D365 F&O Security & Role Lead",
-"reason": "not entry level (title: 'Lead')",
-"checked": "2026-12-01"
-},
-"reed:57563569": {
-"title": "Credit Management Team Manager",
-"reason": "not entry level (title: 'Manager')",
-"checked": "2026-12-01"
-},
-"reed:57626885": {
-"title": "D365 Platform Lead",
-"reason": "not entry level (title: 'Lead')",
-"checked": "2026-12-01"
-},
-"reed:57626877": {
-"title": "Finance Associate",
-"reason": "ok",
-"checked": "2026-12-02"
-},
-"reed:57626872": {
-"title": "Merchandising Co-ordinator",
-"reason": "not entry level (title: 'Co-ordinator')",
-"checked": "2026-12-01"
-},
-"reed:57626867": {
-"title": "D365 F&O Security & Role Analyst",
-"reason": "not entry level (title: 'Analyst')",
-"checked": "2026-12-01"
-},
-"reed:57627132": {
-"title": "Delivery Driver 3.5T",
-"reason": "ok",
-"checked": "2026-12-02"
-},
 "reed:57524547": {
 "title": "Support Worker",
 "reason": "ok",
@@ -3651,11 +3501,6 @@
 },
 "reed:57626629": {
 "title": "Nursery Room Leader",
-"reason": "ok",
-"checked": "2026-12-02"
-},
-"tv:owns-view-infant-school-ashford-kent": {
-"title": "1:1 Teaching Assistant - linked to funding",
 "reason": "ok",
 "checked": "2026-12-02"
 },
@@ -3792,16 +3637,6 @@
 "emp:marston's:rscoukvacancies47019supervisorhtml": {
 "title": "Supervisor, Ashford",
 "reason": "not entry level (title: 'Supervisor')",
-"checked": "2026-12-01"
-},
-"emp:harvester / toby carvery / miller & carter (m&b):2790982": {
-"title": "Part Time Kitchen Assistant",
-"reason": "ok",
-"checked": "2026-12-02"
-},
-"emp:harvester / toby carvery / miller & carter (m&b):2873203": {
-"title": "Part Time Chef",
-"reason": "not entry level (title: 'Chef')",
 "checked": "2026-12-01"
 },
 "emp:east kent colleges group:vacancies4954earlyyearslecturerhtml": {
@@ -3949,11 +3784,6 @@
 "reason": "not entry level (title: 'Technician')",
 "checked": "2026-12-02"
 },
-"tv:infant-and-nursery-school-dover-kent": {
-"title": "Early Years Teacher",
-"reason": "not entry level (title: 'Teacher')",
-"checked": "2026-12-02"
-},
 "tv:ing-assistant-the-canterbury-academy": {
 "title": "Catering Assistant",
 "reason": "ok",
@@ -4037,16 +3867,6 @@
 "nhs:5763382": {
 "title": "GP Consultant",
 "reason": "not entry level (title: 'Consultant')",
-"checked": "2026-12-02"
-},
-"nhs:5762958": {
-"title": "Outreach Stop Smoking Advisor",
-"reason": "not entry level (title: 'Advisor')",
-"checked": "2026-12-02"
-},
-"nhs:5763791": {
-"title": "Rotational Clinical Pharmacy Technician - Band 4 to 5 Progression Post",
-"reason": "not entry level (title: 'Technician')",
 "checked": "2026-12-02"
 },
 "nhs:5761278": {
@@ -4232,6 +4052,981 @@
 "emp:waitrose / john lewis:222281": {
 "title": "Customer Delivery Driver, Supermarket Assistant",
 "reason": "ok",
+"checked": "2026-12-02"
+},
+"reed:57634355": {
+"title": "Newly Qualified Dentist",
+"reason": "not entry level (title: 'Dentist')",
+"checked": "2026-12-02"
+},
+"reed:57634248": {
+"title": "Associate Dentist",
+"reason": "not entry level (title: 'Dentist')",
+"checked": "2026-12-02"
+},
+"reed:57640011": {
+"title": "Registered Manager",
+"reason": "not entry level (title: 'Manager')",
+"checked": "2026-12-02"
+},
+"reed:57384366": {
+"title": "Vehicle Technician",
+"reason": "not entry level (title: 'Technician')",
+"checked": "2026-12-02"
+},
+"reed:57641015": {
+"title": "Car Sales Executive",
+"reason": "not entry level (title: 'Sales Executive')",
+"checked": "2026-12-02"
+},
+"reed:57639476": {
+"title": "Primary School Teacher",
+"reason": "not entry level (title: 'Teacher')",
+"checked": "2026-12-02"
+},
+"reed:57639445": {
+"title": "EYFS Teaching Assistant",
+"reason": "asks for experience ('Previous experience working')",
+"checked": "2026-12-02"
+},
+"reed:57637326": {
+"title": "Nursery Practitioner",
+"reason": "not entry level (title: 'Practitioner')",
+"checked": "2026-12-02"
+},
+"reed:57636805": {
+"title": "Early Years Bank Staff",
+"reason": "ok",
+"checked": "2026-12-02"
+},
+"reed:57636835": {
+"title": "Nursery Practitioner - Lunch Cover",
+"reason": "not entry level (title: 'Practitioner')",
+"checked": "2026-12-02"
+},
+"reed:57640657": {
+"title": "Junior Design Engineer",
+"reason": "not entry level (title: 'Engineer')",
+"checked": "2026-12-02"
+},
+"reed:57638976": {
+"title": "Major Projects - Water Sector - Expression of Interest",
+"reason": "asks for experience ('experienced professionals')",
+"checked": "2026-12-02"
+},
+"reed:57638977": {
+"title": "UK Water Sector - Expression of Interest",
+"reason": "asks for experience ('will have experience')",
+"checked": "2026-12-02"
+},
+"reed:57638933": {
+"title": "Ecologist / Senior Ecologist",
+"reason": "not entry level (title: 'Senior')",
+"checked": "2026-12-02"
+},
+"reed:57638909": {
+"title": "Principal Structural Engineer - Water",
+"reason": "not entry level (title: 'Engineer')",
+"checked": "2026-12-02"
+},
+"reed:57638899": {
+"title": "Principal Structural Engineer - Water",
+"reason": "not entry level (title: 'Engineer')",
+"checked": "2026-12-02"
+},
+"reed:57638903": {
+"title": "Expression of Interest - Design Manager - Water Sector",
+"reason": "not entry level (title: 'Manager')",
+"checked": "2026-12-02"
+},
+"reed:57638894": {
+"title": "Senior Fire Engineers",
+"reason": "not entry level (title: 'Senior')",
+"checked": "2026-12-02"
+},
+"reed:57638880": {
+"title": "Senior Principal Structural Engineer - Water",
+"reason": "not entry level (title: 'Senior')",
+"checked": "2026-12-02"
+},
+"reed:57638873": {
+"title": "Associate Director-Level Mechanical Engineering Opportunities | EOI - Water Sector",
+"reason": "not entry level (title: 'Director')",
+"checked": "2026-12-02"
+},
+"reed:57638874": {
+"title": "Senior Principal Structural Engineer - Water",
+"reason": "not entry level (title: 'Senior')",
+"checked": "2026-12-02"
+},
+"reed:57638876": {
+"title": "Senior Principal Structural Engineer - Water",
+"reason": "not entry level (title: 'Senior')",
+"checked": "2026-12-02"
+},
+"reed:57638856": {
+"title": "Associate Director-Level Mechanical Engineering Opportunities | EOI - Water Sector",
+"reason": "not entry level (title: 'Director')",
+"checked": "2026-12-02"
+},
+"reed:57638815": {
+"title": "Principal Structural Engineer - Water",
+"reason": "not entry level (title: 'Engineer')",
+"checked": "2026-12-02"
+},
+"reed:57638819": {
+"title": "Associate Director-Level Mechanical Engineering Opportunities | EOI - Water Sector",
+"reason": "not entry level (title: 'Director')",
+"checked": "2026-12-02"
+},
+"reed:57638822": {
+"title": "Senior Principal Structural Engineer - Water",
+"reason": "not entry level (title: 'Senior')",
+"checked": "2026-12-02"
+},
+"reed:57638830": {
+"title": "Civil Engineer - Infrastructure & Buildings - Expression of interest",
+"reason": "not entry level (title: 'Engineer')",
+"checked": "2026-12-02"
+},
+"reed:57638817": {
+"title": "Associate Director-Level Mechanical Engineering Opportunities | EOI - Water Sector",
+"reason": "not entry level (title: 'Director')",
+"checked": "2026-12-02"
+},
+"reed:57638792": {
+"title": "Civil Engineer - Infrastructure & Buildings - Expression of interest",
+"reason": "not entry level (title: 'Engineer')",
+"checked": "2026-12-02"
+},
+"reed:57638781": {
+"title": "Associate Director-Level Mechanical Engineering Opportunities | EOI - Water Sector",
+"reason": "not entry level (title: 'Director')",
+"checked": "2026-12-02"
+},
+"reed:57638723": {
+"title": "Senior Principal Structural Engineer - Water",
+"reason": "not entry level (title: 'Senior')",
+"checked": "2026-12-02"
+},
+"reed:57638715": {
+"title": "Expression of Interest - Design Manager - Water Sector",
+"reason": "not entry level (title: 'Manager')",
+"checked": "2026-12-02"
+},
+"reed:57638716": {
+"title": "Associate Director-Level Mechanical Engineering Opportunities | EOI - Water Sector",
+"reason": "not entry level (title: 'Director')",
+"checked": "2026-12-02"
+},
+"reed:57638699": {
+"title": "Major Projects - Water Sector - Expression of Interest",
+"reason": "asks for experience ('experienced professionals')",
+"checked": "2026-12-02"
+},
+"reed:57638712": {
+"title": "UK Water Sector - Expression of Interest",
+"reason": "asks for experience ('will have experience')",
+"checked": "2026-12-02"
+},
+"reed:57638683": {
+"title": "Expression of Interest - Design Manager - Water Sector",
+"reason": "not entry level (title: 'Manager')",
+"checked": "2026-12-02"
+},
+"reed:57638649": {
+"title": "Expression of Interest - Design Manager - Water Sector",
+"reason": "not entry level (title: 'Manager')",
+"checked": "2026-12-02"
+},
+"reed:57638651": {
+"title": "Associate Director-Level Mechanical Engineering Opportunities | EOI - Water Sector",
+"reason": "not entry level (title: 'Director')",
+"checked": "2026-12-02"
+},
+"reed:57638671": {
+"title": "Civil Engineer - Infrastructure & Buildings - Expression of interest",
+"reason": "not entry level (title: 'Engineer')",
+"checked": "2026-12-02"
+},
+"reed:57638647": {
+"title": "Senior Principal Structural Engineer - Water",
+"reason": "not entry level (title: 'Senior')",
+"checked": "2026-12-02"
+},
+"reed:57638643": {
+"title": "Expression of Interest - Design Manager - Water Sector",
+"reason": "not entry level (title: 'Manager')",
+"checked": "2026-12-02"
+},
+"reed:57638623": {
+"title": "Major Projects - Water Sector - Expression of Interest",
+"reason": "asks for experience ('experienced professionals')",
+"checked": "2026-12-02"
+},
+"reed:57638626": {
+"title": "Senior Principal Structural Engineer - Water",
+"reason": "not entry level (title: 'Senior')",
+"checked": "2026-12-02"
+},
+"reed:57638636": {
+"title": "Principal Structural Engineer - Water",
+"reason": "not entry level (title: 'Engineer')",
+"checked": "2026-12-02"
+},
+"reed:57638602": {
+"title": "Ecologist / Senior Ecologist",
+"reason": "not entry level (title: 'Senior')",
+"checked": "2026-12-02"
+},
+"reed:57638603": {
+"title": "UK Water Sector - Expression of Interest",
+"reason": "asks for experience ('will have experience')",
+"checked": "2026-12-02"
+},
+"reed:57638600": {
+"title": "Expression of Interest - Design Manager - Water Sector",
+"reason": "not entry level (title: 'Manager')",
+"checked": "2026-12-02"
+},
+"reed:57638606": {
+"title": "Expression of Interest - Design Manager - Water Sector",
+"reason": "not entry level (title: 'Manager')",
+"checked": "2026-12-02"
+},
+"reed:57638610": {
+"title": "Principal Structural Engineer - Water",
+"reason": "not entry level (title: 'Engineer')",
+"checked": "2026-12-02"
+},
+"reed:57638590": {
+"title": "Career Opportunities in Water Reuse & Storm Water Overflows | Expression of Interest",
+"reason": "asks for experience ('looking for experienced')",
+"checked": "2026-12-02"
+},
+"reed:57638578": {
+"title": "Senior Principal Structural Engineer - Water",
+"reason": "not entry level (title: 'Senior')",
+"checked": "2026-12-02"
+},
+"reed:57638561": {
+"title": "Associate Director-Level Mechanical Engineering Opportunities | EOI - Water Sector",
+"reason": "not entry level (title: 'Director')",
+"checked": "2026-12-02"
+},
+"reed:57638550": {
+"title": "Expression of Interest - Design Manager - Water Sector",
+"reason": "not entry level (title: 'Manager')",
+"checked": "2026-12-02"
+},
+"reed:57638544": {
+"title": "Major Projects - Water Sector - Expression of Interest",
+"reason": "asks for experience ('experienced professionals')",
+"checked": "2026-12-02"
+},
+"reed:57638479": {
+"title": "Major Projects - Water Sector - Expression of Interest",
+"reason": "asks for experience ('experienced professionals')",
+"checked": "2026-12-02"
+},
+"reed:57638486": {
+"title": "UK Water Sector - Expression of Interest",
+"reason": "asks for experience ('will have experience')",
+"checked": "2026-12-02"
+},
+"reed:57638499": {
+"title": "Water Resource Consultants | Expression of Interest",
+"reason": "needs a qualification/licence ('chartered')",
+"checked": "2026-12-02"
+},
+"reed:57638438": {
+"title": "UK Water Sector - Expression of Interest",
+"reason": "asks for experience ('will have experience')",
+"checked": "2026-12-02"
+},
+"reed:57638443": {
+"title": "Associate Director-Level Mechanical Engineering Opportunities | EOI - Water Sector",
+"reason": "not entry level (title: 'Director')",
+"checked": "2026-12-02"
+},
+"reed:57638454": {
+"title": "Associate Director-Level Mechanical Engineering Opportunities | EOI - Water Sector",
+"reason": "not entry level (title: 'Director')",
+"checked": "2026-12-02"
+},
+"reed:57638453": {
+"title": "Major Projects - Water Sector - Expression of Interest",
+"reason": "asks for experience ('experienced professionals')",
+"checked": "2026-12-02"
+},
+"reed:57638435": {
+"title": "UK Water Sector - Expression of Interest",
+"reason": "asks for experience ('will have experience')",
+"checked": "2026-12-02"
+},
+"reed:57638414": {
+"title": "UK Water Sector - Expression of Interest",
+"reason": "asks for experience ('will have experience')",
+"checked": "2026-12-02"
+},
+"reed:57638415": {
+"title": "Civil Engineer - Infrastructure & Buildings - Expression of interest",
+"reason": "not entry level (title: 'Engineer')",
+"checked": "2026-12-02"
+},
+"reed:57638381": {
+"title": "Ecologist / Senior Ecologist",
+"reason": "not entry level (title: 'Senior')",
+"checked": "2026-12-02"
+},
+"reed:57638387": {
+"title": "Civil Engineer - Infrastructure & Buildings - Expression of interest",
+"reason": "not entry level (title: 'Engineer')",
+"checked": "2026-12-02"
+},
+"reed:57638393": {
+"title": "Ecologist / Senior Ecologist",
+"reason": "not entry level (title: 'Senior')",
+"checked": "2026-12-02"
+},
+"reed:57638394": {
+"title": "Principal Structural Engineer - Water",
+"reason": "not entry level (title: 'Engineer')",
+"checked": "2026-12-02"
+},
+"reed:57638357": {
+"title": "Senior Principal Structural Engineer - Water",
+"reason": "not entry level (title: 'Senior')",
+"checked": "2026-12-02"
+},
+"reed:57638365": {
+"title": "Expression of Interest - Design Manager - Water Sector",
+"reason": "not entry level (title: 'Manager')",
+"checked": "2026-12-02"
+},
+"reed:57638349": {
+"title": "Ecologist / Senior Ecologist",
+"reason": "not entry level (title: 'Senior')",
+"checked": "2026-12-02"
+},
+"reed:57638321": {
+"title": "DCO Senior, Principal or Associate Planner",
+"reason": "not entry level (title: 'Senior')",
+"checked": "2026-12-02"
+},
+"reed:57638313": {
+"title": "Ecologist / Senior Ecologist",
+"reason": "not entry level (title: 'Senior')",
+"checked": "2026-12-02"
+},
+"reed:57638320": {
+"title": "Senior Civil Engineer - Infrastructure",
+"reason": "not entry level (title: 'Senior')",
+"checked": "2026-12-02"
+},
+"reed:57638289": {
+"title": "Ecologist / Senior Ecologist",
+"reason": "not entry level (title: 'Senior')",
+"checked": "2026-12-02"
+},
+"reed:57638277": {
+"title": "Associate Director-Level Mechanical Engineering Opportunities | EOI - Water Sector",
+"reason": "not entry level (title: 'Director')",
+"checked": "2026-12-02"
+},
+"reed:57638278": {
+"title": "Ecologist / Senior Ecologist",
+"reason": "not entry level (title: 'Senior')",
+"checked": "2026-12-02"
+},
+"reed:57638282": {
+"title": "Career Opportunities in Water Reuse & Storm Water Overflows | Expression of Interest",
+"reason": "asks for experience ('looking for experienced')",
+"checked": "2026-12-02"
+},
+"reed:57638269": {
+"title": "Civil Engineer - Infrastructure & Buildings - Expression of interest",
+"reason": "not entry level (title: 'Engineer')",
+"checked": "2026-12-02"
+},
+"reed:57638272": {
+"title": "Expression of Interest - Design Manager - Water Sector",
+"reason": "not entry level (title: 'Manager')",
+"checked": "2026-12-02"
+},
+"reed:57638206": {
+"title": "Expression of Interest - Design Manager - Water Sector",
+"reason": "not entry level (title: 'Manager')",
+"checked": "2026-12-02"
+},
+"reed:57638208": {
+"title": "Civil Engineer - Infrastructure & Buildings - Expression of interest",
+"reason": "not entry level (title: 'Engineer')",
+"checked": "2026-12-02"
+},
+"reed:57638190": {
+"title": "Ecologist / Senior Ecologist",
+"reason": "not entry level (title: 'Senior')",
+"checked": "2026-12-02"
+},
+"reed:57638192": {
+"title": "Senior Principal Structural Engineer - Water",
+"reason": "not entry level (title: 'Senior')",
+"checked": "2026-12-02"
+},
+"reed:57638204": {
+"title": "Associate Director-Level Mechanical Engineering Opportunities | EOI - Water Sector",
+"reason": "not entry level (title: 'Director')",
+"checked": "2026-12-02"
+},
+"reed:57638205": {
+"title": "Senior Principal Structural Engineer - Water",
+"reason": "not entry level (title: 'Senior')",
+"checked": "2026-12-02"
+},
+"reed:57638165": {
+"title": "Ecologist / Senior Ecologist",
+"reason": "not entry level (title: 'Senior')",
+"checked": "2026-12-02"
+},
+"reed:57638158": {
+"title": "Expression of Interest - Design Manager - Water Sector",
+"reason": "not entry level (title: 'Manager')",
+"checked": "2026-12-02"
+},
+"reed:57638155": {
+"title": "Major Projects - Water Sector - Expression of Interest",
+"reason": "asks for experience ('experienced professionals')",
+"checked": "2026-12-02"
+},
+"reed:57638129": {
+"title": "Major Projects - Water Sector - Expression of Interest",
+"reason": "asks for experience ('experienced professionals')",
+"checked": "2026-12-02"
+},
+"reed:57638128": {
+"title": "Associate Director-Level Mechanical Engineering Opportunities | EOI - Water Sector",
+"reason": "not entry level (title: 'Director')",
+"checked": "2026-12-02"
+},
+"reed:57638110": {
+"title": "UK Water Sector - Expression of Interest",
+"reason": "asks for experience ('will have experience')",
+"checked": "2026-12-02"
+},
+"reed:57638098": {
+"title": "UK Water Sector - Expression of Interest",
+"reason": "asks for experience ('will have experience')",
+"checked": "2026-12-02"
+},
+"reed:57638095": {
+"title": "Senior Principal Structural Engineer - Water",
+"reason": "not entry level (title: 'Senior')",
+"checked": "2026-12-02"
+},
+"reed:57638064": {
+"title": "Principal Structural Engineer - Water",
+"reason": "not entry level (title: 'Engineer')",
+"checked": "2026-12-02"
+},
+"reed:57638076": {
+"title": "Associate Director-Level Mechanical Engineering Opportunities | EOI - Water Sector",
+"reason": "not entry level (title: 'Director')",
+"checked": "2026-12-02"
+},
+"reed:57638072": {
+"title": "Expression of Interest - Design Manager - Water Sector",
+"reason": "not entry level (title: 'Manager')",
+"checked": "2026-12-02"
+},
+"reed:57638039": {
+"title": "Senior Principal Structural Engineer - Water",
+"reason": "not entry level (title: 'Senior')",
+"checked": "2026-12-02"
+},
+"reed:57638045": {
+"title": "Principal Structural Engineer - Water",
+"reason": "not entry level (title: 'Engineer')",
+"checked": "2026-12-02"
+},
+"reed:57638003": {
+"title": "Principal Structural Engineer - Water",
+"reason": "not entry level (title: 'Engineer')",
+"checked": "2026-12-02"
+},
+"reed:57638016": {
+"title": "Senior Principal Structural Engineer - Water",
+"reason": "not entry level (title: 'Senior')",
+"checked": "2026-12-02"
+},
+"reed:57637995": {
+"title": "Assistant Civil Engineer - Infrastructure",
+"reason": "not entry level (title: 'Engineer')",
+"checked": "2026-12-02"
+},
+"reed:57637974": {
+"title": "Major Projects - Water Sector - Expression of Interest",
+"reason": "asks for experience ('experienced professionals')",
+"checked": "2026-12-02"
+},
+"reed:57637976": {
+"title": "Ecologist / Senior Ecologist",
+"reason": "not entry level (title: 'Senior')",
+"checked": "2026-12-02"
+},
+"reed:57637979": {
+"title": "Principal Structural Engineer - Water",
+"reason": "not entry level (title: 'Engineer')",
+"checked": "2026-12-02"
+},
+"reed:57637992": {
+"title": "Associate Director-Level Mechanical Engineering Opportunities | EOI - Water Sector",
+"reason": "not entry level (title: 'Director')",
+"checked": "2026-12-02"
+},
+"reed:57637964": {
+"title": "Expression of Interest - Design Manager - Water Sector",
+"reason": "not entry level (title: 'Manager')",
+"checked": "2026-12-02"
+},
+"reed:57637941": {
+"title": "Principal Structural Engineer - Water",
+"reason": "not entry level (title: 'Engineer')",
+"checked": "2026-12-02"
+},
+"reed:57637910": {
+"title": "UK Water Sector - Expression of Interest",
+"reason": "asks for experience ('will have experience')",
+"checked": "2026-12-02"
+},
+"reed:57637914": {
+"title": "Major Projects - Water Sector - Expression of Interest",
+"reason": "asks for experience ('experienced professionals')",
+"checked": "2026-12-02"
+},
+"reed:57637921": {
+"title": "Expression of Interest - Design Manager - Water Sector",
+"reason": "not entry level (title: 'Manager')",
+"checked": "2026-12-02"
+},
+"reed:57637931": {
+"title": "UK Water Sector - Expression of Interest",
+"reason": "asks for experience ('will have experience')",
+"checked": "2026-12-02"
+},
+"reed:57637900": {
+"title": "Ecologist / Senior Ecologist",
+"reason": "not entry level (title: 'Senior')",
+"checked": "2026-12-02"
+},
+"reed:57637890": {
+"title": "Principal Structural Engineer - Water",
+"reason": "not entry level (title: 'Engineer')",
+"checked": "2026-12-02"
+},
+"reed:57637892": {
+"title": "Principal Structural Engineer - Water",
+"reason": "not entry level (title: 'Engineer')",
+"checked": "2026-12-02"
+},
+"reed:57637847": {
+"title": "Principal Structural Engineer - Water",
+"reason": "not entry level (title: 'Engineer')",
+"checked": "2026-12-02"
+},
+"reed:57637861": {
+"title": "Major Projects - Water Sector - Expression of Interest",
+"reason": "asks for experience ('experienced professionals')",
+"checked": "2026-12-02"
+},
+"reed:57637849": {
+"title": "UK Water Sector - Expression of Interest",
+"reason": "asks for experience ('will have experience')",
+"checked": "2026-12-02"
+},
+"reed:57637850": {
+"title": "UK Water Sector - Expression of Interest",
+"reason": "asks for experience ('will have experience')",
+"checked": "2026-12-02"
+},
+"reed:57637853": {
+"title": "Expression of Interest - Design Manager - Water Sector",
+"reason": "not entry level (title: 'Manager')",
+"checked": "2026-12-02"
+},
+"reed:57637821": {
+"title": "UK Water Sector - Expression of Interest",
+"reason": "asks for experience ('will have experience')",
+"checked": "2026-12-02"
+},
+"reed:57637817": {
+"title": "Principal Structural Engineer - Water",
+"reason": "not entry level (title: 'Engineer')",
+"checked": "2026-12-02"
+},
+"reed:57637824": {
+"title": "Principal Structural Engineer - Water",
+"reason": "not entry level (title: 'Engineer')",
+"checked": "2026-12-02"
+},
+"reed:57637835": {
+"title": "UK Water Sector - Expression of Interest",
+"reason": "asks for experience ('will have experience')",
+"checked": "2026-12-02"
+},
+"reed:57637792": {
+"title": "Associate Director-Level Mechanical Engineering Opportunities | EOI - Water Sector",
+"reason": "not entry level (title: 'Director')",
+"checked": "2026-12-02"
+},
+"reed:57637777": {
+"title": "Career Opportunities in Water Reuse & Storm Water Overflows | Expression of Interest",
+"reason": "asks for experience ('looking for experienced')",
+"checked": "2026-12-02"
+},
+"reed:57637759": {
+"title": "Major Projects - Water Sector - Expression of Interest",
+"reason": "asks for experience ('experienced professionals')",
+"checked": "2026-12-02"
+},
+"reed:57637761": {
+"title": "Senior Principal Structural Engineer - Water",
+"reason": "not entry level (title: 'Senior')",
+"checked": "2026-12-02"
+},
+"reed:57637754": {
+"title": "UK Water Sector - Expression of Interest",
+"reason": "asks for experience ('will have experience')",
+"checked": "2026-12-02"
+},
+"reed:57637719": {
+"title": "Career Opportunities in Water Reuse & Storm Water Overflows | Expression of Interest",
+"reason": "asks for experience ('looking for experienced')",
+"checked": "2026-12-02"
+},
+"reed:57637692": {
+"title": "Expression of Interest - Design Manager - Water Sector",
+"reason": "not entry level (title: 'Manager')",
+"checked": "2026-12-02"
+},
+"reed:57637696": {
+"title": "UK Water Sector - Expression of Interest",
+"reason": "asks for experience ('will have experience')",
+"checked": "2026-12-02"
+},
+"reed:57637703": {
+"title": "Senior Principal Structural Engineer - Water",
+"reason": "not entry level (title: 'Senior')",
+"checked": "2026-12-02"
+},
+"reed:57637697": {
+"title": "Career Opportunities in the Water Sector - Brighton & The South East | Expression of Interest",
+"reason": "ok",
+"checked": "2026-12-02"
+},
+"reed:57637656": {
+"title": "Senior Principal Structural Engineer - Water",
+"reason": "not entry level (title: 'Senior')",
+"checked": "2026-12-02"
+},
+"reed:57637629": {
+"title": "Principal Structural Engineer - Water",
+"reason": "not entry level (title: 'Engineer')",
+"checked": "2026-12-02"
+},
+"reed:57637600": {
+"title": "Major Projects - Water Sector - Expression of Interest",
+"reason": "asks for experience ('experienced professionals')",
+"checked": "2026-12-02"
+},
+"reed:57637575": {
+"title": "Senior Principal Structural Engineer - Water",
+"reason": "not entry level (title: 'Senior')",
+"checked": "2026-12-02"
+},
+"reed:57637556": {
+"title": "Career Opportunities in the Water Sector - Brighton & The South East | Expression of Interest",
+"reason": "ok",
+"checked": "2026-12-02"
+},
+"reed:57637569": {
+"title": "Civil Engineer - Infrastructure & Buildings - Expression of interest",
+"reason": "not entry level (title: 'Engineer')",
+"checked": "2026-12-02"
+},
+"reed:57637571": {
+"title": "UK Water Sector - Expression of Interest",
+"reason": "asks for experience ('will have experience')",
+"checked": "2026-12-02"
+},
+"reed:57637540": {
+"title": "Senior Principal Structural Engineer - Water",
+"reason": "not entry level (title: 'Senior')",
+"checked": "2026-12-02"
+},
+"reed:57637544": {
+"title": "Principal Structural Engineer - Water",
+"reason": "not entry level (title: 'Engineer')",
+"checked": "2026-12-02"
+},
+"reed:57637518": {
+"title": "Principal Structural Engineer - Water",
+"reason": "not entry level (title: 'Engineer')",
+"checked": "2026-12-02"
+},
+"reed:57637519": {
+"title": "Associate Director-Level Mechanical Engineering Opportunities | EOI - Water Sector",
+"reason": "not entry level (title: 'Director')",
+"checked": "2026-12-02"
+},
+"reed:57637526": {
+"title": "UK Water Sector - Expression of Interest",
+"reason": "asks for experience ('will have experience')",
+"checked": "2026-12-02"
+},
+"reed:57637504": {
+"title": "Senior Principal Structural Engineer - Water",
+"reason": "not entry level (title: 'Senior')",
+"checked": "2026-12-02"
+},
+"reed:57637501": {
+"title": "Water Resource Consultants | Expression of Interest",
+"reason": "needs a qualification/licence ('chartered')",
+"checked": "2026-12-02"
+},
+"reed:57637467": {
+"title": "Ecologist / Senior Ecologist",
+"reason": "not entry level (title: 'Senior')",
+"checked": "2026-12-02"
+},
+"reed:57637447": {
+"title": "Civil Engineer - Infrastructure & Buildings - Expression of interest",
+"reason": "not entry level (title: 'Engineer')",
+"checked": "2026-12-02"
+},
+"reed:57637454": {
+"title": "Senior Principal Structural Engineer - Water",
+"reason": "not entry level (title: 'Senior')",
+"checked": "2026-12-02"
+},
+"reed:57637456": {
+"title": "Associate Director-Level Mechanical Engineering Opportunities | EOI - Water Sector",
+"reason": "not entry level (title: 'Director')",
+"checked": "2026-12-02"
+},
+"reed:57637440": {
+"title": "Associate Director-Level Mechanical Engineering Opportunities | EOI - Water Sector",
+"reason": "not entry level (title: 'Director')",
+"checked": "2026-12-02"
+},
+"reed:57637441": {
+"title": "Senior Principal Civil Engineer (Water)",
+"reason": "not entry level (title: 'Senior')",
+"checked": "2026-12-02"
+},
+"reed:57637389": {
+"title": "Principal Structural Engineer - Water",
+"reason": "not entry level (title: 'Engineer')",
+"checked": "2026-12-02"
+},
+"reed:57637397": {
+"title": "Principal Structural Engineer - Water",
+"reason": "not entry level (title: 'Engineer')",
+"checked": "2026-12-02"
+},
+"reed:57637379": {
+"title": "Associate Director-Level Mechanical Engineering Opportunities | EOI - Water Sector",
+"reason": "not entry level (title: 'Director')",
+"checked": "2026-12-02"
+},
+"reed:57637416": {
+"title": "Expression of Interest - Design Manager - Water Sector",
+"reason": "not entry level (title: 'Manager')",
+"checked": "2026-12-02"
+},
+"reed:57634221": {
+"title": "Associate Dentist",
+"reason": "not entry level (title: 'Dentist')",
+"checked": "2026-12-02"
+},
+"reed:57633407": {
+"title": "Caterlink - Relief Chef for Dover, Ashford and Thanet",
+"reason": "not entry level (title: 'Chef')",
+"checked": "2026-12-02"
+},
+"reed:57633411": {
+"title": "BM Caterers - General Assistant",
+"reason": "ok",
+"checked": "2026-12-02"
+},
+"tv:ite-assistant-astor-secondary-school": {
+"title": "Site Assistant",
+"reason": "ok",
+"checked": "2026-12-02"
+},
+"tv:hing-assistant-petham-primary-school": {
+"title": "SEND Teaching Assistant",
+"reason": "ok",
+"checked": "2026-12-02"
+},
+"tv:student-engagement-support-officer": {
+"title": "Student Engagement & Support Officer",
+"reason": "not entry level (title: 'Officer')",
+"checked": "2026-12-02"
+},
+"tv:bf953559-a8f5-4f43-be00-db9ca0390d4b": {
+"title": "Class Teacher",
+"reason": "not entry level (title: 'Teacher')",
+"checked": "2026-12-02"
+},
+"nhs:5760976": {
+"title": "Dermatologist",
+"reason": "not entry level (title: 'Dermatologist')",
+"checked": "2026-12-02"
+},
+"nhs:5764644": {
+"title": "Community Nurse",
+"reason": "not entry level (title: 'Nurse')",
+"checked": "2026-12-02"
+},
+"nhs:5717065": {
+"title": "Dermatologist",
+"reason": "not entry level (title: 'Dermatologist')",
+"checked": "2026-12-02"
+},
+"nhs:5763212": {
+"title": "Senior CT Rotational Radiographer",
+"reason": "not entry level (title: 'Senior')",
+"checked": "2026-12-02"
+},
+"nhs:5763374": {
+"title": "Bereavement Midwife",
+"reason": "not entry level (title: 'Midwife')",
+"checked": "2026-12-02"
+},
+"nhs:5757807": {
+"title": "Consultant in Diabetes and Endocrinology",
+"reason": "not entry level (title: 'Consultant')",
+"checked": "2026-12-02"
+},
+"nhs:5761591": {
+"title": "Pharmacy Assistant Technical Officer",
+"reason": "not entry level (title: 'Officer')",
+"checked": "2026-12-02"
+},
+"nhs:5762570": {
+"title": "Clinical Pharmacy Tech Surg/ITU- Band 4 to 5 progression",
+"reason": "not entry level (title: 'Pharmac')",
+"checked": "2026-12-02"
+},
+"nhs:5749840": {
+"title": "Registered Nurse (RGN) - Care Home",
+"reason": "not entry level (title: 'Nurse')",
+"checked": "2026-12-02"
+},
+"nhs:5745293": {
+"title": "Consultant Oral & Maxillofacial Surgery (OMFS)",
+"reason": "not entry level (title: 'Consultant')",
+"checked": "2026-12-02"
+},
+"nhs:5762315": {
+"title": "Practice Nurse",
+"reason": "not entry level (title: 'Nurse')",
+"checked": "2026-12-02"
+},
+"nhs:5763732": {
+"title": "Consultant Rheumatologist",
+"reason": "not entry level (title: 'Consultant')",
+"checked": "2026-12-02"
+},
+"faa:VAC2000066687": {
+"title": "Business Administration apprentice (GWE) - Pfizer",
+"reason": "ok",
+"checked": "2026-12-02"
+},
+"faa:VAC2000066679": {
+"title": "Laboratory Scientist degree apprentice (MCT) - Pfizer",
+"reason": "ok",
+"checked": "2026-12-02"
+},
+"faa:VAC2000066730": {
+"title": "Project Manager degree apprentice - Pfizer",
+"reason": "ok",
+"checked": "2026-12-02"
+},
+"faa:VAC2000066776": {
+"title": "Recruitment Administration Apprentice",
+"reason": "ok",
+"checked": "2026-12-02"
+},
+"emp:specsavers:Ashford2CKentENGTN231YD1398684933": {
+"title": "Optometrist - Ashford, Kent",
+"reason": "not entry level (title: 'Optometrist')",
+"checked": "2026-12-02"
+},
+"emp:mcdonald's:pdx-mc-7b0e34a0-4e7f-4b52-a48c-1acf7f6c2e19-78319": {
+"title": "Crew Member",
+"reason": "ok",
+"checked": "2026-12-02"
+},
+"emp:boots:75865605": {
+"title": "Seasonal Customer Advisor",
+"reason": "not entry level (title: 'Advisor')",
+"checked": "2026-12-02"
+},
+"emp:asda:22319": {
+"title": "Warehouse Key Operative",
+"reason": "asks for experience ('Previous experience of')",
+"checked": "2026-12-02"
+},
+"emp:asda:22337": {
+"title": "Hygienist",
+"reason": "ok",
+"checked": "2026-12-02"
+},
+"emp:avante care and support:1171": {
+"title": "Care Support Assistant Days Court Regis Sittingbourne",
+"reason": "ok",
+"checked": "2026-12-02"
+},
+"emp:boots opticians:75865605": {
+"title": "Seasonal Customer Advisor",
+"reason": "not entry level (title: 'Advisor')",
+"checked": "2026-12-02"
+},
+"emp:barchester care homes:116999": {
+"title": "Care Assistant - Bank - Care Home",
+"reason": "ok",
+"checked": "2026-12-02"
+},
+"emp:compass group (chartwells, eurest, medirest):75865759": {
+"title": "Kitchen Assistant",
+"reason": "ok",
+"checked": "2026-12-02"
+},
+"emp:compass group (chartwells, eurest, medirest):75865733": {
+"title": "Cook",
+"reason": "asks for experience ('Have experience in a similar role')",
+"checked": "2026-12-02"
+},
+"emp:kent county council:15670": {
+"title": "Community Senior Practitioner",
+"reason": "not entry level (title: 'Senior')",
+"checked": "2026-12-02"
+},
+"emp:kent county council:15669": {
+"title": "Community Registered Practitioner",
+"reason": "not entry level (title: 'Practitioner')",
+"checked": "2026-12-02"
+},
+"emp:shepherd neame (pubs & hotels):cfcinZocgegign3oZ0S60SYO": {
+"title": "Bar Team Leader",
+"reason": "not entry level (title: 'Team Leader')",
+"checked": "2026-12-02"
+},
+"emp:greene king:744000164775633": {
+"title": "Head Chef - Live In Available",
+"reason": "not entry level (title: 'Chef')",
 "checked": "2026-12-02"
 }
 }
