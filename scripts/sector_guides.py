@@ -55,7 +55,26 @@ def bullets(items, numbered=False):
                         bulletFontSize=9 if not numbered else 10, leftIndent=14, bulletOffsetY=0)
 
 
-def guide(s, where):
+def pages_needed(flows):
+    """Lay the guide out on its own (same page size and margins) and count the pages it takes."""
+    import io
+    n = [0]
+    doc = SimpleDocTemplate(io.BytesIO(), pagesize=A4, leftMargin=18 * mm, rightMargin=18 * mm, topMargin=16 * mm, bottomMargin=18 * mm)
+    doc.build(list(flows), onFirstPage=lambda c, d: n.__setitem__(0, n[0] + 1), onLaterPages=lambda c, d: n.__setitem__(0, n[0] + 1))
+    return n[0]
+
+
+def fitted(s, where):
+    """The guide on ONE page: if it would run over, cut the least useful lines first (never shrink the text)."""
+    for level in range(5):
+        if pages_needed(guide(s, where, level)) == 1:
+            return guide(s, where, level), level
+    return guide(s, where, 4), 4
+
+
+def guide(s, where, cut=0):
+    """cut 0 = everything; 1 = no web addresses under 'Find out more'; 2 = at most 2 'Find out more' links;
+    3 = no web addresses under 'Where to look' either; 4 = 'Find out more' left out."""
     out = [p(s["name"], H1), p("Sector guide · East Kent Jobs · Pathway", TAG)]
     if s.get("about"):
         out.append(p(s["about"]))
@@ -76,11 +95,12 @@ def guide(s, where):
         out.append(bullets([Paragraph(f"<b>{escape(x['t'])}.</b> {escape(x['d'])}", BODY) for x in s["steps"]], numbered=True))
     if where:
         out.append(p("Where to look locally", H2))
-        out.append(bullets([Paragraph(f"<b>{escape(n)}</b> – {escape(why)}<br/><font size=8.5 color='#555555'>{escape(short(u))}</font>", BODY)
+        out.append(bullets([Paragraph(f"<b>{escape(n)}</b> – {escape(why)}" + ("" if cut >= 3 else f"<br/><font size=8.5 color='#555555'>{escape(short(u))}</font>"), BODY)
                             for n, u, why in where]))
-    if s.get("links"):
+    if s.get("links") and cut < 4:
+        links = s["links"][:2] if cut >= 2 else s["links"]
         out.append(p("Find out more", H2))
-        out.append(bullets([Paragraph(f"{escape(n)}<br/><font size=8.5 color='#555555'>{escape(short(u))}</font>", BODY) for n, u in s["links"]]))
+        out.append(bullets([Paragraph(escape(n) + ("" if cut >= 1 else f"<br/><font size=8.5 color='#555555'>{escape(short(u))}</font>"), BODY) for n, u in links]))
     return out
 
 
@@ -131,7 +151,10 @@ def main():
                              ("ALIGN", (1, 0), (1, -1), "RIGHT"), ("ALIGN", (3, 0), (3, -1), "RIGHT"), ("RIGHTPADDING", (1, 0), (1, -1), 10)]))
       story += [t]
       for s in sectors:
-          story += [PageBreak()] + guide(s, P.get("WHERE", {}).get(s["id"]))
+          flows, lvl = fitted(s, P.get("WHERE", {}).get(s["id"]))
+          if lvl and not nums:
+              print(f"  {s['name']}: shortened to fit one page (level {lvl})")
+          story += [PageBreak()] + flows
       doc.build(story, onFirstPage=footer, onLaterPages=footer)
 
     build({})
