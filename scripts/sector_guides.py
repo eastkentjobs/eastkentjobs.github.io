@@ -1,5 +1,5 @@
 """
-Pathway's sector guides as one printable PDF (docs/usb/sector-guides.pdf): a contents page, then one guide
+The sector guides as one printable PDF (no mention of the Pathway app on it) (docs/usb/sector-guides.pdf): a contents page, then one guide
 per sector - what the work is, what to expect, typical roles, what you need, steps to get in, where to look
 locally and useful links. Content comes straight from docs/pathway/data.js, so it always matches Pathway.
 
@@ -45,8 +45,14 @@ def short(u):
     return u if len(u) <= 70 else u.split("/")[0]
 
 
+def paper(text):
+    """Wording for print: no references to our website or app."""
+    import re
+    return re.sub(r"\bon our board\b", "on the Jobcentre's jobs boards", str(text))
+
+
 def p(text, style=BODY):
-    return Paragraph(escape(str(text)), style)
+    return Paragraph(escape(paper(text)), style)
 
 
 def bullets(items, numbered=False):
@@ -75,7 +81,7 @@ def fitted(s, where):
 def guide(s, where, cut=0):
     """cut 0 = everything; 1 = no web addresses under 'Find out more'; 2 = at most 2 'Find out more' links;
     3 = no web addresses under 'Where to look' either; 4 = 'Find out more' left out."""
-    out = [p(s["name"], H1), p("Sector guide · East Kent Jobs · Pathway", TAG)]
+    out = [p(s["name"], H1), p("Sector guide · Thanet & East Kent", TAG)]
     if s.get("about"):
         out.append(p(s["about"]))
     if s.get("expect"):
@@ -92,7 +98,7 @@ def guide(s, where, cut=0):
         out.append(t)
     if s.get("steps"):
         out.append(p("How to get in", H2))
-        out.append(bullets([Paragraph(f"<b>{escape(x['t'])}.</b> {escape(x['d'])}", BODY) for x in s["steps"]], numbered=True))
+        out.append(bullets([Paragraph(f"<b>{escape(paper(x['t']))}.</b> {escape(paper(x['d']))}", BODY) for x in s["steps"]], numbered=True))
     if where:
         out.append(p("Where to look locally", H2))
         out.append(bullets([Paragraph(f"<b>{escape(n)}</b> – {escape(why)}" + ("" if cut >= 3 else f"<br/><font size=8.5 color='#555555'>{escape(short(u))}</font>"), BODY)
@@ -112,7 +118,7 @@ def page_numbers(pdf):
         t = [l.strip() for l in pg.extract_text().split("\n") if l.strip()]
         if any("Sector guide" in l for l in t[:6]):
             for l in t[:6]:
-                if "Sector guide" not in l and "Pathway sector guides" not in l and not l.startswith("Page "):
+                if "Sector guide" not in l and "Sector guides ·" not in l and not l.startswith("Page "):
                     pages.setdefault(l, i)
                     break
     return pages
@@ -130,17 +136,17 @@ def main():
         c.saveState()
         c.setFont("Helvetica", 8)
         c.setFillColor(GREY)
-        c.drawString(18 * mm, 10 * mm, "East Kent Jobs · Pathway sector guides")
+        c.drawString(18 * mm, 10 * mm, "Sector guides · Thanet & East Kent")
         c.drawRightString(192 * mm, 10 * mm, f"Page {d.page}")
         c.restoreState()
 
     def build(nums):
       doc = SimpleDocTemplate(a.out, pagesize=A4, leftMargin=18 * mm, rightMargin=18 * mm, topMargin=16 * mm, bottomMargin=18 * mm,
-                            title="Pathway sector guides", author="East Kent Jobs")
-      story = [p("Pathway sector guides", H1),
-             p(f"Every type of work in Pathway, one guide per page · {dt.date.today().strftime('%B %Y')}", TAG),
+                            title="Sector guides", author="East Kent Jobs")
+      story = [p("Sector guides", H1),
+             p(f"34 types of work, one guide per page · {dt.date.today().strftime('%B %Y')}", TAG),
              p("Each guide explains what the work is like, typical jobs, what you need, how to get in and where to look in East Kent. "
-               "The same guides are in Pathway on a phone."),
+               "Ask a member of staff if you would like help with any of the steps."),
              Spacer(1, 6 * mm)]
       half = (len(sectors) + 1) // 2
       names = [s["name"] for s in sectors]
