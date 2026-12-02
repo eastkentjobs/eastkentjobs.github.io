@@ -114,13 +114,17 @@ def main():
             print("Hot jobs sheet saved as PDF")
         except Exception as e:
             print("Could not make the hot jobs PDF:", e)
+        # Pathway's sector guides as one printable PDF (scripts/sector_guides.py) - always matches Pathway
+        r = subprocess.run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), "sector_guides.py"),
+                            "--out", os.path.join(DOCS, "usb", "sector-guides.pdf")], capture_output=True, text=True)
+        print(r.stdout.strip() if r.returncode == 0 else f"Could not make the sector guides: {r.stderr[-300:]}")
         # this week's noticeboard cards (scripts/job_cards.py), ready to print onto green card or plain paper
-        import subprocess, sys as _sys
+
         for args, name in ((["--sheet", "A3L", "--plain"], "job-cards-A3-green-card.pdf"),     # this week's new cards only
                            (["--sheet", "A4", "--plain"], "job-cards-A4-green-card.pdf"),
                            (["--sheet", "A4"], "job-cards-A4-plain-paper.pdf"),
                            (["--sheet", "A4", "--plain", "--all"], "job-cards-all-A4-green-card.pdf")):   # every card (one went missing)
-            r = subprocess.run([_sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), "job_cards.py"), "--week",
+            r = subprocess.run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), "job_cards.py"), "--week",
                                 *args, "--out", os.path.join(DOCS, "usb", name)], capture_output=True, text=True)
             print(r.stdout.splitlines()[0] if r.returncode == 0 and r.stdout else f"Could not make {name}: {r.stderr[-300:]}")
         import datetime as _dt0
