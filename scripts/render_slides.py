@@ -121,6 +121,9 @@ def main():
         r = subprocess.run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), "interview_sheets.py"),
                             "--out", os.path.join(DOCS, "usb", "interview-sheets.pdf")], capture_output=True, text=True)
         print(r.stdout.strip().splitlines()[-1] if r.returncode == 0 and r.stdout.strip() else f"Could not make the interview sheets: {r.stderr[-300:]}")
+        r = subprocess.run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), "complex_needs.py"),
+                            "--out", os.path.join(DOCS, "usb", "complex-needs-index.pdf")], capture_output=True, text=True)
+        print(r.stdout.strip().splitlines()[-1] if r.returncode == 0 and r.stdout.strip() else f"Could not make the complex needs index: {r.stderr[-300:]}")
         # this week's noticeboard cards (scripts/job_cards.py), ready to print onto green card or plain paper
 
         for args, name in ((["--sheet", "A3L", "--plain"], "job-cards-A3-green-card.pdf"),     # this week's new cards only

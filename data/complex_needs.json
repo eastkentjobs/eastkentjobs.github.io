@@ -1,0 +1,1933 @@
+{
+ "checked": "December 2026",
+ "themes": {
+  "money": {
+   "label": "Money",
+   "colour": "#a35a00"
+  },
+  "health": {
+   "label": "Health & wellbeing",
+   "colour": "#00695c"
+  },
+  "safety": {
+   "label": "Safety",
+   "colour": "#b71c1c"
+  },
+  "home": {
+   "label": "Home",
+   "colour": "#1565c0"
+  },
+  "family": {
+   "label": "Family & age",
+   "colour": "#6a1b9a"
+  },
+  "rights": {
+   "label": "Rights & community",
+   "colour": "#2e7d32"
+  },
+  "moving": {
+   "label": "Moving on",
+   "colour": "#283593"
+  }
+ },
+ "tiers": {
+  "O": "In the office",
+  "L": "Thanet (local)",
+  "K": "Kent & East Kent",
+  "N": "National"
+ },
+ "needs": [
+  {
+   "name": "50+",
+   "theme": "family",
+   "who": "Customers aged 50 and over: returning to work, planning retirement or feeling isolated.",
+   "orgs": [
+    [
+     "L",
+     "Age UK Thanet",
+     "Community hub, activities, advice and free telephone befriending for anyone over 50 in Thanet.",
+     [
+      "01843 223881",
+      "info@ageukthanet.org.uk",
+      "Randolph House, Zion Place, Margate CT9 1RP"
+     ]
+    ],
+    [
+     "L",
+     "Kent Adult Education – Margate",
+     "Free and low-cost courses, including English, maths and digital skills, to refresh skills for work.",
+     [
+      "03000 41 22 22",
+      "Hawley Square, Margate CT9 1PF"
+     ]
+    ],
+    [
+     "K",
+     "Carers' Support East Kent",
+     "Information and support for unpaid carers of any age, including older carers.",
+     [
+      "0300 302 0061",
+      "support@carersek.org.uk"
+     ]
+    ],
+    [
+     "N",
+     "Pension Wise (MoneyHelper)",
+     "Free, impartial government guidance on pension options for people aged 50 or over.",
+     [
+      "0800 011 3797",
+      "moneyhelper.org.uk/pensionwise"
+     ]
+    ],
+    [
+     "N",
+     "MoneyHelper",
+     "Free money guidance: budgeting, benefits and later-life money.",
+     [
+      "0800 138 7777",
+      "moneyhelper.org.uk"
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "Addiction – Alcohol, Drugs & Gambling",
+   "theme": "health",
+   "who": "Customers whose drinking, drug use or gambling is affecting their life, and the people close to them.",
+   "orgs": [
+    [
+     "L",
+     "The Forward Trust – Thanet Hub",
+     "Free drug and alcohol treatment for adults (18+). Self-referral welcome; also supports family members.",
+     [
+      "01843 233 600",
+      "thanet@forwardtrust.org.uk",
+      "Mill Lane House, Mill Lane, Margate CT9 1LB",
+      "24-hour East Kent line: 0300 304 8007"
+     ]
+    ],
+    [
+     "K",
+     "Breakeven",
+     "Free counselling and group support for anyone harmed by gambling, including family. Locations include Margate.",
+     [
+      "01273 833722",
+      "info@breakeven.org.uk",
+      "breakeven.org.uk"
+     ]
+    ],
+    [
+     "N",
+     "National Gambling Helpline (GamCare)",
+     "Free, confidential advice 24 hours a day, by phone, live chat or WhatsApp.",
+     [
+      "0808 8020 133",
+      "gamcare.org.uk"
+     ]
+    ],
+    [
+     "N",
+     "Talk to FRANK",
+     "Honest information about drugs and how to find local help.",
+     [
+      "0300 123 6600",
+      "talktofrank.com"
+     ]
+    ]
+   ],
+   "tip": "Most gambling apps and bookmakers offer self-exclusion; GamCare can explain how to block gambling sites."
+  },
+  {
+   "name": "Appointees",
+   "theme": "money",
+   "who": "Customers who cannot manage their own benefit claim, and the people who want to act for them.",
+   "orgs": [
+    [
+     "O",
+     "DWP appointee process",
+     "A friend, relative or organisation can apply to manage someone's benefits. DWP checks the claimant and the appointee completes form BF56.",
+     [
+      "gov.uk/become-appointee-for-someone-claiming-benefits"
+     ]
+    ],
+    [
+     "L",
+     "Citizens Advice Thanet",
+     "Free advice on benefits, including when someone needs help managing a claim.",
+     [
+      "0808 278 7998",
+      "enquiries@thanetcitizensadvice.org.uk"
+     ]
+    ],
+    [
+     "K",
+     "Kent County Council Adult Social Care",
+     "Care and support assessments for adults who may need help managing day to day.",
+     [
+      "03000 41 61 61 (Mon–Fri, 9am–5pm)",
+      "social.services@kent.gov.uk"
+     ]
+    ],
+    [
+     "N",
+     "Office of the Public Guardian",
+     "Lasting power of attorney and deputyship: a wider legal authority than an appointee.",
+     [
+      "0300 456 0300",
+      "customerservices@publicguardian.gov.uk"
+     ]
+    ],
+    [
+     "N",
+     "DWP benefit lines",
+     "Start an appointee request with the office that pays the benefit.",
+     [
+      "Universal Credit: 0800 328 5644",
+      "PIP, DLA and Attendance Allowance: 0800 121 4433"
+     ]
+    ]
+   ],
+   "tip": "An appointee can only deal with DWP benefits. Bank accounts and other money need a power of attorney or deputyship."
+  },
+  {
+   "name": "Assisted Digital",
+   "theme": "rights",
+   "who": "Customers who cannot get online, do not have a device, or need help using one.",
+   "orgs": [
+    [
+     "L",
+     "Margate Library (Thanet Gateway Plus)",
+     "Free computers and wifi, plus help to get started. Other Thanet libraries offer the same.",
+     [
+      "03000 41 31 31",
+      "Thanet Gateway Plus, Cecil Street, Margate CT9 1RE"
+     ]
+    ],
+    [
+     "L",
+     "Kent Adult Education – Margate",
+     "Courses to build digital skills from the very basics.",
+     [
+      "03000 41 22 22",
+      "Hawley Square, Margate CT9 1PF"
+     ]
+    ],
+    [
+     "L",
+     "Citizens Advice – Help to Claim",
+     "Free help to make and manage a Universal Credit claim online.",
+     [
+      "0800 144 8848"
+     ]
+    ],
+    [
+     "N",
+     "AbilityNet",
+     "Free tech help for older and disabled people, by phone or a home visit from a volunteer.",
+     [
+      "0300 180 0028 (Mon–Fri, 9am–5pm)",
+      "enquiries@abilitynet.org.uk"
+     ]
+    ],
+    [
+     "N",
+     "Universal Credit helpline",
+     "For customers who cannot use their online account.",
+     [
+      "0800 328 5644"
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "Bereavement",
+   "theme": "health",
+   "who": "Customers who have lost someone close to them, including bereavement by suicide.",
+   "orgs": [
+    [
+     "L",
+     "Pilgrims Hospices – Stepping Stones",
+     "Bereavement groups, some open to anyone in east Kent even if their loved one was not a hospice patient.",
+     [
+      "01233 504133 (24/7 advice line)",
+      "Pilgrims Hospice Thanet, Ramsgate Road, Margate CT9 4AD"
+     ]
+    ],
+    [
+     "K",
+     "Cruse Bereavement Support – East Kent",
+     "One-to-one support by phone or video with a trained volunteer.",
+     [
+      "0808 808 1677 (national helpline)",
+      "cruse.org.uk"
+     ]
+    ],
+    [
+     "N",
+     "Survivors of Bereavement by Suicide",
+     "Support for adults bereaved by suicide.",
+     [
+      "0300 111 5065"
+     ]
+    ],
+    [
+     "N",
+     "Child Bereavement UK",
+     "Support when a child is grieving or when a child has died.",
+     [
+      "0800 028 8840"
+     ]
+    ],
+    [
+     "N",
+     "Winston's Wish",
+     "Practical guidance for anyone supporting a bereaved child.",
+     [
+      "08088 020 021"
+     ]
+    ]
+   ],
+   "tip": "Ask whether the customer can claim Bereavement Support Payment or Funeral Expenses Payment: see gov.uk/after-a-death."
+  },
+  {
+   "name": "Care Leavers / Social Care",
+   "theme": "moving",
+   "who": "Young people (16–25) who have been in care, and customers with a social worker or personal adviser.",
+   "orgs": [
+    [
+     "K",
+     "KCC 18+ Care Leavers Service (South & East Kent)",
+     "Personal advisers support care leavers with money, housing, education and work.",
+     [
+      "Aged 18+: 03000 41 61 61",
+      "Aged 16–17: 03000 41 11 11",
+      "Thistley Hill, Melbourne Avenue, Dover CT16 2JH"
+     ]
+    ],
+    [
+     "K",
+     "Kent Cares Town",
+     "Kent County Council's website for young people in and leaving care: rights and local offer.",
+     [
+      "Search 'Kent Cares Town'"
+     ]
+    ],
+    [
+     "N",
+     "Become – Care Advice Line",
+     "Free, confidential advice on rights and entitlements for young people in care and care leavers.",
+     [
+      "0800 023 2033 (Mon–Fri, 10am–5pm)",
+      "WhatsApp: 07860 034982",
+      "advice@becomecharity.org.uk"
+     ]
+    ],
+    [
+     "N",
+     "The Care Leavers' Association",
+     "National charity run by care leavers, offering support and advice.",
+     [
+      "careleavers.com"
+     ]
+    ],
+    [
+     "N",
+     "Centrepoint Helpline",
+     "Housing advice for young people aged 16–25.",
+     [
+      "0808 800 0661 (Mon–Fri, 9am–5pm)"
+     ]
+    ]
+   ],
+   "tip": "Care leavers under 25 are exempt from the shared accommodation rate in housing costs."
+  },
+  {
+   "name": "Carers",
+   "theme": "family",
+   "who": "Customers who look after a relative or friend without being paid.",
+   "orgs": [
+    [
+     "K",
+     "Carers' Support East Kent",
+     "Information, emotional support, training and the Kent Carers' Emergency Card. Covers Thanet.",
+     [
+      "0300 302 0061",
+      "Text: 07545 916214",
+      "support@carersek.org.uk",
+      "Innovation House, Discovery Park, Sandwich CT13 9ND"
+     ]
+    ],
+    [
+     "K",
+     "KCC Adult Social Care",
+     "Carer's assessments and support for the person being cared for.",
+     [
+      "03000 41 61 61 (Mon–Fri, 9am–5pm)",
+      "social.services@kent.gov.uk"
+     ]
+    ],
+    [
+     "N",
+     "Carers UK",
+     "Advice on carers' rights, Carer's Allowance and juggling work and care.",
+     [
+      "0808 808 7777",
+      "carersuk.org"
+     ]
+    ],
+    [
+     "N",
+     "Marie Curie Support Line",
+     "Support for anyone caring for someone with a terminal illness.",
+     [
+      "0800 090 2309"
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "Children",
+   "theme": "family",
+   "who": "Parents and carers who need family support, and anyone worried about a child.",
+   "orgs": [
+    [
+     "L",
+     "Thanet Family Hubs",
+     "Free groups, health clinics and family support at hubs across Thanet (Margate, Cliftonville, Ramsgate and more).",
+     [
+      "Referral line: 03000 41 86 90",
+      "thanetfamilyhubs@kent.gov.uk"
+     ]
+    ],
+    [
+     "L",
+     "Green Banks – Thanet MASH",
+     "Centre for disabled children and their families.",
+     [
+      "03000 42 00 03",
+      "Westfield Road, Garlinge, Margate"
+     ]
+    ],
+    [
+     "K",
+     "KCC Children's Social Care",
+     "Report a concern about a child or ask for help as a family.",
+     [
+      "03000 41 11 11 (office hours)",
+      "Out of hours: 03000 41 91 91",
+      "social.services@kent.gov.uk"
+     ]
+    ],
+    [
+     "N",
+     "NSPCC Helpline",
+     "For adults worried about a child.",
+     [
+      "0808 800 5000"
+     ]
+    ],
+    [
+     "N",
+     "Childline",
+     "For children and young people under 19, any time.",
+     [
+      "0800 1111"
+     ]
+    ]
+   ],
+   "emergency": "If a child is in immediate danger, call 999."
+  },
+  {
+   "name": "Cost of Living Support",
+   "theme": "money",
+   "who": "Customers struggling with bills, food or a sudden money crisis.",
+   "orgs": [
+    [
+     "L",
+     "Thanet District Council – Crisis and Resilience Fund",
+     "Emergency help after a sudden money shock. The main fund is by referral from an approved partner or professional.",
+     [
+      "01843 577070",
+      "CRF@thanet.gov.uk",
+      "Boilers and heating: 01843 577200",
+      "Heating oil: 01843 577400"
+     ]
+    ],
+    [
+     "K",
+     "KCC Crisis Payment",
+     "Kent County Council crisis support for residents aged 16+ who cannot meet essential needs. Apply online.",
+     [
+      "kent.gov.uk – search 'Crisis Payment'"
+     ]
+    ],
+    [
+     "L",
+     "Citizens Advice Thanet",
+     "Benefit checks, bills and debt advice.",
+     [
+      "0808 278 7998",
+      "38–40 Plains of Waterloo, Ramsgate CT11 8HX (drop-in, check times)"
+     ]
+    ],
+    [
+     "N",
+     "MoneyHelper",
+     "Free money guidance and a benefits calculator.",
+     [
+      "0800 138 7777",
+      "moneyhelper.org.uk"
+     ]
+    ],
+    [
+     "N",
+     "Scope Helpline",
+     "Help disabled people manage energy bills, find grants and claim support.",
+     [
+      "0808 800 3333",
+      "helpline@scope.org.uk"
+     ]
+    ]
+   ],
+   "tip": "The Household Support Fund closed in March 2026. The Crisis and Resilience Fund replaced it."
+  },
+  {
+   "name": "Debt",
+   "theme": "money",
+   "who": "Customers with arrears, loans or bills they cannot keep up with.",
+   "orgs": [
+    [
+     "L",
+     "Citizens Advice Thanet",
+     "Free debt advice: face to face, phone or online.",
+     [
+      "0808 278 7998",
+      "enquiries@thanetcitizensadvice.org.uk",
+      "Mill Lane House, Mill Lane, Margate CT9 1LB (appointments)"
+     ]
+    ],
+    [
+     "N",
+     "StepChange Debt Charity",
+     "Free debt advice, budgets and debt solutions.",
+     [
+      "0800 138 1111 (Mon–Fri, 8am–8pm; Sat, 9am–2pm)",
+      "stepchange.org"
+     ]
+    ],
+    [
+     "N",
+     "National Debtline",
+     "Free, independent debt advice by phone and online.",
+     [
+      "0808 808 4000 (Mon–Fri, 9am–8pm; Sat, 9.30am–1pm)"
+     ]
+    ],
+    [
+     "N",
+     "MoneyHelper",
+     "Debt advice locator, budget planner and money guidance.",
+     [
+      "0800 138 7777"
+     ]
+    ]
+   ],
+   "tip": "A debt adviser can apply for Breathing Space, which pauses most enforcement and interest for 60 days."
+  },
+  {
+   "name": "Disability",
+   "theme": "health",
+   "who": "Customers with a physical, sensory or learning disability or a long-term health condition.",
+   "orgs": [
+    [
+     "K",
+     "Kent Association for the Blind – East Team",
+     "Support for people with sight loss of any age, including Thanet.",
+     [
+      "01227 763 366",
+      "rehab.canterbury@kab.org.uk"
+     ]
+    ],
+    [
+     "L",
+     "Green Banks – Thanet MASH",
+     "Centre for disabled children and their families.",
+     [
+      "03000 42 00 03"
+     ]
+    ],
+    [
+     "K",
+     "KCC Adult Social Care",
+     "Assessments for care, equipment and support at home.",
+     [
+      "03000 41 61 61 (Mon–Fri, 9am–5pm)"
+     ]
+    ],
+    [
+     "N",
+     "Scope Helpline",
+     "Free advice on benefits, work, equipment and disability rights.",
+     [
+      "0808 800 3333",
+      "helpline@scope.org.uk"
+     ]
+    ],
+    [
+     "N",
+     "Access to Work",
+     "Government grant for support and adjustments at work.",
+     [
+      "gov.uk/access-to-work"
+     ]
+    ],
+    [
+     "N",
+     "AbilityNet",
+     "Free help using technology and assistive tech.",
+     [
+      "0300 180 0028"
+     ]
+    ]
+   ],
+   "tip": "Ask your office's Disability Employment Adviser about Access to Work and work support."
+  },
+  {
+   "name": "Diversity & Inclusion",
+   "theme": "rights",
+   "who": "Customers facing discrimination, hate crime or barriers because of who they are.",
+   "orgs": [
+    [
+     "L",
+     "Citizens Advice Thanet",
+     "Advice on discrimination at work, in housing and in services.",
+     [
+      "0808 278 7998"
+     ]
+    ],
+    [
+     "K",
+     "Kent Police",
+     "Report a hate crime or incident.",
+     [
+      "101 (non-emergency)",
+      "999 in an emergency"
+     ]
+    ],
+    [
+     "N",
+     "Equality Advisory Support Service (EASS)",
+     "Free advice on discrimination and human rights under the Equality Act 2010.",
+     [
+      "0808 800 0082 (Mon–Fri, 9am–7pm; Sat, 10am–2pm)"
+     ]
+    ],
+    [
+     "N",
+     "True Vision",
+     "Report hate crime online, including anonymously.",
+     [
+      "report-it.org.uk"
+     ]
+    ],
+    [
+     "N",
+     "Switchboard LGBT+",
+     "Listening, information and support for LGBTQ+ people.",
+     [
+      "0800 0119 100"
+     ]
+    ],
+    [
+     "N",
+     "Galop",
+     "Support for LGBT+ people who have experienced hate crime or abuse.",
+     [
+      "020 7704 2040"
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "Domestic Abuse",
+   "theme": "safety",
+   "who": "Anyone experiencing abuse from a partner, ex-partner or family member, of any gender.",
+   "orgs": [
+    [
+     "L",
+     "Oasis Domestic Abuse Service",
+     "Thanet-based charity: refuge, outreach and support for women, men and children.",
+     [
+      "0800 917 9948 (weekdays, set hours)",
+      "helpline@oasisdaservice.org"
+     ]
+    ],
+    [
+     "L",
+     "Dover & Thanet One Stop Shop",
+     "Free, confidential drop-in advice (currently virtual).",
+     [
+      "07856 856278",
+      "EastKent1SS@gmail.com"
+     ]
+    ],
+    [
+     "L",
+     "Thanet District Council – Housing Options",
+     "Help if abuse means it is not safe to stay at home.",
+     [
+      "01843 577277",
+      "Out of hours: 01843 577000"
+     ]
+    ],
+    [
+     "K",
+     "Victim Support – Kent",
+     "Assessment and referral to the right local domestic abuse service.",
+     [
+      "0808 168 9111 (24/7)"
+     ]
+    ],
+    [
+     "N",
+     "National Domestic Abuse Helpline",
+     "Free, 24 hours.",
+     [
+      "0808 2000 247"
+     ]
+    ],
+    [
+     "N",
+     "Men's Advice Line",
+     "For men experiencing abuse.",
+     [
+      "0808 801 0327"
+     ]
+    ],
+    [
+     "N",
+     "National LGBT+ Domestic Abuse Helpline (Galop)",
+     "For LGBT+ people experiencing abuse.",
+     [
+      "0800 999 5428"
+     ]
+    ]
+   ],
+   "emergency": "In danger now? Call 999. If you cannot speak, press 55 when prompted on a mobile."
+  },
+  {
+   "name": "Ex-Armed Forces",
+   "theme": "moving",
+   "who": "Veterans, service leavers, reservists and their families.",
+   "orgs": [
+    [
+     "N",
+     "Veterans' Gateway",
+     "First point of contact for any problem: housing, money, work, health.",
+     [
+      "0808 802 1212",
+      "Text: 81212",
+      "veteransgateway.org.uk"
+     ]
+    ],
+    [
+     "N",
+     "Op COURAGE – South East (NHS)",
+     "Specialist NHS mental health service for veterans. Self-referral accepted.",
+     [
+      "0300 365 2000 (option 4)",
+      "gateway@berkshire.nhs.uk"
+     ]
+    ],
+    [
+     "N",
+     "Royal British Legion",
+     "Practical and financial support for the Armed Forces community.",
+     [
+      "0808 802 8080 (8am–8pm, every day)"
+     ]
+    ],
+    [
+     "N",
+     "SSAFA Forcesline",
+     "Free, confidential support, independent of the chain of command.",
+     [
+      "0800 260 6767 (weekdays)"
+     ]
+    ],
+    [
+     "N",
+     "Combat Stress",
+     "Mental health support for veterans.",
+     [
+      "0800 138 1619"
+     ]
+    ],
+    [
+     "N",
+     "Veterans Welfare Service",
+     "Welfare support for veterans of any age and their families.",
+     [
+      "0808 1914 218"
+     ]
+    ]
+   ],
+   "tip": "Each Jobcentre district has an Armed Forces Champion. Ask your manager who yours is."
+  },
+  {
+   "name": "Family Breakdown",
+   "theme": "family",
+   "who": "Customers going through separation, divorce or family conflict.",
+   "orgs": [
+    [
+     "L",
+     "Thanet Family Hubs",
+     "Family support and parenting help across Thanet.",
+     [
+      "Referral line: 03000 41 86 90"
+     ]
+    ],
+    [
+     "K",
+     "Relate Kent",
+     "Relationship, family and children's counselling (Canterbury and Broadstairs). Free sessions for those who are eligible.",
+     [
+      "0300 100 1234",
+      "17 Stour Street, Canterbury CT1 2NR"
+     ]
+    ],
+    [
+     "K",
+     "Kent Family Mediation Service",
+     "Family mediation for separating parents, including at Canterbury.",
+     [
+      "01795 410457",
+      "contact@kentfms.co.uk"
+     ]
+    ],
+    [
+     "K",
+     "Kent Law Clinic",
+     "Free legal advice sessions on family law for people who cannot afford a solicitor.",
+     [
+      "01227 823311",
+      "kentlawclinic@kent.ac.uk"
+     ]
+    ],
+    [
+     "N",
+     "Civil Legal Advice",
+     "Checks if you can get legal aid, for example where there has been abuse.",
+     [
+      "0345 345 4345"
+     ]
+    ],
+    [
+     "N",
+     "Child Maintenance Service",
+     "Set up or change child maintenance.",
+     [
+      "gov.uk/child-maintenance-service"
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "Financial Advice Services",
+   "theme": "money",
+   "who": "Customers who need free, impartial help with money, budgeting, benefits or pensions.",
+   "orgs": [
+    [
+     "L",
+     "Citizens Advice Thanet",
+     "Benefits, budgeting and money advice in Margate and Ramsgate.",
+     [
+      "0808 278 7998"
+     ]
+    ],
+    [
+     "N",
+     "MoneyHelper",
+     "Free government-backed money and pensions guidance.",
+     [
+      "0800 138 7777",
+      "WhatsApp: 07701 342744"
+     ]
+    ],
+    [
+     "N",
+     "Pension Wise",
+     "Free pension guidance appointments for people aged 50+.",
+     [
+      "0800 011 3797"
+     ]
+    ],
+    [
+     "N",
+     "StepChange Debt Charity",
+     "Free debt advice and budgeting tools.",
+     [
+      "0800 138 1111"
+     ]
+    ],
+    [
+     "N",
+     "Macmillan money advice",
+     "Benefits and money help for people affected by cancer.",
+     [
+      "0808 808 00 00"
+     ]
+    ]
+   ],
+   "tip": "Free advice is always available. Warn customers about firms that charge for debt or benefit help."
+  },
+  {
+   "name": "Food Banks",
+   "theme": "money",
+   "who": "Customers who cannot afford food right now.",
+   "orgs": [
+    [
+     "L",
+     "Thanet Food Link",
+     "Food bank sessions: St Paul's Church, 93 Northdown Road, Cliftonville CT9 2RD (Mon, Tue, Thu 10.30am–12pm) and St Peter's Baptist Church, Vicarage Street, Broadstairs CT10 2SG (Fri 10.30am–12pm).",
+     [
+      "07563 675655",
+      "thanetfoodlink@gmail.com"
+     ]
+    ],
+    [
+     "L",
+     "Margate Independent Foodbank",
+     "Food support and a community shop.",
+     [
+      "6 Duke Street, Margate CT9 1EP (Tue–Fri, 10am–3pm)"
+     ]
+    ],
+    [
+     "L",
+     "Thanet Family Hubs",
+     "Family food support for parents with children.",
+     [
+      "03000 41 86 90"
+     ]
+    ],
+    [
+     "L",
+     "Thanet District Council – Crisis and Resilience Fund",
+     "Emergency help for essentials after a money shock (by referral).",
+     [
+      "CRF@thanet.gov.uk",
+      "01843 577070"
+     ]
+    ],
+    [
+     "N",
+     "Trussell – find a food bank",
+     "Search by postcode for Trussell food banks and how to get a voucher.",
+     [
+      "trussell.org.uk"
+     ]
+    ]
+   ],
+   "tip": "Times change. Phone ahead where you can."
+  },
+  {
+   "name": "Gangs",
+   "theme": "safety",
+   "who": "Young people at risk of gangs, county lines or criminal exploitation, and worried parents.",
+   "orgs": [
+    [
+     "K",
+     "Catch22 – Kent County Lines and Gangs",
+     "Independent support for young people up to 25 at risk of criminal exploitation and county lines.",
+     [
+      "catch-22.org.uk (referral form)",
+      "Switchboard: 020 7336 4800"
+     ]
+    ],
+    [
+     "K",
+     "St Giles Trust",
+     "Caseworkers with lived experience help young people leave county lines; also works with families.",
+     [
+      "stgilestrust.org.uk"
+     ]
+    ],
+    [
+     "K",
+     "KCC Children's Social Care",
+     "Report a concern about a child being exploited.",
+     [
+      "03000 41 11 11",
+      "Out of hours: 03000 41 91 91"
+     ]
+    ],
+    [
+     "N",
+     "Crimestoppers / Fearless",
+     "Report crime anonymously. Fearless is the service for young people.",
+     [
+      "0800 555 111",
+      "fearless.org"
+     ]
+    ],
+    [
+     "N",
+     "Childline",
+     "Confidential support for under-19s.",
+     [
+      "0800 1111"
+     ]
+    ]
+   ],
+   "emergency": "If someone is in immediate danger, call 999."
+  },
+  {
+   "name": "Gender Reassignment",
+   "theme": "rights",
+   "who": "Trans, non-binary and gender-questioning customers, and their families.",
+   "orgs": [
+    [
+     "K",
+     "Release the Pressure",
+     "Kent's free, 24-hour mental health helpline for anyone 16+.",
+     [
+      "0800 107 0160",
+      "Text KENT to 85258"
+     ]
+    ],
+    [
+     "N",
+     "Switchboard LGBT+",
+     "Listening, information and support on gender identity and sexuality.",
+     [
+      "0800 0119 100"
+     ]
+    ],
+    [
+     "N",
+     "Mermaids",
+     "Support for trans and gender-diverse young people under 20 and their families.",
+     [
+      "0808 801 0400"
+     ]
+    ],
+    [
+     "N",
+     "Galop",
+     "Support after hate crime or abuse.",
+     [
+      "020 7704 2040",
+      "LGBT+ domestic abuse: 0800 999 5428"
+     ]
+    ],
+    [
+     "N",
+     "Equality Advisory Support Service",
+     "Gender reassignment is protected under the Equality Act. Free advice on discrimination.",
+     [
+      "0808 800 0082"
+     ]
+    ]
+   ],
+   "tip": "Use the name and pronouns the customer gives you. Record changes in line with DWP guidance."
+  },
+  {
+   "name": "Gypsy & Roma Communities",
+   "theme": "rights",
+   "who": "Gypsy, Roma and Traveller customers.",
+   "orgs": [
+    [
+     "K",
+     "KCC Gypsy, Roma, Traveller & Minority Ethnic support",
+     "Education engagement officers support families with school and new arrivals.",
+     [
+      "kelsi.org.uk – search 'GRT and ME support'"
+     ]
+    ],
+    [
+     "N",
+     "Friends, Families and Travellers",
+     "National helpline: advice, advocacy and information for Gypsy, Roma and Traveller people.",
+     [
+      "01273 234 777 (Mon–Fri, 10am–4.30pm)",
+      "gypsy-traveller.org"
+     ]
+    ],
+    [
+     "N",
+     "The Traveller Movement",
+     "Information and a domestic abuse helpline for Gypsy, Roma and Traveller women.",
+     [
+      "07541 637795"
+     ]
+    ],
+    [
+     "N",
+     "Settled",
+     "Advice on the EU Settlement Scheme for Roma people.",
+     [
+      "0330 223 5336"
+     ]
+    ],
+    [
+     "N",
+     "Equality Advisory Support Service",
+     "Advice if a customer faces discrimination.",
+     [
+      "0808 800 0082"
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "Homelessness & Rough Sleeping",
+   "theme": "home",
+   "who": "Customers who are homeless, sleeping rough or about to lose their home.",
+   "orgs": [
+    [
+     "L",
+     "Thanet District Council – Housing Options",
+     "Homeless help and advice. Drop in at Thanet Gateway Plus, Cecil Street, Margate.",
+     [
+      "01843 577277 (office hours)",
+      "Out of hours emergency: 01843 577000",
+      "homeless@thanet.gov.uk"
+     ]
+    ],
+    [
+     "L",
+     "Thanet RISE rough sleeper team",
+     "Outreach and support for people sleeping rough in Thanet.",
+     [
+      "07522 342686",
+      "roughsleeping@thanet.gov.uk"
+     ]
+    ],
+    [
+     "N",
+     "StreetLink",
+     "Tell local outreach about someone sleeping rough. Online or app.",
+     [
+      "streetlink.org.uk"
+     ]
+    ],
+    [
+     "N",
+     "Shelter Helpline",
+     "Expert housing and homelessness advice.",
+     [
+      "0808 800 4444 (8am–8pm weekdays; 9am–5pm weekends)"
+     ]
+    ],
+    [
+     "N",
+     "Centrepoint Helpline",
+     "Help for young people aged 16–25.",
+     [
+      "0808 800 0661"
+     ]
+    ]
+   ],
+   "tip": "DWP has a duty to refer customers who are homeless or at risk to the council, with their consent."
+  },
+  {
+   "name": "Housing",
+   "theme": "home",
+   "who": "Customers with problems with rent, repairs, landlords or finding a home.",
+   "orgs": [
+    [
+     "L",
+     "Thanet District Council – Housing Options",
+     "Housing advice, the housing register and help to prevent homelessness.",
+     [
+      "01843 577277",
+      "housing@thanet.gov.uk"
+     ]
+    ],
+    [
+     "K",
+     "Kent HomeChoice",
+     "Apply for council and housing association homes in Kent.",
+     [
+      "kenthomechoice.org.uk"
+     ]
+    ],
+    [
+     "L",
+     "Citizens Advice Thanet",
+     "Advice on tenancy problems, rent arrears and evictions.",
+     [
+      "0808 278 7998"
+     ]
+    ],
+    [
+     "K",
+     "Kent Law Clinic",
+     "Free legal advice sessions on housing problems.",
+     [
+      "01227 823311"
+     ]
+    ],
+    [
+     "N",
+     "Shelter Helpline",
+     "Free expert housing advice.",
+     [
+      "0808 800 4444"
+     ]
+    ],
+    [
+     "N",
+     "Civil Legal Advice",
+     "Legal aid advice, for example if the home is at risk.",
+     [
+      "0345 345 4345"
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "Language Barriers (ESOL)",
+   "theme": "rights",
+   "who": "Customers who need to learn English or need an interpreter.",
+   "orgs": [
+    [
+     "L",
+     "Kent Adult Education – Margate",
+     "Free ESOL classes from beginner to advanced (eligibility rules apply).",
+     [
+      "03000 41 22 22",
+      "Hawley Square, Margate CT9 1PF"
+     ]
+    ],
+    [
+     "L",
+     "EKC Training – Thanet Centre",
+     "English courses for adults who speak other languages.",
+     [
+      "01843 605045",
+      "adultlearning@eastkent.ac.uk",
+      "Mill Lane House, Margate CT9 1LB"
+     ]
+    ],
+    [
+     "K",
+     "Kent Refugee Action Network (KRAN)",
+     "Education and support for young refugees.",
+     [
+      "01227 634320"
+     ]
+    ],
+    [
+     "N",
+     "Migrant Help",
+     "Advice for people seeking asylum, with interpreters.",
+     [
+      "0808 801 0503 (24/7)"
+     ]
+    ]
+   ],
+   "tip": "Use DWP's interpreting service. Avoid using family members, and never use children, to interpret."
+  },
+  {
+   "name": "Legal Advice Services",
+   "theme": "rights",
+   "who": "Customers who need free or low-cost legal advice.",
+   "orgs": [
+    [
+     "L",
+     "Citizens Advice Thanet",
+     "Free general advice, including employment, housing and consumer rights.",
+     [
+      "0808 278 7998"
+     ]
+    ],
+    [
+     "K",
+     "Kent Law Clinic (University of Kent)",
+     "Free legal advice sessions and some casework: employment, family, housing, immigration and benefits.",
+     [
+      "01227 823311",
+      "kentlawclinic@kent.ac.uk"
+     ]
+    ],
+    [
+     "N",
+     "Civil Legal Advice",
+     "Checks if you qualify for legal aid and gives advice if you do.",
+     [
+      "0345 345 4345 (Mon–Fri, 9am–8pm; Sat, 9am–12.30pm)"
+     ]
+    ],
+    [
+     "N",
+     "Equality Advisory Support Service",
+     "Discrimination and human rights advice.",
+     [
+      "0808 800 0082"
+     ]
+    ],
+    [
+     "N",
+     "Unlock",
+     "Advice on criminal records and disclosure.",
+     [
+      "01634 247350"
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "Loneliness",
+   "theme": "health",
+   "who": "Customers who feel isolated or have nobody to talk to.",
+   "orgs": [
+    [
+     "L",
+     "Age UK Thanet",
+     "Free telephone befriending, coffee mornings and a community hub for over-50s.",
+     [
+      "01843 223881"
+     ]
+    ],
+    [
+     "L",
+     "East Kent Mind",
+     "One-to-one support, groups and activities in Thanet and Canterbury.",
+     [
+      "07950 608827",
+      "eastkentmind.org.uk"
+     ]
+    ],
+    [
+     "K",
+     "Carers' Support East Kent",
+     "Groups and an online forum for carers.",
+     [
+      "0300 302 0061"
+     ]
+    ],
+    [
+     "N",
+     "Samaritans",
+     "Someone to talk to, any time, about anything.",
+     [
+      "116 123"
+     ]
+    ],
+    [
+     "N",
+     "Marie Curie Companion",
+     "Weekly phone calls with the same trained volunteer for people affected by terminal illness or bereavement.",
+     [
+      "0800 090 2309"
+     ]
+    ]
+   ],
+   "tip": "Volunteering and local groups can rebuild confidence for work as well as tackle loneliness."
+  },
+  {
+   "name": "MAPPA",
+   "theme": "safety",
+   "who": "Customers managed under Multi-Agency Public Protection Arrangements.",
+   "orgs": [
+    [
+     "O",
+     "How MAPPA works",
+     "Police, Probation and the Prison Service lead MAPPA. DWP is a 'duty to co-operate' agency: share information only through the agreed routes.",
+     [
+      "Speak to your line manager before acting"
+     ]
+    ],
+    [
+     "L",
+     "Probation Service – Ramsgate",
+     "Probation contact centre for Thanet.",
+     [
+      "01474 555570",
+      "Ramsgate.stc@justice.gov.uk",
+      "Queens House, Queen Street, Ramsgate CT11 9DH"
+     ]
+    ],
+    [
+     "K",
+     "Kent Police",
+     "Public protection and non-emergency contact.",
+     [
+      "101",
+      "999 in an emergency"
+     ]
+    ],
+    [
+     "L",
+     "The Forward Trust – Thanet Hub",
+     "Drug and alcohol support that may be part of a release plan.",
+     [
+      "01843 233 600"
+     ]
+    ],
+    [
+     "N",
+     "Nacro – Criminal Record Support",
+     "Advice on resettlement, housing and work with a criminal record.",
+     [
+      "0300 123 1999",
+      "helpline@nacro.org.uk"
+     ]
+    ]
+   ],
+   "tip": "Do not disclose MAPPA status to anyone outside the arrangements."
+  },
+  {
+   "name": "Mental Health",
+   "theme": "health",
+   "who": "Customers whose mental health is affecting their daily life or their search for work.",
+   "orgs": [
+    [
+     "L",
+     "Thanet Safe Haven",
+     "Walk-in mental health support for anyone 18+ in the evenings. No appointment needed.",
+     [
+      "07850 655877",
+      "thanet.mhm@nhs.net",
+      "Thanet Mental Health Unit, 164 Ramsgate Road, Margate CT9 4BF"
+     ]
+    ],
+    [
+     "L",
+     "East Kent Mind",
+     "One-to-one support, peer groups and wellbeing activities in Thanet.",
+     [
+      "07950 608827",
+      "eastkentmind.org.uk"
+     ]
+    ],
+    [
+     "L",
+     "Mental Health Together (Thanet)",
+     "NHS community mental health service for adults. Usually through the customer's GP.",
+     [
+      "Ask the GP"
+     ]
+    ],
+    [
+     "K",
+     "Release the Pressure",
+     "Free, confidential helpline for anyone 16+ in Kent, 24 hours a day.",
+     [
+      "0800 107 0160",
+      "Text KENT to 85258"
+     ]
+    ],
+    [
+     "K",
+     "Kent and Medway Talking Therapies",
+     "Free NHS talking therapies. Self-referral online.",
+     [
+      "Search 'Kent and Medway Talking Therapies'"
+     ]
+    ],
+    [
+     "N",
+     "Mind Infoline",
+     "Information on mental health and where to get help.",
+     [
+      "0300 102 1234"
+     ]
+    ],
+    [
+     "N",
+     "Samaritans",
+     "Someone to talk to, any time, about anything.",
+     [
+      "116 123"
+     ]
+    ],
+    [
+     "N",
+     "Shout",
+     "Free, confidential text support, 24 hours a day.",
+     [
+      "Text SHOUT to 85258"
+     ]
+    ]
+   ],
+   "emergency": "Urgent help: NHS 111, option 2. Life at risk: 999 or A&E."
+  },
+  {
+   "name": "Migrants / Refugees / Asylum Seekers",
+   "theme": "rights",
+   "who": "Customers new to the UK, refugees, and people seeking asylum.",
+   "orgs": [
+    [
+     "L",
+     "Citizens Advice Thanet",
+     "Advice including benefits and immigration matters.",
+     [
+      "0808 278 7998"
+     ]
+    ],
+    [
+     "K",
+     "Kent Refugee Action Network (KRAN)",
+     "Support for young refugees to live independently.",
+     [
+      "01227 634320",
+      "Unit 1, 34 Simmonds Road, Canterbury CT1 3RA"
+     ]
+    ],
+    [
+     "K",
+     "Kent Law Clinic",
+     "Specialist casework including immigration, asylum and citizenship.",
+     [
+      "01227 823311"
+     ]
+    ],
+    [
+     "K",
+     "Kent Adult Education",
+     "Free English (ESOL) classes in Margate.",
+     [
+      "03000 41 22 22"
+     ]
+    ],
+    [
+     "N",
+     "Migrant Help – Asylum Helpline",
+     "Advice for adult asylum seekers, including asylum support and housing.",
+     [
+      "0808 801 0503 (24/7)"
+     ]
+    ],
+    [
+     "N",
+     "Refugee Council",
+     "For children alone in England applying for asylum.",
+     [
+      "0808 175 3499"
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "Modern Slavery",
+   "theme": "safety",
+   "who": "Anyone who may be forced to work, controlled, trafficked or exploited.",
+   "orgs": [
+    [
+     "K",
+     "Kent Police",
+     "Report suspected modern slavery.",
+     [
+      "999 in an emergency",
+      "101 non-emergency"
+     ]
+    ],
+    [
+     "K",
+     "KCC Adult and Children's Social Care",
+     "Safeguarding referrals for adults and children at risk.",
+     [
+      "Adults: 03000 41 61 61",
+      "Children: 03000 41 11 11"
+     ]
+    ],
+    [
+     "N",
+     "Modern Slavery & Exploitation Helpline",
+     "Advice for victims, the public and professionals.",
+     [
+      "08000 121 700"
+     ]
+    ],
+    [
+     "N",
+     "The Salvation Army – Referral Helpline",
+     "24/7 support for adult victims in England and Wales.",
+     [
+      "0800 808 3733"
+     ]
+    ],
+    [
+     "N",
+     "Gangmasters and Labour Abuse Authority (GLAA)",
+     "Report labour exploitation.",
+     [
+      "0800 432 0804"
+     ]
+    ],
+    [
+     "N",
+     "Crimestoppers",
+     "Report anonymously.",
+     [
+      "0800 555 111"
+     ]
+    ]
+   ],
+   "tip": "Referrals to the National Referral Mechanism are made by First Responders such as the police, the council or the Salvation Army."
+  },
+  {
+   "name": "Poverty",
+   "theme": "money",
+   "who": "Customers on a very low income who are going without essentials.",
+   "orgs": [
+    [
+     "L",
+     "Thanet District Council – Crisis and Resilience Fund",
+     "Emergency help after a money shock (by referral). Also help with boilers and heating oil.",
+     [
+      "01843 577070",
+      "CRF@thanet.gov.uk"
+     ]
+    ],
+    [
+     "L",
+     "Citizens Advice Thanet",
+     "Full benefit checks and money advice.",
+     [
+      "0808 278 7998"
+     ]
+    ],
+    [
+     "L",
+     "Thanet Food Link",
+     "Emergency food support in Cliftonville and Broadstairs.",
+     [
+      "07563 675655"
+     ]
+    ],
+    [
+     "L",
+     "Age UK Thanet",
+     "Advice and support for over-50s.",
+     [
+      "01843 223881"
+     ]
+    ],
+    [
+     "N",
+     "MoneyHelper benefits calculator",
+     "Check entitlement to benefits and extra help.",
+     [
+      "moneyhelper.org.uk",
+      "0800 138 7777"
+     ]
+    ],
+    [
+     "N",
+     "Turn2us",
+     "Benefits calculator and a search for charitable grants.",
+     [
+      "turn2us.org.uk"
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "Prison Leavers / Ex-Offenders",
+   "theme": "moving",
+   "who": "Customers recently released from prison or with a criminal record.",
+   "orgs": [
+    [
+     "L",
+     "Probation Service – Ramsgate",
+     "Probation contact centre for Thanet.",
+     [
+      "01474 555570",
+      "Queens House, Queen Street, Ramsgate CT11 9DH"
+     ]
+    ],
+    [
+     "L",
+     "Thanet District Council – Housing Options",
+     "Housing help on release.",
+     [
+      "01843 577277"
+     ]
+    ],
+    [
+     "L",
+     "The Forward Trust – Thanet Hub",
+     "Drug and alcohol support.",
+     [
+      "01843 233 600"
+     ]
+    ],
+    [
+     "N",
+     "Nacro – Criminal Record Support",
+     "Resettlement advice: work, housing and disclosure.",
+     [
+      "0300 123 1999",
+      "helpline@nacro.org.uk"
+     ]
+    ],
+    [
+     "N",
+     "Unlock",
+     "Peer-run helpline on criminal records and disclosure.",
+     [
+      "01634 247350",
+      "Text/WhatsApp: 07824 113848"
+     ]
+    ]
+   ],
+   "tip": "Unlock's disclosure calculator shows when a conviction becomes spent and what employers can see."
+  },
+  {
+   "name": "Safeguarding",
+   "theme": "safety",
+   "who": "Any customer, adult or child, who may be at risk of abuse, neglect or harm.",
+   "orgs": [
+    [
+     "O",
+     "Your office safeguarding route",
+     "Follow DWP's safeguarding procedure and tell your manager or safeguarding lead the same day.",
+     [
+      "See the leads box below"
+     ]
+    ],
+    [
+     "K",
+     "KCC Adult Social Care – safeguarding",
+     "Raise a concern about an adult at risk.",
+     [
+      "03000 41 61 61 (Mon–Fri, 9am–5pm)",
+      "social.services@kent.gov.uk"
+     ]
+    ],
+    [
+     "K",
+     "KCC Children's Social Care",
+     "Raise a concern about a child.",
+     [
+      "03000 41 11 11"
+     ]
+    ],
+    [
+     "K",
+     "Out of hours (adults and children)",
+     "Emergency social care outside office hours.",
+     [
+      "03000 41 91 91"
+     ]
+    ],
+    [
+     "N",
+     "NSPCC Helpline",
+     "For adults worried about a child.",
+     [
+      "0808 800 5000"
+     ]
+    ]
+   ],
+   "emergency": "If someone is in immediate danger, call 999."
+  },
+  {
+   "name": "Staff Support",
+   "theme": "health",
+   "who": "Colleagues affected by difficult cases, stress or problems at home.",
+   "orgs": [
+    [
+     "O",
+     "Your line manager",
+     "Talk early. You can ask for a wellbeing conversation at any time.",
+     [
+      "See the leads box below"
+     ]
+    ],
+    [
+     "O",
+     "DWP Employee Assistance Programme",
+     "Free, confidential counselling and advice for staff. Details are on the intranet.",
+     [
+      "DWP intranet"
+     ]
+    ],
+    [
+     "N",
+     "Charity for Civil Servants",
+     "Practical, financial and emotional support for current and former civil servants.",
+     [
+      "0800 056 2424 (Mon–Fri, 10am–3pm)",
+      "help@cfcs.org.uk"
+     ]
+    ],
+    [
+     "K",
+     "Release the Pressure",
+     "Kent's 24-hour mental health helpline.",
+     [
+      "0800 107 0160"
+     ]
+    ],
+    [
+     "N",
+     "Samaritans",
+     "Someone to talk to, any time.",
+     [
+      "116 123"
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "Suicide / Self Harm",
+   "theme": "health",
+   "who": "Customers who talk about ending their life or harming themselves, and people bereaved by suicide.",
+   "orgs": [
+    [
+     "O",
+     "DWP procedure",
+     "Follow DWP's procedure for suicide and self-harm declarations, and tell your manager.",
+     [
+      "See the leads box below"
+     ]
+    ],
+    [
+     "L",
+     "Thanet Safe Haven",
+     "Walk-in evening support at Thanet Mental Health Unit, Margate.",
+     [
+      "07850 655877"
+     ]
+    ],
+    [
+     "K",
+     "Release the Pressure",
+     "Kent's 24-hour helpline for anyone 16+.",
+     [
+      "0800 107 0160",
+      "Text KENT to 85258"
+     ]
+    ],
+    [
+     "N",
+     "Samaritans",
+     "24 hours a day, every day.",
+     [
+      "116 123"
+     ]
+    ],
+    [
+     "N",
+     "Papyrus HOPELINE247",
+     "For under-35s with thoughts of suicide, or anyone worried about them.",
+     [
+      "0800 068 4141",
+      "Text: 88247"
+     ]
+    ],
+    [
+     "N",
+     "CALM",
+     "Helpline for anyone struggling (5pm–midnight every day).",
+     [
+      "0800 58 58 58"
+     ]
+    ]
+   ],
+   "emergency": "If someone's life is at risk now, call 999 and stay with them."
+  },
+  {
+   "name": "Terminal Illness / Medical Support",
+   "theme": "health",
+   "who": "Customers with a life-limiting illness, and their families and carers.",
+   "orgs": [
+    [
+     "L",
+     "Pilgrims Hospice Thanet",
+     "Specialist care at home and at the hospice, plus family support. Free.",
+     [
+      "01843 233920",
+      "24-hour advice line: 01233 504133",
+      "Ramsgate Road, Margate CT9 4AD"
+     ]
+    ],
+    [
+     "K",
+     "Carers' Support East Kent",
+     "Support for the people caring for them.",
+     [
+      "0300 302 0061"
+     ]
+    ],
+    [
+     "N",
+     "Macmillan Support Line",
+     "Cancer information, money advice and emotional support.",
+     [
+      "0808 808 00 00 (8am–8pm, every day)"
+     ]
+    ],
+    [
+     "N",
+     "Marie Curie Support Line",
+     "Practical and emotional support with any terminal illness.",
+     [
+      "0800 090 2309"
+     ]
+    ]
+   ],
+   "tip": "People nearing the end of life can get benefits fast under the 'special rules'. A doctor or nurse completes form SR1."
+  },
+  {
+   "name": "Young People (NEETs)",
+   "theme": "family",
+   "who": "Young people aged 16–24 not in education, employment or training.",
+   "orgs": [
+    [
+     "L",
+     "Thanet Youth Employment and Skills Hub",
+     "Careers support, training and routes into work for ages 16–24 (Nelson College London, DWP and Thanet District Council).",
+     [
+      "Northwood Road, Broadstairs CT10 2RZ"
+     ]
+    ],
+    [
+     "L",
+     "CXK – Future Proof Margate",
+     "Free 10-week mentoring for 16–25s in Thanet who are not in work or learning.",
+     [
+      "cxk.org"
+     ]
+    ],
+    [
+     "K",
+     "The Education People – NEET Support",
+     "Kent County Council support for 16–18s back into learning or training.",
+     [
+      "Ask the young person's school or college"
+     ]
+    ],
+    [
+     "L",
+     "Kent Adult Education – Margate",
+     "Courses including English, maths and digital skills.",
+     [
+      "03000 41 22 22"
+     ]
+    ],
+    [
+     "N",
+     "The King's Trust",
+     "Programmes and support for 16–30s to build confidence and skills.",
+     [
+      "kingstrust.org.uk"
+     ]
+    ],
+    [
+     "N",
+     "Centrepoint Helpline",
+     "Housing help for 16–25s.",
+     [
+      "0808 800 0661"
+     ]
+    ]
+   ]
+  }
+ ]
+}
