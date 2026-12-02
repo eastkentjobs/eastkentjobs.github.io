@@ -371,6 +371,29 @@ LEVEL_REASONS = (("not entry level", "Senior / management"), ("asks for experien
                  ("salary too high", "Higher pay"), ("NHS Band 3+", "Needs experience"))
 
 
+# "Senior / management" covered everyone from a Greggs shift manager to a hospital consultant. Say what it is.
+LEVEL_BY_TITLE = (
+    ("Supervisor / team leader", r"\b(?:shift|duty|floor|assistant|deputy|night)\s+(?:manager|leader|lead|supervisor)\b|\bassistant\s+(?:store|shop)\s+manager\b|"
+                                 r"\b(?:supervisor|team\s*leader|team\s*lead|shift\s*leader|key\s*holder|keyholder|chargehand|foreman|forewoman)\b"),
+    ("Senior role", r"\bsenior\b|\bprincipal\b|\bchief\b"),
+    ("Qualified / professional", r"\b(?:teacher|lecturer|tutor|nurse|midwife|gp|doctor|physician|consultant|surgeon|dentist|pharmacist|optometrist|"
+                                 r"radiographer|paramedic|physio\w*|therapist|psycholog\w*|social\s*worker|solicitor|lawyer|accountant|"
+                                 r"auditor|architect|surveyor|veterinary|vet|practitioner|clinical|clinician|registered|counsell?or)\b"),
+    ("Skilled trade", r"\b(?:chef|cook|electrician|plumber|engineer|technician|mechanic|fitter|welder|fabricator|carpenter|joiner|"
+                      r"bricklayer|plasterer|painter|decorator|roofer|hgv|class\s*[12]|butcher|baker)\b"),
+    ("Management", r"\b(?:manager|director|head\s+of|head\b|lead|partner|executive|controller|officer)\b"),
+)
+
+
+def refine_level(level, title):
+    if level != "Senior / management":
+        return level
+    for label, rx in LEVEL_BY_TITLE:
+        if re.search(rx, title or "", re.I):
+            return label
+    return "Needs experience"
+
+
 def career_level(reason):
     for start, label in LEVEL_REASONS:
         if reason.startswith(start):
@@ -400,7 +423,7 @@ def career_entry(jid, job, cfg, level):
         "title": clean_title(job["title"]), "employer": tidy_employer(job["employer"]),
         "town": nice_town(town_of(job["location"], cfg["allowed_places"]), cfg),
         "pay": tidy_pay(job["pay"], job["description"]), "hours": job["hours"],
-        "closing": job["closing"], "url": job["url"], "level": level, "source": job.get("source", ""),
+        "closing": job["closing"], "url": job["url"], "level": refine_level(level, job["title"]), "source": job.get("source", ""),
         "travel_minutes": shown_minutes(nice_town(town_of(job["location"], cfg["allowed_places"]), cfg), cfg),
     }
 
@@ -454,7 +477,7 @@ def write_remote(cfg, today, log=print):
         if not d or (d - today).days < 1:
             continue
         ok, why, _ = classify(dict(j, location="Margate"), cfg, today)     # same level rules as local jobs
-        lvl = "Entry level" if ok else career_level(why)
+        lvl = "Entry level" if ok else refine_level(career_level(why), j["title"])
         if ok and REMOTE_PRO_RE.search(j["title"]):     # professional roles that always need training/experience
             ok, lvl = False, "Asks for experience"
         if not lvl:
