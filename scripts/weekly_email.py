@@ -82,15 +82,95 @@ def build():
     return week, subject, "\n".join(parts), att
 
 
+REPO = os.environ.get("GITHUB_REPOSITORY", "eastkentjobs/eastkentjobs.github.io")
+
+
+def release(out_dir):
+    """Write this week's GitHub release (the files + notes). GitHub emails everyone who follows the project's
+    releases (e.g. the project's Outlook inbox, which forwards it to front of house)."""
+    hot, cards = load("hot-week.json"), load("cards-week.json")
+    week = hot.get("week_start") or cards.get("week_start")
+    new = [c for c in cards.get("jobs", []) if c.get("new")]
+    down = cards.get("take_down", [])
+    tag = f"print-{week}"
+    files = [("Hot-jobs-this-week.pdf", "hot-jobs-this-week.pdf")]
+    if new:
+        files += [("New-cards-A3.pdf", "job-cards-A3-green-card.pdf"), ("New-cards-A4.pdf", "job-cards-A4-green-card.pdf")]
+    os.makedirs(out_dir, exist_ok=True)
+    import shutil
+    got = []
+    for name, f in files:
+        src = os.path.join(DOCS, "usb", f)
+        if os.path.exists(src):
+            shutil.copy(src, os.path.join(out_dir, name))
+            got.append(name)
+    link = lambda n: f"https://github.com/{REPO}/releases/download/{tag}/{n}"
+    li = lambda c: f"- **No. {c['n']}** {c['title']} ({c['employer']})"
+    md = [f"Here's what to print for the jobs noticeboard and desk for the week of **{nice(week)}**. "
+          "Print at **Actual size / 100%** (not \"Fit to page\").", "",
+          f"### 1. Hot jobs sheet\n[Download: Hot jobs this week (PDF)]({link('Hot-jobs-this-week.pdf')}) - for the desk.", "",
+          "### 2. Noticeboard cards"]
+    if new:
+        if down:
+            md += ["**Take down:**"] + [li(c) for c in down] + [""]
+        md += ["**Print onto green card and put up** (cut along the dotted lines):"] + [li(c) for c in new] + [""]
+        stay = len(cards.get("jobs", [])) - len(new)
+        if stay:
+            md.append(f"The other {stay} cards stay up - their jobs are still open.\n")
+        md.append(f"[Download: New cards, A3 (6 a sheet)]({link('New-cards-A3.pdf')}) · "
+                  f"[Download: New cards, A4 (3 a sheet)]({link('New-cards-A4.pdf')})")
+    else:
+        md.append("No changes this week: every card stays up.")
+    md += ["", "Each QR code opens the employer's own advert. Sent automatically every Monday; "
+           "the same files are always on https://eastkentjobs.github.io/week.html"]
+    title = f"Jobs to print w/c {nice(week)}" + (f" - hot jobs + {len(new)} new card{'s' if len(new) != 1 else ''}" if new else " - hot jobs, cards unchanged")
+    open(os.path.join(out_dir, "notes.md"), "w", encoding="utf-8").write("\n".join(md))
+    open(os.path.join(out_dir, "title.txt"), "w", encoding="utf-8").write(title)
+    open(os.path.join(out_dir, "tag.txt"), "w", encoding="utf-8").write(tag)
+    print(f"Release ready: {tag} | {title} | {', '.join(got)}")
+
+
+def due(week, force):
+    """This week's not sent yet, and it's Monday or later (Sunday's update makes next week's sheets early)."""
+    try:
+        sent = json.load(open(SENT, encoding="utf-8"))
+    except (OSError, ValueError):
+        sent = {}
+    if force:
+        return True
+    if sent.get("week") == week:
+        print(f"This week's sheets (w/c {week}) have already been sent")
+        return False
+    if dt.date.today() < dt.date.fromisoformat(week):
+        print(f"Next week's sheets are ready; they go out on Monday ({nice(week)})")
+        return False
+    return True
+
+
+def mark_sent(week, how):
+    os.makedirs(os.path.dirname(SENT), exist_ok=True)
+    json.dump({"week": week, "sent": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"), "how": how},
+              open(SENT, "w", encoding="utf-8"))
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--preview", action="store_true")
     ap.add_argument("--force", action="store_true")
     ap.add_argument("--no-record", action="store_true", help="a test: don't mark this week as sent")
+    ap.add_argument("--release", metavar="DIR", help="if this week's sheets are due, write the GitHub release files to DIR")
+    ap.add_argument("--mark-sent", action="store_true", help="record this week as sent (after the release was published)")
     a = ap.parse_args()
     week, subject, body, att = build()
     if not week:
         sys.exit("No weekly picks yet - nothing to send")
+    if a.mark_sent:
+        mark_sent(week, "GitHub release")
+        return
+    if a.release:
+        if due(week, a.force):
+            release(a.release)
+        return
     if a.preview:
         open(os.path.join(ROOT, "email-preview.html"), "w", encoding="utf-8").write(f"<h2>{html.escape(subject)}</h2>{body}"
             + "".join(f"<p>📎 {html.escape(x['name'])}</p>" for x in att))

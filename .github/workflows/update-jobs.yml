@@ -155,17 +155,24 @@ jobs:
           files=$(ls docs/usb/*.mp4 docs/usb/*.zip docs/usb/*.pdf 2>/dev/null || true)
           if [ -n "$files" ]; then gh release upload media $files --clobber; fi
 
-      # Every week (first update of the week): email front of house the hot jobs sheet and the new noticeboard cards.
-      # Needs secrets BREVO_API_KEY, EMAIL_FROM, EMAIL_TO - without them it just says it's not set up.
-      - name: Weekly email to front of house
+      # Every Monday: publish "Jobs to print w/c ..." as a GitHub release (hot jobs sheet + only the new noticeboard
+      # cards + which numbered cards to swap). GitHub emails everyone who follows the project's releases, e.g. the
+      # project's Outlook inbox, which forwards it to front of house. Nothing else to set up or pay for.
+      - name: Weekly print sheets (GitHub release)
         continue-on-error: true
         env:
-          BREVO_API_KEY: ${{ secrets.BREVO_API_KEY }}
-          MAILJET_API_KEY: ${{ secrets.MAILJET_API_KEY }}
-          MAILJET_SECRET_KEY: ${{ secrets.MAILJET_SECRET_KEY }}
-          EMAIL_FROM: ${{ secrets.EMAIL_FROM }}
-          EMAIL_TO: ${{ secrets.EMAIL_TO }}
-        run: python scripts/weekly_email.py
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python scripts/weekly_email.py --release rel
+          if [ -f rel/notes.md ]; then
+            tag=$(cat rel/tag.txt)
+            gh release delete "$tag" -y --cleanup-tag 2>/dev/null || true
+            gh release create "$tag" rel/*.pdf --title "$(cat rel/title.txt)" --notes-file rel/notes.md --latest=false
+            python scripts/weekly_email.py --mark-sent
+            # keep the last 8 weeks
+            gh api "repos/$GITHUB_REPOSITORY/releases?per_page=100" -q '.[]|select(.tag_name|startswith("print-"))|.tag_name' | sort -r | tail -n +9 |
+              while read t; do gh release delete "$t" -y --cleanup-tag || true; done
+          fi
 
       - name: Save changes
         run: |
