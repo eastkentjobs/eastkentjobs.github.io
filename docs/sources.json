@@ -1,35 +1,33 @@
 {
- "checked": "2026-12-02",
+ "checked": "2026-12-03",
  "manual_sources": 47,
- "auto_sources": 66,
- "parked": 20,
- "candidates": 363,
+ "auto_sources": 61,
+ "parked": 25,
+ "candidates": 365,
  "still_to_check": 0,
  "waiting_for_room": 0,
- "unreadable": 222,
+ "unreadable": 223,
  "errors": 46,
- "time_used_pct": 15,
- "probed_tonight": 0,
+ "time_used_pct": 9,
+ "probed_tonight": 2,
  "added_tonight": 0,
  "by_sector": {
   "": 1,
   "animal-care": 2,
   "construction": 6,
-  "customer-services": 1,
   "education": 3,
   "energy": 1,
   "facilities": 2,
   "green": 2,
-  "health-care": 7,
+  "health-care": 6,
   "hospitality": 5,
   "leisure": 1,
   "life-sciences": 7,
   "logistics": 2,
-  "manufacturing": 1,
   "passenger-transport": 1,
   "public-sector": 1,
   "recruitment": 1,
-  "retail": 16,
+  "retail": 14,
   "security": 2,
   "sport": 2,
   "warehouse": 2
@@ -37,7 +35,7 @@
  "unread_systems": [
   [
    "facebook.com",
-   10
+   11
   ],
   [
    "instagram.com",
@@ -57,6 +55,10 @@
   ],
   [
    "linkedin.com",
+   3
+  ],
+  [
+   "www.facebook.com",
    3
   ],
   [
@@ -89,10 +91,6 @@
   ],
   [
    "m.facebook.com",
-   2
-  ],
-  [
-   "www.facebook.com",
    2
   ],
   [

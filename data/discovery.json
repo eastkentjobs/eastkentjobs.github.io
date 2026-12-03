@@ -8,11 +8,11 @@
   "seen": []
  },
  "Bupa care homes": {
-  "status": "ok: workday (0 local now) - added",
+  "status": "parked: failed 3 mornings running",
   "checked": "2026-11-30",
   "sector": "health-care",
   "careers": "https://careers.bupa.co.uk/",
-  "next_check": "2026-12-30",
+  "next_check": "2027-01-02",
   "seen": [
    "bupa.wd3.myworkdayjobs.com",
    "facebook.com",
@@ -1761,11 +1761,11 @@
   ]
  },
  "DS Smith Kemsley": {
-  "status": "ok: workday (0 local now) - added",
+  "status": "parked: failed 3 mornings running",
   "checked": "2026-11-30",
   "sector": "manufacturing",
   "careers": "https://www.dssmith.com/careers",
-  "next_check": "2026-12-30",
+  "next_check": "2027-01-02",
   "seen": [
    "dssmith.wd3.myworkdayjobs.com"
   ]
@@ -1984,11 +1984,11 @@
   "seen": []
  },
  "Concentrix UK": {
-  "status": "ok: workday (0 local now) - added",
+  "status": "parked: failed 3 mornings running",
   "checked": "2026-11-30",
   "sector": "customer-services",
   "careers": "https://jobs.concentrix.com/",
-  "next_check": "2026-12-30",
+  "next_check": "2027-01-02",
   "seen": [
    "tawk.to"
   ]
@@ -2721,22 +2721,22 @@
   ]
  },
  "Skechers": {
-  "status": "ok: workday (0 local now) - added",
+  "status": "parked: failed 3 mornings running",
   "checked": "2026-11-30",
   "sector": "retail",
   "careers": "https://careers.skechers.com/",
-  "next_check": "2026-12-30",
+  "next_check": "2027-01-02",
   "seen": [
    "assets.phenompeople.com",
    "cdn.phenompeople.com"
   ]
  },
  "Gap": {
-  "status": "ok: workday (0 local now) - added",
+  "status": "parked: failed 3 mornings running",
   "checked": "2026-11-30",
   "sector": "retail",
   "careers": "https://www.gapinc.com/en-us/careers/gap-careers",
-  "next_check": "2026-12-30",
+  "next_check": "2027-01-02",
   "seen": [
    "businessoffashion.com",
    "gapinc-prod-a6bndyfubmc5d9ey.z03.azurefd.net",
@@ -3601,5 +3601,23 @@
   "careers": "https://turningpoint.com/",
   "next_check": "2026-12-15",
   "seen": []
+ },
+ "Stantec": {
+  "status": "no website found",
+  "checked": "2026-12-03",
+  "sector": "",
+  "careers": "",
+  "next_check": "2027-02-01"
+ },
+ "mydentist Group": {
+  "status": "no readable job feed",
+  "checked": "2026-12-03",
+  "sector": "",
+  "careers": "https://www.mydentist.co.uk/careers",
+  "next_check": "2026-12-17",
+  "seen": [
+   "facebook.com",
+   "www.facebook.com"
+  ]
  }
 }
