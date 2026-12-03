@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-02T14:57:53Z",
- "source": "East Kent College Group, Find an apprenticeship, Reed. Find an apprenticeship data under the Open Government Licence v3.0",
+ "generated": "2026-12-03T05:39:57Z",
+ "source": "East Kent Colleges Group, Find an apprenticeship, Reed. Find an apprenticeship data under the Open Government Licence v3.0",
  "count": 23,
  "area": "Within 90 mins of Thanet by public transport",
  "jobs": [
@@ -155,11 +155,11 @@
    }
   },
   {
-   "id": "emp:east kent college group:ptrainerelectricalinstallationshtml",
-   "go": "4o72dqea",
+   "id": "emp:east kent colleges group:ptrainerelectricalinstallationshtml",
+   "go": "85mi1pbp",
    "place": "Canterbury",
    "title": "Apprenticeship Trainer",
-   "employer": "East Kent College Group",
+   "employer": "East Kent Colleges Group",
    "town": "Canterbury",
    "pay": "£37,374–£39,754/yr",
    "hours": "",
@@ -170,7 +170,7 @@
    "travel_minutes": 30,
    "no_experience": true,
    "url": "https://jobs.ekcgroup.ac.uk/vacancies/4960/apprenticeship-trainer--electrical-installations.html",
-   "source": "East Kent College Group",
+   "source": "East Kent Colleges Group",
    "posted": "2026-11-24",
    "closing_estimated": false,
    "listed_only": false,
@@ -405,11 +405,11 @@
    }
   },
   {
-   "id": "emp:east kent college group:ticeshipstudentprogressionmentorhtml",
-   "go": "5sj6qrzp",
+   "id": "emp:east kent colleges group:ticeshipstudentprogressionmentorhtml",
+   "go": "78mxc3x0",
    "place": "Canterbury",
    "title": "Apprenticeship Progression Mentor",
-   "employer": "East Kent College Group",
+   "employer": "East Kent Colleges Group",
    "town": "Canterbury",
    "pay": "£28,421/yr",
    "hours": "",
@@ -420,7 +420,7 @@
    "travel_minutes": 30,
    "no_experience": true,
    "url": "https://jobs.ekcgroup.ac.uk/vacancies/4981/apprenticeship-student-progression-mentor.html",
-   "source": "East Kent College Group",
+   "source": "East Kent Colleges Group",
    "posted": "2026-12-01",
    "closing_estimated": false,
    "listed_only": false,
