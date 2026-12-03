@@ -362,11 +362,11 @@
   ]
  },
  "Pret A Manger": {
-  "status": "ok: workday (0 local now) - added",
+  "status": "parked: failed 3 mornings running",
   "checked": "2026-11-30",
   "sector": "hospitality",
   "careers": "https://www.pret.co.uk/en-GB/careers",
-  "next_check": "2026-12-30",
+  "next_check": "2027-01-02",
   "seen": [
    "pret.com",
    "pret.wd3.myworkdayjobs.com"
@@ -716,11 +716,11 @@
   ]
  },
  "Claire's": {
-  "status": "ok: workday (0 local now) - added",
+  "status": "parked: failed 3 mornings running",
   "checked": "2026-11-30",
   "sector": "retail",
   "careers": "https://careers.claires.com/",
-  "next_check": "2026-12-30",
+  "next_check": "2027-01-02",
   "seen": []
  },
  "Wilko (The Range)": {
@@ -1097,11 +1097,11 @@
   "seen": []
  },
  "Mears Group": {
-  "status": "ok: workday (1 local now) - added",
+  "status": "parked: failed 3 mornings running",
   "checked": "2026-11-30",
   "sector": "construction",
   "careers": "https://www.mearsgroup.co.uk/careers/",
-  "next_check": "2026-12-30",
+  "next_check": "2027-01-02",
   "seen": [
    "mearsgroup.wd3.myworkdayjobs.com"
   ]
@@ -1149,11 +1149,11 @@
   ]
  },
  "Clarion Housing": {
-  "status": "ok: workday (0 local now) - added",
+  "status": "parked: failed 3 mornings running",
   "checked": "2026-11-30",
   "sector": "construction",
   "careers": "https://www.clarionhg.com/careers",
-  "next_check": "2026-12-30",
+  "next_check": "2027-01-02",
   "seen": [
    "clarionhg.wd3.myworkdayjobs.com"
   ]
@@ -1700,11 +1700,11 @@
   ]
  },
  "Veolia UK": {
-  "status": "ok: workday (0 local now) - added",
+  "status": "parked: failed 3 mornings running",
   "checked": "2026-11-30",
   "sector": "green",
   "careers": "https://www.veolia.co.uk/careers",
-  "next_check": "2026-12-30",
+  "next_check": "2027-01-02",
   "seen": [
    "facebook.com",
    "instagram.com",
@@ -1897,21 +1897,21 @@
   ]
  },
  "Viatris": {
-  "status": "ok: workday (0 local now) - added",
+  "status": "parked: failed 3 mornings running",
   "checked": "2026-11-30",
   "sector": "life-sciences",
   "careers": "https://www.viatris.com/en/careers",
-  "next_check": "2026-12-30",
+  "next_check": "2027-01-02",
   "seen": [
    "viatris.wd5.myworkdayjobs.com"
   ]
  },
  "Pfizer UK": {
-  "status": "ok: workday (0 local now) - added",
+  "status": "parked: failed 3 mornings running",
   "checked": "2026-11-30",
   "sector": "life-sciences",
   "careers": "https://www.pfizer.co.uk/careers",
-  "next_check": "2026-12-30",
+  "next_check": "2027-01-02",
   "seen": [
    "cogentskills.com",
    "pfecpfizercomus.pfizersite.io",
@@ -2082,11 +2082,11 @@
   ]
  },
  "David Lloyd": {
-  "status": "ok: workday (0 local now) - added",
+  "status": "parked: failed 3 mornings running",
   "checked": "2026-11-30",
   "sector": "sport",
   "careers": "https://www.davidlloyd.co.uk/careers",
-  "next_check": "2026-12-30",
+  "next_check": "2027-01-02",
   "seen": [
    "davidlloyd.be",
    "davidlloyd.ch",
@@ -2262,11 +2262,11 @@
   ]
  },
  "Medivet": {
-  "status": "ok: workday (0 local now) - added",
+  "status": "parked: failed 3 mornings running",
   "checked": "2026-11-30",
   "sector": "animal-care",
   "careers": "https://careers.medivet.co.uk/",
-  "next_check": "2026-12-30",
+  "next_check": "2027-01-02",
   "seen": [
    "facebook.com",
    "medivet.wd3.myworkdayjobs.com"
@@ -2662,11 +2662,11 @@
   "seen": []
  },
  "Pfizer Sandwich": {
-  "status": "ok: workday (0 local now) - added",
+  "status": "parked: failed 3 mornings running",
   "checked": "2026-11-30",
   "sector": "life-sciences",
   "careers": "https://www.pfizer.co.uk/careers",
-  "next_check": "2026-12-30",
+  "next_check": "2027-01-02",
   "seen": [
    "cogentskills.com",
    "pfecpfizercomus.pfizersite.io",
@@ -2675,11 +2675,11 @@
   ]
  },
  "Nike": {
-  "status": "ok: workday (0 local now) - added",
+  "status": "parked: failed 3 mornings running",
   "checked": "2026-11-30",
   "sector": "retail",
   "careers": "https://jobs.nike.com/",
-  "next_check": "2026-12-30",
+  "next_check": "2027-01-02",
   "seen": [
    "careers.converse.com",
    "careers.nike.com",
@@ -2711,11 +2711,11 @@
   ]
  },
  "PUMA": {
-  "status": "ok: workday (0 local now) - added",
+  "status": "parked: failed 3 mornings running",
   "checked": "2026-11-30",
   "sector": "retail",
   "careers": "https://about.puma.com/en/careers",
-  "next_check": "2026-12-30",
+  "next_check": "2027-01-02",
   "seen": [
    "puma.wd502.myworkdayjobs.com"
   ]
@@ -2772,11 +2772,11 @@
   ]
  },
  "Calvin Klein / Tommy Hilfiger (PVH)": {
-  "status": "ok: workday (0 local now) - added",
+  "status": "parked: failed 3 mornings running",
   "checked": "2026-11-30",
   "sector": "retail",
   "careers": "https://careers.pvh.com/",
-  "next_check": "2026-12-30",
+  "next_check": "2027-01-02",
   "seen": [
    "cdn.phenompeople.com"
   ]
@@ -2798,11 +2798,11 @@
   "seen": []
  },
  "Lindt": {
-  "status": "ok: workday (0 local now) - added",
+  "status": "parked: failed 3 mornings running",
   "checked": "2026-11-30",
   "sector": "retail",
   "careers": "https://www.lindt.co.uk/careers",
-  "next_check": "2026-12-30",
+  "next_check": "2027-01-02",
   "seen": [
    "careers.lindtcanada.ca",
    "jobs.lindt.co.nl",
@@ -2889,11 +2889,11 @@
   ]
  },
  "Abercrombie & Fitch": {
-  "status": "ok: workday (0 local now) - added",
+  "status": "parked: failed 3 mornings running",
   "checked": "2026-11-30",
   "sector": "retail",
   "careers": "https://corporate.abercrombie.com/careers/",
-  "next_check": "2026-12-30",
+  "next_check": "2027-01-02",
   "seen": [
    "abercrombie.wd108.myworkdayjobs.com",
    "stats.wp.com"
@@ -3618,6 +3618,27 @@
   "seen": [
    "facebook.com",
    "www.facebook.com"
+  ]
+ },
+ "hireful.": {
+  "status": "no readable job feed",
+  "checked": "2026-12-03",
+  "sector": "",
+  "careers": "https://www.hireful.com/recruitment-success",
+  "next_check": "2026-12-17",
+  "seen": [
+   "cdn.prod.website-files.com",
+   "cdn6.site-media.eu",
+   "ecologi.com",
+   "facebook.com",
+   "glassdoor.co.uk",
+   "hireful.livevacancies.co.uk",
+   "hirefulagency.livevacancies.co.uk",
+   "hirefulcareers.co.uk",
+   "hirefulnfp.com",
+   "hirefulrps.co.uk",
+   "instagram.com",
+   "linkedin.com"
   ]
  }
 }

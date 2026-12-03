@@ -837,7 +837,7 @@
   "name": "Pret A Manger",
   "mode": "workday",
   "slug": "pret.wd3.myworkdayjobs.com/PretCareers",
-  "enabled": true,
+  "enabled": false,
   "auto": true,
   "sector": "hospitality",
   "added": "2026-11-30"
@@ -846,7 +846,7 @@
   "name": "Claire's",
   "mode": "workday",
   "slug": "claires.wd12.myworkdayjobs.com/Claires",
-  "enabled": true,
+  "enabled": false,
   "auto": true,
   "sector": "retail",
   "added": "2026-11-30"
@@ -872,7 +872,7 @@
   "name": "Mears Group",
   "mode": "workday",
   "slug": "mearsgroup.wd3.myworkdayjobs.com/en-US/External_Career_Site",
-  "enabled": true,
+  "enabled": false,
   "auto": true,
   "sector": "construction",
   "added": "2026-11-30"
@@ -881,7 +881,7 @@
   "name": "Clarion Housing",
   "mode": "workday",
   "slug": "clarionhg.wd3.myworkdayjobs.com/en-US/Clarion_External_Careers",
-  "enabled": true,
+  "enabled": false,
   "auto": true,
   "sector": "construction",
   "added": "2026-11-30"
@@ -890,7 +890,7 @@
   "name": "Veolia UK",
   "mode": "workday",
   "slug": "veoliauki.wd3.myworkdayjobs.com/en-US/VESCareers",
-  "enabled": true,
+  "enabled": false,
   "auto": true,
   "sector": "green",
   "added": "2026-11-30"
@@ -899,7 +899,7 @@
   "name": "Viatris",
   "mode": "workday",
   "slug": "viatris.wd5.myworkdayjobs.com/External",
-  "enabled": true,
+  "enabled": false,
   "auto": true,
   "sector": "life-sciences",
   "added": "2026-11-30"
@@ -908,7 +908,7 @@
   "name": "Pfizer UK",
   "mode": "workday",
   "slug": "pfizer.wd1.myworkdayjobs.com/PfizerCareers",
-  "enabled": true,
+  "enabled": false,
   "auto": true,
   "sector": "life-sciences",
   "added": "2026-11-30"
@@ -917,7 +917,7 @@
   "name": "David Lloyd",
   "mode": "workday",
   "slug": "davidlloyd.wd3.myworkdayjobs.com/101",
-  "enabled": true,
+  "enabled": false,
   "auto": true,
   "sector": "sport",
   "added": "2026-11-30"
@@ -926,7 +926,7 @@
   "name": "Medivet",
   "mode": "workday",
   "slug": "medivet.wd3.myworkdayjobs.com/en-US/MedivetCareers",
-  "enabled": true,
+  "enabled": false,
   "auto": true,
   "sector": "animal-care",
   "added": "2026-11-30"
@@ -935,7 +935,7 @@
   "name": "Pfizer Sandwich",
   "mode": "workday",
   "slug": "pfizer.wd1.myworkdayjobs.com/PfizerCareers",
-  "enabled": true,
+  "enabled": false,
   "auto": true,
   "sector": "life-sciences",
   "added": "2026-11-30"
@@ -959,7 +959,7 @@
   "name": "Nike",
   "mode": "workday",
   "slug": "nike.wd1.myworkdayjobs.com/nke",
-  "enabled": true,
+  "enabled": false,
   "auto": true,
   "sector": "retail",
   "added": "2026-11-30"
@@ -968,7 +968,7 @@
   "name": "PUMA",
   "mode": "workday",
   "slug": "puma.wd502.myworkdayjobs.com/Jobs_at_Puma",
-  "enabled": true,
+  "enabled": false,
   "auto": true,
   "sector": "retail",
   "added": "2026-11-30"
@@ -995,7 +995,7 @@
   "name": "Calvin Klein / Tommy Hilfiger (PVH)",
   "mode": "workday",
   "slug": "pvh.wd1.myworkdayjobs.com/PVH_Careers",
-  "enabled": true,
+  "enabled": false,
   "auto": true,
   "sector": "retail",
   "added": "2026-11-30"
@@ -1004,7 +1004,7 @@
   "name": "Lindt",
   "mode": "workday",
   "slug": "lindtspruengli.wd103.myworkdayjobs.com/LindtSpruengliGroupCareers",
-  "enabled": true,
+  "enabled": false,
   "auto": true,
   "sector": "retail",
   "added": "2026-11-30"
@@ -1013,7 +1013,7 @@
   "name": "Abercrombie & Fitch",
   "mode": "workday",
   "slug": "abercrombie.wd108.myworkdayjobs.com/en-US/anf",
-  "enabled": true,
+  "enabled": false,
   "auto": true,
   "sector": "retail",
   "added": "2026-11-30"
