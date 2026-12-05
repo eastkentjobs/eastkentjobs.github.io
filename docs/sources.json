@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-04",
+ "checked": "2026-12-05",
  "manual_sources": 47,
  "auto_sources": 46,
  "parked": 40,
@@ -9,7 +9,7 @@
  "unreadable": 224,
  "errors": 46,
  "time_used_pct": 4,
- "probed_tonight": 0,
+ "probed_tonight": 37,
  "added_tonight": 0,
  "by_sector": {
   "": 1,
